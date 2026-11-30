@@ -1,6 +1,7 @@
 # Help and support
 
-![TryItButton (2).png](/cms_trial/assets/42704306-d23d-4bd6-9401-8dd09a847545.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 ## Support
 
