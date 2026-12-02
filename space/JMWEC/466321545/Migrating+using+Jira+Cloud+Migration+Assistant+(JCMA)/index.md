@@ -73,6 +73,6 @@ The *Post Migration* page will list any extensions that encountered warnings or 
 - **Scheduled actions**
 - **Event-based actions**
 
-Additionally, you can filter the list using the **Group by** and **Show Prolem(s)** toggles to the right of the list. You can group by Transition or by Extension type, and you can display either a Summary or Details of the issue.
+Additionally, you can filter the list using the **Group by** and **Show Problem(s)** toggles to the right of the list. You can group by Transition or by Extension type, and you can display either a Summary or Details of the issue.
 
 ![JMWE for Jira Cloud migration overview interface with detailed progress information](/cms_trial/assets/0d4660c7-bc19-4206-8ef7-4e455e8ee66f.png)

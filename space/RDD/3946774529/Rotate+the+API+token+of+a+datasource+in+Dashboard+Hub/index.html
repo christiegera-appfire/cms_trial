@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem("theme");
+    if (saved === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  } catch (e) {}
+})();
+</script>
+<meta charset="utf-8">
+<title>Rotate the API token of a datasource in Dashboard Hub | Appfire Docs</title>
+<meta name="description" content="Many Dashboard Hub datasources store a credential (an API token, an API key, a password, or a personal access token) so that gadgets can load data from…">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/cms_trial/tokens.css">
+<link rel="stylesheet" href="/cms_trial/styles.css">
+<meta name="robots" content="noindex, nofollow">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Rotate the API token of a datasource in Dashboard Hub",
+  "url": "https://christiegera-appfire.github.io/cms_trial/space/RDD/3946774529/Rotate+the+API+token+of+a+datasource+in+Dashboard+Hub/",
+  "dateModified": "2026-12-01T18:46:27.778Z"
+}
+</script>
+</head>
+<body>
+<div id="top-nav-mount">
+<header class="top-nav">
+  <div class="top-nav-inner">
+    <a class="top-nav-brand" href="/cms_trial/"><img class="top-nav-logo top-nav-logo-dark" src="/cms_trial/brand-assets/appfire-lockup-white.svg" alt="Appfire" loading="lazy"><img class="top-nav-logo top-nav-logo-light" src="/cms_trial/brand-assets/appfire-lockup-black.svg" alt="Appfire" loading="lazy"><span class="top-nav-divider"></span><span class="top-nav-docs-label">Docs</span></a>
+    <nav class="top-nav-links">
+      <a href="/cms_trial/product-directory/">Product directory</a>
+      <a href="/cms_trial/search/">Search <kbd>⌘K</kbd></a>
+      <div class="lang-picker">
+        <button class="lang-picker-btn" type="button" title="Translate this page" aria-label="Translate this page">🌐</button>
+        <div class="lang-picker-menu"></div>
+      </div>
+      <button class="theme-toggle-btn" type="button" title="Switch between light and dark" aria-label="Switch between light and dark">
+        <span class="theme-toggle-icon-dark">☾</span>
+        <span class="theme-toggle-icon-light">☀</span>
+      </button>
+    </nav>
+  </div>
+</header>
+<!-- Theme toggle click handler. The anti-flash script in <head> already
+     handles restoring a saved "light" preference before paint — this
+     just wires up clicking the button to actually change and persist it. -->
+<script>
+(function () {
+  var btn = document.querySelector(".theme-toggle-btn");
+  if (!btn) return;
+
+  btn.addEventListener("click", function () {
+    var isLight = document.documentElement.getAttribute("data-theme") === "light";
+    if (isLight) {
+      document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("theme", "dark"); } catch (e) {}
+    } else {
+      document.documentElement.setAttribute("data-theme", "light");
+      try { localStorage.setItem("theme", "light"); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Language picker — links to Google Translate's real, public proxy for
+     the CURRENT page (computed client-side from window.location), which
+     translates the actual live page on the fly. No API key, no per-
+     character cost, works today. Lower polish than a real native
+     multi-language site (shows Google's own banner, different domain
+     while translated) — a real starting point, not the final answer.
+
+     Languages chosen based on real signal: Atlassian's own cloud docs/
+     support content is only actively translated into Japanese beyond
+     English (confirmed via their own support documentation) — the
+     strongest available signal for what this specific audience actually
+     needs — plus the other major enterprise-software markets. -->
+<script>
+(function () {
+  var btn = document.querySelector(".lang-picker-btn");
+  var menu = document.querySelector(".lang-picker-menu");
+  if (!btn || !menu) return;
+
+  var LANGUAGES = [
+    { code: "ja", label: "日本語 (Japanese)" },
+    { code: "de", label: "Deutsch (German)" },
+    { code: "fr", label: "Français (French)" },
+    { code: "es", label: "Español (Spanish)" },
+    { code: "pt", label: "Português (Portuguese)" },
+    { code: "zh-CN", label: "中文 (Chinese, Simplified)" },
+    { code: "pl", label: "Polski (Polish)" },
+  ];
+
+  menu.innerHTML = LANGUAGES.map(function (lang) {
+    return '<a href="#" data-lang="' + lang.code + '">' + lang.label + "</a>";
+  }).join("");
+
+  btn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    menu.classList.toggle("open");
+  });
+
+  document.addEventListener("click", function () {
+    menu.classList.remove("open");
+  });
+
+  menu.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      var lang = a.dataset.lang;
+      var currentUrl = window.location.href;
+      var translateUrl = "https://translate.google.com/translate?sl=en&tl=" + lang + "&u=" + encodeURIComponent(currentUrl);
+      window.open(translateUrl, "_blank", "noopener");
+      menu.classList.remove("open");
+    });
+  });
+})();
+</script>
+</div>
+<div class="shell">
+  <main class="content">
+    <div class="page-actions-row">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/cms_trial/space/RDD/146309225/Dashboard+Hub/">Dashboard Hub</a> <span class="breadcrumb-sep">/</span> <a href="/cms_trial/space/RDD/146309225/Dashboard+Hub/">Dashboard Hub</a> <span class="breadcrumb-sep">/</span> <a href="/cms_trial/space/RDD/146309984/Help+and+support/">Help and support</a> <span class="breadcrumb-sep">/</span> <span aria-current="page">Rotate the API token of a datasource in Dashboard Hub</span></nav>
+      <div class="page-actions-buttons">
+        <button class="copy-markdown-btn" type="button">Copy page as Markdown</button>
+        <a class="open-in-confluence" href="https://appfire.atlassian.net/wiki/spaces/RDD/pages/3946774529" target="_blank" rel="noopener">Open in Confluence</a>
+      </div>
+    </div>
+    <h1>Rotate the API token of a datasource in Dashboard Hub</h1>
+    <div class="page-meta">Updated today · 12 min read</div>
+    <h2 id="overview">Overview</h2><p>Many Dashboard Hub datasources store a credential (an API token, an API key, a password, or a personal access token) so that gadgets can load data from another product. This page explains how to <strong>replace that credential</strong> with a new one, and how to confirm that the datasource keeps working.</p><p>Use this procedure when:</p><ul><li><p>You want to rotate a credential as part of your security policy.</p></li><li><p>A token was revoked or has expired in the source product.</p></li><li><p>A datasource or a gadget shows an authentication error such as <code>TOKEN_EXPIRED</code> or <code>NOT_AUTHENTICATED</code>.</p></li></ul><p>You will:</p><ol><li><p>Identify the datasources that store a credential.</p></li><li><p>Create a new credential in the source product.</p></li><li><p>Update the datasource in Dashboard Hub.</p></li><li><p>Verify that the datasource works.</p></li><li><p>Revoke the old credential.</p></li></ol><p><strong>Time needed</strong>: About 5 minutes per datasource. </p><h2 id="before-you-begin">Before you begin</h2><ul><li><p><strong>Permissions</strong>: You can edit a datasource only if you created it or have <strong>Edit </strong>access to it. Otherwise, <strong>Edit datasource</strong> is greyed out. Ask the owner (see the <strong>Owner</strong> column in <strong>Manage datasources</strong>).</p></li><li><p><strong>Account access</strong>: To create a new Atlassian API token, sign in to Atlassian <strong>as the account whose email is stored in the datasource</strong>. Tokens belong to a user account.</p></li><li><p><strong>Allowlist</strong>:<strong> </strong>If your site restricts external datasources, the datasource URL must be on the allowlist.</p></li><li><p><strong>Order matters</strong>: Create the new credential → update Dashboard Hub → verify → <strong>then</strong> revoke the old credential. This avoids downtime.</p></li></ul><div class="panel panel-note"><p>Dashboard Hub never displays a saved credential again. When you edit a datasource, the credential fields are empty on purpose. Leave a field empty to keep its current value, or type a new value to replace it.</p></div><h2 id="what-changes">What changes</h2><div class="wide-table-wrapper"><div class="wide-table-scroll"><table><tr><th><p>What</p></th><th><p>Detail</p></th></tr><tr><td><p><strong>What you change</strong></p></td><td><p>The credential stored in the datasource: API token, API key, password, or personal access token, depending on the product.</p></td></tr><tr><td><p><strong>What stays the same</strong></p></td><td><p>The datasource itself (its name, URL, and sharing permissions), your dashboards, and your gadgets. You <strong>edit</strong> the datasource. You do <strong>not</strong> delete and re-create it, so gadgets stay linked to it.</p></td></tr><tr><td><p><strong>What does not need rotating</strong></p></td><td><p>Datasources that do not store a credential. See "Datasources that do not store a credential" below.</p></td></tr></table></div><p class="wide-table-note">This table scrolls sideways →</p></div><div class="panel panel-warning"><p><strong>Important:</strong> Creating a new credential is not enough. You must also <strong>revoke the old one</strong> in the source product (step 5). Until you do, the old credential still works.</p></div><h2 id="which-datasources-need-rotation">Which datasources need rotation</h2><p>A datasource needs rotation if you had to paste a secret into Dashboard Hub when you created it.</p><h3 id="datasources-that-store-a-credential-rotate-these">Datasources that store a credential (rotate these)</h3><div class="wide-table-wrapper"><div class="wide-table-scroll"><table><tr><th><p><strong>Datasource</strong></p></th><th><p><strong>Tab / variant</strong></p></th><th><p><strong>Credential stored in Dashboard Hub</strong></p></th><th><p><strong>Field(s) to complete when editing</strong></p></th><th><p><strong>Where to create the new credential</strong></p></th></tr><tr><td><p>Jira</p></td><td><p>Cloud API/Token</p></td><td><p>Atlassian account email + API token</p></td><td><p><em>User (email)</em>, <em>API Token</em></p></td><td><p><a href="https://id.atlassian.com/manage-profile/security/api-tokens"><u>Atlassian API tokens</u></a> &gt; <strong>Create API token</strong></p></td></tr><tr><td><p>Confluence</p></td><td><p>Cloud API/Token</p></td><td><p>Atlassian account email + API token</p></td><td><p><em>User (email)</em>, <em>API Token</em></p></td><td><p><a href="https://id.atlassian.com/manage-profile/security/api-tokens"><u>Atlassian API tokens</u></a> &gt; <strong>Create API token</strong></p></td></tr><tr><td><p>Jira / Confluence</p></td><td><p>Server / Datacenter</p></td><td><p>Username + password</p></td><td><p><em>Username</em>, <em>Password</em></p></td><td><p>Your Server/DC instance</p></td></tr><tr><td><p>Jira / Confluence</p></td><td><p>Server / Datacenter (Personal Access Token)</p></td><td><p>Personal access token (PAT)</p></td><td><p><em>API Token</em></p></td><td><p>Your Server/DC profile &gt; <strong>Personal Access Tokens</strong> &gt; <strong>Create token</strong></p></td></tr><tr><td><p>Bitbucket</p></td><td><p>Cloud</p></td><td><p>Atlassian account email + scoped API token</p></td><td><p><em>Bitbucket user email address</em>, <em>API token</em></p></td><td><p><a href="https://id.atlassian.com/manage-profile/security/api-tokens"><u>Atlassian API tokens</u></a> → <strong>Create API token with scopes</strong> (see "Bitbucket Cloud required scopes" below)</p></td></tr><tr><td><p>Bitbucket</p></td><td><p>Server / Datacenter</p></td><td><p>HTTP access token</p></td><td><p><em>HTTP access token</em></p></td><td><p>Bitbucket DC → <strong>Manage account → HTTP access tokens → Create token</strong> (read permission on projects and repositories)</p></td></tr><tr><td><p><strong>Atlassian Assets</strong> (JSM Assets / Insight)</p></td><td><p><strong>Cloud</strong></p></td><td><p>Atlassian account email + API token</p></td><td><p><em>Username</em>, <em>API token</em></p></td><td><p><a href="https://id.atlassian.com/manage-profile/security/api-tokens"><u>Atlassian API tokens</u></a> → <strong>Create API token</strong></p></td></tr><tr><td><p><strong>Atlassian Assets</strong></p></td><td><p><strong>Server / Datacenter</strong></p></td><td><p>Username + password</p></td><td><p><em>Username</em>, <em>Password</em></p></td><td><p>Your Server/DC instance</p></td></tr><tr><td><p>Atlassian Statuspage</p></td><td><p>n/a</p></td><td><p>Organization API key</p></td><td><p><em>API Token</em></p></td><td><p><a href="https://manage.statuspage.io/"><u>Statuspage manage page</u></a> → avatar → <strong>API info</strong> → <strong>Organization API keys</strong></p></td></tr><tr><td><p>Opsgenie</p></td><td><p>n/a</p></td><td><p>API key</p></td><td><p><em>API Key</em></p></td><td><p>Opsgenie <strong>Settings → API key management</strong> → <strong>Add new API key</strong> (with <em>Read</em> and <em>Configuration Access</em>)</p></td></tr><tr><td><p>monday.com </p></td><td><p>n/a</p></td><td><p>API token</p></td><td><p><em>API Token</em></p></td><td><p><a href="http://monday.com">http://monday.com</a>  profile → <strong>Developers / API token</strong> page</p></td></tr><tr><td><p>BigPicture</p></td><td><p>Cloud</p></td><td><p>BigPicture API token</p></td><td><p><em>API Token</em></p></td><td><p><a href="https://softwareplant.com/doc/api-tokens?product=eu.softwareplant.bigpicture"><u>BigPicture API tokens</u></a></p></td></tr><tr><td><p>BigPicture OKRs</p></td><td><p>n/a</p></td><td><p>BigPicture OKRs API token (+ link to a Jira datasource)</p></td><td><p><em>API Token</em></p></td><td><p><a href="https://developer.bigpicture.one/reference/okr-authentication"><u>BigPicture OKRs authentication</u></a></p></td></tr><tr><td><p>Projectrak</p></td><td><p>n/a</p></td><td><p>API key ID + API key (+ link to a Jira datasource)</p></td><td><p><em>API key ID</em>, <em>API key</em></p></td><td><p><a href="https://deiser-apps.atlassian.net/wiki/spaces/PROJECTRAKCLOUD/pages/1638463/Developers"><u>Projectrak developer docs</u></a></p></td></tr><tr><td><p>Time to SLA</p></td><td><p>n/a</p></td><td><p>API token (+ link to a Jira datasource)</p></td><td><p><em>API Token</em></p></td><td><p><a href="https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36209134"><u>Time to SLA REST APIs</u></a>. The token needs the <strong>SLA</strong> and <strong>Issue SLA</strong> access.</p></td></tr><tr><td><p>Custom Reports gadget</p></td><td><p>Authorization = <em>API Key</em>, <em>Bearer Token</em>, or <em>Basic Auth</em></p></td><td><p>API key, bearer token, or basic-auth username + password. Custom headers and query parameters can also hold secrets.</p></td><td><p>Fields on the <strong>Authorization</strong>, <strong>Query Params</strong>, and <strong>Headers</strong> tabs</p></td><td><p>The third-party API you call</p></td></tr></table></div><p class="wide-table-note">This table scrolls sideways →</p></div><div class="panel panel-note"><p><strong>Datasources that depend on a Jira datasource.</strong> BigPicture OKRs, Projectrak, and Time to SLA each have their <strong>own</strong> credential <strong>and</strong> are linked to a Jira Cloud datasource. If the linked Jira datasource's credential is invalid, these datasources show an authorization warning too. Update <strong>both</strong>. </p></div><h3 id="datasources-that-do-not-store-a-credential-no-rotation-needed">Datasources that do not store a credential (no rotation needed)</h3><div class="wide-table-wrapper"><div class="wide-table-scroll"><table><tr><th><p>Datasource</p></th><th><p>Why</p></th></tr><tr><td><p><strong>Jira / Confluence → Cloud (Connector)</strong> and the default <strong>This instance</strong> datasource</p></td><td><p>Uses the Dashboard Hub Connector app. No API token is stored.</p></td></tr><tr><td><p><strong>Custom Reports</strong> with <em>Authentication Type = No Auth</em></p></td><td><p>Nothing is stored. Still review the <strong>Headers</strong> and <strong>Query Params</strong> tabs for secrets.</p></td></tr></table></div><p class="wide-table-note">This table scrolls sideways →</p></div><h2 id="step-1-identify-the-datasources-that-store-a-credential">Step 1: Identify the datasources that store a credential</h2><ol><li><p>In Dashboard Hub, open the <strong>More options (…)</strong> menu in the top navigation bar.</p></li><li><p>Select <strong>Manage datasources</strong>. The <em>Manage Datasources</em> page displays. </p><img alt="DH-id token based.png" class="doc-image" loading="lazy" src="/cms_trial/assets/df15e109-fc15-4b4b-a9ab-fc6eacd7f66d.png"/></li><li><p>(Optional) Use the <strong>Created by me</strong> filter and the <strong>Product</strong> filter to narrow the list.</p></li><li><p>For each row, check the following columns:</p><ol><li><p> <strong>Type</strong>: Token datasources are identified by a key icon. These store a credential. Rotate the credentials for all datasources of this type.</p></li><li><p><strong>Product</strong>: Refer to the table above to identify which fields to replace.</p></li><li><p><strong>Name</strong>: A Warning icon displays next to the name when Dashboard Hub receives authorization errors for the datasource, for example, an expired or revoked token. Prioritize these datasources.</p></li><li><p><strong>Owner</strong>: The name of the person who can edit the datasource. Contact the owner if you don’t have edit access.</p></li></ol></li><li><p>Make a note of every datasource that stores a credential (name, product, owner). This is your rotation checklist.</p></li></ol><h2 id="step-2-create-new-credentials">Step 2: Create new credentials</h2><p>Create a new credential for each datasource you identified using the <em>Datasources that store a credential</em> table. When you generate a new token copy it. You will paste it the next step. In this section, we provide an example of token generation with Atlassian Cloud. Steps will differ for your other datasources.</p><div class="panel panel-note"><p>Several gadgets and dashboards can share one datasource. When you update a datasource, every gadget that uses it picks up the change, so you don’t need to reconfigure gadgets one by one.</p></div><h3 id="atlassian-cloud-api-token-jira-confluence-assets-cloud">Atlassian Cloud API token (Jira, Confluence, Assets Cloud)</h3><ol><li><p>Go to <a href="https://id.atlassian.com/manage-profile/security/api-tokens"><u>https://id.atlassian.com/manage-profile/security/api-tokens</u></a>.<br/></p><img alt="Rotate-create API token.png" class="doc-image" loading="lazy" src="/cms_trial/assets/f389ec4c-a906-4123-89aa-e698d1e1de8a.png"/></li><li><p>Select <strong>Create API token</strong>. If you are creating a token for Bitbucket, select <strong>Create API token with scopes</strong>.</p></li><li><p>Enter a name and select <strong>Create</strong>.</p></li><li><p>Select <strong>Copy</strong>. Store it in a safe place; you will need it in the next step.</p></li></ol><h2 id="step-3-update-the-datasource-in-dashboard-hub">Step 3: Update the datasource in Dashboard Hub</h2><ol><li><p>Open <em>Manage Datasources</em> as in Step 1.</p></li><li><p>In the row of the datasource, select <strong>Actions (⋯)</strong> &gt; <strong>Edit datasource</strong>.</p></li><li><p>Enter the new credential:</p><ul><li><p><strong>Jira / Confluence Cloud API token</strong>: Enter <strong>both</strong> <em>User (email)</em> <strong>and</strong> <em>API Token</em>. Dashboard Hub requires both or neither, so the <strong>Save</strong> button stays disabled until both are filled in.</p></li><li><p><strong>Other datasources</strong>: Complete the field(s) listed for your datasource in the table above. </p></li><li><p><strong>Bitbucket Cloud / Assets Cloud</strong>: Dashboard Hub validates the new credential by loading your workspaces. If your credential has access to more than one workspace, choose the correct one from the workspace list.<br/></p><img alt="Dh-rotation new token entry.png" class="doc-image" loading="lazy" src="/cms_trial/assets/06fa1f00-2968-412a-aa06-4d4d42ec2ff3.png"/></li></ul></li><li><p>Leave other fields (name, URL, sharing) as they are, unless you also need to change them.</p></li><li><p>Select <strong>Update</strong> to save the changes. </p></li><li><p>For BigPicture OKRs, Projectrak, and Time to SLA, also update the linked Jira Cloud datasource.</p><img alt="Rotation-linked datasource.png" class="doc-image" loading="lazy" src="/cms_trial/assets/3f1fdc2e-aef8-4598-96b4-678c7ed1091a.png"/></li></ol><div class="panel panel-note"><p>Repeat these steps for each datasource in your checklist.</p></div><h2 id="step-4-verify-the-datasource">Step 4: Verify the datasource</h2><h3 id="check-the-datasource-status">Check the datasource status</h3><ol><li><p>Open <em>Manage Datasources</em>.</p></li><li><p>Confirm the Warning<strong> </strong>icon is gone from every datasource you edited. Saving a datasource clears the authorization-error state.</p></li><li><p>For BigPicture OKRs, Projectrak, and Time to SLA, confirm the warning is also gone. It follows the linked Jira datasource.</p></li></ol><h3 id="check-a-dashboard-that-uses-the-datasource">Check a dashboard that uses the datasource</h3><ol><li><p>Open a dashboard that has gadgets using the datasource. To confirm, open a gadget's configuration and check its <strong>Datasource</strong> field.</p><img alt="Rotation-check config.png" class="doc-image" loading="lazy" src="/cms_trial/assets/ab5e2c5e-c290-4782-8fcd-1516128d7695.png"/></li><li><p>Reload the page.</p></li><li><p>Confirm the gadgets load data and show no authentication error.</p><img alt="image-20261201-183530.png" class="doc-image" loading="lazy" src="/cms_trial/assets/bccdbbf9-c7b5-4214-959d-517c72a6e901.png"/></li></ol><h2 id="step-5-revoke-the-old-credential">Step 5: Revoke the old credential</h2><p>After you verify that the datasource works, revoke the old credential in the source product:</p><ul><li><p><strong>Atlassian API token</strong>: Open <a href="https://id.atlassian.com/manage-profile/security/api-tokens"><u>API tokens</u></a> and select <strong>Revoke</strong> next to the old token.</p></li><li><p><strong>Other products</strong>: Delete or revoke the old key, token, or password in the product's API settings.</p></li></ul><div class="panel panel-warning"><p>Revoking a credential that a datasource still uses makes its gadgets stop loading data. Revoke only after you update every datasource that uses it. The same credential can be used by more than one datasource.</p></div><h3 id="confirm-the-old-credential-is-revoked">Confirm the old credential is revoked</h3><p>After step 5, reload the same dashboard. The gadgets should still load. This confirms nothing is  using the old credential.</p><h2 id="troubleshooting">Troubleshooting</h2><div class="wide-table-wrapper"><div class="wide-table-scroll"><table><tr><th><p><strong>Message or symptom</strong></p></th><th><p><strong>What it means</strong></p></th><th><p><strong>What to do</strong></p></th></tr><tr><td><p><code>TOKEN_EXPIRED</code>: "The api token has expired. Please create a new one and try again"</p></td><td><p>The stored token is no longer valid (expired or revoked).</p></td><td><p>Create a new token in the source product, then follow step 3.</p></td></tr><tr><td><p><code>NOT_AUTHENTICATED</code>: "The api token has expired. Please create a new one and try again"</p></td><td><p>The source product rejected the credential.</p></td><td><p>Same as above. If it persists, check that the email matches the token owner and that the account is active.</p></td></tr><tr><td><p><code>INVALID_CREDENTIALS</code>: "Invalid credentials. Please try another one." (shown under the token field)</p></td><td><p>The email, username, password, or token you entered was rejected.</p></td><td><p>Copy the token again, without spaces. Check the email belongs to the account that created the token. For Jira Cloud, confirm the URL is the site root (for example <code>https://your-site.atlassian.net</code>; for Confluence add <code>/wiki</code>).</p></td></tr><tr><td><p>Warning icon next to a datasource name ("This datasource has reported some authorisation errors…")</p></td><td><p>The source product rejected the stored credential.</p></td><td><p>Update its credential (step 3).</p></td></tr><tr><td><p>Warning on BigPicture OKRs / Projectrak / Time to SLA: "The linked Jira datasource … has reported authorisation errors"</p></td><td><p>The linked Jira datasource is invalid, not this one.</p></td><td><p>Update the <strong>Jira</strong> datasource's credential. The warning clears on the dependent datasources.</p></td></tr><tr><td><p><strong>Edit datasource</strong> is greyed out</p></td><td><p>You are not the owner and you do not have <strong>Can edit</strong> access.</p></td><td><p>Ask the owner, or someone with <strong>Can edit</strong> access, to update it. If the owner is no longer available, see the FAQ.</p></td></tr><tr><td><p>The save button is disabled in the Jira / Confluence Cloud API token form</p></td><td><p>Email and token must be filled in together.</p></td><td><p>Enter both <em>User (email)</em> and <em>API Token</em>.</p></td></tr><tr><td><p>Bitbucket: "Your API token is missing required scope(s) …"</p></td><td><p>The new token lacks scopes.</p></td><td><p>Create a new token with all required scopes.</p></td></tr><tr><td><p>Bitbucket: "App passwords are deprecated and must be replaced with an API token"</p></td><td><p>The datasource still uses an App Password.</p></td><td><p>Create a scoped API token and update the datasource.</p></td></tr><tr><td><p><code>INVALID_SCOPE</code> / <code>INVALID_TOKEN</code> (for example Opsgenie): "The api key is not valid…"</p></td><td><p>The key lacks the required access.</p></td><td><p>Create a new key with <em>Read</em> and <em>Configuration Access</em>.</p></td></tr><tr><td><p>"Error adding datasource, there are no workspaces in that instance" (Assets, Bitbucket)</p></td><td><p>The credential has no access to a workspace.</p></td><td><p>Use an account that has access to the workspace.</p></td></tr><tr><td><p>"URL not allowed, ask the administrator to allow this URL in the 'Allowlist' configuration" (<code>NOT_ALLOWED_DATASOURCE</code>)</p></td><td><p>Your site's datasource restrictions block the datasource URL.</p></td><td><p>Ask your site administrator to add the URL to the allowlist.</p></td></tr><tr><td><p><code>FORGE_TOKEN_EXPIRED</code>: "The Forge token has expired…"</p></td><td><p>This is a connector datasource. It does <strong>not</strong> use an API token.</p></td><td><p>Wait and try again. If it persists, reinstall the Dashboard Hub Connector on the affected site.</p></td></tr></table></div><p class="wide-table-note">This table scrolls sideways →</p></div><h2 id="faq">FAQ</h2><p><strong>Do I have to rotate every datasource?</strong><br/>No. Only datasources that store a credential. <strong>Cloud (Connector)</strong> and <strong>This instance</strong> datasources store none.</p><p><strong>I get an authentication error in a gadget or a datasource. What do I do?</strong><br/>Create a new credential in the source product and update the datasource as described in step 3. See Troubleshooting for the specific messages.</p><p><strong>Do I need to delete and re-create datasources or dashboards?</strong><br/>No. Edit the datasource. Its sharing settings stay the same, so gadgets stay linked.</p><p><strong>Will gadgets stop working during the rotation?</strong><br/>Not if you follow the order: create the new credential, update Dashboard Hub, verify, and only then revoke the old credential.</p><p><strong>Can I see my current token in Dashboard Hub?</strong><br/>No. A saved credential is never displayed again.</p><p><strong>I only changed the password or token in the source product. Do I still need to edit the datasource?</strong><br/>Yes. Dashboard Hub keeps its own copy and does not know about the change until you edit the datasource.</p><p><strong>The datasource owner is no longer available.</strong><br/>Change the configuration of the affected gadgets so they use another datasource. Open each affected gadget, change its <strong>Datasource</strong> field to a datasource you can use, and save the gadget.</p><h2 id="need-help">Need help?</h2><p>If you need help or cannot complete a step, contact Appfire support:</p><ul><li><p><strong>Support portal</strong>: <a href="https://appf.re/support">https://appf.re/support</a> </p></li><li><p><strong>Dashboard Hub documentation</strong>: <a href="https://apps.appf.re/dh/doc">https://apps.appf.re/dh/doc</a> </p></li></ul><p>Include in your request:</p><ul><li><p>Your site URL.</p></li><li><p>The datasource name and product. Never send the token or password.</p></li><li><p>The exact error message, for example <code>TOKEN_EXPIRED</code>.</p></li><li><p>A screenshot of the error.</p></li></ul>
+  </main>
+  <aside class="sidebar">
+<div class="brand"><span class="brand-mark">Appfire Docs</span></div>
+<div class="brand-tag">Live docs, fetched from Confluence via API.</div>
+<nav><ul><li><details open><summary><a href="/cms_trial/space/RDD/146309225/Dashboard+Hub/">Dashboard Hub</a></summary><ul><li><a href="/cms_trial/space/RDD/2117009907/Overview/">Overview</a></li><li><a href="/cms_trial/space/RDD/3581870097/Quickstart+guide+to+Dashboard+Hub+Pro/">Quickstart guide to Dashboard Hub Pro</a></li><li><details><summary><a href="/cms_trial/space/RDD/146309347/Get+started/">Get started</a></summary><ul><li><a href="/cms_trial/space/RDD/2146336847/Installation/">Installation</a></li><li><a href="/cms_trial/space/RDD/3812163655/Dashboard+Hub+video+library/">Dashboard Hub video library</a></li><li><a href="/cms_trial/space/RDD/421757143/Dashboard+Hub+Pro+vs.+native+dashboards/">Dashboard Hub Pro vs. native dashboards</a></li><li><a href="/cms_trial/space/RDD/146309298/Jira+dashboards%3A+native+gadgets+and+product+integrations/">Jira dashboards: native gadgets and product integrations</a></li><li><a href="/cms_trial/space/RDD/146309457/Dashboard+Hub+for+Confluence+features/">Dashboard Hub for Confluence features</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/RDD/401572816/Use+cases/">Use cases</a></summary><ul><li><a href="/cms_trial/space/RDD/146309573/Enterprise-Ready+features/">Enterprise-Ready features</a></li><li><a href="/cms_trial/space/RDD/401572854/General+use+cases+for+all+Dashboard+Hub+apps/">General use cases for all Dashboard Hub apps</a></li><li><a href="/cms_trial/space/RDD/401540130/Jira+use+cases+(Dashboard+Hub+Pro)/">Jira use cases (Dashboard Hub Pro)</a></li><li><a href="/cms_trial/space/RDD/401769355/Confluence+use+cases+(Dashboard+Hub+for+Confluence)/">Confluence use cases (Dashboard Hub for Confluence)</a></li></ul></details></li><li><a href="/cms_trial/space/RDD/146309744/Live+dashboard+demos/">Live dashboard demos</a></li><li><a href="/cms_trial/space/RDD/3877601674/Case+studies/">Case studies</a></li><li><details><summary><a href="/cms_trial/space/RDD/146309946/User+guides/">User guides</a></summary><ul><li><a href="/cms_trial/space/RDD/2117042204/Dashboards/">Dashboards</a></li><li><a href="/cms_trial/space/RDD/2116682228/Datasources/">Datasources</a></li><li><a href="/cms_trial/space/RDD/2116747794/Gadgets/">Gadgets</a></li><li><a href="/cms_trial/space/RDD/2116583951/Admin+settings/">Admin settings</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/RDD/146310010/Product+and+data+connections/">Product and data connections</a></summary><ul><li><a href="/cms_trial/space/RDD/146309882/Dashboard+Hub+Connector+apps/">Dashboard Hub Connector apps</a></li><li><a href="/cms_trial/space/RDD/3019735522/Connect+data+from+Atlassian+products/">Connect data from Atlassian products</a></li><li><a href="/cms_trial/space/RDD/2200404470/Connect+data+from+other+Appfire+products/">Connect data from other Appfire products</a></li><li><a href="/cms_trial/space/RDD/1529219266/Custom+Reports+-+REST+API+integration/">Custom Reports - REST API integration</a></li><li><a href="/cms_trial/space/RDD/2994274311/Projectrak/">Projectrak</a></li><li><a href="/cms_trial/space/RDD/3004596640/monday.com+integration/">monday.com integration</a></li><li><a href="/cms_trial/space/RDD/146309594/Utility+gadgets/">Utility gadgets</a></li><li><a href="/cms_trial/space/RDD/146310618/Hybrid+hostings+dashboards/">Hybrid hostings dashboards</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/RDD/146310013/Dashboard+templates/">Dashboard templates</a></summary><ul><li><a href="/cms_trial/space/RDD/146310016/Scrum+software+team+template/">Scrum software team template</a></li><li><a href="/cms_trial/space/RDD/146309962/IT+Service+Management+team+template/">IT Service Management team template</a></li><li><a href="/cms_trial/space/RDD/146309250/DevOps+software+team+template/">DevOps software team template</a></li><li><a href="/cms_trial/space/RDD/146310779/Project+Tracking+Insights+template/">Project Tracking Insights template</a></li><li><a href="/cms_trial/space/RDD/1942979108/BigPicture+PPM+Insights+template/">BigPicture PPM Insights template</a></li><li><a href="/cms_trial/space/RDD/201031772/Sales+CRM+for+monday.com+template/">Sales CRM for monday.com template</a></li><li><a href="/cms_trial/space/RDD/200278357/Agile+Dev+for+monday.com+template/">Agile Dev for monday.com template</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/RDD/439124250/Migrations/">Migrations</a></summary><ul><li><a href="/cms_trial/space/RDD/439156947/Feature+comparison+for+Dashboard+Hub+Data+Center+vs+Cloud/">Feature comparison for Dashboard Hub Data Center vs Cloud</a></li><li><a href="/cms_trial/space/RDD/439058679/Migrate+to+Dashboard+Hub+Pro+Cloud+with+JCMA/">Migrate to Dashboard Hub Pro Cloud with JCMA</a></li><li><a href="/cms_trial/space/RDD/438796295/Migrate+from+Dataplane+Reports+to+Dashboard+Hub+Pro+Cloud/">Migrate from Dataplane Reports to Dashboard Hub Pro Cloud</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/RDD/2117042596/Release+notes+-+Cloud/">Release notes - Cloud</a></summary><ul><li><a href="/cms_trial/space/RDD/3262939446/Breaking+changes/">Breaking changes</a></li><li><a href="/cms_trial/space/RDD/3847684206/Release+notes+12+November+2026/">Release notes 12 November 2026</a></li><li><a href="/cms_trial/space/RDD/3768451431/Release+notes+9+November+2026/">Release notes 9 November 2026</a></li><li><a href="/cms_trial/space/RDD/3639902230/Release+notes+6+October+2026/">Release notes 6 October 2026</a></li><li><a href="/cms_trial/space/RDD/3584426122/Release+notes+1+September+2026/">Release notes 1 September 2026</a></li><li><a href="/cms_trial/space/RDD/3432710149/Release+notes+11+August+2026/">Release notes 11 August 2026</a></li><li><a href="/cms_trial/space/RDD/3367829671/Release+notes+25+June+2026/">Release notes 25 June 2026</a></li><li><a href="/cms_trial/space/RDD/3241312726/Release+notes+3+June+2026/">Release notes 3 June 2026</a></li><li><a href="/cms_trial/space/RDD/3262972157/Release+notes+20+May+2026/">Release notes 20 May 2026</a></li><li><a href="/cms_trial/space/RDD/3153428725/Release+notes+5+May+2026/">Release notes 5 May 2026</a></li><li><a href="/cms_trial/space/RDD/3015180289/Release+notes+24+March+2026/">Release notes 24 March 2026</a></li><li><a href="/cms_trial/space/RDD/2911469760/Release+notes+3+March+2026/">Release notes 3 March 2026</a></li><li><a href="/cms_trial/space/RDD/2891776001/Release+notes+17+February+2026/">Release notes 17 February 2026</a></li><li><a href="/cms_trial/space/RDD/2710077446/Release+notes+4+February+2026/">Release notes 4 February 2026</a></li><li><a href="/cms_trial/space/RDD/2629107713/Release+notes+17+December+2025/">Release notes 17 December 2025</a></li><li><a href="/cms_trial/space/RDD/2571436035/Release+notes+26+November+2025/">Release notes 26 November 2025</a></li><li><a href="/cms_trial/space/RDD/2508914808/Release+notes+25+November+2025/">Release notes 25 November 2025</a></li><li><a href="/cms_trial/space/RDD/2478342145/Release+notes+30+October+2025/">Release notes 30 October 2025</a></li><li><a href="/cms_trial/space/RDD/2417655812/Release+notes+2+October+2025/">Release notes 2 October 2025</a></li><li><a href="/cms_trial/space/RDD/2327872019/Release+notes+3+September+2025/">Release notes 3 September 2025</a></li><li><a href="/cms_trial/space/RDD/2236350582/Release+Notes+31+July+2025/">Release Notes 31 July 2025</a></li><li><a href="/cms_trial/space/RDD/2163179521/Release+Notes+1+July+2025/">Release Notes 1 July 2025</a></li><li><a href="/cms_trial/space/RDD/2135687169/Release+Notes+30+June+2025/">Release Notes 30 June 2025</a></li><li><a href="/cms_trial/space/RDD/2051735557/Release+Notes+26+May+2025/">Release Notes 26 May 2025</a></li><li><a href="/cms_trial/space/RDD/2009006186/Release+Notes+9+May+2025/">Release Notes 9 May 2025</a></li><li><a href="/cms_trial/space/RDD/1936785416/Release+Notes+9+April+2025/">Release Notes 9 April 2025</a></li><li><a href="/cms_trial/space/RDD/1896906753/Release+Notes+27+March+2025/">Release Notes 27 March 2025</a></li><li><a href="/cms_trial/space/RDD/1800341683/Release+Notes+28+February+2025/">Release Notes 28 February 2025</a></li><li><a href="/cms_trial/space/RDD/1715601474/Release+Notes+4+February+2025/">Release Notes 4 February 2025</a></li><li><a href="/cms_trial/space/RDD/1673528752/Release+Notes+30+January+2025/">Release Notes 30 January 2025</a></li></ul></details></li><li><details open><summary><a href="/cms_trial/space/RDD/146309984/Help+and+support/">Help and support</a></summary><ul><li><a href="/cms_trial/space/RDD/146309266/FAQ/">FAQ</a></li><li><a href="/cms_trial/space/RDD/3946774529/Rotate+the+API+token+of+a+datasource+in+Dashboard+Hub/" class="active">Rotate the API token of a datasource in Dashboard Hub</a></li><li><a href="/cms_trial/space/RDD/2548858976/Best+practices+for+scaling+Dashboard+Hub+in+large+Jira+Data+Center+instances/">Best practices for scaling Dashboard Hub in large Jira Data Center instances</a></li><li><a href="/cms_trial/space/RDD/2117009472/Appfire+Trust+Center/">Appfire Trust Center</a></li><li><a href="/cms_trial/space/RDD/146310544/Security/">Security</a></li></ul></details></li></ul></details></li></ul></nav>
+<div class="sidebar-resize-handle" title="Drag to resize"></div></aside>
+  <aside class="page-toc-rail"><div class="page-toc"><div class="page-toc-title">On this page</div><ul><li class="toc-level-2"><a href="#overview">Overview</a></li><li class="toc-level-2"><a href="#before-you-begin">Before you begin</a></li><li class="toc-level-2"><a href="#what-changes">What changes</a></li><li class="toc-level-2"><a href="#which-datasources-need-rotation">Which datasources need rotation</a></li><li class="toc-level-3"><a href="#datasources-that-store-a-credential-rotate-these">Datasources that store a credential (rotate these)</a></li><li class="toc-level-3"><a href="#datasources-that-do-not-store-a-credential-no-rotation-needed">Datasources that do not store a credential (no rotation needed)</a></li><li class="toc-level-2"><a href="#step-1-identify-the-datasources-that-store-a-credential">Step 1: Identify the datasources that store a credential</a></li><li class="toc-level-2"><a href="#step-2-create-new-credentials">Step 2: Create new credentials</a></li><li class="toc-level-3"><a href="#atlassian-cloud-api-token-jira-confluence-assets-cloud">Atlassian Cloud API token (Jira, Confluence, Assets Cloud)</a></li><li class="toc-level-2"><a href="#step-3-update-the-datasource-in-dashboard-hub">Step 3: Update the datasource in Dashboard Hub</a></li><li class="toc-level-2"><a href="#step-4-verify-the-datasource">Step 4: Verify the datasource</a></li><li class="toc-level-3"><a href="#check-the-datasource-status">Check the datasource status</a></li><li class="toc-level-3"><a href="#check-a-dashboard-that-uses-the-datasource">Check a dashboard that uses the datasource</a></li><li class="toc-level-2"><a href="#step-5-revoke-the-old-credential">Step 5: Revoke the old credential</a></li><li class="toc-level-3"><a href="#confirm-the-old-credential-is-revoked">Confirm the old credential is revoked</a></li><li class="toc-level-2"><a href="#troubleshooting">Troubleshooting</a></li><li class="toc-level-2"><a href="#faq">FAQ</a></li><li class="toc-level-2"><a href="#need-help">Need help?</a></li></ul></div></aside>
+</div>
+<!-- "Get Help" — a plain link to the real, already-working Refined JSM
+     portal, at a different path on the SAME domain. No custom OAuth
+     backend needed for this: Refined's own JSM integration already
+     correctly handles brand-new, first-time visitors in production today,
+     which is exactly the case our earlier OAuth-based attempt structurally
+     couldn't solve (Atlassian's own consent screen blocks anyone with zero
+     prior relationship to the site, before ever reaching JSM). Styled to
+     match the rest of the site and left as a same-tab navigation (not
+     target="_blank") so clicking it feels like moving to another page on
+     one continuous site, not popping open a separate system. -->
+<a class="get-help-btn" href="https://support.appfire.com/page/support">Get Help</a>
+
+<!-- Advanced Tables (Table Plus, etc.) enhancement — reconstructs the parts
+     of the macro's real behavior that aren't stored as static content:
+     click-to-sort columns, computed numeric totals, and hover highlighting.
+     Harmless to include on every page — it does nothing if no
+     .advanced-table elements are present. -->
+<script>
+(function () {
+  document.querySelectorAll(".advanced-table").forEach(function (container) {
+    var table = container.querySelector("table");
+    if (!table) return;
+
+    var enableSorting = container.dataset.enableSorting === "true";
+    var autoTotal = container.dataset.autoTotal === "true";
+    var enableHighlighting = container.dataset.enableHighlighting === "true";
+    var highlightColor = container.dataset.highlightColor || "";
+
+    var headerRow = table.rows[0];
+    var tbody = table.tBodies[0] || table;
+
+    // Highlighting: toggle a background color on row hover, matching the
+    // macro's own configured highlight color rather than a fixed one.
+    if (enableHighlighting && highlightColor && headerRow) {
+      Array.prototype.slice.call(tbody.rows).forEach(function (row) {
+        if (row === headerRow) return;
+        row.addEventListener("mouseenter", function () { row.style.backgroundColor = highlightColor; });
+        row.addEventListener("mouseleave", function () { row.style.backgroundColor = ""; });
+      });
+    }
+
+    // Sorting: click a header cell to sort by that column. Numeric-aware —
+    // compares as numbers when both values parse as one, falls back to
+    // string comparison otherwise. Repeated clicks toggle ascending/descending.
+    if (enableSorting && headerRow) {
+      Array.prototype.forEach.call(headerRow.cells, function (cell, colIndex) {
+        cell.classList.add("sortable-col");
+        cell.title = "Click to sort";
+        var ascending = true;
+        cell.addEventListener("click", function () {
+          var rows = Array.prototype.slice.call(tbody.rows).filter(function (r) { return r !== headerRow; });
+          rows.sort(function (a, b) {
+            var av = (a.cells[colIndex] ? a.cells[colIndex].textContent : "").trim();
+            var bv = (b.cells[colIndex] ? b.cells[colIndex].textContent : "").trim();
+            var an = parseFloat(av), bn = parseFloat(bv);
+            var cmp = (!isNaN(an) && !isNaN(bn)) ? (an - bn) : av.localeCompare(bv);
+            return ascending ? cmp : -cmp;
+          });
+          rows.forEach(function (row) { tbody.appendChild(row); });
+          ascending = !ascending;
+        });
+      });
+    }
+
+    // Computed totals: sum any column where every non-empty cell parses as
+    // a number, appended as a footer row. This approximates the common
+    // case (a numeric sum) — the real macro lets authors choose different
+    // calculation types per column (min, max, average...), which isn't
+    // reconstructed here.
+    if (autoTotal && headerRow) {
+      var dataRows = Array.prototype.slice.call(tbody.rows).filter(function (r) { return r !== headerRow; });
+      var totals = [];
+      for (var c = 0; c < headerRow.cells.length; c++) {
+        (function (colIndex) {
+          var allNumeric = true, sum = 0, sawAny = false;
+          dataRows.forEach(function (row) {
+            var cell = row.cells[colIndex];
+            var text = cell ? cell.textContent.trim() : "";
+            if (text === "") return;
+            var n = parseFloat(text);
+            if (isNaN(n)) { allNumeric = false; return; }
+            sum += n;
+            sawAny = true;
+          });
+          totals.push(allNumeric && sawAny ? sum : null);
+        })(c);
+      }
+      if (totals.some(function (t) { return t !== null; })) {
+        var footRow = document.createElement("tr");
+        footRow.className = "advanced-table-total-row";
+        totals.forEach(function (t) {
+          var td = document.createElement("td");
+          td.textContent = t !== null ? String(t) : "";
+          footRow.appendChild(td);
+        });
+        tbody.appendChild(footRow);
+      }
+    }
+  });
+})();
+</script>
+
+<!-- Aura Tab Group enhancement — click-to-switch tabs. Harmless to include
+     on every page; does nothing if no .aura-tab-group elements exist. -->
+<script>
+(function () {
+  document.querySelectorAll(".aura-tab-group").forEach(function (group) {
+    var buttons = group.querySelectorAll(".aura-tab-btn");
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var targetId = btn.dataset.target;
+        group.querySelectorAll(".aura-tab-btn").forEach(function (b) { b.classList.remove("active"); });
+        group.querySelectorAll(".aura-tab-panel").forEach(function (p) { p.classList.remove("active"); });
+        btn.classList.add("active");
+        var panel = document.getElementById(targetId);
+        if (panel) panel.classList.add("active");
+      });
+    });
+  });
+})();
+</script>
+
+<!-- Cmd+K (or Ctrl+K) jumps to the search page; if already there, focuses the
+     search input instead of navigating. "/" does the same, unless focus is
+     already inside a text input/textarea (so typing a literal "/" in a
+     search box or form field doesn't get hijacked). -->
+<script>
+(function () {
+  var SEARCH_URL = "__SEARCH_URL__";
+  document.addEventListener("keydown", function (e) {
+    var isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
+    var isSlash = e.key === "/" && !isTypingInField(e.target);
+    if (!isCmdK && !isSlash) return;
+
+    e.preventDefault();
+    var existingInput = document.getElementById("search-input");
+    if (existingInput) {
+      existingInput.focus();
+    } else {
+      window.location.href = SEARCH_URL;
+    }
+  });
+
+  function isTypingInField(el) {
+    if (!el) return false;
+    var tag = el.tagName.toLowerCase();
+    return tag === "input" || tag === "textarea" || el.isContentEditable;
+  }
+})();
+</script>
+
+<!-- Cmd+K (or Ctrl+K) jumps to the search page; if already there, focuses the
+     search input instead of navigating. "/" does the same, unless focus is
+     already inside a text input/textarea (so typing a literal "/" in a
+     search box or form field doesn't get hijacked). -->
+<script>
+(function () {
+  var SEARCH_URL = "/cms_trial/search/";
+  document.addEventListener("keydown", function (e) {
+    var isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
+    var isSlash = e.key === "/" && !isTypingInField(e.target);
+    if (!isCmdK && !isSlash) return;
+
+    e.preventDefault();
+    var existingInput = document.getElementById("search-input");
+    if (existingInput) {
+      existingInput.focus();
+    } else {
+      window.location.href = SEARCH_URL;
+    }
+  });
+
+  function isTypingInField(el) {
+    if (!el) return false;
+    var tag = el.tagName.toLowerCase();
+    return tag === "input" || tag === "textarea" || el.isContentEditable;
+  }
+})();
+</script>
+
+<!-- Real TOC scroll-spy — highlights the currently-visible heading in the
+     "On this page" panel as the reader scrolls. Harmless no-op if there's
+     no .page-toc on the page (most pages with few/no headings). -->
+<script>
+(function () {
+  var tocLinks = document.querySelectorAll(".page-toc a[href^='#']");
+  if (!tocLinks.length) return;
+
+  var headingMap = {};
+  var headings = [];
+  tocLinks.forEach(function (link) {
+    var id = link.getAttribute("href").slice(1);
+    var heading = document.getElementById(id);
+    if (heading) {
+      headingMap[id] = link;
+      headings.push(heading);
+    }
+  });
+  if (!headings.length) return;
+
+  var activeLink = null;
+  function setActive(id) {
+    var link = headingMap[id];
+    if (!link || link === activeLink) return;
+    if (activeLink) activeLink.classList.remove("active");
+    link.classList.add("active");
+    activeLink = link;
+  }
+
+  // rootMargin biases toward the upper third of the viewport, so a
+  // heading is marked "current" once it's crossed into the reading area,
+  // not only once it's scrolled to the very top edge.
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) setActive(entry.target.id);
+    });
+  }, { rootMargin: "-15% 0px -75% 0px", threshold: 0 });
+
+  headings.forEach(function (h) { observer.observe(h); });
+
+  // Sets the first heading active immediately on load, rather than
+  // leaving the TOC with nothing highlighted until the reader scrolls.
+  setActive(headings[0].id);
+})();
+</script>
+
+<!-- "Copy page as Markdown" — fetches the real .md file generated
+     alongside this page at build time (index.md, same directory as
+     index.html) and copies its content to clipboard. Computed from the
+     current page's own URL rather than needing a value threaded through
+     from the build, since every page's markdown sits at the same
+     predictable relative path. -->
+<script>
+(function () {
+  var btn = document.querySelector(".copy-markdown-btn");
+  if (!btn) return;
+
+  btn.addEventListener("click", function () {
+    var mdUrl = window.location.pathname.replace(/\/?$/, "/") + "index.md";
+    fetch(mdUrl)
+      .then(function (r) {
+        if (!r.ok) throw new Error("not found");
+        return r.text();
+      })
+      .then(function (text) {
+        return navigator.clipboard.writeText(text);
+      })
+      .then(function () {
+        btn.textContent = "Copied!";
+        setTimeout(function () { btn.textContent = "Copy page as Markdown"; }, 1500);
+      })
+      .catch(function () {
+        btn.textContent = "Failed to copy";
+        setTimeout(function () { btn.textContent = "Copy page as Markdown"; }, 1500);
+      });
+  });
+})();
+</script>
+
+<!-- Drag-to-resize sidebar. Updates the --sidebar-width custom property
+     that the grid layout reads (clamped 200-480px in CSS regardless of
+     what gets set here, so a stray value can't break the layout), and
+     persists the chosen width in localStorage so it survives page
+     navigation instead of resetting on every load. -->
+<script>
+(function () {
+  var handle = document.querySelector(".sidebar-resize-handle");
+  if (!handle) return;
+
+  var STORAGE_KEY = "sidebarWidth";
+  var saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) {
+    document.documentElement.style.setProperty("--sidebar-width", saved + "px");
+  }
+
+  var dragging = false;
+  var startX = 0;
+  var startWidth = 0;
+
+  function currentWidth() {
+    var sidebar = document.querySelector(".sidebar");
+    return sidebar ? sidebar.getBoundingClientRect().width : 288;
+  }
+
+  handle.addEventListener("mousedown", function (e) {
+    dragging = true;
+    startX = e.clientX;
+    startWidth = currentWidth();
+    handle.classList.add("dragging");
+    document.body.style.userSelect = "none";
+    e.preventDefault();
+  });
+
+  document.addEventListener("mousemove", function (e) {
+    if (!dragging) return;
+    var newWidth = startWidth + (e.clientX - startX);
+    document.documentElement.style.setProperty("--sidebar-width", newWidth + "px");
+  });
+
+  document.addEventListener("mouseup", function () {
+    if (!dragging) return;
+    dragging = false;
+    handle.classList.remove("dragging");
+    document.body.style.userSelect = "";
+    // Read back the actual rendered width (post-clamp) rather than the
+    // raw drag value, so a resize past the min/max bound doesn't save an
+    // out-of-range number that would just get re-clamped next load anyway.
+    localStorage.setItem(STORAGE_KEY, Math.round(currentWidth()));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -20,6 +20,7 @@ You can also ask questions in the [Atlassian Community](https://community.atlass
   - [How can I change the styles of my Dashboard?](/cms_trial/space/RDD/146311404/How+can+I+change+the+styles+of+my+Dashboard%3F/)
   - [Is Dashboard Hub enterprise-ready?](/cms_trial/space/RDD/1131249665/Is+Dashboard+Hub+enterprise-ready%3F/)
   - [Why does date-based data differ between Dashboard Hub and Jira?](/cms_trial/space/RDD/853377240/Why+does+date-based+data+differ+between+Dashboard+Hub+and+Jira%3F/)
+- [Rotate the API token of a datasource in Dashboard Hub](/cms_trial/space/RDD/3946774529/Rotate+the+API+token+of+a+datasource+in+Dashboard+Hub/)
 - [Best practices for scaling Dashboard Hub in large Jira Data Center instances](/cms_trial/space/RDD/2548858976/Best+practices+for+scaling+Dashboard+Hub+in+large+Jira+Data+Center+instances/)
 - [Appfire Trust Center](/cms_trial/space/RDD/2117009472/Appfire+Trust+Center/)
 - [Security](/cms_trial/space/RDD/146310544/Security/)

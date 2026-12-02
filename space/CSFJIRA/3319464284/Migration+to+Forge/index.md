@@ -2,7 +2,7 @@
 
 ## Overview
 
-Appfire's Connector for Salesforce & Jira Cloud has moved to Atlassian Forge, Atlassian’s most advanced cloud development platform. Atlassian is ending support for the Connect framework by December 31, 2026. Please upgrade before then to prevent permanent data loss and app failure.
+Appfire's Connector for Salesforce & Jira Cloud has moved to Atlassian Forge, Atlassian’s most advanced cloud development platform. Atlassian is ending support for the Connect framework by January 31, 2027. Please upgrade before then to prevent permanent data loss and app failure.
 
 The upgrade changes only the app framework. Your Salesforce-Jira connections and configurations are preserved, and you don't need to reconfigure anything. Because Forge treats the upgrade as a new installation, the app can show errors after you upgrade. Jira needs time to propagate its permissions.
 
@@ -15,7 +15,7 @@ To upgrade the app to the Forge version (version 25), you need Jira administrati
 3. To upgrade the app, click **Accept & update**.
 4. The *Confirm app update* dialog opens. Click **Update**.
 
-Please update to the latest version by December 31, 2026 to keep your app running. If you miss the deadline, the app stops working and data syncing breaks.
+Please update to the latest version by January 31, 2027 to keep your app running. If you miss the deadline, the app stops working and data syncing breaks.
 
 ### What happens during upgrade
 

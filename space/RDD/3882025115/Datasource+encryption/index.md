@@ -55,4 +55,4 @@ Dashboard Hub keeps the revoked key as an inactive key, so any datasource that s
 
 When re-encryption is complete, **Migration result** shows how many datasources were re-encrypted, and the date the new key was created. For example: *67 datasources re-encrypted under the active encryption key created on Nov 5, 2026, 10:35 AM.*
 
-If any datasources couldn't be re-encrypted, they're listed under **Failures** by datasource ID, with the reason. Try again. If the datasources still fail, contact Appfire support and include the datasource IDs and reasons.
+If any datasources couldn't be re-encrypted, they're listed under **Failures** by datasource ID, with the reason. Try again. If the datasources still fail, contact Appfire support and include the datasource IDs and failure reason.

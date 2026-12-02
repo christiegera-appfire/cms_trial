@@ -17,13 +17,15 @@ BigPicture Enterprise Cloud is no longer available for purchase and is **planned
 - We're simplifying our product line to make advanced features easier to find and manage in one place. One license lets you switch between PPM and SPM at any time to fit your organization's needs.
 - Migrate in just a few steps while keeping your existing data.
 
+<https://app.arcade.software/share/sFBUPEi56PYdwJfEpEIC>
+
 ### Migration steps
 
 The migration flow for clients with an active BigPicture Enterprise license is described below.
 
 1. Follow the steps provided by Atlassian (<https://support.atlassian.com/organization-administration/docs/installing-and-managing-app-access/#Upgrade-app-edition>) and start a free trial for the Advanced plan.
 
-![Connected app in Jira.png](/cms_trial/assets/d2c2c861-979b-4554-9db5-3ed9cbc90be5.png)
+![Connected app in Jira.png](/cms_trial/assets/390f94de-23f9-4a0a-be67-020fff2ad92d.png)
 
 Customers on an **annual billing cycle** will have to contact a **Customer Advocate** to upgrade. This is a requirement on Atlassian’s side.
 
@@ -31,10 +33,10 @@ Customers on an **annual billing cycle** will have to contact a **Customer Advoc
 
    1. The **logo on the Home page** will change from yellow to blue (change visible to all users).
 
-      ![BigPicture homepage.png](/cms_trial/assets/ec510fbc-2ea5-42f6-857f-a331308ba7aa.png)
+      ![BigPicture homepage.png](/cms_trial/assets/7ab3eebc-1ab7-429c-a766-6133e0a87c36.png)
    2. The app plan under the **License tab** in App Configuration shows you are on the advanced plan (visible only to a Jira admin).
 
-      ![Screenshot 2026-04-14 at 15.38.08.png](/cms_trial/assets/be80d018-5c8e-416c-95cf-ed364492563b.png)
+      ![Screenshot 2026-04-14 at 15.38.08.png](/cms_trial/assets/5417618f-9aa5-474f-8a90-7f74dfabe1f2.png)
 2. All your data and settings remain unchanged. You will see no changes in the app's configuration, data, or structure.
 
 1. After verifying your data and reconfiguring the OKR module permissions if needed, you’re free to **uninstall BigPicture Enterprise** from your Jira instance.
@@ -52,7 +54,7 @@ Customers who have changed the default Jira global permissions related to the OK
 
 Only legacy clients will be affected; all in-module OKR settings and permissions will remain unchanged.
 
-![Screenshot 2026-04-14 at 16.11.52.png](/cms_trial/assets/e70eca06-4124-4496-a683-dc252db822e0.png)
+![Screenshot 2026-04-14 at 16.11.52.png](/cms_trial/assets/9d3f0a6a-4ce8-4aeb-945f-1334dbd55977.png)
 
 | **BigPicture Enterprise Jira Global permissions** | **BigPicture Advanced Jira Global permissions** |
 | --- | --- |
