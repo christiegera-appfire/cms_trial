@@ -13,11 +13,9 @@ Check the following pages to get to know different ways to create Teams:
 
 ## Allocate teams
 
-Allocating teams is required to start working with the [Objectives](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Objectives%20module&linkCreation=true&fromPageId=1918669581) and [Board](https://appfire.atlassian.net/wiki/spaces/DLPDRAFT/pages/297567561) modules. Allocating teams is not required in the [Resources](/cms_trial/space/SPM/1918535629/Resources+module/) module, although it is recommended as the module provides built-in team-specific filters.
+Allocating teams is required to start working with the [Objectives](/cms_trial/space/SPM/1918535323/Goals+module/) and [Board](https://appfire.atlassian.net/wiki/spaces/DLPDRAFT/pages/297567561) modules. Allocating teams is not required in the [Resources](/cms_trial/space/SPM/1918535629/Resources+module/) module, although it is recommended as the module provides built-in team-specific filters.
 
 If you plan to re-use your team, you can create [global teams](/cms_trial/space/SPM/1918798278/Teams+(Resource+management)/).
-
-![Screenshot of the Teams module in BigPicture.](/cms_trial/assets/a84a4150-35aa-420e-8a2f-c76d14d5803f.png)
 
 ### Team inheritance
 
@@ -26,4 +24,4 @@ Teams can be automatically inherited from the upper-level boxes:
 1. Go to **Administration** > **Box types** > **select a box type by clicking on its name** > **Resources** > **Basic**.
 2. Enable the **Auto-inherited upper-level teams** toggle switch.
 
-![Screenshot of the Administration settings for a box type.](/cms_trial/assets/e6cee36a-e052-45fb-a334-75dd0b85bd1e.png)
+![Screenshot of the Administration settings for a box type.](/cms_trial/assets/b0add608-cfb8-40b1-974b-9efa6de5cb35.png)

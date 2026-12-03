@@ -31,7 +31,7 @@ This option is available only for personal accounts; it doesn’t work with orga
 
    1. Enter the column headers in the first row, for example, `Product`, `Description`, `Category`.
    2. Add the corresponding data in the subsequent rows.
-5. Copy the spreadsheet ID from the URL; you will need it later. For example, in the URL format: `<https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}/edit`>, where `SPREADHSHEET_ID` = `1Fl8TqeZigVHGuAFxXTgGgra_DSUq0nXTMbWQOZCRNdA`.
+5. Copy the spreadsheet ID from the URL; you will need it later. For example, in the URL format: `<https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}/edit`>, where `SPREADHSHEET_ID` = `7GTqeZigVHGuAFxXTgGgra_DSUq0nHTBbWQYRHDNdA`.
 
 ### Make your spreadsheet public
 
@@ -81,12 +81,6 @@ The spreadsheet must be publicly readable for API key authentication to work. If
    ```text
    https://sheets.googleapis.com/v4/spreadsheets/{SPREADSHEET_ID}/values/{RANGE}?key={API_KEY}
    ```
-
-**Example**:
-
-```text
-https://sheets.googleapis.com/v4/spreadsheets/1Fl8TqeZigVHGuAFxXTgGgra_DSUq0nXTMbWQOZCRNdA/values/A1:Z42?key=AIzaSyAl5NAfVNCXP4MIgsaFH4WYsVt7_6J-59g
-```
 
 ## How to test the API integration
 

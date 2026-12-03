@@ -25,19 +25,19 @@ You can set a workload contouring mode of a task to:
 
 The **flat mode** means that if a task duration lasts for five days and the original estimate to complete the work is 20 hours, the assignee's effort is distributed evenly. For example, 20 hours spread over five days results in 4 hours of work per day. This mode is shown on the Gantt chart in the Resources panel. If you adjust the task duration, the effort will be reallocated evenly.
 
-![nrg-flat-contouring-mode.png](/cms_trial/assets/bd930c12-2d97-4b67-a018-4c5daa4b7b62.png)
+![workload-counturing.png](/cms_trial/assets/f7386bae-7103-4068-ad39-5b36c875e971.png)
 
 ### Auto front-loaded mode
 
 In **front-loaded** mode, additional effort is progressively allocated from the task's start date. The assignee is assigned as many hours per day as their capacity permits (for example, 8 hours per day) until the total effort is fully distributed.
 
-![nrg-front-loaded-contouring-mode.png](/cms_trial/assets/a1f3f4e5-0bda-452c-ae48-e2684d2bda3d.png)
+![workload-countouring-front-loaded.png](/cms_trial/assets/c1aca00e-74c1-4341-a7b9-39a208bb49de.png)
 
 ### Auto back-loaded mode
 
 In the **back-loaded mode**, extra effort is gradually added, beginning at the task's end date. The assignee is assigned as many hours per day as their capacity allows (for example, 8 hours), going backward until the estimate is fully allocated.
 
-![nrg-back-loaded-contouring-mode.png](/cms_trial/assets/a901af0b-0108-43bb-8b0a-00456ac9a7b0.png)
+![countouring-back-loaded.png](/cms_trial/assets/d4116812-a570-4e0a-b705-c4ac0ef808a7.png)
 
 ### Manual contouring mode
 
@@ -51,7 +51,7 @@ This feature offers flexibility and helps ensure you can achieve the desired all
 
 See the video on how to manually adjust workload contour.
 
-![Video of adding workload contour manually in the Resources module.](/cms_trial/assets/4be8cf82-9642-47b1-a0f7-52bbc62f57cd.mp4)
+![workload-countouring-manual.png](/cms_trial/assets/9ad9c718-d254-44ac-b0aa-7fbdc4309d50.png)
 
 ## Edit workload contouring
 
@@ -61,11 +61,7 @@ To change the workload contouring mode for an individual existing task:
 
 1. Go to the Resources module.
 2. Make sure tasks are displayed on the grid.
-
-   ![Screenshot of the View menu in the Resources module.](/cms_trial/assets/fa572ae9-3f97-494a-beda-ebc4d5ff405a.png)
 3. Click a task to see a context menu and make adjustments.
-
-   ![Screenshot of editing the manual contouring mode in the Resources module.](/cms_trial/assets/bda15605-098d-479b-8619-22117e543c29.png)
 4. To save changes, click outside of the dialog.
 
 **Gantt module**
@@ -74,8 +70,6 @@ You can check and edit inline the workload inline in the Gantt module.
 
 1. Go to the Gantt module.
 2. Add the **Workload contouring mode** to the column view.
-
-![Screenshot of adding the Workload contouring mode column in the Gantt module.](/cms_trial/assets/77084b17-66ef-4330-9ecb-185d098e23e7.png)
 
 ## Affected by
 

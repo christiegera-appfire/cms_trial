@@ -6,7 +6,7 @@ One or more **conditions** can be set to trigger a named event in the workflow. 
 
 Adding a **state** condition to a trigger listens for the trigger event when the document is in the specified state. Only one state is set for the condition.
 
-![image-20261116-123400.png](/cms_trial/assets/ee304018-9077-48a3-a391-eacec04c803a.png)
+![image-20261116-123400.png](/cms_trial/assets/0f4c8efe-0a3e-4ba4-9cb1-8d788e9fec26.png)
 
 The state name used in the condition must be a state in the workflow.
 

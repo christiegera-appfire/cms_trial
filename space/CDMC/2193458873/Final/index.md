@@ -6,7 +6,7 @@ You can define one or more **conditions** for a specific workflow event to contr
 
 For example, adding the **Is Final State** as **True** condition ensures the trigger only activates when the event occurs **while the document is in the final state** of the workflow.
 
-![Comala visual editor trigger with final state condition and clean messages](/cms_trial/assets/f028f61e-c123-44db-8f9a-004842c07e88.png)
+![Comala visual editor trigger with final state condition and clean messages](/cms_trial/assets/a5636c76-6147-47cd-b1be-084a0b330d26.png)
 
 The condition is a **Boolean** value—either **true** or **false**.
 

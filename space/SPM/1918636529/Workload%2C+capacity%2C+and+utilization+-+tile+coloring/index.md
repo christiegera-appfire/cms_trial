@@ -6,7 +6,7 @@ The tile colors indicate whether resources are over-allocated or under-allocated
 
 ### Utilization calculation
 
-[Unmapped macro: mathblock — no content to fall back on]
+[Unmapped macro: bfbdad9b-f287-4c31-8a85-b5eef1afb341/6064f27e-077e-440b-a00f-5b743eff0f92/static/mathblock — no content to fall back on]
 
 - workload based on task information:
 
@@ -24,11 +24,11 @@ The tile colors indicate whether resources are over-allocated or under-allocated
 
 **Note**: yellow is **NOT** used to indicate approaching over-allocation.
 
-![Individuals, projects, skills - utilization coloring.png](/cms_trial/assets/2524a8c2-ea84-4a6a-81ed-6132c06244a8.png)
+![Individuals, projects, skills - utilization coloring.png](/cms_trial/assets/86a8e87f-c3a5-429f-bcb9-68fd955be785.png)
 
 **Example**: if a person has been assigned 7.8h of workload and their capacity is 8h, the grid cell is green
 
-![image-20240819-084728.png](/cms_trial/assets/fef6d0df-0d1d-4235-aafc-02e8ab70c812.png)
+![image-20240819-084728.png](/cms_trial/assets/597c898f-8ac0-4f7a-b68f-7b957b222142.png)
 
 ### Teams
 
@@ -36,11 +36,11 @@ The tile colors indicate whether resources are over-allocated or under-allocated
 - **yellow** - 80 to 101% utilization
 - **red** - 101% or higher utilization
 
-![Teams - utilization coloring.png](/cms_trial/assets/3dbc0436-a68b-49fd-9446-4f2b55d3c52d.png)
+![Teams - utilization coloring.png](/cms_trial/assets/d1a1bfa9-dfd1-47e7-9bdc-b0f45f99118b.png)
 
 **Example**:
 
-![image-20240819-085900.png](/cms_trial/assets/7276ef10-06da-4370-9c12-2214ce9ee5b0.png)
+![image-20240819-085900.png](/cms_trial/assets/c22a9aa4-d892-4cc8-a9ff-1441911a6c6e.png)
 
 ## Grouping
 

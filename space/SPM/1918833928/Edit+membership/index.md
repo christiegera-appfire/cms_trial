@@ -6,17 +6,17 @@ The end date is calculated automatically based on the next membership entry and 
 
 **Limitations**: you can't edit the value if the team was inherited. Changes have to be made in the box the team was created in.
 
-![Scfreenshot of editing the start date of a team member's membership.](/cms_trial/assets/d65aff3d-c055-43cb-8f50-b09049a1ff74.png)
+![Scfreenshot of editing the start date of a team member's membership.](/cms_trial/assets/c44687ac-2832-40c4-9d42-6d13984512dc.png)
 
 ### Availability
 
 Open the list of membership entries for a team member by clicking on their username:
 
-![image-20240119-101935.png](/cms_trial/assets/82144067-5ef3-421a-8b89-48a5a0939234.png)
+![user-highlight.png](/cms_trial/assets/c6ff9cc3-854c-467b-b99b-03932271d4c4.png)
 
 You can edit the availability value of a membership entry.
 
-![image-20240119-101950.png](/cms_trial/assets/e8943dd3-5f1c-4fb8-bcfe-e3ddd183c93f.png)
+![user-highlight-2.png](/cms_trial/assets/4e1b4a30-55d4-42be-883e-af1edacedffc.png)
 
 **Limitations**: you can't edit the value if the team was inherited. Changes have to be made in the box the team was created in.
 
@@ -38,8 +38,8 @@ For example, Albingo is assigned to the TeamiOS starting on the 7th of July for 
 
 His daily capacity is 8h\*50% = 4h. The 4h capacity applies to both the individual and team, as Albingo is the only member of the iOS Team. Since there are no tasks assigned to Albingo, the Capacity on the 1st of June = Remaining capacity = 4h.
 
-![contentId-1918833928](/cms_trial/assets/8a8de3ab-0af9-4aa6-8ea4-ffcffc07433b.png)
+![contentId-1918833928](/cms_trial/assets/7e567bcf-32fd-4429-9d13-b52cbe550333.png)
 
 In the team-centric view, on the 1st of June the Capacity = Remaining capacity = 4h, as there are no tasks assigned to Albingo.
 
-![contentId-1918833928](/cms_trial/assets/55d1a14b-079a-4cb3-adc0-d9e1df33a19e.png)
+![contentId-1918833928](/cms_trial/assets/b6182354-d5db-4b7c-b947-7b9c7e130604.png)

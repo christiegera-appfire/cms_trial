@@ -4,6 +4,7 @@ This page provides a brief overview of the release notes for individual releases
 
 | **Title** | **Release date** | **Highlights** |
 | --- | --- | --- |
+| [Release notes 1 December 2026](/cms_trial/space/TTSC/3955228673/Release+notes+1+December+2026/) | 1 December 2026 | - Enhanced comment-based SLA conditions for Jira Service Management - UI improvements to SLA recalculation and cloning - Bug fixes |
 | [Release notes 24 November 2026](/cms_trial/space/TTSC/3877339146/Release+notes+24+November+2026/) | 24 November 2026 | - Bug fixes |
 | [Release notes 23 November 2026](/cms_trial/space/TTSC/3864494201/Release+notes+23+November+2026/) | 23 November 2026 | - Clone calendars - Extend SLA contracts through REST API - Improved custom field values in SLA history - Bug fixes |
 | [Release notes 11 November 2026](/cms_trial/space/TTSC/3842637883/Release+notes+11+November+2026/) | 11 November 2026 | - Define SLA goals using Atlassian Assets - Compare dates when configuring SLA goals - View Time in Status directly on work items - Display SLAs from linked work items - Improved REST API reference - Improved API token management |

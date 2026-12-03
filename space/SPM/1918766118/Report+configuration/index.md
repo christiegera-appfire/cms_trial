@@ -1,90 +1,92 @@
 # Report configuration
 
-To edit the charts, enter the Edit mode of the Reports panel (click the pencil icon on the left).
-
-![Reports module](/cms_trial/assets/1c5ddfaf-1c6d-4e00-a1f0-b297e02b45fe.png)
-
-Only a Box Editor or a Box Admin can activate the Edit mode on the Reports panel.
-
----
-
-## Add reports
-
-To add a report, enter the Edit mode and click the '**+'** (**Add report**) button.
-
-![Reports module, add report icon](/cms_trial/assets/506134d4-0e89-4882-baf5-0cafe2fae34c.png)
-
-Now, you can either:
-
-1. Double-click the report icon.
-2. Select a report and click the **Create** button.
-
-![New report form, Task report is highlighted](/cms_trial/assets/e5289d33-a423-4c1c-bcca-e468bcf8848d.png)
-
-Each row can fit up to three different charts. There is no limit on the number of sections (rows).
-
-You can change the order of the charts displayed in a section by using the drag-and-drop function.
-
----
-
-## Delete reports
-
-Enter the Edit mode and select the trash can icon on the report to delete a report.
-
-![Reports module, remove report option](/cms_trial/assets/91b9177a-f634-429d-94a9-ec1dd26edf1c.png)
-
-**Note:** Reports that take a long to generate can be deleted at any time.
-
----
-
 ## Edit reports
+
+To edit the charts, you need to enter the **Edit mode** by selecting it from th dropdown menu.
+
+Only a Box Editor or a Box Admin can activate the **Edit mode** in the Reports module.
+
+![Preview mode and Edito mode on the dropdown menu.](/cms_trial/assets/d426241c-e253-41c3-9ddd-99d2a858b849.png)
+
+The following actions in the Reports module:
+
+- adding
+- deleting
+- editing
+
+require **Edit mode**.
+
+## Add new report
+
+To add a report, enter the **Edit mode** and:
+
+1. Click the dashboard tile with the plus (**Add report**) button.
+
+![The Add report button on the dashboard tile.](/cms_trial/assets/eed72d78-00a7-42c3-afc8-b1afbcb7cecd.png)
+
+1. The **New report** modal displays. Add a report to your current dashboard in one of the following ways:
+
+   1. Select report and click **Create**.
+   2. Double-click the report.
+2. The report is now visible on your dashboard.
+
+You can create different sets of reports on seperate dashboards. Learn how to [create a new report dahsboard](/cms_trial/space/SPM/3972268089/Create+new+report+dashboard/).
+
+## Delete report
+
+To delete a report from your current dashboard, enter the **Edit mode** and:
+
+1. Click the trash can icon (**Remove report** button) on the report.
+
+![The Remove report button on the report.](/cms_trial/assets/65143f0e-03d1-4905-93c2-a61fef8b3d38.png)
+
+1. Confirm with the **Remove** button.
+
+## Edit report
 
 ### Configure
 
-Click the **Edit report configuration** button (the pencil icon on the selected report) to edit the chart content. This will display the configuration window for the given report.
+To edit a report, enter the **Edit mode** and:
 
-![Reports module, edit icon is highlighted](/cms_trial/assets/e2b9e55e-0e7d-448e-8dfb-079eabca92ae.png)
+1. Click thethe pencil icon (**Edit report configuration** button) on the report.
+2. A configuration modal displays.
+3. Edit your report.
+4. Click **Save** to finish.
 
 ### Resize
 
-Use the **Edit report size** to make adjustments.
+Use the **Edit report size** to make adjustments. You can resize it according to the 3x3 grid. Mouse over the grid size and click the size of your choice.
 
-![Edit Report Icon](/cms_trial/assets/94d9fa1c-2da1-4392-a1bc-78ca1f9a8765.png)
+![Resizing a chart in the Report module.](/cms_trial/assets/e7fcfe9d-8e7d-43d8-8b18-894485d317f8.mp4)
 
 ### Drag-and-drop
 
-You can move a report into a different position using the drag-and-drop mechanism. Reports can be moved only in the Edit mode.
+You can move a report into a different position on the dashboard using the drag-and-drop mechanism. Reports can be moved only in the **Edit mode**.
 
-![Reports module, the edit mode is on.](/cms_trial/assets/b37f26e2-8310-4ca9-a494-69cde0da5cd0.png)
+![Moving a chart around the dashboard.](/cms_trial/assets/96fc7ae4-6138-40af-bde8-b62340ea3f91.mp4)
 
-**Note:**Reports that take a long to generate can be edited at any time.
+## Report visualization types
 
----
+Any user (even Box Viewer) can temporarily change the visualization of the task report (the change will be rolled back after refreshing the page).
 
-## Temporary change of the visualization for the Task report
+Click the chart visualization icon on the task report to view data in a different format.
 
-Any user (even Box Viewer) can temporarily change the visualization of the Task report (the change will be rolled back after refreshing the page).
+This action requires **Preview mode**.
 
-Select the appropriate chart icon on the Task report (you do not need to be in the Edit mode).
+Note that only [task reports](/cms_trial/space/SPM/1918863921/Task+report/) offer different types of visualization.
 
-![Reports module, different views displayed](/cms_trial/assets/b690ca4e-744f-4e81-b7a0-c9ee59ed969a.png)
+![Task report visualization types.](/cms_trial/assets/83ba7c20-9b6f-401d-96d1-93f3e1faa3ee.png)
 
 You can select a Pie chart (recommended for percentage data), Column view (recommended for summary data), or Tree View visualization (recommended for multi-level data).
-
----
 
 ## Auto-refresh
 
 You can auto-refresh your data every 1 minute and 30 seconds.
 
-![Reports module, auto-refresh option is highlighted](/cms_trial/assets/37d55fc9-b73d-4bbf-8d59-0ba57c8c2cf0.png)
-
 When auto-refresh is turned off, you need to reload the page to see changes in the project (F5 or Cmd+R).
 
----
+## Presentation view (zoom-in)
 
-## Presentation view (Lightbox)
+You can switch to the presentation view by clicking the Zoom in button on the task report. This options enlarges the task report.
 
-You can switch to the presentation view to show an enlarged chart.
-
-![Story Points by Team chart](/cms_trial/assets/914556ca-a8de-4ff0-9dc5-581f01f5b86a.png)
+![Zoom in button.](/cms_trial/assets/7c0ac7b9-22db-4a4d-a6e4-314abb0c4129.png)

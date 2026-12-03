@@ -8,6 +8,7 @@ Check out the upcoming **features** and the **latest release logs** below to see
 
 | **Release** | **App version** | **Release version** | **Highlights** |
 | --- | --- | --- | --- |
+| [Release notes 2nd December 2026](/cms_trial/space/CDMC/3971318547/Release+notes+2nd+December+2026/) | 56.2.0 | 56.2.0 | **New features**   - Enhanced Copy Page trigger action: Preserve workflow state, metadata, and Document Activity on target pages. - New Attachment removed trigger event.   **Bug fixes**   - Workflow builder improvements. - Corrected Document Activity macro output in Scroll PDF Exporter. - Added the missing Expiration column to the Space Document Report CSV export. |
 | [Release notes 30th November 2026](/cms_trial/space/CDMC/3885170942/Release+notes+30th+November+2026/) | 56.1.0 | 56.1.0 | **Bug fixes**  Fixed an issue that caused workflow notification emails to be sent inconsistently. |
 | [Release notes 24th November 2026](/cms_trial/space/CDMC/3875079170/Release+notes+24th+November+2026/) | 56.0.0 | 56.0.0 | **New features**   - New Attachment updated trigger event   **Bug fixes**   - Corrected Document Activity entries for workflow state overrides - Improved workflow reliability on sites with many workflows |
 | [Release notes 17th November 2026](/cms_trial/space/CDMC/3858629143/Release+notes+17th+November+2026/) | 55.0.0 | 55.0.0 | **New features**   - New on-attachment-added trigger - New Trigger condition: File name   **Enhancements**   - Variables: Improved handling of restricted values   **Bug fixes** |

@@ -15,27 +15,27 @@ In the Teams module:
 1. Click the **+** button.
 2. Select **Create new team based on Jira team**
 
-   ![image-20250127-124104.png](/cms_trial/assets/eec39f1c-b286-4708-bc47-d811ca769ed6.png)
+   ![image-20250127-124104.png](/cms_trial/assets/d1b62344-d962-4f50-9db1-79195c353296.png)
 3. Select a Jira Cloud team and fill out the required fields.
 
-![image-20250127-124325.png](/cms_trial/assets/e6d450a9-2e55-46f7-85a5-9b08a9702ec8.png)
+![image-20250127-124325.png](/cms_trial/assets/ebe8eeb7-4eb0-42ce-8ed9-4e7ac44b77fc.png)
 
 1. Click **Create**.
 
 **Result**: new team appears on the list.  
 Memberships and availability of team members are managed as normal.
 
-![image-20250127-124434.png](/cms_trial/assets/ff41017a-9d69-4e97-a37d-128ebf056e67.png)
+![image-20250127-124434.png](/cms_trial/assets/768eab67-9482-4fc2-ae67-85696b570395.png)
 
 ## Using the same Jira team in multiple boxes
 
 You can’t create multiple box teams based on a single Jira team:
 
-![image-20250127-125220.png](/cms_trial/assets/a845db2d-bc81-4405-9a2c-46065c7dc6bc.png)
+![image-20250127-125220.png](/cms_trial/assets/32fe1df9-6199-42c9-80b1-c81eaaf3828b.png)
 
 You **can** assign the same BigPicture team to multiple boxes.
 
-![Team based on Jira in multiple boxes.mp4](/cms_trial/assets/18c3cedb-1b25-4139-9752-a4df988820cf.mp4)
+![Team based on Jira in multiple boxes.mp4](/cms_trial/assets/69e2128b-1290-4b76-aa7f-cbd45e53762d.mp4)
 
 ## Synchronization
 
@@ -46,4 +46,4 @@ In a Teams module of a box:
 1. Click **Synchronize**
 2. Select Synchronize with Jira Cloud Teams.
 
-![image-20250127-124900.png](/cms_trial/assets/e66c66a8-5cca-4f6c-ac9d-0426d5f1ff5d.png)
+![image-20250127-124900.png](/cms_trial/assets/e535c0e5-834d-400d-a400-7c8597730c55.png)

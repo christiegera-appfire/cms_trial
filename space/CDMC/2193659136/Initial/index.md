@@ -6,7 +6,7 @@ One or more [conditions](/cms_trial/space/CDMC/2193852785/Trigger+conditions/)ca
 
 Adding **Is Initial State** as a **True** condition to a trigger ensures it listens only for events that occur when the current state is the workflow's **initial state**.
 
-![image-20261116-123120.png](/cms_trial/assets/415f4812-fcf6-4ef3-a0ed-e43a4435c157.png)
+![image-20261116-123120.png](/cms_trial/assets/cf0f1b39-80ab-4997-93f1-33d74596d0f8.png)
 
 The condition is a Boolean value - **true** or **false**.
 
