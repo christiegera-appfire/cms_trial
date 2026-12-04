@@ -4,6 +4,7 @@ Welcome to the Comala Document Management Cloud video library. Browse the videos
 
 | **Feature** | **Video** |
 | --- | --- |
+| [Separate draft and approved Confluence pages](/cms_trial/space/CDMC/3971842800/Separate+draft+and+approved+content+with+the+Copy+Page+action/) |  |
 | Automate workflow state changes with the [on label added](/cms_trial/space/CDMC/3785752579/on+label+added/) trigger |  |
 | [Meet compliance standards](/cms_trial/space/CDMC/2193032985/Compliance+guide/) in Confluence with Comala Document Management |  |
 | **Get started with Comala Document Management Cloud**  Introduces the main features and shows how to set up a first workflow. |  |

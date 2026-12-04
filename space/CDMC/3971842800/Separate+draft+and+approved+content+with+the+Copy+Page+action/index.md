@@ -10,6 +10,8 @@ The copied page includes workflow state, metadata, and Document Activity, provid
 
 The copied page remains unchanged until the next approval triggers an update.
 
+*Watch how to use the Copy Page action to separate draft and approved content in Confluence.*
+
 ## The scenario
 
 A company manages employee policies in Confluence. Authors create and review policies in a Draft space, while employees access approved versions in a separate space.
@@ -62,7 +64,7 @@ The workflow follows these transitions:
 
 When the page reaches the *Approved* state, the **Copy Page** trigger action copies it to the *Published Policies* space. If the source page is updated, it returns to *Draft*. The copied page remains unchanged until the updated policy is approved again.
 
-![image-20261201-045818.png](/cms_trial/assets/2879114f-4352-44f4-b659-64e3b81b15c2.png)
+![image-20261201-045818.png](/cms_trial/assets/91c311ec-45e4-489a-880d-3a0eb64b8e7d.png)
 
 ## Steps to configure the workflow to copy approved content
 
@@ -74,10 +76,10 @@ In this example, you'll configure a workflow trigger that automatically copies t
 2. Under **Space Apps**, select **Comala Document Management**.
 3. Edit the required workflow.
 
-   ![image-20261125-172248.png](/cms_trial/assets/8652d630-9707-4f12-86d4-b3c4459091d5.png)
+   ![image-20261125-172248.png](/cms_trial/assets/c22dd375-2cb4-4d67-8267-ff01d7ad4521.png)
 4. In the workflow builder, select **Add trigger** in the **Navigator** panel.
 
-![image-20261201-050257.png](/cms_trial/assets/97de52db-2678-4476-8905-a578c671ea9d.png)
+![image-20261201-050257.png](/cms_trial/assets/3bcf1792-90a9-446a-8cc2-ddab1da3a4ed.png)
 
 ### Step 2: Configure the trigger event and condition
 
@@ -85,13 +87,13 @@ In this example, you'll configure a workflow trigger that automatically copies t
 2. Configure your trigger condition: Under **Conditions**, add a **State** condition. Set the operator to **Equals** and select *Approved* as the state.  
    This configuration runs the trigger when the page transitions to the *Approved* workflow state.
 
-![image-20261125-172541.png](/cms_trial/assets/a0883b5e-da7a-4433-a775-f094e97cabf3.png)
+![image-20261125-172541.png](/cms_trial/assets/5552ab68-b17f-4845-b677-50deb2e22a04.png)
 
 ### Step 3: Add the Copy Page action
 
 1. Configure your trigger action: Under **Actions**, click **Add action**.
 
-   ![image-20261125-172851.png](/cms_trial/assets/5327a706-e0a4-48c7-82d1-19628b26e49b.png)
+   ![image-20261125-172851.png](/cms_trial/assets/01023e3c-41f0-4bb4-81ca-33cf0792bf89.png)
 2. Select **Copy Page** from the **Action** dropdown.
 3. Configure the following settings:
 
@@ -104,7 +106,7 @@ In this example, you'll configure a workflow trigger that automatically copies t
 4. Click **Add** to save the action.
 5. Save the trigger and workflow.
 
-![image-20261201-050736.png](/cms_trial/assets/2c8e5b5f-416f-4aba-b585-166f5424ad05.png)
+![image-20261201-050736.png](/cms_trial/assets/50bf1d28-bd06-462d-920c-3090fc3b970e.png)
 
 ### JSON example
 
@@ -248,12 +250,12 @@ After configuring the Copy Page trigger action, test the workflow to verify that
 2. Open the workflow dialog from the page byline and complete the approval in the *Draft* state to move the page to *Review*
 3. Complete the approval in the *Review* state. The workflow moves the page to *Approved*.
 
-![image-20261125-174407.png](/cms_trial/assets/82008e57-86b6-4230-979b-413782a98952.png)
+![image-20261125-174407.png](/cms_trial/assets/bbc7a9d5-a918-4433-9891-78f607d5ac3f.png)
 
 1. When the page reaches the *Approved* workflow state, the Copy Page action automatically creates a copy in the *Published Policies* space.
 2. Open the *Published Policies* space and verify that a copy of the *Remote Work Policy* page has been created.
 
-![image-20261201-092721.png](/cms_trial/assets/c5632764-8e56-4acb-bc24-1289d9de654b.png)
+![image-20261201-092721.png](/cms_trial/assets/7cf17813-1c3e-40e9-aa22-cb738fb8f23d.png)
 
 If a page with the same title already exists in the destination space when the Copy Page action runs for the first time, **Copy** is appended to the new page's title. Subsequent approvals will update that copied page instead of creating another copy.
 
@@ -268,7 +270,7 @@ If a page with the same title already exists in the destination space when the C
    - The workflow state dialog displays the *Approved* state and Document Activity.
    - The workflow information is read-only, and no workflow transitions are available.
 
-     ![image-20261201-092655.png](/cms_trial/assets/e28d8fa8-6258-4128-b999-77a639e76c24.png)
+     ![image-20261201-092655.png](/cms_trial/assets/611cc398-2eed-43b1-880f-583dff1be2eb.png)
 
 When the source page reaches the *Approved* state again, the Copy Page action updates the existing target page instead of creating another copy. The copied page includes the latest approved content, workflow state, metadata, and Document Activity as static content.
 

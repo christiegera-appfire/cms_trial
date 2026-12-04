@@ -15,20 +15,25 @@ Two flows are considered identical when their names (excluding leading and trail
 
 Unlike some other configuration elements, automation flow mappings cannot be changed manually during analysis.
 
+## How automation flow actors are handled
+
+If an automation flow's actor (the user the flow runs as) doesn't have Jira product access on the destination site, CMJ Cloud deploys the flow with **Automation for Jira** as its actor instead.
+
+CMJ Cloud reports this change during analysis. To retain the original actor, grant the user Jira product access on the destination site and rerun the analysis before proceeding with the deployment.
+
 ## Known limitations
 
 Some automation flow components require additional configuration or manual intervention after deployment.
 
 | Limitation | What happens | What you need to do |
 | --- | --- | --- |
-| **Actor without Jira access** | The flow isn’t deployed, and no error or warning is shown. | Grant the actor Jira access on the destination site and deploy again. After deployment, verify that all flows exist. |
 | **Third-party app components** | CMJ Cloud transfers unsupported components, but connections for newly added components are cleared. | Reconnect the affected components on the destination site. |
 | **Team references** | References to Atlassian Teams in newly created or added components are removed because teams are organization-scoped. | Reconfigure the affected team references. |
 | **Hidden webhook values** | Secure values in *Send web request* actions cannot be transferred. | Re-enter the hidden values after deployment. |
 | **Jira Service Management forms** | Form references in *Form submitted* triggers cannot be migrated because of a Jira API limitation. | Review the trigger and select the appropriate forms on the destination site. |
 | **Unsupported automation components** | CMJ Cloud may transfer components it cannot fully process or validate. | Review and, if necessary, reconfigure the affected components. |
 
-![Screenshot 2026-11-02 at 9.46.48 (1).png](/cms_trial/assets/b650ddc0-9ba1-4cfe-8943-22ac3d57b358.png)
+![CMJ Cloud analysis details showing a warning for an automation flow with an unsupported configuration.](/cms_trial/assets/371845e9-ad06-45c7-a5f9-350c0419c18d.png)
 
 ## Why are some automation flows deployed as disabled?
 
@@ -46,7 +51,7 @@ Existing third-party connections and team references on the destination are pres
 
 After deploying a snapshot containing automation flows, review any warnings reported during analysis and check the affected flows on the destination Jira Cloud site.
 
-Pay particular attention to flows that contain third-party app components, team references, forms, or secure values.
+Pay particular attention to flows that contain third-party app components, team references, forms, or secure values, as well as flows whose actors have been changed during deployment.
 
 Once you've resolved any outstanding configuration issues, test the affected flows and enable them when they're ready to use.
 

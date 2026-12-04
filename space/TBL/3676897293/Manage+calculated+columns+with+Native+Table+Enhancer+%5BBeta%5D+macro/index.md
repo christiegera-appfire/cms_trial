@@ -1,4 +1,4 @@
-# Manage calculated columns with Native Table Enhancer macro
+# Manage calculated columns with Native Table Enhancer [Beta] macro
 
 The Native Table Enhancer macro enables you to create custom calculated columns using values from other columns.
 

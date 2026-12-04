@@ -4,8 +4,6 @@ Jira automation flows help you automate repetitive tasks, such as updating work 
 
 Configuration Manager for Jira (CMJ) Cloud lets you include automation flows in your configuration snapshots and deploy them alongside their related configuration elements.
 
-**Known issue:** Automation flows may be skipped during deployment if their actors don't have Jira access on the destination site. For details, see [Automation flows: Limitations and considerations](/cms_trial/space/CMJC/3862396944/Automation+flows%3A+Limitations+and+considerations/).
-
 ## Include automation flows in a snapshot
 
 Automation flows are automatically included in your snapshot based on the scope you select during snapshot creation.
@@ -25,7 +23,7 @@ During analysis, CMJ Cloud compares the automation flows in the snapshot with th
 
 To review the changes, open the **Detailed View** and go to the **Changes** tab. Here, you can inspect which automation flows will be added or modified on the destination site.
 
-![Screenshot 2026-11-02 at 10.28.19 (1).png](/cms_trial/assets/100dad6b-d56a-4d95-9d0d-01ff144d0613.png)
+![CMJ Cloud Detailed View showing automation flow changes identified during deployment analysis.](/cms_trial/assets/a2c47980-d102-4b1e-b794-0b6cc72c0159.png)
 
 If CMJ Cloud detects problems with an automation flow, review the reported warnings or errors before proceeding with the deployment.
 

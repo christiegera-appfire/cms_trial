@@ -1,7 +1,5 @@
 # JMWE Logs
 
-![admin-JMWELogs.png](/cms_trial/assets/55e1af8e-4147-4dc1-a437-d79d3fceaea5.png)
-
 **Note**: With the [move to Forge](/cms_trial/space/JMWEC/3765207131/October+5%2C+2026/), log access for all third-party apps has moved to Atlassian Administration. This means a few things for JMWE:
 
 1. It is no longer possible to set the logging level specifically for JMWE.
@@ -9,6 +7,8 @@
 3. Lastly, the existing webhook configuration options for sending logs to a webhook have been moved to [JMWE Configuration](/cms_trial/space/JMWEC/466288938/JMWE+Configuration/).
 
 This reflects the current logging capabilities available on the Atlassian Forge platform. We recognize that this may impact your experience and encourage you to review and vote on [ECO-1918](https://jira.atlassian.com/browse/ECO-1918) to help highlight to Atlassian the need for improvements to Forge log functionality.
+
+![admin-JMWELogs.png](/cms_trial/assets/18639152-53b7-40fa-9899-7efc392c7057.png)
 
 The **JMWE Logs** administration page (Figure 1, right) only shows select errors and warnings. For access to the complete JMWE logs, see **JMWE logs in Atlassian Admin**, below.
 
