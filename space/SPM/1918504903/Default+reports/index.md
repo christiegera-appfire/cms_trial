@@ -1,37 +1,33 @@
 # Default reports
 
-The standard BigPicture App includes five pre-configured reports. Click one of the values presented on the chart to drill down.
+The Reports module features five pre-configured interactive reports designed for deep-dive analysis. You can hover over chart data points to view contextual details, or click any segment to drill down into a more granular view of the underlying data.
 
-![Default reports](/cms_trial/assets/3e4841ae-9de7-4623-8641-98d909c7ee59.png)
+Click the icon button next to any chart to switch its visualization type. You can choose between a pie chart, a column chart, or a hierarchical tree view.
 
-## Status per Assignee
+![Five built-in reports in the Reports module.](/cms_trial/assets/2988830d-625f-4d72-a904-7c369a3b6799.png)
 
-The chart shows the distribution of issues across different status categories. You can click a category to show the distribution of issues for assignees in a selected timebox.
+## Status per assignee
+
+The chart shows the distribution of work items across different status categories. You can click a category to show the distribution of work items for assignees in a selected timebox.
 
 Use this report to measure the relative workload for each assignee.
 
-Click the buttons next to each chart, and select the type you want to use – a pie chart, a column chart, or a tree view.
+## work item type per status
 
-## Issue Type per Status
-
-This chart shows the issue distribution within different issue types.
-
-Select an issue type to see the distribution in different status categories.
+This chart shows the work item distribution within different work item types. Select an work item type to see the distribution in different status categories.
 
 Use this report to measure relative progress.
 
-## Fix Versions per Status
+## Assignee per status
 
-This chart shows the task distribution in different versions.
-
-Click the version to drill down and display the issue distribution across different statuses.
-
-## Assignee per Status
-
-This chart shows the distribution of issues for assignees and assigned tasks per status category.
+This chart shows the distribution of work items for assignees and assigned tasks per status category.
 
 Use this report to measure the relative workload for each assignee.
 
-## Issue Priority Distribution and Issues with Selected Priority per Assignee
+## Fix versions per status
 
-Use this report to compare issues with different states and priorities.
+This chart shows the task distribution in different versions. Click the version to drill down and display the work item distribution across different statuses.
+
+## Priority per assignee
+
+This chart shows the distribution of work item priority status across assigneed team members.

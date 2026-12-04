@@ -1,18 +1,16 @@
 # Capacity per period report
 
-## About the Capacity per period report
-
-Generate a capacity report for a given period.
+The Capacity per Period report provides a comprehensive view of your resource utilization by comparing team availability against scheduled workloads over specific time intervals. This report empowers resource managers and team leads to identify bottlenecks, reallocate tasks, and balance workloads to ensure optimal delivery without over-allocating teams.
 
 | **Field** | **Description** |
 | --- | --- |
 | Name | Name of the report. |
-| Category | You can group capacity by:   - total (this report allows you to see a total sum calculated for a given period of time, which is not possible in the Resources module. The capacity/workload total lets you easily see if a workload in a given project is above or below capacity) - per skill - per team - per user. |
-| Value | Conditional field (unavailable for the reports in the "total" category).  Select a skill, team, or user the report will be generated for. |
+| Category | You can group capacity by:   - total (this report lets you see a total sum calculated for a given period of time, which is not possible in the Resources module. The capacity/workload total lets you easily see if a workload in a given project is above or below capacity) - per skill - per team - per user. |
+| Value | Conditional field (unavailable for the reports in the Total category).  Select a skill, team, or user the report will be generated for. |
 | Aggregation | You can aggregate capacity data by:   - total - week - month. |
 | Start/end date | Optional field. Specify the time window a report will cover. Data outside of the specified period is omitted in the calculation. |
 
-![Capacity chart](/cms_trial/assets/a077e78b-aa1b-4db2-9a93-6b3b4f021265.png)
+![Capacity chart](/cms_trial/assets/72e616fa-4a5d-47ec-bc78-dea7c3dfe6b4.png)
 
 ## Report data
 
@@ -20,8 +18,8 @@ The report data is expressed as a number of hours.
 
 The report is based on:
 
-- Capacity (as calculated in the Resources module - if capacity was overwritten in the capacity panel of the Board module it is ignored)
-- Workload (workload is based on the Original Estimate, but can be overwritten).
+- Capacity (as calculated in the Resources module - if capacity was overwritten in the capacity panel of the Board module, it is ignored)
+- Workload (based on the Original Estimate, but can be overwritten).
 
 | **Column** | **Data** |
 | --- | --- |
@@ -33,9 +31,9 @@ The report is based on:
 
 Workload is based on the Original Estimate.
 
-In the "manual" contouring mode you can distribute more or fewer workload hours than the Original Estimate suggests. **Only the distributed workload is taken into account when generating a report.**
+In the "manual" contouring mode you can distribute more or fewer workload hours than the Original Estimate suggests. Only the distributed workload is considered when generating a report.
 
-![Contouring mode set to Manual](/cms_trial/assets/34f63d23-70b1-4f36-ada1-677440dbe5b5.png)
+![Contouring mode set to Manual](/cms_trial/assets/f1adba24-87f7-4866-b7b1-404cb1904837.png)
 
 Workload contouring can affect the report.
 
@@ -43,32 +41,32 @@ Expand an example
 
 The Original Estimate is set to 8h.
 
-![Original estimate set to 8](/cms_trial/assets/87efaf54-7029-4681-a2f0-8b446172f27a.png)
+![Original estimate set to 8](/cms_trial/assets/df46dfb0-2965-498a-b200-dc7c668f9773.png)
 
 Task duration is 4 days (based on the start/end dates).
 
-![A task highlighted in Resources panel](/cms_trial/assets/3d3f98b3-3a14-4098-982d-a70d188d2380.png)
+![A task highlighted in Resources panel](/cms_trial/assets/2d33234f-eaa4-4d5f-92a4-b150e490d475.png)
 
-The task Begins on the last two working days of the month.
+The task begins on the last two working days of the month.
 
-![Resource panel, workload highlighted](/cms_trial/assets/68e67235-12f5-4583-982b-44a6283c2911.png)
+![Resource panel, workload highlighted](/cms_trial/assets/77bc3e14-7e8e-4d41-b613-4e58b7aeb1b9.png)
 
-The workload contouring is set to "front-loaded".
+The workload contouring is set to Front-loaded.
 
-![Countouring mode, front loaded](/cms_trial/assets/030aaf45-36b4-4670-84af-a9ecf6fe17f6.png)
+![Countouring mode, front loaded](/cms_trial/assets/9fa44190-0cc4-4848-882e-81228bfb3fa7.png)
 
 Result:
 
-In a monthly report, the entire workload is distributed to April. The task contributes zero workload to the May report.
+In a monthly report, the entire workload is distributed to April. The task contributes zero workload in the May report.
 
-![Workload for a week](/cms_trial/assets/68f9d6db-8e78-4153-855d-1b342b2bcf65.png)
+![Workload for a week](/cms_trial/assets/52db9664-546f-4997-b5ba-39b6ba915278.png)
 
 ### Limitations
 
-The report covers only data that fits within the Box period. Using the 'date range' filter won't expand the report beyond the start/end date of the Box. If the period of your tasks extends beyond the Box period, modify the Box start/end date to encompass all your tasks.
+The report covers only data that fits within the box period. Using the date range filter won't expand the report beyond the box's start/end date. If your tasks extend beyond the box period, update the box start/end date to include all your tasks.
 
 ## Portfolio box
 
-In a portfolio, you need to select the Box a report will cover.
+In a portfolio, you need to select the box a report will cover.
 
-![Capacity report form, Project highlighted.](/cms_trial/assets/39555215-cb48-49e6-9b12-39b217121043.png)![Portfolio in project tree](/cms_trial/assets/ffd243b4-5120-41d7-95c6-ca43ceade0bc.png)
+![Capacity report form, Project highlighted.](/cms_trial/assets/50cebfbf-5567-440b-82f5-f6f2066be367.png)![Portfolio in project tree](/cms_trial/assets/5aa372ed-c0c7-43ae-a1a9-1ba19452f71e.png)

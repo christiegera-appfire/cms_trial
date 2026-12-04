@@ -6,7 +6,7 @@ To edit the charts, you need to enter the **Edit mode** by selecting it from th 
 
 Only a Box Editor or a Box Admin can activate the **Edit mode** in the Reports module.
 
-![Preview mode and Edito mode on the dropdown menu.](/cms_trial/assets/d426241c-e253-41c3-9ddd-99d2a858b849.png)
+![Preview mode and Edito mode on the dropdown menu.](/cms_trial/assets/3c37df0d-bd82-494a-8ce5-8e1baea4cd88.png)
 
 The following actions in the Reports module:
 
@@ -22,7 +22,7 @@ To add a report, enter the **Edit mode** and:
 
 1. Click the dashboard tile with the plus (**Add report**) button.
 
-![The Add report button on the dashboard tile.](/cms_trial/assets/eed72d78-00a7-42c3-afc8-b1afbcb7cecd.png)
+![The Add report button on the dashboard tile.](/cms_trial/assets/6add74e9-db3c-4b13-9383-36b6be67370e.png)
 
 1. The **New report** modal displays. Add a report to your current dashboard in one of the following ways:
 
@@ -38,7 +38,7 @@ To delete a report from your current dashboard, enter the **Edit mode** and:
 
 1. Click the trash can icon (**Remove report** button) on the report.
 
-![The Remove report button on the report.](/cms_trial/assets/65143f0e-03d1-4905-93c2-a61fef8b3d38.png)
+![The Remove report button on the report.](/cms_trial/assets/587741d1-3bd9-4a7b-89ea-fe45d2eb2fbe.png)
 
 1. Confirm with the **Remove** button.
 
@@ -57,25 +57,23 @@ To edit a report, enter the **Edit mode** and:
 
 Use the **Edit report size** to make adjustments. You can resize it according to the 3x3 grid. Mouse over the grid size and click the size of your choice.
 
-![Resizing a chart in the Report module.](/cms_trial/assets/e7fcfe9d-8e7d-43d8-8b18-894485d317f8.mp4)
+![Resizing a chart in the Report module.](/cms_trial/assets/7b1a0b12-5aec-4cd2-b1ee-4e80146e9edf.mp4)
 
 ### Drag-and-drop
 
 You can move a report into a different position on the dashboard using the drag-and-drop mechanism. Reports can be moved only in the **Edit mode**.
 
-![Moving a chart around the dashboard.](/cms_trial/assets/96fc7ae4-6138-40af-bde8-b62340ea3f91.mp4)
+![Moving a chart around the dashboard.](/cms_trial/assets/3d78ea8d-e434-4b2d-9be4-77b63384b568.mp4)
 
 ## Report visualization types
 
-Any user (even Box Viewer) can temporarily change the visualization of the task report (the change will be rolled back after refreshing the page).
+Any user (even a Box Viewer) can temporarily change the visualization of the task report (the change will be rolled back after refreshing the page).
 
 Click the chart visualization icon on the task report to view data in a different format.
 
-This action requires **Preview mode**.
+This action requires **Preview mode**. Only [task report](/cms_trial/space/SPM/1918863921/Task+report/)s and [default reports](/cms_trial/space/SPM/1918504903/Default+reports/) offer different visualization types.
 
-Note that only [task reports](/cms_trial/space/SPM/1918863921/Task+report/) offer different types of visualization.
-
-![Task report visualization types.](/cms_trial/assets/83ba7c20-9b6f-401d-96d1-93f3e1faa3ee.png)
+![Task report visualization types.](/cms_trial/assets/5a8cd779-9ddc-4fc8-a36a-7dd96742e695.png)
 
 You can select a Pie chart (recommended for percentage data), Column view (recommended for summary data), or Tree View visualization (recommended for multi-level data).
 
@@ -89,4 +87,4 @@ When auto-refresh is turned off, you need to reload the page to see changes in t
 
 You can switch to the presentation view by clicking the Zoom in button on the task report. This options enlarges the task report.
 
-![Zoom in button.](/cms_trial/assets/7c0ac7b9-22db-4a4d-a6e4-314abb0c4129.png)
+![Zoom in button.](/cms_trial/assets/9a96087d-c557-4217-a58e-0f6ba0565757.png)

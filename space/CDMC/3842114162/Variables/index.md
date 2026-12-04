@@ -39,7 +39,7 @@ When a variable returns a list as text, CDM separates the values with commas and
 | CDM Parameters | Named parameters defined on the workflow. For the current page, CDM checks the page value, then the workflow value, then the parameter default. A cross-reference prefix reads the parameter from another page. |
 | CDM Metadata | Fields stored by CDM metadata macros. Without a prefix, this reads the current page; a cross-reference prefix reads another page. |
 | Confluence Smart Values | Confluence page and space information, the site, the current user, and the current date and time. Content and Space values can target another page or space; Date, DateTime, User, and Site values describe the current run or site. |
-| Confluence Page Properties | The native Confluence Page Properties macro supports text and user-mention values in its vertical two-column layout. User mentions return account IDs. Other cell types, such as groups, teams, dates, status lozenges, and links, aren’t supported. |
+| Confluence Page Properties | The native Confluence Page Properties macro supports text and user-mention values in its vertical two-column layout. User mentions return account IDs. |
 
 ## CDM Value References
 
@@ -117,8 +117,9 @@ Each reviewer field includes the `Id`, `Name`, and `Email` suffixes. Use the sam
 
 For example, `@Approval.PendingReviewersId@` returns account IDs. Use `@Approval['QA Review'].PendingReviewersEmail@` to return email addresses for pending reviewers on the named approval.
 
-| Variable | Alias | Description |
+| **Variable** | **Alias** | **Description** |
 | --- | --- | --- |
+| `@Approval.Name@` | `@Approval@`, `@ApprovalName@` | Names of the approvals in the page's current workflow state. |
 | `@Approval.Comment@` | `@ApprovalComment@` | Latest comment entered in the workflow state dialog by the user who approved or rejected. |
 | `@Approval['Approval Name'].Comment@` | - | Latest comment entered in the workflow state dialog for the named approval by the user who approved or rejected. |
 
