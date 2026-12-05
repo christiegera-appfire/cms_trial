@@ -132,7 +132,7 @@
       </div>
     </div>
     <h1>How to connect to the JSU Cloud PROD database (internal)</h1>
-    <div class="page-meta">Updated 3 days ago · 3 min read</div>
+    <div class="page-meta">Updated 4 days ago · 3 min read</div>
     <blockquote><p>🔒 <strong>Internal — engineering only.</strong> This page lives in a public docs space and is restricted. Do not remove the restrictions. Source: JSUCLOUD-4903 (restoring DB client access after the key-rotation incident).</p></blockquote><p>The prod database is private. You reach it through a tunnel on the <strong>Bastion</strong> EC2 using AWS SSO + Session Manager, then connect pgAdmin to <code>localhost</code>.</p><blockquote><p>⚠️ This is <strong>production</strong>. Stick to read-only queries unless you really mean to change data.</p></blockquote><hr/><h2 id="one-time-setup">One-time setup</h2><h3 id="step-1-install-the-tools">Step 1 — Install the tools</h3><div class="code-block"><div class="code-block-header"><span class="code-block-lang">shell</span><button class="copy-code-btn" type="button">Copy</button></div><pre><code class="language-shell">brew install awscli
 brew install --cask session-manager-plugin
 </code></pre></div><h3 id="step-2-add-the-aws-sso-profile">Step 2 — Add the AWS SSO profile</h3><p>Open <code>~/.aws/config</code> and paste at the end:</p><div class="code-block"><div class="code-block-header"><span class="code-block-lang">ini</span><button class="copy-code-btn" type="button">Copy</button></div><pre><code class="language-ini">[sso-session appfire]
