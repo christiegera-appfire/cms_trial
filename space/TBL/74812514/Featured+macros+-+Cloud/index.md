@@ -27,6 +27,7 @@ The Advanced Tables for Confluence app includes powerful and feature rich macros
   - [Advanced Table Viewer for your CSV data](/cms_trial/space/TBL/2112356514/Advanced+Table+Viewer+for+your+CSV+data/)
   - [Manage column visibility with Advanced Table Viewer macro](/cms_trial/space/TBL/3637706822/Manage+column+visibility+with+Advanced+Table+Viewer+macro/)
   - [Manage calculated columns with Advanced Table Viewer macro](/cms_trial/space/TBL/3643965558/Manage+calculated+columns+with+Advanced+Table+Viewer+macro/)
+  - [Create a pivot table with Advanced Table Viewer macro](/cms_trial/space/TBL/3864690733/Create+a+pivot+table+with+Advanced+Table+Viewer+macro/)
 - [Native Table Enhancer [Beta] macro](/cms_trial/space/TBL/3520037211/Native+Table+Enhancer+%5BBeta%5D+macro/)
   - [Set up the Native Table Enhancer [Beta] macro features](/cms_trial/space/TBL/3568173057/Set+up+the+Native+Table+Enhancer+%5BBeta%5D+macro+features/)
   - [Analyze Native Table Enhancer [Beta] macro data with Atlassian Rovo](/cms_trial/space/TBL/3568173411/Analyze+Native+Table+Enhancer+%5BBeta%5D+macro+data+with+Atlassian+Rovo/)
@@ -40,3 +41,4 @@ The Advanced Tables for Confluence app includes powerful and feature rich macros
   - [Native Table Enhancer macro glossary](/cms_trial/space/TBL/3584360457/Native+Table+Enhancer+macro+glossary/)
   - [Manage column visibility with Native Table Enhancer [Beta] macro](/cms_trial/space/TBL/3639115855/Manage+column+visibility+with+Native+Table+Enhancer+%5BBeta%5D+macro/)
   - [Manage calculated columns with Native Table Enhancer [Beta] macro](/cms_trial/space/TBL/3676897293/Manage+calculated+columns+with+Native+Table+Enhancer+%5BBeta%5D+macro/)
+  - [Create a pivot table with Native Table Enhancer [Beta] macro](/cms_trial/space/TBL/3974430763/Create+a+pivot+table+with+Native+Table+Enhancer+%5BBeta%5D+macro/)
