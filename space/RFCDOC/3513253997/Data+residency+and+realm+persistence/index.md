@@ -24,12 +24,13 @@ Each realm is a geographical area containing specific Amazon Web Services (AWS) 
 - **US:** In-scope data is hosted in the US East and US West AWS regions.
 - **EU:** In-scope data is hosted in AWS regions within the European Union, currently Frankfurt and Dublin.
 
-#### Realm persistence
+#### Realm persistence helps maintain your app's data location when you uninstall and reinstall Rich Filters.
 
-Realm persistence keeps your app’s data location consistent when you uninstall and reinstall Rich Filters.
+- If you reinstall Rich Filters within 30 days of uninstalling it, the app is installed in the same realm as before.
+- If you reinstall Rich Filters after 30 days, the app might be assigned to a different realm.
 
-- If you uninstall and reinstall Rich Filters **within 30 days**, the app is installed in the same realm as before, so you keep access to your existing data.
-- If you reinstall **after 30 days**, the app might be assigned to a different realm, and you could lose access to your previous data.
+Realm persistence determines the app's installation location. Access to previously stored app data depends on whether that data has been retained or deleted.  
+Realm persistence
 
 For more detail, see [Realm persistence](https://developer.atlassian.com/cloud/jira/platform/data-residency/#realm-persistence) in Atlassian’s documentation.
 

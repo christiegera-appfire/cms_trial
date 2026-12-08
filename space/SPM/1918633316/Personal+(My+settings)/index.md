@@ -10,7 +10,7 @@ To access your personal BigPicture settings:
 2. Mouse over **My settings**.
 3. From the dropdown, select one of the **My settings** tabs: **Profile**, **Absences**, or **API tokens**.
 
-   ![Screenshot of the My Settings page in BigPicture. ](/cms_trial/assets/57cb246f-25a6-440c-83ab-5f031cfc64d9.png)
+   ![Screenshot of the My Settings page in BigPicture. ](/cms_trial/assets/8e8acb06-4a79-4abb-a9cf-de80b01c346b.png)
 
 ## My settings
 
@@ -18,7 +18,6 @@ The **My settings** page lets you:
 
 - Check your profile details.
 - Add personal absences, and check profile details.
-- Set preferences.
 - Create API tokens for BigPicture.
 
 In addition, you can also enable/disable [notes](/cms_trial/space/SPM/2372665547/Create+notes/) that are displayed on boxes, reports, and tasks.

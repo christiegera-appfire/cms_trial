@@ -14,7 +14,7 @@ The new navigation provides a clearer structure and more intuitive access to key
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 - Quick access to contextual reports.
 
-![Screenshot of the new navigation changes in the Overview module.](/cms_trial/assets/b55b9468-a837-4658-b3ff-212082ef8953.png)
+![Screenshot of the new navigation changes in the Overview module.](/cms_trial/assets/59371a0f-b97b-468f-8ce5-f5b24d07148f.png)
 
 [Gantt module](/cms_trial/space/SPM/1918797129/Gantt+module/)
 
@@ -28,7 +28,7 @@ The new navigation provides a clearer structure and more intuitive access to key
   - Toolbar icons – the **Filters**, **Search**, **Undo**, **Export** (available with [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc)), and **Share** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Gantt module.](/cms_trial/assets/6e22b242-57ff-4cd5-a74f-88db8b60cc79.png)
+![Screenshot of the new navigation changes in the Gantt module.](/cms_trial/assets/48ed0e5b-0f71-40de-b111-9413bd0e2876.png)
 
 [Scope module](/cms_trial/space/SPM/1918666763/Scope+module/)
 
@@ -41,7 +41,7 @@ The new navigation provides a clearer structure and more intuitive access to key
 - Toolbar icons – the **Filters**, **Search**, **Export** (available with [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc)), and **Share** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Scope module.](/cms_trial/assets/8a930d64-09f1-4459-b5b1-2169689224b6.png)
+![Screenshot of the new navigation changes in the Scope module.](/cms_trial/assets/030b6d8e-13f4-45cc-84a3-924558b18136.png)
 
 [Board module](/cms_trial/space/SPM/1918796888/Board+module/)
 
@@ -59,9 +59,9 @@ The new navigation provides a clearer structure and more intuitive access to key
   - **Highlight changes** icon (Capacity planning) is also available on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Board module.](/cms_trial/assets/a322e988-8c75-4053-ab87-092e8fd06026.png)
+![Screenshot of the new navigation changes in the Board module.](/cms_trial/assets/245757da-8ceb-4e6d-9b4a-379ab0f6acc8.png)
 
-[Objectives module](/cms_trial/space/SPM/1918535323/Goals+module/)
+[Goals module](/cms_trial/space/SPM/1918535323/Goals+module/)
 
 - Use the arrow next to the module name to access the **Swimlanes** or **Reports view**.
 - Features have been reorganized into logical categories to make navigation more intuitive.
@@ -72,7 +72,7 @@ The new navigation provides a clearer structure and more intuitive access to key
 - Toolbar icons – the **Export** (available with [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc)), and **Share** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Objectives module.](/cms_trial/assets/d6a9aa6b-81af-4387-94ff-9044db2cc691.png)
+![Screenshot of the new navigation changes in the Objectives module.](/cms_trial/assets/61bae4b9-9bbe-4a49-a2f4-819ac46947a7.png)
 
 [Resources module](/cms_trial/space/SPM/1918535629/Resources+module/)
 
@@ -88,7 +88,7 @@ The new navigation provides a clearer structure and more intuitive access to key
 - Toolbar icons – the **Filters**, **Search**, **Export** (available with [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc)), and **Share** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Resources module.](/cms_trial/assets/05b3105c-0ff6-4f6a-bee1-2b5632f38cc8.png)
+![Screenshot of the new navigation changes in the Resources module.](/cms_trial/assets/5fa33e19-cafb-4f25-9240-dcf817b1bcd2.png)
 
 [Teams module](/cms_trial/space/SPM/1918829775/Teams+module/)
 
@@ -99,7 +99,7 @@ The new navigation provides a clearer structure and more intuitive access to key
 - Toolbar icons – the **Search** and **Share** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Teams module.](/cms_trial/assets/c5d14691-8644-41f4-9f3e-c7f9b9b36105.png)
+![Screenshot of the new navigation changes in the Teams module.](/cms_trial/assets/183ab383-85be-4399-9035-1d044bad2b11.png)
 
 [Risks module](/cms_trial/space/SPM/1918666681/Risks+module/)
 
@@ -112,7 +112,7 @@ The new navigation provides a clearer structure and more intuitive access to key
 - Toolbar icons – the **Filters**, **Search**, **Export** (available with [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc)), and **Share** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Risks module.](/cms_trial/assets/e55f54b4-4be2-4af8-9e3a-72506a8386f3.png)
+![Screenshot of the new navigation changes in the Risks module.](/cms_trial/assets/ca7b807b-ba63-404b-87b5-4114397dbcc6.png)
 
 [Calendar module](/cms_trial/space/SPM/1918699000/Calendar+module/)
 
@@ -124,7 +124,7 @@ The new navigation provides a clearer structure and more intuitive access to key
   - Toolbar icons – the **Filters**, **Search**, **Export** (available with [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc)), and **Share** features are now located on the left.
   - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Calendar module.](/cms_trial/assets/c031b679-661b-4b6c-8995-152e452d4b0d.png)
+![Screenshot of the new navigation changes in the Calendar module.](/cms_trial/assets/eea61409-1803-43ad-8fc4-ae42e57cc4e0.png)
 
 [Reports module](/cms_trial/space/SPM/1918502811/Reports+module/)
 
@@ -135,19 +135,19 @@ The new navigation provides a clearer structure and more intuitive access to key
 - The auto-refresh button is available on the right.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Reports module.](/cms_trial/assets/ee3856d9-21e4-41c2-b049-5f573b7cb832.png)
+![Screenshot of the new navigation changes in the Reports module.](/cms_trial/assets/4d950fa0-7b1d-4667-8f72-8a9a800468bc.png)
 
 [Priorities module](/cms_trial/space/SPM/1918829653/Priorities+module/)
 
 coming soon New navigation changes coming soon.
 
-![Screenshot of the Priorities module.](/cms_trial/assets/17d1e4f6-7937-4e5a-ab65-7d9bb3f3654a.png)
+![Screenshot of the Priorities module.](/cms_trial/assets/9d45327c-d8b3-4573-afe4-de41bccd8bdc.png)
 
 [Risk Management module](/cms_trial/space/SPM/1918699171/Risk+management+module+(NEW)/)
 
 coming soon New navigation changes coming soon.
 
-![Screenshot of the Risk Management module.](/cms_trial/assets/4152bddd-71f5-41cc-ab0c-92def8720abd.png)
+![Screenshot of the Risk Management module.](/cms_trial/assets/a90de6a7-868c-4ba2-8acf-64a67b051272.png)
 
 [Financials module](https://appfire.atlassian.net/wiki/spaces/SPM/pages/2269806655)
 
@@ -159,13 +159,13 @@ coming soon New navigation changes coming soon.
 - Toolbar icons – the **Filters**, and **Search** features are now located on the left.
 - Wrench icon - click to access **Box configuration**, **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Financials module.](/cms_trial/assets/347a20f9-8e1c-4b73-b76f-db98b26f6181.png)
+![Screenshot of the new navigation changes in the Financials module.](/cms_trial/assets/126f7822-6d98-4c7b-9a05-92a04a7a2564.png)
 
 [OKR module](/cms_trial/space/SPM/1918535397/OKR+module/)
 
 coming soon New navigation changes coming soon.
 
-![Screenshot of the OKR module.](/cms_trial/assets/31a3cff5-2fff-4b51-89e2-c717377758ba.png)
+![Screenshot of the OKR module.](/cms_trial/assets/d95cbf3b-d5be-45a2-a4a6-28ba75f7f5f4.png)
 
 [Strategic Areas](/cms_trial/space/SPM/2325217590/Strategic+Areas/)
 
@@ -177,4 +177,4 @@ coming soon New navigation changes coming soon.
 - Toolbar icons – the **Settings**, and **Share** features are now located on the left.
 - Wrench icon - click to access **Field mapping**, **Administration**, **App configuration**, or **My settings**.
 
-![Screenshot of the new navigation changes in the Strategic Areas.](/cms_trial/assets/0dc4225a-e1c5-4508-9a67-d88a83c10d9b.png)
+![Screenshot of the new navigation changes in the Strategic Areas.](/cms_trial/assets/6225918c-5b65-4006-8276-dac0485e7b9d.png)

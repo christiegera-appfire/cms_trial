@@ -14,7 +14,7 @@ The following pages are available:
 | --- | --- |
 | Overview | This page provides an introduction to the app, lists the latest releases, and gives you pointers to the JMWE documentation and support. |
 | [JMWE workflow extensions](/cms_trial/space/JMWEC/466321411/JMWE+workflow+extensions/) | Manage all JMWE-created extensions from a single page. |
-| [Shared actions](/cms_trial/space/JMWEC/466288975/Shared+actions/) | Create sequences of one or more workflow post-functions that can then be used in multiple workflow transitions (by using the [Shared Action](/cms_trial/space/JMWEC/466323396/Shared+Action+post+function/) post-function). |
+| [Shared actions](/cms_trial/space/JMWEC/466288975/Shared+actions/) | Create sequences of one or more workflow post-functions that can then be used in multiple workflow transitions (by using the [Shared Action](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Shared%20Action%20post-function&linkCreation=true&fromPageId=465503776) post-function). |
 | [Scheduled actions](/cms_trial/space/JMWEC/466321868/Scheduled+actions/) | Create sequences of one or more workflow post-functions that will be run according to a schedule against issues returned by a JQL search. |
 | [Event-based actions](/cms_trial/space/JMWEC/465473524/Event-based+actions/) | Create sequences of one or more workflow post-functions that are run when a change is made to an issue. These changes can include fields being modified, the issue being transitioned, a comment being added, and more. |
 | [Use case templates](/cms_trial/space/JMWEC/2196245303/Use+case+templates/) | More than 30 pre-built configurations for JMWE Event-based actions, Scheduled actions, and workflow post functions that can be installed directly. |
@@ -29,7 +29,8 @@ The following pages are available:
 
 ## The JMWE Menu
 
-![JMWE for Jira Cloud administration menu with configuration and management options](/cms_trial/assets/1436eec9-f45d-4372-a935-ceb5c50163d5.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud administration menu with configuration and management options
 
 Most of the JMWE Administration pages include a header (Figure 1, right), which includes the name of the page, the JMWE logo, and the **JMWE Menu**. This menu includes page-specific links, including:
 
