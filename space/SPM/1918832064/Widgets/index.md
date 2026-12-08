@@ -13,4 +13,4 @@ Only Jira administrators can access this page.
 
 1. Click the **wrench** icon at the top right and select**Widgets** from the drop-down list.
 
-![contentId-1918832064](/cms_trial/assets/bec6036b-1452-4f45-869a-ed976d81a576.png)
+![contentId-1918832064](/cms_trial/assets/07dfb5e1-9a61-4dbc-b28b-c5a286dfc3a1.png)

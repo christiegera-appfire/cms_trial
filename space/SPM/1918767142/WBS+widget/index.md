@@ -8,7 +8,7 @@ Click the **App settings** button (**wrench** **icon**) in the top right corne
 
 Only Jira and App Admins can access the App Configuration page.
 
-![App Configuration page. Here, you can find settings for the WBS widget.](/cms_trial/assets/cee881df-6798-4dc2-a842-717aff07222a.png)
+![App Configuration page. Here, you can find settings for the WBS widget.](/cms_trial/assets/69320904-db6b-47df-9541-64706dca52fb.png)
 
 ## Configure WBS widget
 
@@ -18,19 +18,19 @@ The widget configuration page offers a few general options that you can apply to
 
 To activate the WBS widget, toggle on the **Enable WBS on issue page** button. This will add the WBS Widget to your Jira issue details pages. To deactivate the widget, toggle off the button.
 
-![Toggle the button on the app configuration page to enable wbs widget on issue pages.](/cms_trial/assets/121d8585-9b4d-47a9-aa33-f779966735bf.png)
+![Toggle the button on the app configuration page to enable wbs widget on issue pages.](/cms_trial/assets/ebceaaa3-386f-43d6-a17e-ccb4ee6c5f79.png)
 
 ### Enable WBS widget even if an issue is not in any scope
 
 The second toggle option lets you enable or disable the WBS widget even if an issue is not in the scope of any box.
 
-![WBS widget configuration options.](/cms_trial/assets/328efcd7-bc14-4dbc-852f-72ee6019f3a8.png)
+![WBS widget configuration options.](/cms_trial/assets/131f47e2-b9b2-4920-8b76-e014e739b999.png)
 
 ### Maximum issues to load
 
 This option lets you limit the number of issues loaded on the WBS widget. It is useful for large and complex projects whose WBS is composed of multiple levels of nestings and many subtasks.
 
-![You can reduce the number of issues that your WBS widget will display.](/cms_trial/assets/7245b5b5-85b5-4f43-978b-0f14419b85ca.png)
+![You can reduce the number of issues that your WBS widget will display.](/cms_trial/assets/9c706845-e654-46f9-89a9-b98e0baae8c9.png)
 
 ### Enable WBS widget in all Jira projects
 
@@ -40,7 +40,7 @@ If you want to activate the widget for specific Jira projects, toggle off the **
 
 When you find the right project(s), toggle the button next to it. Then, save your settings.
 
-![You can activate WBS widget to appear only in selected projects.](/cms_trial/assets/08229b76-c913-4ff8-9609-abb195903c4f.png)
+![You can activate WBS widget to appear only in selected projects.](/cms_trial/assets/fb7e2194-8209-492a-83de-57b670e4c128.png)
 
 ### Enable WBS widget in all issue types
 
@@ -50,7 +50,7 @@ If you want to activate the widget for specific issue types, toggle off the **En
 
 When you find the right issue type(s), toggle on the button next to it. Save your settings.
 
-![You can activate WBS widget to appear only for the selected Jira issue types..](/cms_trial/assets/d314d2db-e055-4041-87fb-24050f466559.png)
+![You can activate WBS widget to appear only for the selected Jira issue types..](/cms_trial/assets/dd383452-a52e-4617-a57a-cca13d8f2c5a.png)
 
 ## WBS widget on Jira issue page
 
@@ -58,4 +58,4 @@ Similarly to the task lists in the Gantt and Scope modules, the **WBS widget** d
 
 See more on the [WBS widget on Jira work item page](/cms_trial/space/SPM/1918539704/WBS+widget+on+Jira+work+item+page/) page.
 
-![contentId-1918767142](/cms_trial/assets/bd608ac8-ea1b-4cc0-a01c-4d52078b4f48.png)
+![contentId-1918767142](/cms_trial/assets/08dad46b-b91b-40c0-8b07-70f2a8fca4ba.png)

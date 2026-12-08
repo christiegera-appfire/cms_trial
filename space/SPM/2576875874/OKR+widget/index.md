@@ -12,7 +12,7 @@ Click the **App settings** button (**wrench** **icon**) in the top right corne
 
 Only Jira and App Admins can access the App Configuration page.
 
-![App configuration, OKR widget page.](/cms_trial/assets/b5c1b39e-5903-4d0f-918f-5f9623ba7205.png)
+![App configuration, OKR widget page.](/cms_trial/assets/42474845-9e59-4475-819e-a3e23088f9cc.png)
 
 ## Configure OKR widget
 
@@ -28,7 +28,7 @@ If you want to select specific Jira projects (spaces) for which the OKR widget w
 
 1. Toggle the **Enable OKR widget in all Jira Projects** off.
 
-![okr-widget-config.png](/cms_trial/assets/ca4f0abf-896f-4740-ae58-c9b4d1f75587.png)
+![okr-widget-config.png](/cms_trial/assets/e26a1b9b-9bdf-4baf-84bd-ea96e89a45ea.png)
 
 1. Toggle the switch on next to Jira Project or Projects.
 2. Click **Save**.
@@ -40,11 +40,11 @@ To view an OKR widget for a linked Jira work item:
 1. Open the Jira work item details page.
 2. Scroll to the widget section in the right-hand pane. Click **Open BigPicture - OKR**.
 
-![Open BigPicture - OKR option on Jira work item details page.](/cms_trial/assets/5c3e4bfa-7cfc-43ef-a589-310b290ec931.png)
+![Open BigPicture - OKR option on Jira work item details page.](/cms_trial/assets/009e42b8-d772-42b4-8488-75bdaa68448f.png)
 
 1. OKR widget displays.
 
-![OKR widget.](/cms_trial/assets/8a854daa-5dac-4082-8072-2140b3a7f290.png)
+![OKR widget.](/cms_trial/assets/04946eb4-de35-48d9-9bab-a5bc9f439fd6.png)
 
 If you want to view this item in the OKR module, click the **Open in BigPicture** button in the widget’s top right corner. Alternatively, click the OKR key to open its [details page](/cms_trial/space/SPM/1918536390/OKR+details+page/).
 
@@ -52,4 +52,4 @@ If you want to view this item in the OKR module, click the **Open in BigPicture*
 
 If the OKR widget shows no data, check whether the [work item is linked to a Key Result](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=SPM&title=Link%20issues%20to%20Key%20Results).
 
-![Jira work item details page. The OKR widget displays no data.](/cms_trial/assets/1f0d4f1b-c6b1-4523-ba05-c486859f2c09.png)
+![Jira work item details page. The OKR widget displays no data.](/cms_trial/assets/659f9446-b5db-48a0-8bbf-48ee639dc1b0.png)

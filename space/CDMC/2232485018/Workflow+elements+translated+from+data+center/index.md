@@ -27,10 +27,10 @@ Workflow Translator for Cloud translates the following elements and their parame
     - rejected
     - updated
     - expired
-  - **approval**
+  - **Approval**
 
     - name
-    - description ((if present)
+    - description (if present)
     - approve button label (if present)
     - reject button label (if present)
     - credentials 6.18.0+
@@ -39,11 +39,14 @@ Workflow Translator for Cloud translates the following elements and their parame
     - user 6.18.0+
     - group 6.18.0+
     - selectedapprover and selectedapprovers 6.18.0+
+    - `exclude` – reviewer exclusions 9.2.0+ / 10.2.0+
+    - `allowedassignusers` – users allowed or excluded from assigning reviewers 9.2.0+ / 10.2.0+
+    - `allowedassigngroups` – groups allowed or excluded from assigning reviewers 9.2.0+ / 10.2.0+
   - **trigger** v7.6.3+
 
-    - Workflow triggers are translated based on their designated events, even if some conditions or actions in the trigger are unsupported in the Cloud
-    - A trigger is translated regardless of unsupported conditions or actions, which will be omitted from the translation
-    - Triggers translated by the tool need to be reviewed in the Cloud environment. They can be adjusted using the Cloud visual editor or code editor to meet specific requirements
+    - Workflow triggers are translated when their events have corresponding cloud events.
+    - If a trigger contains an unsupported condition, the entire trigger is omitted from the translation. A migration message identifies the trigger and the unsupported condition.
+    - Unsupported trigger actions are omitted from the translated workflow. Review the translated triggers and add supported actions as needed.
 
 The **submit** transition is not translated directly. When present in the hosted app workflow, it is created in the cloud-compatible JSON code template as a `"select"` transition with a single destination state.
 
@@ -87,9 +90,9 @@ The following are translated but have different functionalities in the cloud:
   - [Approvals](/cms_trial/space/CDMC/2193195490/Approvals/) are available in the cloud, but there are different options for managing reviewers.
 - **Workflow triggers**
 
-  - [Workflow triggers](/cms_trial/space/CDMC/2192967825/Triggers/) are translated into corresponding workflow events in the cloud, but function differently compared to the hosted app.
-  - Some trigger events are not supported as there are no corresponding events in the cloud, and they are omitted from the JSON code.
-  - Triggers can also include conditions and actions not supported in the cloud. In such cases, while the trigger is translated, the unsupported conditions and actions are omitted.
+  - [Workflow triggers](/cms_trial/space/CDMC/2192967825/Triggers/) are translated into corresponding workflow events in the cloud, but function differently compared to the hosted app
+  - Trigger events without corresponding cloud events are not migrated.
+  - If a trigger contains an unsupported condition, the entire trigger is omitted from the translation. If a trigger contains an unsupported action, only that action is omitted.
 - **Workflow final state**
 
   - The [workflow final state](/cms_trial/space/CDMC/2193066115/States/) has a different functionality from the **final** state in the cloud workflow. The **final** state does not add or change restrictions on who can view the **workflow draft version** content or the **workflow approved version** content.
@@ -103,13 +106,13 @@ v7.6.3+
 
 [Workflow triggers](/cms_trial/space/CDMC/2192967825/Triggers/) are available in a cloud workflow, but have different functionality from the hosted app workflow trigger. The **Workflow Translator for Cloud** translates data center workflow triggers based on their events to their corresponding Cloud trigger event.
 
-However, some data center workflow trigger conditions and actions are unsupported in the Cloud. This does not prevent trigger translation, but the translated workflow excludes unsupported conditions and actions. These are omitted from the cloud workflow template. In these cases, you need to review the use of the workflow trigger in the Cloud and the conditions and actions that support your process needs.
+Some Data Center workflow trigger conditions and actions are not supported in cloud. If a trigger contains an unsupported condition, the entire trigger is omitted from the translation. If a trigger contains an unsupported action, only that action is omitted.
 
 This approach simplifies migration while allowing flexibility for future customization and functionality expansion:
 
 In addition, the workflow visual editor in the Confluence Cloud app now includes an option to add and edit a workflow trigger:
 
-![contentId-2232485018](/cms_trial/assets/ef04e5e1-e706-465e-a0bd-955ea1bb2dcc.png)
+![contentId-2232485018](/cms_trial/assets/5394cef3-5810-403f-aa00-09e898cb693f.png)
 
 #### Translation of workflow trigger events
 
@@ -117,25 +120,33 @@ The following workflow trigger events are translated into their equivalent Cloud
 
 | **Data Center workflow trigger event** | **Cloud workflow trigger event** | **Data Center release** |
 | --- | --- | --- |
-| `pageapprovalassigned` | `"on-assign"` | v7.6.3+ |
-| `statechanged` | `"on-change-state"` | v7.6.3+ |
-| `approvalunassigned` | `"on-unassign"` | v7.6.3+ |
-| `pageapproved` | `"on-approve"` | v7.6.3+ |
-| `stateexpired` | `"on-expire"` | v7.6.3+ |
-| `pagerejected` | `"on-reject"` | v7.6.3+ |
+| `pageapprovalassigned` | `on-assign` | v7.6.3+ |
+| `statechanged` | `on-change-state` | v7.6.3+ |
+| `approvalunassigned` | `on-unassign` | v7.6.3+ |
+| `pageapproved` or `newsapproved` with `partial=true` | `on-approve` (individual reviewer decision) | v9.2.0+ / v10.2.0+ |
+| `pageapproved` or `newsapproved` with `partial=false` or no `partial` condition | `on-approve-completed` (approval completed) | v9.2.0+ / v10.2.0+ |
+| `pagerejected` or `newsrejected` with `partial=true` | `on-reject` (individual reviewer decision) | v9.2.0+ / v10.2.0+ |
+| `pagerejected` or `newsrejected` with `partial=false` or no `partial` condition | `on-reject-completed` (approval rejected) | v9.2.0+ / v10.2.0+ |
+| `stateexpired` | `on-expire` | v7.6.3+ |
+| `pageupdated` or `newsupdated` | `on-page-updated` | v9.2.0+ / v10.2.0+ |
+| `labeladded` | `on-label-added` | v9.2.0+ / v10.2.0+ |
+| `labelremoved` | `on-label-removed` | v9.2.0+ / v10.2.0+ |
 
-Workflow trigger events without a corresponding cloud event are not translated, even if they include a trigger action that has a cloud equivalent.
+In cloud, approval, rejection, and content update events apply to both pages and blog posts. The migration combines equivalent page and blog post triggers where possible. Triggers with different actions or conditions may remain separate or require review. Check the migration report for warnings about changes in trigger behavior.
 
 #### **Translation of workflow trigger conditions**
 
-Three workflow trigger conditions are available in the cloud.
+Cloud supports the `state`, `final`, and `initial` conditions for workflow trigger events. The following table lists the Data Center conditions translated to their cloud equivalents.
 
 | **Data Center workflow trigger condition** | **Cloud workflow trigger condition** | **Notes** | **Data Center release** |
 | --- | --- | --- | --- |
-| `state` | `state` | Triggers in the cloud only support three conditions for workflow trigger events:   - `state` - `final` - `initial`   The `initial` condition in the cloud is related to the initial state in the workflow. This is not compatible with the data center condition of the same name, as it sets the condition for the initial occurrence of a named state in the workflow. | v7.6.3+ |
-| `final` | `final` |
+| `state` | `state` | Checks the current workflow state. | v7.6.3+ |
+| `final` | `final` | Checks whether the current workflow state is a final state. | v7.6.3+ |
+| `haslabel` | `has-label` | Checks whether the page has any of the specified labels. Supports multiple labels and negated values. | v9.2.0+ / v10.2.0+ |
 
-All other trigger conditions are ignored when translating the workflow to cloud-compatible JSON.
+The Cloud `initial` condition checks whether the workflow is in its initial state. It is not equivalent to the Data Center `initial` condition, which checks the first occurrence of a named state in the workflow.
+
+Data Center trigger conditions without a cloud equivalent are not migrated. If a trigger contains an unsupported condition, the entire trigger is omitted and a migration warning is reported.
 
 #### **Translation of workflow trigger actions**
 

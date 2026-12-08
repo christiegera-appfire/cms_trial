@@ -102,7 +102,7 @@ The task is automatically assigned to the team based on the task assignee. This 
 In BigPicture, tasks are represented in three different ways:
 
 - as [taskbars](/cms_trial/space/SPM/1918637856/Taskbar/) in the Gantt and Resources modules
-- on the [column view](/cms_trial/space/SPM/1918404907/Column+views/) in every module and gadget that supports column views. (Column views can be customized on the box/box type configuration page and in the module/[gadget](/cms_trial/space/SPM/1918830223/Gadgets/)).
+- on the [column view](/cms_trial/space/SPM/1918404907/Column+views/) in every module and gadget that supports column views. (Column views can be customized on the box/box type configuration page and in the module/[gadget](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918830223)).
 - as [task cards](/cms_trial/space/SPM/1918536034/Card+views/) in the Board and Risks modules. (Card views can be customized on the box/box type configuration page).
 
 ## About the boxes (new navigation)
@@ -207,5 +207,5 @@ The task is [automatically assigned to the team](/cms_trial/space/SPM/1918408224
 In BigPicture, tasks are represented in three different ways:
 
 - as [taskbars](/cms_trial/space/SPM/1918637856/Taskbar/) in the Gantt and Resources modules
-- on the [column view](/cms_trial/space/SPM/1918404907/Column+views/) in every module and gadget that supports column views. (Column views can be customized on the box/box type configuration page and in the module/[gadget](/cms_trial/space/SPM/1918830223/Gadgets/)).
+- on the [column view](/cms_trial/space/SPM/1918404907/Column+views/) in every module and gadget that supports column views. (Column views can be customized on the box/box type configuration page and in the module/[gadget](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918830223)).
 - as [task cards](/cms_trial/space/SPM/1918536034/Card+views/) in the Board and Risks modules. Card views can be customized on the box/box type configuration page.

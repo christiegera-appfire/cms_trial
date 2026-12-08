@@ -4,10 +4,6 @@
 
 This page describes features that are supported **only** in [**BigPicture Advanced**](/cms_trial/space/SPM/3451617346/BigPicture+Standard+vs+Advanced/). These features are not available in BigPicture Standard.
 
-## Contextual reports - old navigation
-
-Click to expand the guide
-
 The following modules:
 
 - Overview
@@ -28,81 +24,7 @@ The following reports are available:
 - [OKRs by Status](/cms_trial/space/SPM/2913599687/OKRs+by+Status/)
 - [Project health](/cms_trial/space/SPM/2988179457/Project+health/)
 
-We plan to add more contextual reports in the coming months. If you haven’t found the report you need, it may be available soon. In the meantime, we encourage you to contact our [Support Team](https://appfire.atlassian.net/servicedesk/customer/portal/11) to drop your suggestion on the report you would like to see in BigPicture.
-
-## Permissions and access
-
-### Permissions
-
-To view the contextual reports, a user must have at least the [Box Viewer](/cms_trial/space/SPM/1918668158/Box+security+roles/) role. To manage and edit contextual reports in any module, the user must have the Box Admin or Box Editor role.
-
-When the user lacks permissions to certain boxes, tasks, or OKRs, the report displays data for the boxes/tasks/OKRs to which the user can access.
-
-In such a case, the "Only your set of data is taken into account" message displayed at the bottom of the report informs you of this.
-
-### Access
-
-Contextual reports are available in every [box scope type](/cms_trial/space/SPM/1918766536/Scope+types/) and [box type](/cms_trial/space/SPM/1918830000/Box+types/) except the Home/root box.
-
-- Overview (top of the module)
-- Scope (Details View > Reports)
-- Gantt (Infobar > Reports)
-- Board (Infobar > Reports)
-- Resources (Backlog > Reports)
-
-|  |  |  |
-| --- | --- | --- |
-| **Scope type** | **Report** | **Modules** |
-| **Overview** | **Gantt, Scope, Board, Resources** |
-| - None scope (portfolio) - Own-scope (project, program) - Sub-scope (timebox) | Boxes by status | **Yes** (active by default) | **Yes** |
-| OKRs by status | **Yes** (active by default) | **Yes** |
-| Team capacity | **Yes** (active by default) | **Yes** (active by default) |
-| Effort progress | **Yes** | **Yes** (active by default) |
-| Project health | **Yes** | **Yes** |
-
-Contextual reports are not available in the Root box.
-
-## Enable or disable contextual reports
-
-Each module displays a specific set of default reports. To hide or enable other reports, click the **plus (+)** button and select or unselect the report from the dropdown.
-
-![The dropdown under the Charts button.](/cms_trial/assets/e8b220e9-f60f-477a-8671-044aef9ed601.png)
-
-## Contextual reports
-
-Visit the following pages to learn more about the individual report:
-
-- [Boxes by status](/cms_trial/space/SPM/2913436083/Boxes+by+status/)
-- [Teams capacity](/cms_trial/space/SPM/2913829054/Teams+capacity/)
-- [Effort progress](/cms_trial/space/SPM/2911535555/Effort+progress/)
-- [OKRs by Status](/cms_trial/space/SPM/2913599687/OKRs+by+Status/)
-- [Project health](/cms_trial/space/SPM/2988179457/Project+health/)
-
-## Contextual reports - new navigation
-
-Click to expand the guide
-
-The following modules:
-
-- Overview
-- Gantt
-- Scope
-- Resources
-- Board
-
-offer advanced contextual reporting capabilities for quick lookups of key metrics applicable to the selected project, program, portfolio, and sub-box.
-
-The contextual reports cannot be customized, but you can choose which ones to view, refresh them to show the most up-to-date data, and enlarge them for better visibility.
-
-The following reports are available:
-
-- [Boxes by status](/cms_trial/space/SPM/2913436083/Boxes+by+status/)
-- [Teams capacity](/cms_trial/space/SPM/2913829054/Teams+capacity/)
-- [Effort progress](/cms_trial/space/SPM/2911535555/Effort+progress/)
-- [OKRs by Status](/cms_trial/space/SPM/2913599687/OKRs+by+Status/)
-- [Project health](/cms_trial/space/SPM/2988179457/Project+health/)
-
-We plan to add more contextual reports in the coming months. If you haven’t found the report you need, it may be available soon. In the meantime, we encourage you to contact our [Support Team](https://appfire.atlassian.net/servicedesk/customer/portal/11) to drop your suggestion on the report you would like to see in BigPicture.
+We plan to add more contextual reports in the coming months. If you haven’t found the report you need, it may be available soon. In the meantime, we encourage you to contact our [Support Team](https://appfire.atlassian.net/servicedesk/customer/portal/11) to share your suggestion for a report you would like to see in BigPicture.
 
 ## Permissions and access
 
@@ -142,7 +64,7 @@ Contextual reports are not available in the Root box.
 
 Each module displays a specific set of default reports. To hide or enable other reports, click the **plus (+)** button and select or unselect the report from the dropdown.
 
-![Screenshot of enabling or disabling contextual reports.](/cms_trial/assets/7ccf4771-05e2-4687-b99d-9e9522e07b8e.png)
+![Screenshot of enabling or disabling contextual reports.](/cms_trial/assets/aa4a5d5e-3ddd-4d6b-a1a6-5cee4e9a9e92.png)
 
 ## Contextual reports
 

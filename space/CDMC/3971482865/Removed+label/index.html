@@ -132,7 +132,7 @@
       </div>
     </div>
     <h1>Removed label</h1>
-    <div class="page-meta">Updated 4 days ago · 1 min read</div>
+    <div class="page-meta">Updated 5 days ago · 1 min read</div>
     <h2 id="overview">Overview</h2><p>The <strong>Removed Label</strong> condition checks whether the label removed from a page matches one or more specified labels. </p><div class="panel panel-note"><p>You can use this condition only with the <code>on-label-removed</code> trigger event.</p></div><h3 id="configure-the-condition">Configure the condition</h3><p>Choose an operator and enter one or more labels:</p><ul><li><p><strong>Equals</strong>: The condition is met if the removed label matches any of the specified labels.</p></li><li><p><strong>Not equals</strong>: The condition is met if the removed label doesn't match any of the specified labels.</p></li></ul><h2 id="example-removed-label-with-the-on-label-removed-event">Example: <code>removed-label</code> with the <code>on-label-removed</code> event</h2><p>In this example, a workflow trigger removes the <code>pending-approval</code> label from a page when the <code>needs-review</code> label is removed.</p><div class="code-block"><div class="code-block-header"><span class="code-block-lang">json</span><button class="copy-code-btn" type="button">Copy</button></div><pre><code class="language-json">"triggers": [
     {
       "event": "on-label-removed",

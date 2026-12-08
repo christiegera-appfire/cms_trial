@@ -25,7 +25,7 @@ After you switch to the new navigation, you’ll see a four-step onboarding proc
 
 ### Can I disable the new navigation if I don’t want to use it yet?
 
-Yes. During the rollout phases, you can switch back to the old navigation at any time. To learn more, see the [Preferences](/cms_trial/space/SPM/2811363451/Preferences/) page. Once the rollout is complete, the new navigation will be the default for everyone, and the old navigation will no longer be available.
+Yes. During the rollout phases, you can switch back to the old navigation at any time. To learn more, see the [Preferences](https://appfire.atlassian.net/wiki/spaces/SPM/pages/2811363451) page. Once the rollout is complete, the new navigation will be the default for everyone, and the old navigation will no longer be available.
 
 ### How long will the old navigation remain available?
 

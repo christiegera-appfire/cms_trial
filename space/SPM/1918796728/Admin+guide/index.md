@@ -39,7 +39,6 @@ If you want to learn more about BigPicture features, see the [User guide](/cms_t
   - [App-level permissions](/cms_trial/space/SPM/1918535770/App-level+permissions/)
   - [Box-level permissions](/cms_trial/space/SPM/1918797447/Box-level+permissions/)
   - [Module-specific permissions](/cms_trial/space/SPM/1918536362/Module-specific+permissions/)
-- [Personal](/cms_trial/space/SPM/1918633316/Personal/)
+- [Personal (My settings)](/cms_trial/space/SPM/1918633316/Personal+(My+settings)/)
   - [Profile](/cms_trial/space/SPM/1918667643/Profile/)
   - [API tokens](/cms_trial/space/SPM/1918666949/API+tokens/)
-  - [Preferences](/cms_trial/space/SPM/2811363451/Preferences/)
