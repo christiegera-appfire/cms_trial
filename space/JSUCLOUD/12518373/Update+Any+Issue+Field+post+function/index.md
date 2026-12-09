@@ -2,13 +2,11 @@
 
 ## Description
 
-The Update Any Issue Field post function for **JSU Automation Suite** updates any field to a specified value after a transition has been completed. This can be a system- or a custom field. The field can be on the issue in transition (within the same issue) or on a related issue, such as a subtask, a linked issue, or an issue within an Epic (during the transition on the Epic).
+The Update Any Issue Field post function for **JSU Automation Suite** sets any field, either a system or custom field, to a specified value when the post function is triggered. The field can be on the work item that triggered the post function or on a related work item, such as a subtask, a linked work item, or a work item within an Epic (during the transition on the Epic).
 
 In addition to setting values to fields, the Update Any Issue Field post function can also add comments.
 
-**Want to try a new way of creating this post function?**
-
-We’re working to make it even easier for you to build workflow rules with JSU. A simplified version of this post function is available in our [Universal Rule Builder](/cms_trial/space/JSUCLOUD/12517805/Universal+Rule+Builder/), a new editor experience currently in beta.
+**Note**: The Update Any Issue Field post function can not be used to copy values from other Jira fields.
 
 ## Configuration
 

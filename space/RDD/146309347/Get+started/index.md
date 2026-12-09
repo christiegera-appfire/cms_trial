@@ -6,7 +6,7 @@ Explore **Dashboard Hub Pro** to create and customize professional dashboards, o
 
 ![Dashboard Hub Pro logo](/cms_trial/assets/e7eaae6f-97ef-49b5-98ba-67352ad00102.png)
 
-- [Dashboard Hub Pro vs native dashboards](/cms_trial/space/RDD/421757143/Dashboard+Hub+Pro+vs.+native+dashboards/)
+- [Dashboard Hub Pro vs native dashboards](https://appfire.atlassian.net/wiki/spaces/RDD/pages/421757143)
 - [How to install Dashboard Hub Pro](/cms_trial/space/RDD/146309834/How+to+install+Dashboard+Hub+Pro/)
 
 ![Dashboard Hub Confluence logo](/cms_trial/assets/71358b56-2a2a-428c-8793-11774877ef16.png)

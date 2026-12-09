@@ -2,7 +2,7 @@
 
 Once the [7pace installation](https://appfire.atlassian.net/wiki/x/oAHtr) is completed, 7pace is available from the Jira installed apps panel level and from the right panel in Jira’s work item.
 
-![7pace-in-jira.png](/cms_trial/assets/01077a73-e97b-4e15-8813-9c8745139052.png)
+![7pace Timetracker for Jira accessible from installed apps panel and right panel in Jira work items.](/cms_trial/assets/01077a73-e97b-4e15-8813-9c8745139052.png)
 
 ## Add Time
 

@@ -108,7 +108,7 @@ The **Duration display format** field is duration-specific and allows you to cho
 
 ![contentId-783942033](/cms_trial/assets/979b7543-23d3-47a7-9e16-f5116b8a3f8f.png)
 
-If one of the selected values for the start or end date is of type date, the display format is automatically set to **Days**. In this case, the computed value is a non-fractional number of days.
+If one of the selected values for the start or end date is of type date, the display format is automatically set to **Days – non fractional**. In this case, the computed value is a non-fractional number of days.
 
 ![contentId-783942033](/cms_trial/assets/437e8404-7b53-49a3-8c7b-ac9c8b09bb44.png)
 

@@ -8,7 +8,7 @@ The *Progress Dashboard* page provides a clear, visual overview of your OKRs, he
 
 This page focuses on your team’s performance, showing overall progress and recent wins and highlighting any OKRs that are off track or at risk. You can also find a section that lists any OKR milestones you have missed.
 
-![Progress dashboard page.](/cms_trial/assets/f11f11e1-1bc8-42cd-8614-07c49ea919ff.png)
+![Progress dashboard page.](/cms_trial/assets/d1d513f1-fb5f-4141-9f78-569561919dc2.png)
 
 ## Filters
 
@@ -19,7 +19,7 @@ You can [filter the visible OKRs](/cms_trial/space/SPM/1918637654/OKR+Filters%2C
 - **Labels**.
 - **OKR types**.
 
-![okr-dashboard-filters.png](/cms_trial/assets/cc6cde1b-1c26-4a30-8a13-77a5701fab47.png)
+![okr-dashboard-filters.png](/cms_trial/assets/fbfc70de-1563-4d89-bfcb-b716dabee358.png)
 
 ## OKR statistics
 
@@ -29,17 +29,17 @@ The two **Team progress** charts show the total number of OKRs for the selected 
 
 The progress shown is based on each Key Result, weighted according to its assigned contribution. Strategic themes’ and Objectives’ progress does not duplicate the overall progress, ensuring accuracy. Higher-weighted Key Results carry more weight in the calculation.
 
-![Team progress charts in the OKR module.](/cms_trial/assets/1822cbd4-8271-4e57-a641-5e37fdcb2e84.png)
+![Team progress charts in the OKR module.](/cms_trial/assets/97fe80cd-5c41-4e2c-931d-98ae2d0253a6.png)
 
 ### Successes
 
 The **Successes** section highlights the number of OKRs that are on track or were [updated](/cms_trial/space/SPM/1918637972/Update+OKR/) from at-risk or off-track to on track. These accomplishments are the milestones to celebrate with your team.
 
-![The successes section on the progress dashboard page in the OKR module.](/cms_trial/assets/f1b7c31c-c8fb-4013-911d-3a2f35b47621.png)
+![The successes section on the progress dashboard page in the OKR module.](/cms_trial/assets/339ef03a-bde8-4c42-97d5-c7d16bda3294.png)
 
 ### OKRs with missed milestones
 
-Adding milestones to your OKRs provides a structured layer of accountability across your goal lifecycle. Instead of waiting until the end of a cycle to evaluate performance, milestones act as scheduled check-ins that evaluate whether your trajectory is on target.
+Adding milestones to your OKRs provides a structured layer of accountability across your goal lifecycle. Instead of waiting until the end of a cycle to evaluate performance, you can use milestones as scheduled check-ins to see whether you're on track.
 
 When you add target dates to interim goals, BigPicture continuously compares [OKR progress](/cms_trial/space/SPM/2325021322/OKR+progress/) against expected timeline benchmarks. The Progress Dashboard automatically highlights any milestone where the deadline has passed without meeting the target value.
 
@@ -51,10 +51,10 @@ These two sections highlight OKRs that are off track and at risk. They display a
 
 Click the **Show details** link to see your off-track or at-risk OKRs on the *Overview* page.
 
-![A list of OKRs that are off track and at risk in the OKR module.](/cms_trial/assets/1ae08072-a16c-4195-9772-95dd6852b837.png)
+![A list of OKRs that are off track and at risk in the OKR module.](/cms_trial/assets/6381c0e7-a6a7-4431-b0e4-c27f231b8640.png)
 
 ### Statuses over time
 
 This section provides a separate historical view of Strategic themes and Objectives and of the Key Results, showing their statuses over the past ten weeks. It helps track OKR progress, identify trends, and understand performance changes over time.
 
-![Statuses over time charts in the OKR module.](/cms_trial/assets/aefbe137-ca3b-440a-9fdf-e40454989153.png)
+![Statuses over time charts in the OKR module.](/cms_trial/assets/e2ccc1ff-ae55-446d-9066-e324f29700f0.png)

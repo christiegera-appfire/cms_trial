@@ -2,17 +2,15 @@
 
 ## Description
 
-The Copy Value From Other Field post function copies the value of one field to another field in the origin issue or to a different issue. You can configure any number of source/destination field pairs. You can also use this post function to copy from/to comments.
+The Copy Value From Other Field post function copies the value of an existing Jira field (the source field) to another field (the destination field). The destination field can be in the work item that triggers the post function, or in a different issue. You can configure any number of source/destination field pairs in a single post function. You can also use this post function to copy Comments.
 
-See [Workflow post functions](/cms_trial/space/JSUCLOUD/12518401/Workflow+post+functions/) to learn how to add a JSU post function to a Jira workflow.
+See [Workflow post functions](/cms_trial/space/JSUCLOUD/12518401/Workflow+post+functions/) to learn how to add this post function to a workflow.
 
 ## Interactive demo
 
 Follow the interactive demo setup below for an example of how to configure the Copy Value From Other Field post function.
 
 ## Configuration
-
-For the field to copy, you must specify the relation between the source and destination issues. You can add any number of from/to field pairs for the copy operation. Click **Add new** ( **+** ) to add another source field.
 
 ![Configuration page for the Copy Value From Other Field post function.](/cms_trial/assets/4f361dd0-2dc6-4ecf-bcfa-0a56beb27c6c.png)
 
@@ -62,7 +60,7 @@ While we try to execute as many configurations as possible, you should keep some
 
 ### Perform As User
 
-Perform As User is a configuration option in JSU post functions. It lets you choose the user who acts on the post function when it runs. When choosing a user account to run a post function, the specified user account must have the appropriate permissions to perform the actions, such as creating an issue or adding a comment.
+Choose the user account that runs the post function. The specified account must have the permissions to perform the actions, such as creating an issue or adding a comment.
 
 ![The Perform as User options for JSU post functions.](/cms_trial/assets/c05cec1b-93f4-4c92-9248-e9e7df71ba36.png)
 
@@ -110,12 +108,24 @@ If the selected Perform As User is deactivated after you configure a post functi
 
 ### Copy fields
 
-![contentId-12518474](/cms_trial/assets/fbdd2287-3d9c-4591-9663-a312ed64e809.png)
+![Copy Value From Other Field post function configuration showing source field, destination field, and copy action options in JSU Automation Suite.](/cms_trial/assets/fbdd2287-3d9c-4591-9663-a312ed64e809.png)
 
-[Excerpt "copy fields" from page "Copy fields configuration" not found]
+Specify which field to copy (source field) and where to copy it to (destination field). Additionally, set the copy action:
+
+- **Prepend** to add the source field value to the beginning of the destination field value, without deleting the existing destination value.
+- **Append** to add the source field value to the end of the destination field value, without deleting the existing destination value.
+- **Overwrite** to remove the destination value and replace it with the source value.
+
+For some types of fields, such as **Fix versions** and **Components**, you can check the option to create a new entry for the destination field if desired.
+
+Click the **X** to the right of a source/destination pair to remove it from the post function. Click **Add new** ( **+** ) to add another source/destination pair.
 
 ## Example
 
 A workflow rule is configured so the Resolve transition uses the Copy Value From Other Field post function. The value of the *Assignee* field is copied from the origin issue to the ‘TextField' field in all the issue’s subtasks. If a user resolves an issue on this workflow, the value of the *Assignee* field will be copied to the 'TextField' field after the issue is resolved.
 
 ## Supported field types
+
+JSU supports many different field types; system fields, as well as custom fields.
+
+You should be aware, however, that not all field types or all combinations are supported. We have tried to cover the most important field types but we are continuously adding more and improving how different field types are supported. We recommend you test JSU with fields to see if it is compatible with your system. Our evaluation license provides you with a 30-day free trial.
