@@ -8,7 +8,7 @@ When you add this post-function to a transition and trigger the transition, the 
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![postFunction-AssignIssue.png](/cms_trial/assets/9d2472fe-540f-46ad-84a1-40bc2b397300.png)
+![JMWE for Jira Cloud post function configuration panel for assigning issues.](/cms_trial/assets/9d2472fe-540f-46ad-84a1-40bc2b397300.png)
 
 **Please note**: This post-function replaces the [**Assign to role member**](https://appfire.atlassian.net/wiki/spaces/JMWE/pages/462062699) and [**Assign to last role member**](/cms_trial/space/JMWEC/466225934/Assign+to+last+role+member+(Deprecated)/) post-functions. These post-functions will not be removed at this time, but *should not be used in any new extensions*. Any workflows that use the deprecated extensions should be updated to use this post-function instead.
 

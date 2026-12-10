@@ -48,7 +48,7 @@ Select the issues on which the sequence of post functions should be run.
 
 ## Post functions
 
-![postFunction-SequenceAddPostFunction.png](/cms_trial/assets/7f16cac5-315f-4bc7-ac40-2f6cbcc84b97.png)
+![JMWE post function configuration with included post function.](/cms_trial/assets/7f16cac5-315f-4bc7-ac40-2f6cbcc84b97.png)
 
 Create the ordered list of post functions to be run against the selected issue. The following controls are available:
 

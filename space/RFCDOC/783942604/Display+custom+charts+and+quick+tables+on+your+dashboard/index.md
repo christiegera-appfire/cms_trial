@@ -15,11 +15,11 @@ When you've worked through all the steps in this tutorial, you should have a das
 
 The two flexi chart gadgets, which are the focus of this tutorial, can be seen on the right of the image below. The gadgets on the left (Rich Filter Controller and Rich Filter Results) have already been covered in previous tutorials.
 
-![dashboard with flexi charts.png](/cms_trial/assets/86af6bc9-8e90-4144-ae88-4751b80f9caa.png)
+![Rich Filters dashboard with Flexi Charts showing custom chart and table visualizations.](/cms_trial/assets/86af6bc9-8e90-4144-ae88-4751b80f9caa.png)
 
 Both flexi chart gadgets can also display quick tables that provide details of the data summarized in the charts: these are accessed by clicking the **Show table** button in the bottom-right corner of the flexi chart gadgets. The below image shows an example:
 
-![Reporter flexi chart1.png](/cms_trial/assets/c4ae7d09-6648-4f2d-895d-a72b6ed3cbe1.png)
+![Rich Filter Flexi Charts table view showing detailed data from a reporter chart.](/cms_trial/assets/c4ae7d09-6648-4f2d-895d-a72b6ed3cbe1.png)
 
 ## Rich filter and dashboard basic setup
 
@@ -29,7 +29,7 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the **Left sidebar** layout. We'll put our charts in the right-hand column, as they benefit from having more display space than other gadget types. You can set this using the **Change layout** menu at the top of the dashboard.
 
-![Left sidebar.png](/cms_trial/assets/d999e4d5-2008-4d8b-9093-1ab079ee20b6.png)
+![Jira dashboard with Left sidebar layout, controller on left side for chart and table gadgets on right.](/cms_trial/assets/d999e4d5-2008-4d8b-9093-1ab079ee20b6.png)
 
 If you want a more detailed explanation of creating a new dashboard, see [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/).
 
@@ -48,10 +48,10 @@ Let's create a simple one-dimensional chart showing each reporter's story points
    3. **Value**: For each reporter, let's show the number of story points' worth of issues they have reported. Choose **Story Points**.
 4. Your gadget config form should look like the following image. Check it is correct, then click **Submit**.
 
-   ![image-20240507-064417.png](/cms_trial/assets/dccf87fe-2c11-4901-a1ca-293d464ae4ed.png)
+   ![Rich Filters for Jira Dashboards gadget config form with fields for the Flexi Chart setup.](/cms_trial/assets/dccf87fe-2c11-4901-a1ca-293d464ae4ed.png)
 5. Your Rich Filter Flexi Charts gadget should look like the following image.
 
-   ![Reporter flexi chart.png](/cms_trial/assets/ba93ee79-1e5a-44bd-b3fe-4dbca73b70c8.png)
+   ![Rich Filter Flexi Charts gadget displaying a reporter chart with issue counts by assignee.](/cms_trial/assets/ba93ee79-1e5a-44bd-b3fe-4dbca73b70c8.png)
 
 Suppose the selected Statistic type has options for which the matching issues are equal to zero for the selected Value. In that case, those options are still greyed out in the legend (and quick tables, as you'll see later) but are not included in the chart. For example, in the donut chart above, Chris and Will have no story points for their issues.
 
@@ -67,10 +67,10 @@ The Rich Filter Flexi Charts gadget config form offers several options for chang
    3. **Reverse sort order**: reverses the default sort order of the option chosen in Sort by. In this case, checking the box would sort the chart data by the number of story points in ascending order. We've kept the box unchecked.
 3. Your config form should look like the following image. Check they are correct, then click **Submit**.
 
-   ![image-20240507-064609.png](/cms_trial/assets/f2458b8b-7d96-4fcb-93c5-007695548cb9.png)
+   ![Rich Filters for Jira Dashboards config form with chart display manipulation options.](/cms_trial/assets/f2458b8b-7d96-4fcb-93c5-007695548cb9.png)
 4. You should end up with a different display in your chart gadget. Feel free to play around with these settings until you get a display that you are happy with.
 
-   ![Reporter flexi chart2.png](/cms_trial/assets/b7a6668e-fae7-4417-b663-964267741f8e.png)
+   ![Rich Filter Flexi Charts gadget with modified display settings applied to a reporter chart.](/cms_trial/assets/b7a6668e-fae7-4417-b663-964267741f8e.png)
 5. Go back into your gadget config form and look at the different chart types available in the *Chart type* dropdown. The Rich Filter Flexi Charts gadget provides a variety of one—and two-dimensional charts to cover all your needs.
 
 **One-dimensional chart types:**
@@ -91,7 +91,7 @@ The Rich Filter Flexi Charts gadget config form offers several options for chang
 
 6. Try out a few types of one-dimensional charts to see the variety.
 
-![custom smart filters .png](/cms_trial/assets/fe63bcce-bf08-43ff-a2e4-deac16d64c30.png)
+![Rich Filters for Jira Dashboards one-dimensional chart types showing different visualizations.](/cms_trial/assets/fe63bcce-bf08-43ff-a2e4-deac16d64c30.png)
 
 You can find more information on the configuration options available for different gadgets in our Working with Rich Filter Gadgets reference articles, such as [The Rich Filter Flexi Charts Gadget](/cms_trial/space/RFCDOC/783941863/The+Rich+Filter+Flexi+Charts+Gadget/).
 
@@ -102,7 +102,7 @@ The different chart types all have interactive features. For example:
 - You can hover over the columns/slices to display exact values as tooltips. This can be especially useful in donut charts when the gadget display is too narrow to show the labels seen in previous screenshots.
 - You can click the values or their bars/slices to load lists of all the associated issues in a separate tab.
 
-  ![Values view.png](/cms_trial/assets/77359eb6-d478-4251-964e-626f3fcb9151.png)
+  ![Rich Filter Flexi Charts chart with clickable values and bars for filtering issue lists.](/cms_trial/assets/77359eb6-d478-4251-964e-626f3fcb9151.png)
 
 ## Create two-dimensional charts
 
@@ -119,10 +119,10 @@ Let's create a two-dimensional chart. In this case, we'll create a stacked bar g
    5. **Value**: We'll show the number of issues for each priority and resolved/unresolved combination. Choose **Issue Count** in this dropdown.
 4. Your Rich Filter Flexi Charts gadget config form should look like the following image. Check it is correct, then click **Submit**.
 
-   ![image-20240507-072224.png](/cms_trial/assets/bc97ab62-cf56-44e4-a63a-ef339762f854.png)
+   ![Rich Filters for Jira Dashboards Flexi Charts config form set up for two-dimensional charts.](/cms_trial/assets/bc97ab62-cf56-44e4-a63a-ef339762f854.png)
 5. Your gadget should look like this.
 
-   ![two-dimensional chart.png](/cms_trial/assets/44740f69-7e3e-4531-8079-a44e8c07f6bb.png)
+   ![Rich Filter Flexi Charts gadget displaying a two-dimensional chart with rows and columns.](/cms_trial/assets/44740f69-7e3e-4531-8079-a44e8c07f6bb.png)
 
 ## Filter charts using your controller
 
@@ -139,7 +139,7 @@ If you use a rich filter from a previous tutorial, you may already have some fil
 
 Try applying some filters in the controller. Note how they filter issues inboth flexi chart gadgets.
 
-![dashboard with flexi charts.png](/cms_trial/assets/86af6bc9-8e90-4144-ae88-4751b80f9caa.png)
+![Rich Filters dashboard with Flexi Charts showing custom chart and table visualizations.](/cms_trial/assets/86af6bc9-8e90-4144-ae88-4751b80f9caa.png)
 
 Bear in mind that controllers filter the information shown in *all* gadgets using the same rich filter!
 
@@ -147,11 +147,11 @@ Bear in mind that controllers filter the information shown in *all* gadgets usin
 
 Flexi charts have quick tables available to provide details of the data summarized in the chart. Quick tables are displayed by clicking the **Show table** button in the bottom-right corner of the gadget.
 
-![show table.png](/cms_trial/assets/c017c7f7-802a-4f72-8684-c4714fdcd406.png)
+![Rich Filter Flexi Charts gadget with Show table button for displaying data tables.](/cms_trial/assets/c017c7f7-802a-4f72-8684-c4714fdcd406.png)
 
 1. Click the **Show table** button to display a tabular representation of your data.
 
-   ![Reporter flexi chart1.png](/cms_trial/assets/c4ae7d09-6648-4f2d-895d-a72b6ed3cbe1.png)
+   ![Rich Filter Flexi Charts table view showing detailed data from a reporter chart.](/cms_trial/assets/c4ae7d09-6648-4f2d-895d-a72b6ed3cbe1.png)
 
 Click the **Show Table** button again to hide the quick table.
 
@@ -161,7 +161,7 @@ As with any other table in rich filters, you can sort the data in a quick table 
 
 Tables generated from two-dimensional charts can be sorted by ascending and descending column values, row values, and totals by clicking the arrow controls in the relevant column and row headings.
 
-![Sort by total.png](/cms_trial/assets/ab513f7d-0b6a-442c-b4e4-9eefce852492.png)
+![Rich Filters for Jira Dashboards table with sort controls in column and row headings.](/cms_trial/assets/ab513f7d-0b6a-442c-b4e4-9eefce852492.png)
 
 After sorting has been applied, you can clear all the applied sorting in a two-dimensional quick table by clicking the x button in the top-left corner. Similar to the charts from which the quick tables are generated, you can click the header and cell values to load lists of all the associated issues in a separate tab.
 
@@ -171,7 +171,7 @@ To add further power to the dashboard, in our final example, we added a Rich Fil
 
 Your dashboard should look like this:
 
-![dashboard with flexi charts.png](/cms_trial/assets/86af6bc9-8e90-4144-ae88-4751b80f9caa.png)
+![Rich Filters dashboard with Flexi Charts showing custom chart and table visualizations.](/cms_trial/assets/86af6bc9-8e90-4144-ae88-4751b80f9caa.png)
 
 As a further exercise, we encourage you to explore using smart filters in flexi charts. [Smart filters](/cms_trial/space/RFCDOC/783942590/Use+custom+smart+filters+and+smart+columns+on+your+dashboard/) allow you to filter and group your issues using configurable smart clauses based on JQL and also have the advantage that, when defined, they become available for use in other places. This includes statistic types in [statistics](/cms_trial/space/RFCDOC/783942568/Display+statistics+and+quick+charts+on+your+dashboard/) and charts and columns in [views](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/). Use our [Smart filters in statistics and charts](/cms_trial/space/RFCDOC/783942590/Use+custom+smart+filters+and+smart+columns+on+your+dashboard/) exercise as a starting point, and try adding a smart filter as a statistic type in a new flexi chart gadget.
 

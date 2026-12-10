@@ -15,7 +15,7 @@ The *Rich Filter Results* gadget displays one or multiple lists of issues. It�
 
 **Example 1**: gadget configured to display the issues using three [views](/cms_trial/space/RFCDOC/783941729/Configure+views/):
 
-![Results view dashboard](/cms_trial/assets/60741b99-814f-48d7-9fe5-d90d2124a6c1.png)
+![Rich Filter Results gadget configured with three views displaying issues on a Jira dashboard.](/cms_trial/assets/60741b99-814f-48d7-9fe5-d90d2124a6c1.png)
 
 **Example 2**: gadget configured to display three [queues](/cms_trial/space/RFCDOC/783942406/Configure+queues/):
 
@@ -27,13 +27,13 @@ The *Rich Filter Results* gadget displays one or multiple lists of issues. It�
 
 **Example 4:** gadget configured to display two hierarchies:
 
-![image-20261023-113922.png](/cms_trial/assets/d4675852-26d6-4c1c-8d1b-a778350806f4.png)
+![Rich Filter Results gadget configured to display two hierarchies side by side on a dashboard.](/cms_trial/assets/d4675852-26d6-4c1c-8d1b-a778350806f4.png)
 
 ## Configure the Rich Filter Results gadget
 
 [Add](https://support.atlassian.com/jira-core-cloud/docs/add-and-customize-a-gadget/) a new or edit an existing *Rich Filter Results* gadget in your [Jira dashboard](https://support.atlassian.com/jira-core-cloud/docs/what-is-a-jira-dashboard/). The configuration form of the gadget will be displayed:
 
-![image-20261013-113534.png](/cms_trial/assets/41acd721-c70a-43d6-a219-90380793ced6.png)
+![Configuration form for adding or editing a Rich Filter Results gadget in Jira.](/cms_trial/assets/41acd721-c70a-43d6-a219-90380793ced6.png)
 
 ### **Rich Filter**
 
@@ -66,7 +66,7 @@ You can select the views you want to be displayed. By default, all the views are
 
 Select the **Customize shown views** option to display only selected views. You can add, remove, or reorder the views to be displayed.
 
-![2026-06-24_08-48-40.png](/cms_trial/assets/9d012a49-7420-49ad-a2a4-e5bef4bb99e9.png)
+![Customize shown views option in Rich Filters for Jira Dashboards with add, remove, and reorder controls.](/cms_trial/assets/9d012a49-7420-49ad-a2a4-e5bef4bb99e9.png)
 
 ### **Configured lists**
 
@@ -88,7 +88,7 @@ The **Maximum issues** setting lets you set the number of issues the gadget disp
 
 You can temporarily switch to 50 issues per page by clicking the range pill at the bottom of the gadget.
 
-![recult issue count.png](/cms_trial/assets/aaf8a0de-2009-49af-868e-83ce703bfb62.png)
+![Range pill control at the bottom of Rich Filter Results gadget showing issue count per page options.](/cms_trial/assets/aaf8a0de-2009-49af-868e-83ce703bfb62.png)
 
 ## Customize view layout
 
@@ -110,13 +110,13 @@ The settings dropdown situated in the top-right corner of the issues table lets 
 
 The customizations are remembered at the browser level and do not impact other users of the same dashboard.
 
-![customizations](/cms_trial/assets/1e38be5a-22cd-417a-a56e-ada22c3c4e2d.png)
+![Rich Filter Results gadget with customized view layout and formatting options.](/cms_trial/assets/1e38be5a-22cd-417a-a56e-ada22c3c4e2d.png)
 
 ## Update issues using the issue dialog
 
 You can update issues directly from the dashboard using the issue dialog accessible from the *Rich Filter Results* gadget. You'll find an **Open issue dialog** button on the gadget's right-hand side when hovering over an issue. Clicking this button will open the [issue dialog](https://support.atlassian.com/jira-software-cloud/docs/update-an-issues-details/) directly in the dashboard, allowing users to preview and/or update issues.
 
-![Open issue dialog.png](/cms_trial/assets/0fcecd94-a7b8-434d-9b5c-9dd1555d7d14.png)
+![Open issue dialog button on the right side of Rich Filter Results gadget when hovering over an issue.](/cms_trial/assets/0fcecd94-a7b8-434d-9b5c-9dd1555d7d14.png)
 
 Once the user closes the *issue dialog*, the dashboard is automatically updated to reflect any changes made.
 
@@ -124,7 +124,7 @@ Once the user closes the *issue dialog*, the dashboard is automatically updated 
 
 The issues displayed in the *Rich Filter Results* gadget can be modified in bulk by using the **Bulk change issues...** button located in the gadget's footer.
 
-![bulk change.png](/cms_trial/assets/c7d03447-07aa-4b98-b94a-75e0506742d6.png)
+![Bulk change issues button in the footer of Rich Filter Results gadget on a Jira dashboard.](/cms_trial/assets/c7d03447-07aa-4b98-b94a-75e0506742d6.png)
 
 When clicking *Bulk Change Issues, the* button redirects you to [Jira's Bulk Operation screen](https://support.atlassian.com/jira-service-management-cloud/docs/edit-multiple-issues-at-the-same-time/). This allows you to edit, move, transition, delete, watch, or stop watching multiple issues in one operation.
 
@@ -155,7 +155,7 @@ The settings icon (▢) situated in the top-right of the issues table gives acce
 - Hold the pointer over the **GANTT** lozenge to see which date fields the Gantt is based on.
 - You can change the chart zoom level. The available options are **D**, **W**, **M**, and **Q**, which represent days, weeks, months, and quarters, respectively.
 
-![image-20261023-123011.png](/cms_trial/assets/7ee66d2c-c366-4dda-9023-cd5f589dca28.png)
+![Gantt chart view in Rich Filter Results gadget with zoom level controls (D, W, M, Q) for days, weeks, months, quarters.](/cms_trial/assets/7ee66d2c-c366-4dda-9023-cd5f589dca28.png)
 
 ## Use hierarchies in Rich Filter gadgets
 

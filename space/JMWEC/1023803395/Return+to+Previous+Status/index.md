@@ -6,7 +6,7 @@ A workflow post function that moves an issue back to its previous status (the st
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![postFunction-ReturntoPreviousStatus.png](/cms_trial/assets/5c33b6c8-467b-4078-a4bb-67da7c33063a.png)
+![JMWE for Jira Cloud post function configuration for returning an issue to its previous status.](/cms_trial/assets/5c33b6c8-467b-4078-a4bb-67da7c33063a.png)
 
 After adding the post function, move the post function to the appropriate position according to [Placing post functions in a transition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=mwecs&title=Adding%20post%20functions%20to%20transitions&linkCreation=true&fromPageId=1011351630) document.
 

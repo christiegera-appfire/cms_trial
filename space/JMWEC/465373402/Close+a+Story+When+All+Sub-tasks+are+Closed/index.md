@@ -67,7 +67,7 @@ Set the following configurations:
 6. **Delayed execution** (**Point 7**, **Figure 2**, right) - Set as needed.
 7. Click **Add**.
 
-![contentId-465373402](/cms_trial/assets/a197b2aa-f432-4cc8-9501-0f1d0ce58dbb.png)
+![JMWE post function configuration dialog to close a story.](/cms_trial/assets/a197b2aa-f432-4cc8-9501-0f1d0ce58dbb.png)
 
 ### 3. Publish and verify
 

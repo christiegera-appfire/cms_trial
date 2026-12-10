@@ -15,7 +15,7 @@ Gadget permalinks let you link directly to individual gadgets in their maximized
 1. Maximize the gadget you want to link to by clicking the **Maximize** button () in the top right.
 2. Click the **Permalink** (▢) button in the gadget footer to copy the permalink to the clipboard.
 
-   ![2025-12-04_14-22-32.png](/cms_trial/assets/c1180851-93fd-45e5-9414-127d33b09cab.png)
+   ![Permalink button in Rich Filter gadget footer to copy gadget link.](/cms_trial/assets/c1180851-93fd-45e5-9414-127d33b09cab.png)
 
 When the URL is opened, the rich filter gadget is restored to the same state as when the link was generated, meaning the link maintains all current filters applied to the gadget.
 

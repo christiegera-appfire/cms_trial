@@ -34,7 +34,7 @@ The return transition *from* Blocked *to* In Progress uses the original status v
 
 **Blocked** is a status available at several points in the workflow - specifically to any status under the **In Progress** category (blue status nodes). This configuration was chosen because, at any point in the development process, it may be necessary to sidetrack an issue while waiting for the resolution of questions or problems.
 
-![sideTrack-Workflow.png](/cms_trial/assets/7a446bac-337f-4d0d-a3e8-46c5be7186a1.png)
+![Jira workflow diagram with Blocked status nodes in JMWE.](/cms_trial/assets/7a446bac-337f-4d0d-a3e8-46c5be7186a1.png)
 
 In this example, the workflow is configured so that:
 
@@ -58,7 +58,7 @@ Before updating your workflow, you need to add a custom field to your Jira insta
 8. Associate the custom field with any screens that are used in the ***workflow*** being updated.
 9. Click **Update**.
 
-![contentId-466322207](/cms_trial/assets/ad7484d0-f1cf-438c-80a5-96c8ea7d571d.png)
+![Add Custom Field dialog in Jira for holding status tracking.](/cms_trial/assets/ad7484d0-f1cf-438c-80a5-96c8ea7d571d.png)
 
 ## 2. Open the workflow
 
@@ -90,7 +90,7 @@ Open your workflow using the steps above, then follow these steps:
 8. Repeat Step 4, above, to add a transition *from* **Blocked** to **Code Review**. Name the transition “Return to Code Review”.
 9. Repeat Step 4, above, to add a transition *from* **Blocked** to **Testing**. Name the transition “Return to Testing”.
 
-![sideTrack-AddTransition.png](/cms_trial/assets/51226794-7a81-474c-8ec9-254c759e93fb.png)
+![Add transition dialog in Jira workflow configuration.](/cms_trial/assets/51226794-7a81-474c-8ec9-254c759e93fb.png)
 
 ## 4. Add a *Set issue fields* post function to the *Blocked* transition
 
@@ -112,7 +112,7 @@ In this section you will add a JMWE post-function to the **Request Clarification
    6. **Additional options** - Leave blank.
 4. Click **Add**.
 
-![sideTrack-SetIssueFields.png](/cms_trial/assets/2b8326a3-1f16-4a82-a125-313cd7e6c1e8.png)
+![Set issue fields post function configuration in JMWE.](/cms_trial/assets/2b8326a3-1f16-4a82-a125-313cd7e6c1e8.png)
 
 ## 5. Add a *Build-your-own (scripted) Condition* to each outgoing transition
 
@@ -136,4 +136,4 @@ The last step in this configuration is to add a condition to each of the outgoin
 
 You can now place issues in a holding status while awaiting resolution or information from outside your team. Because Jira does not natively support Blocked issues, the addition of an “on hold” status can be a powerful tool, especially when combined with dedicated columns or swimlanes in your Kanban board. This can provide distinct visual cues to the issues that require attention!
 
-![sideTrack-ScriptedCondition.png](/cms_trial/assets/43909e13-d1cf-471a-9c79-a8b2beaac5b3.png)
+![Scripted condition configuration for JMWE hold workflow.](/cms_trial/assets/43909e13-d1cf-471a-9c79-a8b2beaac5b3.png)

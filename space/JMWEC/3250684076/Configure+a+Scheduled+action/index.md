@@ -43,7 +43,7 @@ The available values for the **Schedule** will change based on the increment tha
    1. Hours are set using a 24 hour clock.
    2. Multiple hours or minute values can be selected. For example, to run an action every day at 6 AM and 3 PM every day, set the field as pictured below.
 
-      ![contentId-3250684076](/cms_trial/assets/09611463-039e-4c43-b8f4-da5c7c57532d.png)
+      ![JMWE for Jira Cloud scheduled action settings configured to run at multiple times daily.](/cms_trial/assets/09611463-039e-4c43-b8f4-da5c7c57532d.png)
 3. **Day of the Week** - *Available when the increment is set to* ***week****.* Set the day or days of the week (Monday through Sunday) when the action will run.
 4. **Day of the Month** - *Available when the increment is set to* ***month*** *or* ***year****.* Set the date or dates of the month when the action will run.   
    ⚠️ **Please note**, the default value for this field is ‘Every day of the month’. To set this field back to the default value, deselect all of the specific dates.
@@ -99,7 +99,7 @@ If you select any option other than **Run as add-on user**, so that the assignme
 
 ## Post functions
 
-![admin-ScheduledActionPostFunctions.png](/cms_trial/assets/24302b10-d94f-41f4-ad8f-8f602d629be2.png)
+![JMWE for Jira Cloud scheduled action post functions with options for setting issue creator.](/cms_trial/assets/24302b10-d94f-41f4-ad8f-8f602d629be2.png)
 
 For each issue returned by the JQL search (detailed above), the configured post functions will run *in the order in which they are listed*.
 
@@ -120,7 +120,7 @@ The post function panel of the Automation Rule Builder includes two different wa
 ### Simple view
 
 Image — asset pipeline pending  
-admin-EventBasedActionPostFunctionsSimpleView.png
+JMWE for Jira Cloud Automation Rule Builder showing post functions in simple view.
 
 The simple view (Figure, right) of your action's post functions includes an expandable tile for each post function. You can reorder them using the **Up** ▢ and **Down** ▢ buttons to the left of the tile. You can edit, delete, or duplicate any of them by expanding the tile using the arrow to the right.
 
@@ -144,7 +144,7 @@ The advanced view adds the **Post function details** section to the **bottom** o
 It also switches the right-hand panel to a condensed list (Figure, right) of the included post functions, with a handle for reordering them, an edit button for quick access to the post function configuration, and an action button that includes the options to duplicate, delete, or disable the post function.
 
 Image — asset pipeline pending  
-admin-EventBasedActionPostFunctionsAdvancedView.png
+JMWE for Jira Cloud Automation Rule Builder showing post functions in advanced view.
 
 ## Error handling
 

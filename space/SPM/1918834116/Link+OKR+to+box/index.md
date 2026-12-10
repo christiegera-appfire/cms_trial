@@ -30,36 +30,49 @@ You can add OKRs to a box on the Add work items from Jira page. And then, use a 
    2. The **All child items** option lets you select individual Key Results. Since KRs cannot exist without their parent, the Strategic themes/Objectives which they belong to will also be added to the box.
 2. Click **Save**.
 
-![OKR linked work section on the scope definition page. In the new navigation, the scope definition page is called Work items from Jira.](/cms_trial/assets/e1f671fb-70a0-447d-8893-aee2ac06e853.png)
+![OKR linked work section on the scope definition page. In the new navigation, the scope definition page is called Work items from Jira.](/cms_trial/assets/453d4b40-2040-43c3-818b-91f0f651a76e.png)
 
 1. Build a structure. Go to **box configuration** > **Tasks** > **Task structure** > select [**Objective & Key Result**](/cms_trial/space/SPM/1918863661/OKRs+as+task+structure+builders/) [structure builder](/cms_trial/space/SPM/1918863661/OKRs+as+task+structure+builders/).
 
-![Task structure builder templates.](/cms_trial/assets/654afea4-c6d1-4a23-895a-0f9b04e64023.png)
+![Task structure builder templates.](/cms_trial/assets/06c573a1-3ce0-4d62-b61e-6c594060cba6.png)
 
 1. Click **Save**.
 2. Go to the Gantt or Scope module. Your OKRs are now displayed in the task list. If any of the OKRs you defined in the box scope are linked to Jira work items, they will also display and nest under their respective Key Result.
 
-![okr-list.png](/cms_trial/assets/f86d3fe3-db88-4a79-b04d-dff4ecaa62f5.png)
+![okr-list.png](/cms_trial/assets/2c5e9172-27f9-4b38-a7a3-e8d5307451a2.png)
 
 ### OKR module
 
-You can add an existing OKR to your current box directly in the OKR module.
+You can add existing OKRs to your current box directly in the OKR module.
 
 #### Box with no OKRs
 
 By default, no OKRs are linked to the box. If you land in a box where no OKRs were ever created or manually linked:
 
 1. On the splash screen, click the **Connect existing OKRs** button to add OKRs to the scope of a box.
-2. A screen with the available OKRs appears. Select the OKRs you want to add to a box.
-3. Click **Connect** to finish the process.
+2. The **Manage connected OKRs** modal displays.
+3. Select the OKRs you want to add to a box:
+
+1. 1. Selecting a parent automatically selects all its children and an upper-level parent(s) (if they exist).
+   2. Selecting an individual child automatically selects its parent(s).
+   3. Open the context menu located on each parent OKR to select an individual parent or a parent with all its children.
+2. Click **Connect** to finish the process.
 
 #### Box with OKRs
 
 If someone has already created OKRs or linked work items from that box to some KRs, you can manually add more OKRs to it.
 
-1. On the [*Overview*](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918408551) page, click the **Link to box** button.
-2. A screen with the available OKRs appears. Select the OKRs you want to add to a box.
-3. Click **Save** to finish the process.
+1. On the [*Overview*](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918408551) page, click the **Add** > **Link to box** button.
+2. The **Manage connected OKRs** modal displays.
+
+![The Manage connected OKRs modal with a list of available OKRs.](/cms_trial/assets/fa98198d-b965-4e80-8dcb-04764db49ab9.png)
+
+1. Select the OKRs you want to add to a box:
+
+1. 1. Selecting a parent automatically selects all its children and upper-level parents (if they exist).
+   2. Selecting an individual child automatically selects its parent(s).
+   3. Open the context menu located on each parent OKR to select an individual parent or a parent with all its children.
+2. Click **Save** to finish the process.
 
 ## Unlink OKRs from a box
 
@@ -71,7 +84,7 @@ If someone has already created OKRs or linked work items from that box to some K
 
 ### OKR module
 
-- Unlinking OKRs from a current box does not affect their progress (unless you unlink work items from the auto-KR or convert it to a manual KR).
+- Unlinking OKRs from a current box does not affect their progress (unless you unlink work items from the auto-KR or convert them to a manual KR).
 - Unlinking an OKR is not the same as [deleting](/cms_trial/space/SPM/1918408286/Delete+OKR/) it. If you unlink an OKR, you can link it again to the current or another box.
 
 If there is an OKR in your box that is no longer relevant to your current work, you can hide it. Note that you can unlink only:
@@ -82,6 +95,6 @@ If there is an OKR in your box that is no longer relevant to your current work, 
 
 To unlink an OKR from a box:
 
-1. On the [*Overview*](/cms_trial/space/SPM/1918834317/OKR+Overview/) page, click the **Link to box** button.
-2. A screen with the available OKRs appears. Uncheck the OKRs you want to remove from the box.
+1. On the [*Overview*](/cms_trial/space/SPM/1918834317/OKR+Overview/) page, click the **Add** > **Link to box** button.
+2. 1. The **Manage connected OKRs** modal displays. Unselect the OKRs you want to remove from the box.
 3. Click **Save** to finish the process.

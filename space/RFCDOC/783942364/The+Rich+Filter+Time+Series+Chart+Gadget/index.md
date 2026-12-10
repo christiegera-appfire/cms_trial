@@ -11,13 +11,13 @@ The *Rich Filter Time Series Chart* gadget displays one or several [time series
 - the gadget can also display the values from charts in a tabular format;
 - the content of the gadget can be [exported](/cms_trial/space/RFCDOC/783942966/Export+data/) to PDF, Excel (.xlsx), and CSV formats.
 
-![Time Series Chart gadget.png](/cms_trial/assets/0e319979-3465-4c5a-bf87-f1567e84221d.png)
+![Rich Filter Time Series Chart gadget on a dashboard with export options for PDF, Excel, and CSV.](/cms_trial/assets/0e319979-3465-4c5a-bf87-f1567e84221d.png)
 
 ## Configuring the Rich Filter Time Series Chart gadget
 
 [Add](https://support.atlassian.com/jira-core-cloud/docs/add-and-customize-a-gadget/) a new or edit an existing *Rich Filter Time Series Chart*gadget in your [Jira dashboard](https://support.atlassian.com/jira-core-cloud/docs/what-is-a-jira-dashboard/). The configuration form of the gadget will be displayed.
 
-![contentId-783942364](/cms_trial/assets/f3f62e11-ef8e-4155-a06e-801281b8dfd8.png)
+![Rich Filter Time Series Chart gadget configuration form for dashboard settings and options.](/cms_trial/assets/f3f62e11-ef8e-4155-a06e-801281b8dfd8.png)
 
 Edit the gadget configuration as described below:
 
@@ -33,18 +33,18 @@ Edit the gadget configuration as described below:
 | **Between dates** | **From / To** | Enter the two dates that define the limits of the time range (both specified dates are inclusive).  The inputs can be selected from a date picker or entered manually as a calendar date ("`yyyy/MM/dd`" or "`yyyy-MM-dd`"). |
 | **All dates** | If selected, the time range is determined dynamically to include all the relevant issues (from the first date to the last date occurring in the values of the issues).  *All dates* are the only possible *Time range* option if the selected *Aggregation period* is *Auto*. |
 | **Contextual options** | These predefined *Time range* options depend on the selected *Aggregation period*.  Possible options are: This year, Last year, This quarter, Last quarter, This month, Last month. |
-| **Aggregation type** | Select one of the following aggregation type options:   - **Period value**: this is the default option – the chart displays the values of each individual aggregation period; - **Cumulative trend**: progressively adds the values from the previous periods, including only the issues starting with the first period of the chart; - **Cumulative total**: progressively adds the values from the previous periods, including the issues before the first period.  period_time series.pngCumulative time series-.pngCumulative total time series-.png |
-| **Time Series** | Select the time series you wish to display. You can select up to 10 time series at a time. contentId-783942364contentId-783942364 The gadget can display only time series with the same value type together. Once the first time series has been selected, only time series with the same value type can be added. |
+| **Aggregation type** | Select one of the following aggregation type options:   - **Period value**: this is the default option – the chart displays the values of each individual aggregation period; - **Cumulative trend**: progressively adds the values from the previous periods, including only the issues starting with the first period of the chart; - **Cumulative total**: progressively adds the values from the previous periods, including the issues before the first period.  Time series chart showing periodic values in Rich Filter Time Series Chart gadget on dashboard.Cumulative time series line chart in Rich Filter Time Series Chart gadget showing progressive values.Cumulative total time series in Rich Filter Time Series Chart gadget including pre-period issues. |
+| **Time Series** | Select the time series you wish to display. You can select up to 10 time series at a time. Time series selection dropdown in Rich Filter Time Series Chart gadget configuration.Time series selection interface in Rich Filter Time Series Chart gadget showing available options. The gadget can display only time series with the same value type together. Once the first time series has been selected, only time series with the same value type can be added. |
 
 ## **Quick tables in the Times Series gadget**
 
 *Quick tables* enable users to display the values from charts in a tabular format easily. To toggle the quick table on or off, click the table icon in the gadget’s footer.
 
-![Quick tables time series.png](/cms_trial/assets/4e3d1d78-f614-4de0-9c99-02dbd70d4ed3.png)![Quick tables time_series.png](/cms_trial/assets/3a32fbee-c9b8-4566-941f-3e994dad3477.png)
+![Quick table toggle showing time series values in tabular format in Rich Filter Time Series Chart.](/cms_trial/assets/4e3d1d78-f614-4de0-9c99-02dbd70d4ed3.png)![Rich Filters for Jira Dashboards time series gadget with quick table toggle icon in footer.](/cms_trial/assets/3a32fbee-c9b8-4566-941f-3e994dad3477.png)
 
 To display numeric values directly on the charts, enable the **Show values** toggle in the **Three-dot menu**. The numeric values appear directly on the chart when space allows.
 
-![2026-02-13_13-30-53.png](/cms_trial/assets/3e148101-a770-4f66-a2e5-890c7edbd135.png)
+![Rich Filters time series chart with numeric values displayed directly on chart lines.](/cms_trial/assets/3e148101-a770-4f66-a2e5-890c7edbd135.png)
 
 **Export to PDF, Excel, and CSV**
 

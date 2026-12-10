@@ -12,7 +12,7 @@ After adding the post function, move the post function to the appropriate positi
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 
-![postFunction-CreateIssues.png](/cms_trial/assets/91e06638-3e5a-4904-87dc-0e8266c56d1c.png)
+![JMWE create issue post function configuration panel.](/cms_trial/assets/91e06638-3e5a-4904-87dc-0e8266c56d1c.png)
 
 ## Destination
 

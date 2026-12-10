@@ -2,9 +2,9 @@
 
 ## Overview
 
-The Advanced Table Viewer macro enables you to import and display CSV, Excel, JSON data, Jira work items, and Page properties data as a structured table, making it easier for your team to view and analyze data directly within Confluence.
+The Advanced Table Viewer macro lets you to import and display CSV, Excel, JSON data, Jira work items, and Page properties data as a structured table, making it easier for your team to view and analyze data directly within Confluence.
 
-- The macro imports the data as a point-in-time snapshot, providing a single version of truth for data analysis.
+- The macro imports data as a point-in-time snapshot, providing a single version of truth for data analysis.
 - Imported data is converted into a structured table, which you can further enhance using the formatting options and features in the intuitive [setup](/cms_trial/space/TBL/1765147138/Set+up+the+Advanced+Table+Viewer+macro+features/) mode.
 - The table remains fully functional even if you modify the original file or accidentally delete it.
 - Atlassian Rovo integration enables AI-driven analysis of your Advanced Table Viewer data, right within Confluence.

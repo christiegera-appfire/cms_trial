@@ -8,7 +8,7 @@
 
 This reflects the current logging capabilities available on the Atlassian Forge platform. We recognize that this may impact your experience and encourage you to review and vote on [ECO-1918](https://jira.atlassian.com/browse/ECO-1918) to help highlight to Atlassian the need for improvements to Forge log functionality.
 
-![admin-JMWELogs.png](/cms_trial/assets/18639152-53b7-40fa-9899-7efc392c7057.png)
+![JMWE Logs panel displaying current logging activity.](/cms_trial/assets/18639152-53b7-40fa-9899-7efc392c7057.png)
 
 The **JMWE Logs** administration page (Figure 1, right) only shows select errors and warnings. For access to the complete JMWE logs, see **JMWE logs in Atlassian Admin**, below.
 

@@ -17,7 +17,7 @@ When you've worked through all the steps in this tutorial, you should have:
 - A Rich Filter Results gadget view includes custom smart columns highlighting your issues.
 - A Rich Filter Statistics gadget displaying a breakdown of team stats based on a smart filter.
 
-![custom smart filters result.png](/cms_trial/assets/249cf001-2d79-4ee3-92e2-18050b9ecff7.png)
+![Complete dashboard with Rich Filters for Jira Dashboards controller, statistics, smart filters, and smart columns configured.](/cms_trial/assets/249cf001-2d79-4ee3-92e2-18050b9ecff7.png)
 
 ## Rich filter and dashboard basic setup
 
@@ -27,7 +27,7 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the **Left sidebar** layout. You can set this using the **Change layout** menu at the top of the dashboard.
 
-   ![Left sidebar.png](/cms_trial/assets/0cfeaec5-b85c-4dee-9a3e-e3ef4820ab95.png)
+   ![Jira dashboard with Left sidebar layout selected, controller on left side and content area on right.](/cms_trial/assets/0cfeaec5-b85c-4dee-9a3e-e3ef4820ab95.png)
 4. Add a Rich Filter Controller gadget and a Rich Filter Results gadget to your dashboard, both based on your Rich filter ([Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) that explains how to do this).
 5. After saving the configuration of your gadgets, drag and drop them to move the controller to the left-hand column of your dashboard and the results gadget to the right-hand column.
 6. Click **Done** to exit dashboard edit mode.
@@ -47,7 +47,7 @@ Let's walk through adding this smart filter to your controller.
 1. Open your rich filter configuration (described in the [Easier configuration with the](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)).
 2. Select the **Smart Filters** tab and click the **Create Smart Filter** button.
 
-   ![Smart filters.png](/cms_trial/assets/db42de31-7de1-4526-aea0-02ffeb62d3fd.png)
+   ![Smart Filters tab in Rich Filters for Jira Dashboards with Create Smart Filter button highlighted.](/cms_trial/assets/db42de31-7de1-4526-aea0-02ffeb62d3fd.png)
 3. Enter the Name `Warnings` in the resulting dialog box, and click **Create**. |  
    You will be relocated to the *Warnings* smart filter config screen.
 4. Click the **Create smart clause** button.
@@ -70,10 +70,10 @@ Let's walk through adding this smart filter to your controller.
       ![Warning smart filter config, showing the top priotity, past due date, and no due date smart clauses](/cms_trial/assets/a717394b-26c2-4c42-b989-4574596b1ec6.png)
 7. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/); you should now see the *Warnings* smart filter on your controller. Try selecting some different clauses, clicking **Apply**, and seeing how the list of issues displayed in your Rich Filter Results gadget changes based on your selections.
 
-   ![apply top priority.png](/cms_trial/assets/fc79e658-9f0e-46fa-9a5b-449fbbcd5380.png)
+   ![Smart filter applied to controller showing Priority filter selected and results updated in gadget below.](/cms_trial/assets/fc79e658-9f0e-46fa-9a5b-449fbbcd5380.png)
 8. Clear the filter by clicking the **X** button in the bottom-right corner of the controller.
 
-   ![click to clear.png](/cms_trial/assets/a283ac0f-362c-4960-9ee3-e51b70e7d13c.png)
+   ![Rich Filters for Jira Dashboards controller with X button in bottom-right corner to clear all filters.](/cms_trial/assets/a283ac0f-362c-4960-9ee3-e51b70e7d13c.png)
 
 The smart filter displays a number to tell you how many clauses you have selected inside it. Once a value has been entered into a smart filter, you can clear the value by clicking the x button on the right-hand side of the filter.
 
@@ -93,7 +93,7 @@ These are called smart columns. Let's add one to your dashboard.
 4. Click *Warnings* to add it to the list of columns for your view.
 5. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). You'll see the Rich Filter Results gadget update to the new view. This includes the new *Warnings* column, with the different clauses shown as colored tags on matching issues.
 
-   ![result with priority.png](/cms_trial/assets/7847938d-ce8e-4edf-8f2f-233397369223.png)
+   ![Rich Filter Results gadget displaying Warnings column with colored tags on matching issues for different priority levels.](/cms_trial/assets/7847938d-ce8e-4edf-8f2f-233397369223.png)
 
 ## Customize your smart filter tag colors.
 
@@ -103,7 +103,7 @@ For example, you can change the colors of your smart filter tags to provide a cl
 2. Select the *Smart Filters* tab, and select **Warnings** to go to your smart filter's config screen.
 3. If you click the colored boxes to the left of the smart clause titles, you'll be given a color picker to select new colors for your clauses. You can choose from presets and enter custom colors using the controls at the bottom of the picker.
 
-   ![Warnings colors.png](/cms_trial/assets/9b9ece79-15aa-4756-a9d7-b023fff4c8e3.png)
+   ![Rich Filters smart filter color picker with preset colors and custom color controls for warning clause tags.](/cms_trial/assets/9b9ece79-15aa-4756-a9d7-b023fff4c8e3.png)
 4. We will choose orange for Top priority items, red for Past-due items*,* and gray for items with No due date. Feel free to choose different colors as you wish.
 5. Go back to your dashboard, [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/), and look at your new *Warnings* color scheme.
 
@@ -138,7 +138,7 @@ Let's investigate this by creating a new smart filter that calls out high-risk i
        ![Edit smart column Risk dialog box, showing options for colors only tags and smart filter initials column headings selected](/cms_trial/assets/9a9f6934-8306-40b5-96a4-cf22df25e445.png)
 11. Click **Update**, then go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). You should now see your new column with header *R* and a colored red dot to highlight all the issues determined to be high-risk by the criteria specified above.
 
-    ![results with warnings.png](/cms_trial/assets/9b378016-e3b3-427e-8d9e-12b0d91d754c.png)
+    ![Rich Filter Results showing new column R with red dot highlighting high-risk issues based on custom criteria.](/cms_trial/assets/9b378016-e3b3-427e-8d9e-12b0d91d754c.png)
 
 ## Further exercises — smart filters in statistics and charts
 
@@ -177,7 +177,7 @@ Alternatively, you could create Jira groups to represent your teams and filter t
 
 Your final dashboard should look like the following image.
 
-![custom smart filters result.png](/cms_trial/assets/249cf001-2d79-4ee3-92e2-18050b9ecff7.png)
+![Complete dashboard with Rich Filters for Jira Dashboards controller, statistics, smart filters, and smart columns configured.](/cms_trial/assets/249cf001-2d79-4ee3-92e2-18050b9ecff7.png)
 
 You can try clicking the chart button in the bottom-right corner of the statistics gadget to view some charts based on your *Team's* statistics.
 

@@ -13,7 +13,7 @@ The *Rich Filter Smart Counter* gadget displays aggregated issue data in a count
 
 Watch the video to see the *Rich Filter Smart Counter* gadget features:
 
-![Rich Filter Smart Counter gadget display.png](/cms_trial/assets/67057197-102d-4245-8324-f003a7c1fe53.png)
+![Rich Filter Smart Counter gadget displaying multiple metric tiles with values and thresholds.](/cms_trial/assets/67057197-102d-4245-8324-f003a7c1fe53.png)
 
 ## Configuring the Rich Filter Smart Counter gadget
 

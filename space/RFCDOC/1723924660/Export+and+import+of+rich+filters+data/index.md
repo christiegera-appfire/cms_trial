@@ -8,7 +8,7 @@ The **Export to Backup** bulk operation allows Jira administrators to create bac
 2. Check all the filters you would like to export.
 3. Select **Export to Backup** to generate a backup file.
 
-![contentId-1723924660](/cms_trial/assets/2f78b547-ef41-46f5-a1aa-66a971b882ef.png)
+![Export to Backup button in Rich Filters for Jira Dashboards export settings.](/cms_trial/assets/2f78b547-ef41-46f5-a1aa-66a971b882ef.png)
 
 ### Import Rich Filters
 

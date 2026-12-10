@@ -8,8 +8,8 @@ The *smart filters* defined in the selected *rich filter* are now available in 
 
 Here's an example of one-dimensional statistics with Issue Count and Story Points aggregated by a *smart filter* named High Level Status:
 
-![contentId-783942007](/cms_trial/assets/52144982-9c78-4b26-bbe9-81ac25a15834.png)
+![Statistics gadget showing issue count and story points aggregated by smart filter.](/cms_trial/assets/52144982-9c78-4b26-bbe9-81ac25a15834.png)
 
 The feature is, of course, supported in the charts ([quick charts](/cms_trial/space/RFCDOC/783941781/The+Rich+Filter+Statistics+Gadget/) and [flexi charts](/cms_trial/space/RFCDOC/783941863/The+Rich+Filter+Flexi+Charts+Gadget/)):
 
-![contentId-783942007](/cms_trial/assets/0021bc81-2fd0-4952-afa7-818b3d781b99.png)
+![Treemap chart in Rich Filters for Jira Dashboards showing statistics aggregated by smart filters.](/cms_trial/assets/0021bc81-2fd0-4952-afa7-818b3d781b99.png)

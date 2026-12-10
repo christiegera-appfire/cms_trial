@@ -1,6 +1,6 @@
 # JMWE Automation Rule Builder
 
-![admin-EventBasedActionEditorClean.png](/cms_trial/assets/2634a3d8-1eea-4d51-94a9-ff4820337796.png)
+![JMWE Automation Rule Builder editor interface.](/cms_trial/assets/2634a3d8-1eea-4d51-94a9-ff4820337796.png)
 
 The **JMWE Automation Rule Builder** is an improved editor for building and visualizing actions for your workflows, including [Shared Actions](/cms_trial/space/JMWEC/466288975/Shared+actions/), [Scheduled Actions](/cms_trial/space/JMWEC/466321868/Scheduled+actions/), and [Event-based Actions](/cms_trial/space/JMWEC/465473524/Event-based+actions/). The new, two-panel layout simplifies the configuration of actions by separating the components of the action into categories on the left, and each category's configurations on the right. Using a `WHEN-IF-THEN` format, each automation rule is clearly laid out and can be created or updated quickly.
 

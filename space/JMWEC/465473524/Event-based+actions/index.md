@@ -128,7 +128,7 @@ The Event-based Actions page (Figure 1, above) lists all Event-based Actions tha
     - **ID** - The Jira ID of the Event-based Action. Click the menu option to copy the ID value to your clipboard. This value can be used in the [JMWE Logs](/cms_trial/space/JMWEC/466321741/JMWE+Logs/) page to filter the logs by **Action ID**.
     - **Delete** - Permanently delete the Event-based Action.
 
-![Administration page for managing Event-based actions](/cms_trial/assets/6a80d1cf-8da0-4e86-98bf-e8a58297f653.png)![admin-EventBasedActionSummary.png](/cms_trial/assets/016c09fe-53d0-4046-8254-b071d5a1a7de.png)
+![Administration page for managing Event-based actions](/cms_trial/assets/6a80d1cf-8da0-4e86-98bf-e8a58297f653.png)![Event-based Action summary in JMWE administration panel.](/cms_trial/assets/016c09fe-53d0-4046-8254-b071d5a1a7de.png)
 
 In the event that an Event-based Action encounters a serious issue, it may be disabled by Appfire. In these circumstances, the **Enabled** column will show as either **Disabled** or **Blocked** with the message “This event-based action was disabled/blocked by Appfire. Please [contact Appfire support](http://appf.re/support) for details”.
 

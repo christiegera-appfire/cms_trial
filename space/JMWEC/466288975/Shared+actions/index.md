@@ -8,7 +8,7 @@ To access **Shared actions**:
 2. Click the **Settings** icon ⚙️ in the upper right corner and select **Apps**.
 3. Under *Jira MISC WORKFLOW EXTENSIONS* in the left-hand panel, click **Shared actions**.
 
-![admin-SharedActions.png](/cms_trial/assets/ce82d90e-9fba-498e-8510-c0ac4b3131a9.png)
+![Shared actions page in JMWE for Jira Cloud administration.](/cms_trial/assets/ce82d90e-9fba-498e-8510-c0ac4b3131a9.png)
 
 The Shared Actions page (Figure 1, right) lists all Shared Actions that have been created and includes the following:
 
@@ -106,7 +106,7 @@ The post function panel of the Automation Rule Builder includes two different wa
 ### Simple view
 
 Image — asset pipeline pending  
-admin-EventBasedActionPostFunctionsSimpleView.png
+JMWE for Jira Cloud Automation Rule Builder showing post functions in simple view.
 
 The simple view (Figure, right) of your action's post functions includes an expandable tile for each post function. You can reorder them using the **Up** ▢ and **Down** ▢ buttons to the left of the tile. You can edit, delete, or duplicate any of them by expanding the tile using the arrow to the right.
 
@@ -130,9 +130,9 @@ The advanced view adds the **Post function details** section to the **bottom** o
 It also switches the right-hand panel to a condensed list (Figure, right) of the included post functions, with a handle for reordering them, an edit button for quick access to the post function configuration, and an action button that includes the options to duplicate, delete, or disable the post function.
 
 Image — asset pipeline pending  
-admin-EventBasedActionPostFunctionsAdvancedView.png
+JMWE for Jira Cloud Automation Rule Builder showing post functions in advanced view.
 
-![admin-EventBasedActionPostFunctionsSimpleView.png](/cms_trial/assets/c1dfa3d7-0a9b-4d18-ac58-12fa61b9639c.png)![admin-EventBasedActionPostFunctionsAdvancedView.png](/cms_trial/assets/fb2df4ea-c03b-4947-b8e1-119781921cae.png)
+![Post function simple view in JMWE Shared actions panel.](/cms_trial/assets/c1dfa3d7-0a9b-4d18-ac58-12fa61b9639c.png)![Post function advanced view in JMWE Shared actions panel.](/cms_trial/assets/fb2df4ea-c03b-4947-b8e1-119781921cae.png)
 
 ### Post-function errors
 
@@ -178,7 +178,7 @@ It is possible to pass data from one post-function to all subsequent post-functi
   {{ context.newIssueKeys | join(",") }}
   ```
 
-You can access the information of a specific issue using the [issue](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=MWECS&title=Custom%20Filters&linkCreation=true&fromPageId=449806450) filter. For example: To get the assignee of the issue created by the [Create issue(s)](/cms_trial/space/JMWEC/466256916/Create+issue(s)/) post-function:
+You can access the information of a specific issue using the [issue](https://appfire.atlassian.net/wiki/spaces/MWECS/pages/449577320) filter. For example: To get the assignee of the issue created by the [Create issue(s)](/cms_trial/space/JMWEC/466256916/Create+issue(s)/) post-function:
 
 ```javascript
 {{ context.newIssueKey | issue("assignee") | field("fields.assignee.displayName") }}

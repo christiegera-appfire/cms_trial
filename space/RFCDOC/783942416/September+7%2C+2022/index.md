@@ -13,11 +13,11 @@ Defined in the rich filter configuration, *queues* are lists of issues based on
 
 Example of *Rich Filter Results* gadget configured to display 3 support [queues](/cms_trial/space/RFCDOC/783942406/Configure+queues/):
 
-![contentId-783942416](/cms_trial/assets/268efec2-baab-4604-a134-0bac748757c9.png)
+![Rich Filter Results gadget showing three support queues with associated issue data.](/cms_trial/assets/268efec2-baab-4604-a134-0bac748757c9.png)
 
 Example of queue configuration:
 
-![contentId-783942416](/cms_trial/assets/33557280-89fa-42e4-8cb2-bb289ddd48bc.png)
+![Support queue configuration table for Rich Filters showing queue settings and JQL queries.](/cms_trial/assets/33557280-89fa-42e4-8cb2-bb289ddd48bc.png)
 
 For more information about queues, look at the [Configuring Queues](/cms_trial/space/RFCDOC/783942406/Configure+queues/) documentation page.
 

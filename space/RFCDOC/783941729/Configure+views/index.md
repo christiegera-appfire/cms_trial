@@ -14,13 +14,13 @@ Views enable the *Rich Filter Results* gadgets to display large amounts of inf
 - Views can optionally show column totals based on numeric and time-tracking fields or custom values. The formula used for aggregation can be selected for each column among four options: sum, average, minimum, or maximum value;
 - Views can optionally display a [Gantt chart](/cms_trial/space/RFCDOC/783941759/The+Rich+Filter+Results+Gadget/).
 
-![results views.png](/cms_trial/assets/c67ac8a9-ec82-4339-bd79-ee9b6ce93bb5.png)
+![Views section showing optional Gantt chart display options in Rich Filters for Jira Dashboards.](/cms_trial/assets/c67ac8a9-ec82-4339-bd79-ee9b6ce93bb5.png)
 
 ## **Views key attributes**
 
 You can add new views and see their configuration in the **Views** section of your rich filter.
 
-![views options](/cms_trial/assets/6f112880-2494-45d5-a7cf-de32e02db724.png)
+![Views section showing configuration options to add new views to a rich filter.](/cms_trial/assets/6f112880-2494-45d5-a7cf-de32e02db724.png)
 
 The key attributes of a view are:
 
@@ -52,7 +52,7 @@ You can add up to 100 views in each rich filter.
 
 Depending on your rights, you can click any view name to view or edit its properties.
 
-![contentId-783941729](/cms_trial/assets/f9c4f8ad-0e9e-46ba-b0ed-2869c439be6e.png)
+![Views list showing view names that can be clicked to view or edit properties.](/cms_trial/assets/f9c4f8ad-0e9e-46ba-b0ed-2869c439be6e.png)
 
 ### **3. Reorder the views**
 
@@ -64,7 +64,7 @@ In the views list, hold the pointer over the view's **Grid** (▢) icon, then dr
 
 1. Click **Duplicate** under the **Menu** (▢) next to your view name.
 
-![duplicate view.png](/cms_trial/assets/fbe19aa1-ce9b-4c52-9f86-4191a5d3e131.png)
+![Menu button next to a view name with Duplicate option to copy an existing view.](/cms_trial/assets/fbe19aa1-ce9b-4c52-9f86-4191a5d3e131.png)
 
 1. Type the name of the new view and click **Duplicate**. A new view with the same columns is created.
 
@@ -74,7 +74,7 @@ In the views list, hold the pointer over the view's **Grid** (▢) icon, then dr
 
 Click the **Delete** option under the **Menu** (▢) next to the view’s name.
 
-![delete view.png](/cms_trial/assets/1840b8e0-f5cb-406e-93d2-bb9704cc5668.png)
+![Menu button next to a view name with Delete option to remove an existing view.](/cms_trial/assets/1840b8e0-f5cb-406e-93d2-bb9704cc5668.png)
 
 ## Set up a view
 
@@ -84,19 +84,19 @@ When you create a new view or click an existing one, a new screen focused on the
 
 Click the **Edit** icon located next to the view’s name.
 
-![change view name.png](/cms_trial/assets/788ceeb0-0fdc-42cd-a7f6-bfa0cd3ae3cf.png)![edit view name.png](/cms_trial/assets/9a7a5f29-2c05-4258-a275-8c842ef268e8.png)
+![Edit icon next to view name field for renaming a Rich Filters view.](/cms_trial/assets/788ceeb0-0fdc-42cd-a7f6-bfa0cd3ae3cf.png)![Edit icon next to view name field to rename a Rich Filters view.](/cms_trial/assets/9a7a5f29-2c05-4258-a275-8c842ef268e8.png)
 
 ### 2. **Enable totals and one-line rows by default**
 
 Toggle the corresponding switch by clicking it.
 
-![contentId-783941729](/cms_trial/assets/07074d89-0de1-4855-b142-6376eeef81d8.png)
+![Toggle switches for totals and one-line rows in Rich Filters for Jira Dashboards view configuration.](/cms_trial/assets/07074d89-0de1-4855-b142-6376eeef81d8.png)
 
 ### 3. **Enable Gantt chart**
 
 Toggle the **Show Gantt chart** switch to turn the Gantt chart on or off.
 
-![image-20250729-053005.png](/cms_trial/assets/dc898687-363e-4c11-b276-38a9c8b8ff8c.png)
+![Show Gantt chart toggle switch in Rich Filters for Jira Dashboards view settings.](/cms_trial/assets/dc898687-363e-4c11-b276-38a9c8b8ff8c.png)
 
 A configuration dialog is displayed when the Gantt chart is first enabled in a view. To configure the Gantt chart, follow these steps:
 
@@ -104,7 +104,7 @@ A configuration dialog is displayed when the Gantt chart is first enabled in a v
 - Optionally, configure the *dependencies* to be shown in the chart. The dependencies represent the order in which issues need to be done. They are based on the [issue link types](https://support.atlassian.com/jira-cloud-administration/docs/configure-issue-linking/) configured in your Jira instance. To add a new dependency, select an issue link type from the *Add a link type* dropdown – the dependency will be added to the list. In the example below, we have configured a dependency based on the issue link type *Blocks*, so the dependency will use the [blocks / is blocked by links](https://support.atlassian.com/jira-service-management-cloud/docs/link-subtasks-issues-and-pages-from-the-new-issue-view/#Link-issues) between the issues. You can reverse the precedence order by clicking on the *swap* link at the right of the dependency line. When issue A *precedes* issue B (i.e., issue A must be done before issue B), in the chart, a link to issue A will be displayed to the left of the bar of issue B, and a link to issue B will be displayed to the right of the bar of issue A. The dependencies in the Gantt chart configuration are optional and purely informative – they do not affect any calculation.
 - Specify how the bars should be colored. You can select either *Status Category* (the default option – for predefined bar colors)or one of the [smart filters](/cms_trial/space/RFCDOC/783941713/Configure+smart+filters/) defined in the rich filter (for custom bar colors)*.* With the *Status Category* option, the bars will have the color of the issue's status, as defined in Jira. If you select a smart filter, the bars will have the color of the first clause of the selected smart filter that matches the issue (first match logic); if none of the clauses matches the issue, a default gray color will be used for that issue. This means that, by using a [smart filter](/cms_trial/space/RFCDOC/783941713/Configure+smart+filters/), you can specify the colors of the bars depending on the priority of the issues or any other filtering criteria that can be expressed in JQL.
 
-![contentId-783941729](/cms_trial/assets/2efead83-2a7b-41f8-85bf-42585f46b2b3.png)
+![Gantt chart color configuration dialog with Status Category and smart filter options.](/cms_trial/assets/2efead83-2a7b-41f8-85bf-42585f46b2b3.png)
 
 For details about using Gantt charts in the *Rich Filter Results* gadget, look at [Use Gantt charts](/cms_trial/space/RFCDOC/783941759/The+Rich+Filter+Results+Gadget/).
 
@@ -112,13 +112,13 @@ For details about using Gantt charts in the *Rich Filter Results* gadget, look a
 
 If the Gantt chart is already enabled, click the **Edit** (▢) icon to view or edit the configuration of the Gantt chart – the configuration dialog described above will be displayed.
 
-![contentId-783941729](/cms_trial/assets/464018bf-4ddd-4ef6-ba60-6eefde4dfdb5.png)
+![Edit icon for Gantt chart configuration in Rich Filters for Jira Dashboards view.](/cms_trial/assets/464018bf-4ddd-4ef6-ba60-6eefde4dfdb5.png)
 
 ### 5. **Add columns to a view**
 
 Click the **Add a column...**field to display all the available options: issue fields, special columns, static filters, smart filters, and custom values. Scroll through the list, use the section scroll buttons to quickly jump between sections, or use the search box to quickly find the columns you're looking for.
 
-![contentId-783941729](/cms_trial/assets/093382de-cf7e-48d7-a3c3-3844f01bfb6c.png)
+![Add column dropdown showing fields, smart filters, and options in Rich Filters view.](/cms_trial/assets/093382de-cf7e-48d7-a3c3-3844f01bfb6c.png)
 
 The views with no columns are not displayed by *Rich Filter Results* gadgets. You can add up to 30 columns in each view.
 
@@ -126,20 +126,20 @@ The views with no columns are not displayed by *Rich Filter Results* gadgets. 
 
 1. Click the **Edit** (▢) icon next to the column.
 
-![2025-08-01_12-35-49.png](/cms_trial/assets/5f527a74-e238-4af9-a5a1-e3f608a9ee20.png)
+![Edit icon next to a column in Rich Filters for Jira Dashboards view configuration.](/cms_trial/assets/5f527a74-e238-4af9-a5a1-e3f608a9ee20.png)
 
 1. Depending on the type of column, the following options are available:
 
 - **Column heading** – for any column, you can customize the column header to be displayed in Rich Filter Results gadgets:
 
-  ![contentId-783941729](/cms_trial/assets/52019f72-f4f7-4455-a33c-1fea40071107.png)
+  ![Column heading customization options in Rich Filters for Jira Dashboards view editor.](/cms_trial/assets/52019f72-f4f7-4455-a33c-1fea40071107.png)
 - **Display as** – You can also customize the way the tags are displayed for smart columns. (This also depends on the configuration of the smart filter. For example, a smart filter with only the color tag type cannot display labels.)  
   If the smart filter tags are shown as labels, you can also use the **Equal size lozenges** checkbox, which forces all tags to have the same width. This can make a smart column look nicer.
 
-  ![contentId-783941729](/cms_trial/assets/ac27ebc1-6c25-442b-9be1-13ac3d321fb2.png)
+  ![Smart filter column display options in Rich Filters for Jira Dashboards configuration.](/cms_trial/assets/ac27ebc1-6c25-442b-9be1-13ac3d321fb2.png)
 - **Total formula** – for numeric and time-tracking fields, if the view is configured to show the totals row, you can select the formula to be used for computing totals. The possible options are sum, average, minimum, maximum, and none if you want to hide the total for the field.
 
-  ![contentId-783941729](/cms_trial/assets/ed6a7c76-946e-461b-b7b3-215572ed98f2.png)
+  ![Total formula dropdown for numeric fields in Rich Filters for Jira Dashboards columns.](/cms_trial/assets/ed6a7c76-946e-461b-b7b3-215572ed98f2.png)
 - **Value formatting** – for columns based on numeric and time-tracking fields, you can choose the format of the values (including the total if enabled) among the following options:
 
   - For numeric fields:
@@ -161,7 +161,7 @@ Selecting the maximum 2 option will display the value with 0, 1, or 2 decimals. 
 
 Hold the pointer over the **Grid** (▢) icon, then drag it up or down to the new position. *Rich Filter Results* gadgets will display the columns in this order.
 
-![2025-08-01_12-37-32.png](/cms_trial/assets/e2b36b8a-d5c7-4239-9c56-0359e0d5e02d.png)
+![Grid icon to reorder columns by dragging in Rich Filters for Jira Dashboards view.](/cms_trial/assets/e2b36b8a-d5c7-4239-9c56-0359e0d5e02d.png)
 
 ### **8. Delete columns**
 
@@ -193,4 +193,4 @@ To add a special column, click the **Add a column...** drop-down menu and scroll
 
 section (Hint: you can click the quick scroll button available in the drop-down menu):
 
-![contentId-783941729](/cms_trial/assets/ca0a8fa5-fcbc-440c-b82a-60ef58f571c3.png)
+![Views configuration form in Rich Filters for Jira Dashboards showing special columns dropdown with quick scroll button.](/cms_trial/assets/ca0a8fa5-fcbc-440c-b82a-60ef58f571c3.png)

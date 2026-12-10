@@ -12,7 +12,7 @@ The gadget is configured with a time range and an aggregation period (similar to
 
 Example of gadget configured to display the created versus the resolved Story Points with unresolved trend sub-plot and *cumulative trend* aggregation:
 
-![contentId-783942426](/cms_trial/assets/04cc124a-5da8-447b-bc34-fba34824ba71.png)
+![Created vs Resolved Chart gadget showing Story Points with trend sub-plot and aggregation.](/cms_trial/assets/04cc124a-5da8-447b-bc34-fba34824ba71.png)
 
 For more information about the Rich Filter Created vs. Resolved Chartgadget, have a look at its [documentation page](/cms_trial/space/RFCDOC/783942386/The+Rich+Filter+Created+vs+Resolved+Chart+Gadget/).
 
@@ -26,10 +26,10 @@ This chart is particularly useful when configured to display two or more time se
 
 Example of gadget configured to display four time series:
 
-![contentId-783942426](/cms_trial/assets/58503983-c069-43b1-b19a-87feccb5ffcc.png)
+![Time Series Chart gadget displaying four data series in Rich Filters for Jira Dashboards.](/cms_trial/assets/58503983-c069-43b1-b19a-87feccb5ffcc.png)
 
 The four time series, as defined in the rich filter:
 
-![contentId-783942426](/cms_trial/assets/3ac94942-2d9e-4c5d-95af-864bc2fd8daa.png)
+![List of four time series configurations used in the Rich Filters Time Series Chart gadget.](/cms_trial/assets/3ac94942-2d9e-4c5d-95af-864bc2fd8daa.png)
 
 For more information about the Rich Filter Time Series Chartgadget, look at its [documentation page](/cms_trial/space/RFCDOC/783942364/The+Rich+Filter+Time+Series+Chart+Gadget/).

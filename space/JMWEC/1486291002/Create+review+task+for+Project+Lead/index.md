@@ -121,4 +121,4 @@ Save your Workflow to apply the changes. To test that the post function is confi
 
 Larger development items will now be guaranteed a review by the Project Lead, and will not be able to start until the Project Lead has approved them!
 
-![reviewTask-FieldRequired.png](/cms_trial/assets/6acc9757-9e2a-4a96-b163-1702b294d4bf.png)
+![Review task created in JMWE for Jira Cloud requiring Project Lead approval before work starts.](/cms_trial/assets/6acc9757-9e2a-4a96-b163-1702b294d4bf.png)

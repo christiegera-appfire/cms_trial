@@ -10,7 +10,7 @@ This function can be used on the Create transition to set a different issue secu
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![postFunction-SetIssueSecurityLevel.png](/cms_trial/assets/5178522b-a17f-41ef-b29b-854bc5dbde39.png)
+![JMWE for Jira Cloud post function to set an issue's security level.](/cms_trial/assets/5178522b-a17f-41ef-b29b-854bc5dbde39.png)
 
 After adding, move the post function to the appropriate position according to [Placing post functions in a transition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=mwecs&title=Adding%20post%20functions%20to%20transitions&linkCreation=true&fromPageId=1126793316).
 

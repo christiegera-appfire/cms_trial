@@ -22,7 +22,7 @@ You need to have the rights to use the selected Jira filter but you don't need t
 You have now created your first rich filter.As you can see, your rich filter is based on the native Jira filter you have selected. You have been added as an administrator of the rich filter, which lets you edit it.   
 **Try it out:** type a description in the corresponding field and click **Submit** to save the change.
 
-![Getting started filter](/cms_trial/assets/cb4f0bf5-59a2-45a3-bbd3-c72b44764b78.png)
+![New rich filter created from native Jira filter, displayed in Rich Filters for Jira Dashboards.](/cms_trial/assets/cb4f0bf5-59a2-45a3-bbd3-c72b44764b78.png)
 
 The *Rich filter* can be further configured using the menu tabs: **Details, Static filters, Dynamic filters, Smart filters, Views, Queues, Custom values, Custom ratios, Time series,** and **Misc***.* You have already seen the *Details* section, and other tutorials in this series will guide you through gradually enriching the configuration of your rich filter and thus extending its functionalities. In the next tutorial, we'll add static filters to this rich filter and use them to [build a simple interactive Jira dashboard](/cms_trial/space/RFCDOC/783941937/Build+a+simple+interactive+Jira+dashboard/).
 

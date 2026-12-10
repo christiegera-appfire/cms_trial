@@ -4,7 +4,7 @@
 
 By the end of this tutorial, you will know how to build a simple Jira dashboard with two interactive gadgets: a Rich Filter Controller gadget and a Rich Filter Results gadget. You can filter the work items that the Rich Filter Results gadget displays by clicking buttons (static filters) in the Rich Filter Controllergadget.
 
-![simple board.png](/cms_trial/assets/6c86ef57-45a0-417a-9288-2dd929827fb0.png)
+![Dashboard with Rich Filter Results gadget updated after activating static filters in Rich Filters for Jira Dashboards.](/cms_trial/assets/6c86ef57-45a0-417a-9288-2dd929827fb0.png)
 
 ## Before you start
 
@@ -15,13 +15,13 @@ By the end of this tutorial, you will know how to build a simple Jira dashboard 
 1. Open the configuration page of your rich filter as described in the [Create and access rich filters](/cms_trial/space/RFCDOC/783941927/Create+and+access+rich+filters/) tutorial.
 2. Click the **Static filters** tab.
 
-   ![static filter.png](/cms_trial/assets/95d980b4-9e64-465b-8372-15c45e9e7a46.png)
+   ![Static Filters tab in Rich Filters for Jira Dashboards rich filter configuration.](/cms_trial/assets/95d980b4-9e64-465b-8372-15c45e9e7a46.png)
 3. Click **Create static filter** and define two static filters:
 
    - **Closed** withJQL query: `status = Closed`
    - **Assigned to me** withJQL query: `assignee = currentUser()`
 
-     ![contentId-783941937](/cms_trial/assets/f2e12932-4e19-4abd-acd6-6ac1208dbc24.png)
+     ![Create static filter dialog with JQL query assignee currentUser() in Rich Filters for Jira Dashboards.](/cms_trial/assets/f2e12932-4e19-4abd-acd6-6ac1208dbc24.png)
 4. Click **Create**.
 
 ## Build the dashboard
@@ -29,7 +29,7 @@ By the end of this tutorial, you will know how to build a simple Jira dashboard 
 1. To create a new [Jira dashboard](https://support.atlassian.com/jira-work-management/docs/what-is-a-jira-dashboard/), click **Dashboards** under Jira navigation.
 2. Click **Create dashboard**.
 
-   ![Create Dashboards.png](/cms_trial/assets/f274b90f-a7e3-442a-94d1-d2ceaf686fff.png)
+   ![Create Dashboard button in Rich Filters for Jira Dashboards dashboard builder.](/cms_trial/assets/f274b90f-a7e3-442a-94d1-d2ceaf686fff.png)
 3. Fill in the fields in the dialog and click **Save.**
 
    1. Choose a name and a description for your dashboard
@@ -63,7 +63,7 @@ The **Rich Filter Controller** gadget displays the two static filters defined i
 - They are displayed as on/off buttons that can be independently activated and deactivated simply by clicking them.
 - When you activate or deactivate a static filter, the **Rich Filter Results** gadget is updated to display the issue collection obtained by applying the Jira base filter of the rich filter, combined (`AND`ed) with the JQL queries of the active *static filters*. For example, if you click **Closed** static filter*,* the *Rich Filter Results* gadget will be updated to display only the closed issues among those returned by the Jira base filter.
 
-  ![simple board.png](/cms_trial/assets/6c86ef57-45a0-417a-9288-2dd929827fb0.png)
+  ![Dashboard with Rich Filter Results gadget updated after activating static filters in Rich Filters for Jira Dashboards.](/cms_trial/assets/6c86ef57-45a0-417a-9288-2dd929827fb0.png)
 
 You can change the order of the **static filters** in the rich filter configuration. In each Rich Filter Controller gadget, you can use this default order or customize the list of filters to be displayed by selecting the ones you want and placing them in the order you want.
 

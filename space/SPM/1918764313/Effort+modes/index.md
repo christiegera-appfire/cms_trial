@@ -24,8 +24,16 @@ Note that not all units are available in every effort mode.
 | Remaining Estimate | Yes | Yes | Yes | No |
 | Story Points | No | No | Yes | Yes |
 
+If you’re using time-based units, you can provide task estimates in:
+
+- Minutes (`m`). `30m`, `45m`
+- Hours (`h`). `1`, `1h`, `1.5h` (decimals work if preceded by a leading zero, such as `0.5h`)
+- Days (`d`). `1d`, `2d`
+- Weeks (`w`). `1w`, `2w`
+- Combined formats. `1w 2d 4h 30m` or `1d 3h`
+
 ## Access the effort modes and units
 
-You can find the effort mode and unit from the dropdown menu under the button with the “speedometer” icon on it.
+Select **Modes** in the header to access effort modes and units.
 
-![Effort modes and units dropdown menu.](/cms_trial/assets/39272955-785c-4024-a109-83ffe08b60e9.png)
+![resources-modes-units (1).png](/cms_trial/assets/bc27a2d1-f2df-45a4-9b43-06fd9bf23973.png)

@@ -47,7 +47,7 @@ For more information on using JQL queries, see [Using Jira Expressions](/cms_tri
 
 For more information on using Nunjucks, see [Using Nunjucks Templates](/cms_trial/space/JMWEC/465503811/Using+Nunjucks+Templates/).
 
-![admin-EventBasedActionIssueTypes.png](/cms_trial/assets/cc8ae767-19b8-46e0-b189-b370b625903a.png)
+![JMWE for Jira Cloud event-based action configuration showing issue types list.](/cms_trial/assets/cc8ae767-19b8-46e0-b189-b370b625903a.png)
 
 ## Post functions
 
@@ -82,7 +82,7 @@ The post function panel of the Automation Rule Builder includes two different wa
 ### Simple view
 
 Image — asset pipeline pending  
-admin-EventBasedActionPostFunctionsSimpleView.png
+JMWE for Jira Cloud Automation Rule Builder showing post functions in simple view.
 
 The simple view (Figure, right) of your action's post functions includes an expandable tile for each post function. You can reorder them using the **Up** ▢ and **Down** ▢ buttons to the left of the tile. You can edit, delete, or duplicate any of them by expanding the tile using the arrow to the right.
 
@@ -106,7 +106,7 @@ The advanced view adds the **Post function details** section to the **bottom** o
 It also switches the right-hand panel to a condensed list (Figure, right) of the included post functions, with a handle for reordering them, an edit button for quick access to the post function configuration, and an action button that includes the options to duplicate, delete, or disable the post function.
 
 Image — asset pipeline pending  
-admin-EventBasedActionPostFunctionsAdvancedView.png
+JMWE for Jira Cloud Automation Rule Builder showing post functions in advanced view.
 
 ## Pass variables within a sequence
 

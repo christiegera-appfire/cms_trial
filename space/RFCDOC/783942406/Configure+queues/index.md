@@ -13,13 +13,13 @@ Here are some of the main features of the queues displayed in *Rich Filter Resul
 - When you switch from one queue to another, the list of issues displayed is refreshed, as are the issue counts of all the queues in the gadget.
 - Additional options (described below) control the queue's behavior: static and fixed-order.
 
-![queues dash.png](/cms_trial/assets/6169b0d7-dd27-4b8b-956a-e4270fb3f9fb.png)
+![Rich Filters queue dashboard showing static and fixed-order queue configuration options.](/cms_trial/assets/6169b0d7-dd27-4b8b-956a-e4270fb3f9fb.png)
 
 ## **Queues key attributes**
 
 You can add new and see existing queues and their configuration in the *Queues* section of your rich filter under **Lists**.
 
-![image-20261012-094319.png](/cms_trial/assets/05a6ea12-4389-4b05-8c02-799abea630df.png)
+![Queues section in Rich Filters Lists showing queue names, colors and configuration options.](/cms_trial/assets/05a6ea12-4389-4b05-8c02-799abea630df.png)
 
 The **key attributes** of a queue are:
 
@@ -40,10 +40,10 @@ The *Queues* section of your rich filter lets you perform the following operat
 
 1. Click **Create queue** at the top-right of the page.
 
-   ![image-20261012-094239.png](/cms_trial/assets/5c8ecd0f-1b29-49f7-9d40-724a924d056d.png)
+   ![Create queue button at top-right of Rich Filters queue management page.](/cms_trial/assets/5c8ecd0f-1b29-49f7-9d40-724a924d056d.png)
 2. Type a **Name** and a **JQL** query, select a color and the views, and optionally check the queue behavior options, then click **Create**.
 
-   ![contentId-783942406](/cms_trial/assets/012339d9-9b0b-47e1-b6a6-e0a76320f747.png)
+   ![Create queue dialog with fields for name, JQL, color selection, views and behavior options.](/cms_trial/assets/012339d9-9b0b-47e1-b6a6-e0a76320f747.png)
 
 You can reorder your customized views list by drag and drop.
 
@@ -53,19 +53,19 @@ You can add up to 100 queues in each rich filter.
 
 Click the **Edit** (▢) icon next to a queue to view or edit its configuration. Depending on your rights, you can edit or only view the queue.
 
-![contentId-783942406](/cms_trial/assets/ee620f1a-cc7c-41ad-b293-3a8e8aa5377a.png)
+![Queue row with Edit icon to open queue configuration details in Rich Filters.](/cms_trial/assets/ee620f1a-cc7c-41ad-b293-3a8e8aa5377a.png)
 
 ### 3. **Reorder the queues**
 
 Hold the pointer over the queue's **Grid** (▢) icon, then drag the queue up or down to its new position.
 
-![contentId-783942406](/cms_trial/assets/a4e741df-0a0b-4a81-8867-25ec13ec4282.png)
+![Queue rows with Grid icon and drag handle for reordering queues in Rich Filters.](/cms_trial/assets/a4e741df-0a0b-4a81-8867-25ec13ec4282.png)
 
 ### 4. **Delete a queue**
 
 Click the **Delete** (▢) icon next to the queue’s name.
 
-![contentId-783942406](/cms_trial/assets/46adc35e-8cc4-425e-ad51-bf9954d0c266.png)
+![Delete icon next to queue name for removing the queue from Rich Filters configuration.](/cms_trial/assets/46adc35e-8cc4-425e-ad51-bf9954d0c266.png)
 
 **See also:**
 

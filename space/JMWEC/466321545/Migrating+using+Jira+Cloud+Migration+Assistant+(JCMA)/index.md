@@ -8,7 +8,7 @@ The JMWE app has an automated migration path and can be migrated from **Jira Ser
 - Note that migration of third-party apps using JCMA is still in Beta; while every effort has been made to migrate all JMWE configurations **the process is not 100% comprehensive**. Some manual updates will be required!
 - The migration process is **not aware of context** - when migrating a single project, you will encounter many warnings!
 
-![A screenshot of the Migration Assistant page.](/cms_trial/assets/75fde98f-32cf-406f-ab06-87136deed58c.png)
+![Migration Assistant home screen for JMWE Cloud migration setup.](/cms_trial/assets/75fde98f-32cf-406f-ab06-87136deed58c.png)
 
 **Note:** If you have already migrated to the Cloud and need information regarding how to fix errors, see the [Post Migration page](/cms_trial/space/JMWEC/465473765/Post+migration/).
 

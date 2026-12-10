@@ -26,7 +26,7 @@ We've redesigned the gadget footer to make it more consistent, intuitive, and ac
 
 - **Issue count meter**, with visual filtering indicator (▢), an informative tooltip and a gauge-like visualization of the filtered-to-total issues ratio. Just like before, you can click the issue count to open the Issue Navigator.
 
-  ![2026-02-10_15-53-04.png](/cms_trial/assets/21419c89-cbbc-414d-a9e9-d50325f73ae3.png)
+  ![Issue count meter showing filtered-to-total ratio with visual indicator and tooltip in Rich Filters for Jira Dashboards.](/cms_trial/assets/21419c89-cbbc-414d-a9e9-d50325f73ae3.png)
 
 ## Improved accessibility and keyboard navigation
 
@@ -39,7 +39,7 @@ We've redesigned the gadget footer to make it more consistent, intuitive, and ac
 
 You can now enable the AND operator for specific smart filters where it makes sense.
 
-![2026-02-10_16-03-56.png](/cms_trial/assets/c446ef77-e869-4a1a-b713-358c5ed856de.png)
+![AND operator toggle setting for smart filters in Rich Filters for Jira Dashboards configuration.](/cms_trial/assets/c446ef77-e869-4a1a-b713-358c5ed856de.png)
 
 When the AND operator is enabled, you can use it for filtering in the *Rich Filter Controller* gadget. In the smart filter dropdown you can choose between the two operators:
 

@@ -26,7 +26,7 @@ How can you manage all three projects and keep both teams productive and efficie
 
 To provide a solution to satisfy the use case detailed above, we are going to show you how to create the following dashboard:
 
-![ basic dashboard.png](/cms_trial/assets/ab592dff-ea9e-487a-8258-cedbebf1e9a0.png)
+![Support request dashboard with Rich Filter Text Panel gadget and queue summary.](/cms_trial/assets/ab592dff-ea9e-487a-8258-cedbebf1e9a0.png)
 
 But first, let's explore how this dashboard works and how it can help support teams efficiently manage their support request queues. Later on, we'll walk you through how to build it.
 
@@ -34,27 +34,27 @@ But first, let's explore how this dashboard works and how it can help support te
 
 The gadget below is a [Rich Filter Results](/cms_trial/space/RFCDOC/783941759/The+Rich+Filter+Results+Gadget/) gadget we have named *Support queues.* This is where most of the action happens on this dashboard.Multiple rich filter queues represent each stage of the support process.
 
-![Unassigned queue.png](/cms_trial/assets/b5868da0-23f4-4c0a-838f-4179c7965089.png)
+![Rich Filters Results gadget showing Support queues with Unassigned queue list.](/cms_trial/assets/b5868da0-23f4-4c0a-838f-4179c7965089.png)
 
 1. Your support agents will look at the *Unassigned queue* and assign appropriate issues to themselves.
 2. Next, your support agents would focus on the *Waiting for support* queue, look at the SLAs view, and see what issues are closest to breaching the SLAs to determine what should be worked on first.
 
-   ![Waiting for support queue.png](/cms_trial/assets/33b7abc6-8a64-4942-a1f5-fcaeec7aee93.png)
+   ![Waiting for support queue displaying issues with SLA breach indicators.](/cms_trial/assets/33b7abc6-8a64-4942-a1f5-fcaeec7aee93.png)
 3. Rich filters allow you to provide multiple views for each queue, all in one place. In our example, the support agents can use the *Detailed* view of the *Waiting for support* queueto get more details on what needs to be done and start actioning support requests.
 
-   ![contentId-783942749](/cms_trial/assets/5c59701f-954c-4031-ba79-416b57c067d6.png)
+   ![Detailed view of Waiting for support queue with expanded issue information.](/cms_trial/assets/5c59701f-954c-4031-ba79-416b57c067d6.png)
 4. Your support agents can also look at the *Waiting for customer* queue and see whether any issues have been stalled for a long time. Those customers could perhaps use a ping, which could be easily automated.
 
-   ![Waiting for customer .png](/cms_trial/assets/d438aa3c-7a2f-418c-b7fa-fe689f7eefd0.png)
+   ![Waiting for customer queue showing stalled support issues over time.](/cms_trial/assets/d438aa3c-7a2f-418c-b7fa-fe689f7eefd0.png)
 5. The *Recently closed* queue has a number of potential uses. For example, your team could use it to plan a retrospective meeting in which you highlight issues and discuss how to improve in the future.
 
-   ![Recently closed queue .png](/cms_trial/assets/5dea88d8-1a67-44c2-92c2-d550838986cf.png)
+   ![Recently closed queue displaying resolved support issues in Rich Filters for Jira Dashboards.](/cms_trial/assets/5dea88d8-1a67-44c2-92c2-d550838986cf.png)
 
 ### Update and reply to support requests directly from the dashboard
 
 Hovering over a row in a Rich Filter Results gadget highlights the row, plus it causes an **Open issue**dialog button to appear at the right-hand side of the row:
 
-![Open issue_.png](/cms_trial/assets/aced11f7-94d5-4993-a769-a71a356747ee.png)
+![Row in Rich Filter Results gadget with Open issue dialog button highlighted on hover.](/cms_trial/assets/aced11f7-94d5-4993-a769-a71a356747ee.png)
 
 Clicking this button opens up the detail page for that particular issue in a dialog box overlay, allowing you to update and reply to support requests directly from the dashboard.
 
@@ -62,31 +62,31 @@ Clicking this button opens up the detail page for that particular issue in a dia
 
 Rich filters provide a controller gadget containing quick filters that can be defined in any way you want.
 
-![quick filters control.png](/cms_trial/assets/9e3be42c-12f5-499a-8e6c-5199805a7799.png)
+![Quick filters control in Rich Filters for Jira Dashboards controller gadget.](/cms_trial/assets/9e3be42c-12f5-499a-8e6c-5199805a7799.png)
 
 The quick filters can be used to slice your data further, allowing each rich filter queue to do the job of multiple Jira queues. For example:
 
 - Each support agent can click the **Assigned to me** quick filter to see only the support requests assigned to them. When a quick filter is used in the controller gadget, the other gadgets will apply that filtering, allowing users to focus on issues of interest easily.
 
-  ![Assigned to me quick filter.png](/cms_trial/assets/7601a6ea-90d8-4933-a69e-3cf688c31ac7.png)
+  ![Assigned to me quick filter in Rich Filters for Jira Dashboards controller gadget.](/cms_trial/assets/7601a6ea-90d8-4933-a69e-3cf688c31ac7.png)
 - You can filter your dashboard by individual projects or teams to see the situation for those specific groupings. The example below shows the *Support queues* filtered by the *Fox Service Desk* project.
 
-  ![Fox Service Desk.png](/cms_trial/assets/89fd684e-0be8-43ac-a660-16b907e53600.png)
+  ![Support queues filtered by Fox Service Desk project in Rich Filters dashboard.](/cms_trial/assets/89fd684e-0be8-43ac-a660-16b907e53600.png)
 
 ### Filtering the list of all issues to search for related solutions
 
 One of the most valuable tools in your service management toolbox is your knowledge base, a large part of which will be your support history. Your support agents need an effective way of searching through previous issues to find related information to help them resolve current support issues—this is what the gadget we named *All support issues* is for (this, too, is a Rich Filter Results gadget).
 
-![All Support Issues.png](/cms_trial/assets/b5987d34-3e46-4d76-a961-83a8767a568c.png)
+![All Support Issues queue in Rich Filters for searching through support history.](/cms_trial/assets/b5987d34-3e46-4d76-a961-83a8767a568c.png)
 
 Your support agents can use the same controller mentioned above to filter for the issues that might be useful to them. This includes a full-text search of the issues. Let's say an agent has a support query related to LDAP that is causing them some trouble, and they know they've dealt with a similar problem in a specific project before. They could:
 
 1. You can filter by the specific project using the **Project dynamic** filter dropdown and the text `LDAP` using the **Contains text** filter field.
 
-   ![Project dynamic.png](/cms_trial/assets/a4ed5df2-f484-49ae-9daa-6beae5914d12.png)
+   ![Project dynamic filter and text search applied to Rich Filters results.](/cms_trial/assets/a4ed5df2-f484-49ae-9daa-6beae5914d12.png)
 2. Look at the search results in the *All support issues* gadget to see if they can find helpful information.
 
-   ![TEXT FILTERED.png](/cms_trial/assets/6d1bf754-d236-4f0c-8ebf-67b55e8fd87a.png)
+   ![Filtered support issues results matching text search criteria in Rich Filters.](/cms_trial/assets/6d1bf754-d236-4f0c-8ebf-67b55e8fd87a.png)
 
    Use other quick filters to filter their results further if required.
 
@@ -136,7 +136,7 @@ In this section, you'll create a new rich filter and a dashboard containing all 
 
 You should now have a basic dashboard that looks like this:
 
-![ basic dashboard.png](/cms_trial/assets/ab592dff-ea9e-487a-8258-cedbebf1e9a0.png)
+![Support request dashboard with Rich Filter Text Panel gadget and queue summary.](/cms_trial/assets/ab592dff-ea9e-487a-8258-cedbebf1e9a0.png)
 
 Important time-saving tips:
 
@@ -166,7 +166,7 @@ As an alternative to the above JQL, you might want to filter each team's JIRA is
 
 Go back to your dashboard and refresh it; your controller should look like this:
 
-![quick filters control.png](/cms_trial/assets/9e3be42c-12f5-499a-8e6c-5199805a7799.png)
+![Quick filters control in Rich Filters for Jira Dashboards controller gadget.](/cms_trial/assets/9e3be42c-12f5-499a-8e6c-5199805a7799.png)
 
 ## Set up your views
 
@@ -187,7 +187,7 @@ Here, you'll set up rich filter views to provide different views of your issues 
    - Give *SLAs* the following columns: *Issue Type*, *Key*, *Summary*, *Team*, *Assignee*, *Satisfaction*, *Time to first response*, and *Time to resolution*.
 6. Go back to your dashboard and refresh it to make sure your views are being shown. Both Rich Filter Results gadgets should look the same at this point. For example:
 
-   ![all_views.png](/cms_trial/assets/69e75174-ab07-4699-9857-ddda6b7080de.png)
+   ![Rich Filter Results gadgets displaying multiple views on a support dashboard.](/cms_trial/assets/69e75174-ab07-4699-9857-ddda6b7080de.png)
 
 ## Set up your queues
 
@@ -226,7 +226,7 @@ Now, you'll set up your queues to represent each stage in your support managemen
 
 Your Queues tab should look like this:
 
-![queues for use case.png](/cms_trial/assets/90b7222a-3dfe-4809-ba74-aab391f91c2b.png)
+![Queues tab in Rich Filters for Jira Dashboards with support queue definitions.](/cms_trial/assets/90b7222a-3dfe-4809-ba74-aab391f91c2b.png)
 
 ## Set up the main Support queues results gadget
 
@@ -238,7 +238,7 @@ Now let's focus on configuring the *Support queues Rich Filter Results* gadget t
 
 Your *Support queues* Rich Filter Results gadget should now look like this:
 
-![Support queues Rich Filter Results .png](/cms_trial/assets/3eb4c1c1-ca09-4653-9d8c-4baf56811184.png)
+![Support queues Rich Filter Results gadget showing queue-based issue listings.](/cms_trial/assets/3eb4c1c1-ca09-4653-9d8c-4baf56811184.png)
 
 ## Set up All support issues result in the gadget
 
@@ -252,7 +252,7 @@ Now let's configure your *All support issues* Rich Filter Results gadget.
 
 Your *All support issues* Rich Filter Results gadget should now look like this:
 
-![All support issues Rich Filter Results gadget.png](/cms_trial/assets/669ccc87-641b-44b5-a78a-9cd72cfe5709.png)
+![All support issues Rich Filter Results gadget with complete support request list.](/cms_trial/assets/669ccc87-641b-44b5-a78a-9cd72cfe5709.png)
 
 ## Set up your text panel gadget
 
@@ -291,4 +291,4 @@ Your Rich Filter Text Panel gadget should look something like this:
 
 ## Final result
 
-![ basic dashboard.png](/cms_trial/assets/ab592dff-ea9e-487a-8258-cedbebf1e9a0.png)
+![Support request dashboard with Rich Filter Text Panel gadget and queue summary.](/cms_trial/assets/ab592dff-ea9e-487a-8258-cedbebf1e9a0.png)

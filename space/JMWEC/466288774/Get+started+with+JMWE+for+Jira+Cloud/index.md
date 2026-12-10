@@ -26,7 +26,7 @@ Before you start, make sure that:
 
    Select the transition into *Testing* (1) and click **Add Rule** (2).
 
-   ![firstExtension-AddRule.png](/cms_trial/assets/31032237-4ec7-4ce6-8a28-20d6432ebb86.png)
+   ![JMWE workflow transition selector with Add Rule option highlighted.](/cms_trial/assets/31032237-4ec7-4ce6-8a28-20d6432ebb86.png)
 3. 3
 
    Select the **Set Issue Fields (JMWE app)** post function and click **Select**.
@@ -36,7 +36,7 @@ Before you start, make sure that:
 
    1. 1. Click **Add** under **Fields to update**.
       2. Select the field **Assignee** then enter the Nunjucks code `{{ issue | projectInfo | field("lead.accountId") }}`*.*
-      3. Click **Add**.![firstExtension-ConfigureRule.png](/cms_trial/assets/dd9c5349-371e-4bea-bd1b-df455bb9b816.png)
+      3. Click **Add**.![JMWE post function configuration form with Add button.](/cms_trial/assets/dd9c5349-371e-4bea-bd1b-df455bb9b816.png)
 5. 5
 
    Click **Add** to save the post function. Click **Update workflow** to save your workflow.

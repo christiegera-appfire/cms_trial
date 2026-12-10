@@ -17,7 +17,7 @@ Once you've worked through the steps in this tutorial, you should have a dashboa
 - Rich Filter Time Series Chart gadget
 - Rich Filter Created vs. Resolved Chart gadget
 
-![contentId-783942921](/cms_trial/assets/932ca92b-eb7b-4c5e-acc2-4ddc0c55f6f5.png)
+![Rich Filter Created vs. Resolved Chart gadget showing date - time statistics on a dashboard.](/cms_trial/assets/932ca92b-eb7b-4c5e-acc2-4ddc0c55f6f5.png)
 
 ## Rich filter and dashboard basic setup
 
@@ -27,7 +27,7 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the **Left sidebar** layout. You can set this using the **Change layout** menu at the top of the dashboard.
 
-   ![Left sidebar.png](/cms_trial/assets/ee9e6f6f-d565-48de-b9d3-883dae48848c.png)
+   ![Dashboard layout menu with Left sidebar option selected in Rich Filters for Jira Dashboards.](/cms_trial/assets/ee9e6f6f-d565-48de-b9d3-883dae48848c.png)
 4. Based on your rich filter, add a Rich Filter Controller gadget to your dashboard (See also: [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/)).
 5. After saving your gadget's configuration, make sure the controller is in the left-hand column; drag and drop it if necessary.
 
@@ -49,7 +49,7 @@ Let's walk through a demo to show you how this works.
 2. Set your new gadget's *Rich filter* field to the same Rich filter that your controller is based on.
 3. In the **Statistic type** dropdown, choose **Created.** Since this is a date field, you have the following options to configure it.
 
-   ![breakdown by.png](/cms_trial/assets/be170bde-0a9b-4c7d-a1d4-c757f15a97aa.png)
+   ![Statistic type dropdown showing date field options in Rich Filters for Jira Dashboards configuration.](/cms_trial/assets/be170bde-0a9b-4c7d-a1d4-c757f15a97aa.png)
 4. Let's explore each option in turn:
 
    1. **Aggregation periods**: This allows you to choose whether you want to show value totals per day, week, month, quarter, or year. There is also a special value, *Auto*, which leaves it up to the rich filters app to choose the most suitable *Aggregation periods* and *Time range* values to show a granular-but-complete statistic set for your data.
@@ -82,10 +82,10 @@ Let's walk through a demo to show you how this works.
 7. In the **Values** section, choose **Issue Count** and **Story Points** from the **Pick a value ...** dropdown.   
    The configuration of your gadget should look like this:
 
-   ![breakdown setup.png](/cms_trial/assets/7190fcb2-817d-4bce-aa76-26e004f9246d.png)
+   ![Rich Filters for Jira Dashboards gadget configuration with Issue Count and Story Points values selected.](/cms_trial/assets/7190fcb2-817d-4bce-aa76-26e004f9246d.png)
 8. Click **Submit**. Your gadget should look like this:
 
-   ![created statistics.png](/cms_trial/assets/81604d06-02eb-496f-a13b-f5f3d159e180.png)
+   ![Statistics gadget in Rich Filters for Jira Dashboards showing created issue metrics by date.](/cms_trial/assets/81604d06-02eb-496f-a13b-f5f3d159e180.png)
 
 This looks good so far. You've generated a table of created issue count and story point values for each of the last six weeks.
 
@@ -104,7 +104,7 @@ Date and DateTime fields can be used in Rich Filter Two-Dimensional Statistics g
 7. For **Values**, choose **Story Points**.
 8. Click **Submit**. Your gadget should look like this:
 
-   ![resolved two dimentional statistics.png](/cms_trial/assets/a4edca79-5a23-4b92-8040-dc4b4575d11d.png)
+   ![Two-dimensional statistics gadget in Rich Filters for Jira Dashboards showing resolved issues by date.](/cms_trial/assets/a4edca79-5a23-4b92-8040-dc4b4575d11d.png)
 
 This is a useful follow-up to the previous example. You can review the resolved story points for each team member during a specific time period—Q1 2023 in our example screenshot. The *Between dates* time range is useful for selecting a specific fixed time period to show data for.
 
@@ -130,7 +130,7 @@ You can use date/datetime fields in Rich Filter Flexi Charts gadgets in much the
 9. Select **Issue Count** for the **Value**.
 10. Click Submit. Your gadget should look like this:
 
-    ![flexi charts.png](/cms_trial/assets/ac106667-3f4a-4258-8f37-a98dfbf0fccf.png)
+    ![Flexi chart gadget in Rich Filters for Jira Dashboards displaying date-based issue data.](/cms_trial/assets/ac106667-3f4a-4258-8f37-a98dfbf0fccf.png)
 
 The chart displays issues based on their *Due date*; for each aggregation period, you can see the number of issues in each status category — *To Do*, *In Progress*, and *Done*. The above screenshot was taken in April 2023 — you can see how many of the issues due in April were done, in progress, or still in the backlog. If you look at the previous aggregation period — March 2023 — you'll see issues still not due in March; hence, they are overdue. The target is always to complete all the due issues so that nothing remains overdue by the end of each month.
 
@@ -172,7 +172,7 @@ You'll start by creating "Due features", "Resolved features", and "Created bugs"
      - **JQL**: Enter `type = Bug`.
 6. Your *Time Series* tab should now look like this. Check it before you move on.
 
-   ![time series.png](/cms_trial/assets/f9b3a739-86ab-46a4-8f78-3e02d7d1124c.png)
+   ![Time series tab configuration in Rich Filters for Jira Dashboards with date range settings.](/cms_trial/assets/f9b3a739-86ab-46a4-8f78-3e02d7d1124c.png)
 
 You can also base your time series on date/datetime custom fields or define computed time series such as *Unresolved* (computed as the difference between two-time series: *Created* and *Resolved*). If you use [Jira Service Management](https://www.atlassian.com/software/jira/service-management), you can also use the completion date of SLA fields such as *Time to first response*. Your base value can be *Issue Count*, a *Numeric* or *Time Tracking* field, or a custom value.
 
@@ -192,17 +192,17 @@ Let's create a chart comparing the cumulative trend of *Due features*, *Resolved
 6. Choose your **Due features**, **Resolved features**, and **Created bugs** time series from the **Pick a time series...** dropdown.
 7. Click **Submit**. Your time series chart should look like this:
 
-   ![time series chart.png](/cms_trial/assets/85f9aeee-e6ca-4112-b67d-722bb8988193.png)
+   ![Rich Filter Time Series Chart gadget showing trend data over time on a dashboard.](/cms_trial/assets/85f9aeee-e6ca-4112-b67d-722bb8988193.png)
 
 That was quick and easy, and you ended up with a chart that allows you to study the correlation between the different time series. For example, you can look for points where the number of resolved features became less than the number of due features and think about potential causes. One possible cause is that more work was done on fixing bugs in those periods, taking time away from developing new features. Maybe the created bugs time series can provide some answers?
 
 As with other rich filter chart gadgets, you can hover over data points to get tooltips providing more details.
 
-![chart details.png](/cms_trial/assets/c7f74841-7d98-4da6-a2d3-6fd7a026a0f4.png)
+![Rich Filter Time Series Chart gadget with tooltip showing detailed data point information.](/cms_trial/assets/c7f74841-7d98-4da6-a2d3-6fd7a026a0f4.png)
 
 Rich Filter Time Series Chart gadgets also have a Show table button:
 
-![show table.png](/cms_trial/assets/04bc6690-a806-4ed0-8a29-b87cefe09b4d.png)
+![Rich Filter Time Series Chart gadget with Show table button displaying data in tabular format.](/cms_trial/assets/04bc6690-a806-4ed0-8a29-b87cefe09b4d.png)
 
 Clicking this generates a quick table showing the chart data in detail, displayed at the bottom of the same gadget:
 
@@ -230,7 +230,7 @@ To begin this section, you will create a [custom value](/cms_trial/space/RFCDOC/
    - **JQL**: Enter `resolution is not EMPTY`
 4. Click **Submit**. Your Custom values tab should now look like this:
 
-   ![custom resolution time value.png](/cms_trial/assets/be60daff-aa07-41df-81d9-92c1259f30f8.png)
+   ![Custom values tab in Rich Filters for Jira Dashboards showing time-based resolution metrics.](/cms_trial/assets/be60daff-aa07-41df-81d9-92c1259f30f8.png)
 
    Next, you'll create more time series for your statistics. Note how the *Res time (avg)* and *Bug res time (avg)* time series are based on the *Resolution time* custom value created above.
 5. Go to your rich filter config *Time series* tab.
@@ -268,7 +268,7 @@ To begin this section, you will create a [custom value](/cms_trial/space/RFCDOC/
      - **JQL**: Enter `type = Bug`
 7. Your *Time Series* tab should now look like this.
 
-   ![time series set.png](/cms_trial/assets/e3eb2384-bb37-46c0-a5ac-6a342b65bcba.png)
+   ![Time series tab in Rich Filters for Jira Dashboards configured with date range and metrics.](/cms_trial/assets/e3eb2384-bb37-46c0-a5ac-6a342b65bcba.png)
 
 Now, you'll use your new time series in a statistics gadget.
 
@@ -285,7 +285,7 @@ Now, you'll use your new time series in a statistics gadget.
 7. Instead of the Pick a value... dropdown at the bottom of the form, you'll now see a **Pick a time series...** dropdown. Select **Created**, **Unresolved**, **Unresolved SP**, **Res time (avg)**, and **Bug res time (avg)**.
 8. Click **Submit**. Your gadget should now look like this:
 
-   ![statistics time dashboard.png](/cms_trial/assets/1247af91-d7e6-4bce-ab18-ddaaf0ead90b.png)
+   ![Statistics gadget in Rich Filters for Jira Dashboards displaying time series data breakdown.](/cms_trial/assets/1247af91-d7e6-4bce-ab18-ddaaf0ead90b.png)
 
    The custom time series names are used as column headings, and your chosen colors are used in the percentage bars.
 
@@ -311,7 +311,7 @@ Both Rich Filter Flexi Charts and Rich Filter Two-Dimensional Statistics gadgets
 2. Select the **Teams** smart filter in the **Secondary breakdown** > **Statistic type** dropdown.
 3. Click **Submit**. Your gadget should now look like this:
 
-   ![teams chart.png](/cms_trial/assets/cef12b85-032b-47a7-8838-f311e263c3a5.png)
+   ![Flexi chart in Rich Filters for Jira Dashboards showing time series data by team or category.](/cms_trial/assets/cef12b85-032b-47a7-8838-f311e263c3a5.png)
 
 This shows the power of flexi charts in this context — you can create a single time series and then easily split it by another dimension, enabling it to do the job of many different time series.
 
@@ -331,6 +331,6 @@ Let's explore this to see how it works.
 6. Check the **Unresolved trend** checkbox. This displays an additional line graph underneath the main graph, showing the difference between created and resolved for each aggregation period.
 7. Click **Submit**. Your created vs resolved chart should look like this:
 
-   ![created vs resolved.png](/cms_trial/assets/5ffbb1cd-2394-4d46-9e51-dad14ea967b9.png)
+   ![Rich Filter Created vs. Resolved Chart gadget comparing issue creation and resolution over time.](/cms_trial/assets/5ffbb1cd-2394-4d46-9e51-dad14ea967b9.png)
 
    The Rich Filter Created vs Resolved Chart has other useful features. Most notably, the sections of the graph where *Created* > *Resolved* are colored red, and the sections where *Resolved* > *Created* are colored green, making it easy to analyze the trends.

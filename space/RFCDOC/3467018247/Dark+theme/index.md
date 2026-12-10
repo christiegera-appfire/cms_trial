@@ -2,7 +2,7 @@
 
 Sometimes you need to work with your dashboards in the evenings, and a white glowing dashboard is hard to look at after many hours in front of the screen. Rich Filters for Jira Dashboards lets you switch to Jira's dark theme, so every gadget, filter, and chart stays legible in the dark as in the light.
 
-![image-20260922-064317.png](/cms_trial/assets/b035599f-0a27-40b7-a1ea-3d2cd0b07535.png)
+![Rich Filters for Jira Dashboards dashboard displayed in dark theme mode.](/cms_trial/assets/b035599f-0a27-40b7-a1ea-3d2cd0b07535.png)
 
 ## Prerequisites
 
@@ -15,7 +15,7 @@ Rich filter gadgets don't have their own theme toggle; they simply follow the ap
 
 1. In Jira, click your profile avatar in the top-right corner.
 
-   ![image-20260720-072342.png](/cms_trial/assets/63c06a22-580d-4c8c-8b3b-1c4f0f97afa9.png)
+   ![Jira profile avatar menu in top-right corner for accessing dark theme settings.](/cms_trial/assets/63c06a22-580d-4c8c-8b3b-1c4f0f97afa9.png)
 2. Click **Theme** and select **the Dark** option (or **Match browser** if you want it to follow your OS).
 3. Open any dashboard containing rich filter gadgets. They all pick up the new theme immediately.  
    If you present dashboards on a shared screen or projector, try switching back and forth between light and dark to see which is easier to read for your room's lighting.
@@ -37,15 +37,15 @@ Below are examples of rich filter gadgets rendered in the dark theme.
   ![Rich Filter Issue Activity Stream gadget](/cms_trial/assets/be87be94-c5c9-4f5f-8ef6-2d1b794480d3.png)
 - **Rich Filter Smart Counter gadget** - displays issues resolved by teams, with each team labeled in a selected color.
 
-  ![image-20260723-061453.png](/cms_trial/assets/8970d575-29cd-4e2a-9437-df80f41ff080.png)
+  ![Rich Filter Smart Counter gadget displaying team issues with color-labeled team names.](/cms_trial/assets/8970d575-29cd-4e2a-9437-df80f41ff080.png)
 
 - **Rich Filter Simple Gauges gadget** - displays gauges representing custom ratios as percentage-based visual indicators, each gauge labeled in a selected color.
 
-  ![image-20260722-113023.png](/cms_trial/assets/5617adee-a8bf-4e06-8776-c237001ba585.png)
+  ![Rich Filter Simple Gauges gadget with percentage-based visual indicators labeled by color.](/cms_trial/assets/5617adee-a8bf-4e06-8776-c237001ba585.png)
 
 - **Rich Filter Two Dimensional Statistics gadget**: clustered bar chart of Story Points by Assignee, displaying color-labeled Priorities.
 
-  ![image-20260722-121952.png](/cms_trial/assets/d8e2a12b-51bd-43f7-826b-cd6144b32d5d.png)
+  ![Rich Filter Two Dimensional Statistics clustered bar chart showing Story Points by Assignee with Priorities.](/cms_trial/assets/d8e2a12b-51bd-43f7-826b-cd6144b32d5d.png)
 
 - **Rich Filter Flexi Charts gadget**: *Donut chart* of Story Points by Priority displays different priority levels that are easily distinguishable with color adjusted to the dark theme.
 
@@ -53,7 +53,7 @@ Below are examples of rich filter gadgets rendered in the dark theme.
 
 - **Rich Filter Time Series Chart gadget**: *Time series* presenting cumulative trend of average resolution time. The trend lines and thresholds stay readable and match the same dark theme.
 
-  ![image-20260722-080040.png](/cms_trial/assets/5d830cb7-cbfd-481d-8951-06151341ede8.png)
+  ![Rich Filter Time Series Chart showing cumulative trend of average resolution time with dark theme styling.](/cms_trial/assets/5d830cb7-cbfd-481d-8951-06151341ede8.png)
 
 ## Rich filters configuration
 

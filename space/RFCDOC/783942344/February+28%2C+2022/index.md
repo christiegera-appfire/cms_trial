@@ -12,6 +12,6 @@ This feature is compatible with 1D and 2D date-based charts (bar, clustered bar,
 
 Example of a bar chart of *Story Points* by *Due date* with *Cumulative trend* aggregation type:
 
-![contentId-783942344](/cms_trial/assets/9118786a-923e-4667-a1d0-e64f70353801.png)
+![Bar chart of Story Points by Due Date with cumulative trend aggregation in Rich Filters for Jira Dashboards.](/cms_trial/assets/9118786a-923e-4667-a1d0-e64f70353801.png)
 
 For more information about the *Rich Filter Flexi Charts* gadget, look at its [documentation page](/cms_trial/space/RFCDOC/783941863/The+Rich+Filter+Flexi+Charts+Gadget/).

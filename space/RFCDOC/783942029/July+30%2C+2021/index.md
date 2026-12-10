@@ -21,12 +21,12 @@ In the examples below we've used four custom values defined as follows:
 
 Rich Filter Simple Counter gadget displaying the four custom values:
 
-![contentId-783942029](/cms_trial/assets/f3d9ba36-b2bc-4542-a28d-bb9b4145c7d3.png)
+![Rich Filter Simple Counter gadget displaying four custom values.](/cms_trial/assets/f3d9ba36-b2bc-4542-a28d-bb9b4145c7d3.png)
 
 Rich Filter Statistics gadget displaying the four custom values aggregated by assignee:
 
-![contentId-783942029](/cms_trial/assets/7b2444ca-e497-45c3-bfe4-71708cb0f171.png)
+![Rich Filter Statistics gadget displaying custom values aggregated by assignee.](/cms_trial/assets/7b2444ca-e497-45c3-bfe4-71708cb0f171.png)
 
 Rich Filter Flexi Charts gadget displaying a treemap chart of the custom value Support Time Spent aggregated by assignee:
 
-![contentId-783942029](/cms_trial/assets/5e3a5d59-f383-44b8-8b66-be07063353de.png)
+![Rich Filter Flexi Charts treemap chart showing custom value data by assignee.](/cms_trial/assets/5e3a5d59-f383-44b8-8b66-be07063353de.png)

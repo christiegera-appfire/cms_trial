@@ -15,4 +15,4 @@ These customizations give you more control over the way data is displayed in Ric
 
 Example of configuration for a column based on a smart filter named High Level Status:
 
-![contentId-783942111](/cms_trial/assets/24c655b0-abc8-43cf-a146-a8c6fb3cf510.png)![contentId-783942111](/cms_trial/assets/d31df31a-1a73-4862-8baa-f8aaef656e8d.png)
+![Smart filter column configuration example for High Level Status field in Rich Filter Results view.](/cms_trial/assets/24c655b0-abc8-43cf-a146-a8c6fb3cf510.png)![Smart filter column configuration form for Rich Filter Results views.](/cms_trial/assets/d31df31a-1a73-4862-8baa-f8aaef656e8d.png)

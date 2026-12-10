@@ -17,11 +17,11 @@ The *Rich Filter Statistics* gadget displays the collection of issues grouped 
 
 **Example 1**: Issue Count and Story Points aggregated by the issue field Priority:
 
-![2026-02-19_11-10-17.png](/cms_trial/assets/9b4c2385-b119-4977-b6a8-ae49005a8bc3.png)
+![Rich Filter Statistics gadget showing Issue Count and Story Points aggregated by Priority field.](/cms_trial/assets/9b4c2385-b119-4977-b6a8-ae49005a8bc3.png)
 
 **Example 2**: Issue Count and Story Points aggregated by a [smart filter](/cms_trial/space/RFCDOC/783941713/Configure+smart+filters/) named High-level Status:
 
-![contentId-783941781](/cms_trial/assets/c3608c44-94de-413c-8eb6-3951be5bf828.png)
+![Rich Filter Statistics gadget showing Issue Count and Story Points aggregated by High-level Status smart filter.](/cms_trial/assets/c3608c44-94de-413c-8eb6-3951be5bf828.png)
 
 The labels and colors displayed for High Level Status come from the clauses defined in this smart filter's configuration.
 
@@ -29,7 +29,7 @@ The labels and colors displayed for High Level Status come from the clauses defi
 
 [Add](https://support.atlassian.com/jira-core-cloud/docs/add-and-customize-a-gadget/) a new or edit an existing *Rich Filter Statistics* gadget in your [Jira dashboard](https://support.atlassian.com/jira-core-cloud/docs/what-is-a-jira-dashboard/). The configuration form of the gadget will be displayed:
 
-![contentId-783941781](/cms_trial/assets/498bad75-4c23-4a7e-8ee6-125795aec027.png)
+![Configuration form for adding or editing a Rich Filter Statistics gadget in Jira.](/cms_trial/assets/498bad75-4c23-4a7e-8ee6-125795aec027.png)
 
 When using Rich Filters across multiple projects with different types (e.g., Jira Software, Jira Product Discovery, JWM), you can encounter duplicate field names for the **Statistics type**, such as multiple *Customer* fields, in dropdown menus.
 
@@ -44,7 +44,7 @@ Edit the gadget configuration as described below:
 | --- | --- |
 | **Rich filter** | Select the rich filter the gadget will use.  Click the *Rich Filter* button to display the list of rich filters; you can either scroll through or use the search box to find the desired filter.  The gadgets’ configuration forms only show the rich filters you can view. For more details, check the [Rights and Permissions](/cms_trial/space/RFCDOC/783941839/Rights+and+Permissions/) page. |
 | **Working Query** | The working query is an additional JQL query that is permanently applied on top of the base Jira filter and any active quick filters in the controller to further filter the issues the gadget will work with. The working query is optional: if left empty, only the base Jira filter and the quick filters affect the issues used by the gadget. |
-| **Statistic type** | Select the issue field or the [smart filter](/cms_trial/space/RFCDOC/783941713/Configure+smart+filters/) on which the issues will be grouped. The drop-down list includes the smart filters defined in the selected rich filter: High-level Status.png The gadget supports several types of breakdown configuration, depending on the selected *Statistic type*:   - Statistics on option fields (e.g., Priority, Status, select custom fields, etc.) or smart filters - Statistics on date or date time fields - Statistics on time series   These options are further detailed in the sections below. |
+| **Statistic type** | Select the issue field or the [smart filter](/cms_trial/space/RFCDOC/783941713/Configure+smart+filters/) on which the issues will be grouped. The drop-down list includes the smart filters defined in the selected rich filter: Dropdown menu in Rich Filters for Jira Dashboards showing issue fields and smart filters for grouping. The gadget supports several types of breakdown configuration, depending on the selected *Statistic type*:   - Statistics on option fields (e.g., Priority, Status, select custom fields, etc.) or smart filters - Statistics on date or date time fields - Statistics on time series   These options are further detailed in the sections below. |
 
 ### Statistics on option fields or smart filters
 
@@ -57,7 +57,7 @@ The following settings are applicable when the selected *Statistic type* is an o
 | **Maximum rows** | If set, limit the number of result rows to display.  The user can still display all the computed rows by clicking on the number of rows in a rounded rectangle at the bottom right of the gadget. |
 | **Show percentage bars** | If checked, the gadget displays a bar chart for each statistic value:   - for all value types other than [custom ratios](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/), the proportion of each value relative to the total; - for [custom ratios](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/), the proportion corresponding to the ratio. |
 | **Show totals** | If checked, the gadget displays a row with the totals for each selected value. |
-| **Values** | Select the values to be computed for each *Statistic type* group. You can select up to 10 values at a time.  The following value types are available:   - **Issue Count:** computes the number of issues in each group. - **Time Tracking:**computes the sum of one of the time-tracking fields (i.e., *Original Estimate, Remaining Estimate, Time Spent*) for the issues in each group. - **Numeric:**computes the sum of a numeric field for the issues in each group. For instance, when using Jira Software, the gadget can show the number of *Story Points* for each *Statistical type* group. - **Custom values:** displays a [custom value](/cms_trial/space/RFCDOC/783942033/Configure+custom+values/) configured in the rich filter (aggregation formula, display options, etc.). - **Custom ratios**: displays a [custom ratio](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/) configured in the rich filter (percentage or ratio). contentId-783941781 |
+| **Values** | Select the values to be computed for each *Statistic type* group. You can select up to 10 values at a time.  The following value types are available:   - **Issue Count:** computes the number of issues in each group. - **Time Tracking:**computes the sum of one of the time-tracking fields (i.e., *Original Estimate, Remaining Estimate, Time Spent*) for the issues in each group. - **Numeric:**computes the sum of a numeric field for the issues in each group. For instance, when using Jira Software, the gadget can show the number of *Story Points* for each *Statistical type* group. - **Custom values:** displays a [custom value](/cms_trial/space/RFCDOC/783942033/Configure+custom+values/) configured in the rich filter (aggregation formula, display options, etc.). - **Custom ratios**: displays a [custom ratio](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/) configured in the rich filter (percentage or ratio). Rich Filters for Jira Dashboards configuration showing custom ratio display option for statistics on date fields. |
 
 ### Statistics on date fields
 
@@ -76,13 +76,13 @@ The following settings are applicable when the selected *Statistic type* is a da
 | **Reverse sort order** | If checked, the default chronological order is reversed. |
 | **Show percentage bars** | If checked, the gadget displays a bar chart for each statistic value:   - for all value types other than [custom ratios](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/), the proportion of each value relative to the total; - for [custom ratios](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/), the proportion corresponding to the ratio. |
 | **Show totals** | If checked, the gadget displays a row with the totals for each selected value. |
-| **Values** | Select the values to be computed for each *Statistic type* group. You can select up to 10 values at a time.  The following value types are available:   - **Issue Count:** computes the number of issues in each group. - **Time Tracking:**computes the sum of one of the time-tracking fields (i.e., *Original Estimate, Remaining Estimate, Time Spent*) for the issues in each group. - **Numeric:**computes the sum of a numeric field for the issues in each group. For instance, when using Jira Software, the gadget can show the number of *Story Points* for each *Statistical type* group. - **Custom values:** displays a [custom value](/cms_trial/space/RFCDOC/783942033/Configure+custom+values/) configured in the rich filter (aggregation formula, display options, etc.). - **Custom ratios**: displays a [custom ratio](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/) configured in the rich filter (percentage or ratio). contentId-783941781 |
+| **Values** | Select the values to be computed for each *Statistic type* group. You can select up to 10 values at a time.  The following value types are available:   - **Issue Count:** computes the number of issues in each group. - **Time Tracking:**computes the sum of one of the time-tracking fields (i.e., *Original Estimate, Remaining Estimate, Time Spent*) for the issues in each group. - **Numeric:**computes the sum of a numeric field for the issues in each group. For instance, when using Jira Software, the gadget can show the number of *Story Points* for each *Statistical type* group. - **Custom values:** displays a [custom value](/cms_trial/space/RFCDOC/783942033/Configure+custom+values/) configured in the rich filter (aggregation formula, display options, etc.). - **Custom ratios**: displays a [custom ratio](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/) configured in the rich filter (percentage or ratio). Rich Filters for Jira Dashboards configuration showing custom ratio display option for statistics on date fields. |
 
 ### Statistics on time series
 
 The gadget can also be configured to display one or more [time series](/cms_trial/space/RFCDOC/783942356/Configure+time+series/). To do so, select the Time series option in the *Statistic type* setting.
 
-![contentId-783941781](/cms_trial/assets/3bfc634f-af19-4505-9329-5149b39a9310.png)
+![Rich Filters configuration form for time series statistics display with multiple column options.](/cms_trial/assets/3bfc634f-af19-4505-9329-5149b39a9310.png)
 
 The following settings are applicable when the selected *Statistic type* is *Time series*:
 
@@ -99,7 +99,7 @@ The following settings are applicable when the selected *Statistic type* is *Tim
 | **Reverse sort order** | If checked, the default chronological order is reversed. |
 | **Show percentage bars** | If checked, the gadget displays a bar chart for each of the selected time series:   - for time series based on all value types other than *custom ratios*, the proportion of each value relative to the total; - for time series based on [custom ratios](/cms_trial/space/RFCDOC/783942266/Configure+custom+ratios/), the proportion corresponding to the ratio. |
 | **Show totals** | If checked, the gadget displays a row with the totals for each selected time series. |
-| **Time series** | You can select one or several time series to display. The gadget displays a new column for each selected time series with the values computed from the given time series. contentId-783941781 |
+| **Time series** | You can select one or several time series to display. The gadget displays a new column for each selected time series with the values computed from the given time series. Rich Filters time series configuration with multiple columns selected for statistics display. |
 
 ## Quick charts in the Rich Filter Statistics gadget
 
@@ -126,7 +126,7 @@ Supported chart types:
 - Stacked bar (shows both slice percentages and stack totals)
 - Multi-line chart
 
-![image-20260213-092302.png](/cms_trial/assets/61284b00-2046-4c77-8d0e-579fdb49640a.png)
+![Multi-line chart example in Rich Filter Statistics gadget with time-based data.](/cms_trial/assets/61284b00-2046-4c77-8d0e-579fdb49640a.png)
 
 The order of the slices or bars in the *quick charts* is the same as in the table.
 
@@ -136,20 +136,20 @@ The *maximum rows*setting applies to the *quick charts* as well.
 
 Donut chart of Issue Count by Project:
 
-![Donut chart of Issue Count by Project.png](/cms_trial/assets/b695a121-4941-42af-9a80-cc0b0bd639c6.png)
+![Donut chart in Rich Filters showing Issue Count aggregated by Project.](/cms_trial/assets/b695a121-4941-42af-9a80-cc0b0bd639c6.png)
 
 Pie chart of Story Points by Priority:
 
-![Pie chart of Story Points by Priority.png](/cms_trial/assets/021ae5fe-fbc5-4386-b93a-b60b9cff36a7.png)
+![Pie chart in Rich Filters showing Story Points aggregated by Priority.](/cms_trial/assets/021ae5fe-fbc5-4386-b93a-b60b9cff36a7.png)
 
 Gauge chart of Time Spent by Status:
 
-![Gauge chart of Time Spent by Status.png](/cms_trial/assets/fa5e962a-3fd5-4d2d-b3a8-91aa8a49e283.png)
+![Gauge chart in Rich Filters showing Time Spent metric aggregated by Status.](/cms_trial/assets/fa5e962a-3fd5-4d2d-b3a8-91aa8a49e283.png)
 
 Bar chart of Issue Count by Issue Type:
 
-![Bar chart of Issue Count by Issue Type.png](/cms_trial/assets/fd9bbd5c-8639-41cd-9469-88e71544ac1d.png)
+![Bar chart in Rich Filters showing Issue Count aggregated by Issue Type.](/cms_trial/assets/fd9bbd5c-8639-41cd-9469-88e71544ac1d.png)
 
 Treemap chart of Story Points by Status:
 
-![Treemap chart of Story Points by Status.png](/cms_trial/assets/4bd5f9f8-6316-4cc7-97de-eabcd614e8ba.png)
+![Treemap chart in Rich Filters showing Story Points aggregated by Status.](/cms_trial/assets/4bd5f9f8-6316-4cc7-97de-eabcd614e8ba.png)

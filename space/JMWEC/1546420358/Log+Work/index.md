@@ -4,7 +4,7 @@ When you add this post function to a transition and trigger it, the add-on adds 
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![postFunction-LogWork.png](/cms_trial/assets/ad0ab10b-3d02-462a-9b55-ec7b6ea06819.png)
+![JMWE for Jira Cloud post function settings to log work time on an issue.](/cms_trial/assets/ad0ab10b-3d02-462a-9b55-ec7b6ea06819.png)
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. This message is only displayed if the current user is a Jira administrator.
 

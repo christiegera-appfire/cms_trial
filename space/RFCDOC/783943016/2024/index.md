@@ -154,4 +154,4 @@ In some cases (when values are time-based), the steps of the y axis of bar and l
 
 In the line and multi-line flexi charts, as well as in the *Rich Filters Time Series* and *Created vs. Resolved* gadgets (which also use the line/multi-line layouts), we have added a badge on the y axis showing the level of the current cursor vertical position in the chart. A horizontal line materializes this vertical position, allowing you to easily visually compare the values of several data points in the chart. This feature is also particularly useful for multi-line charts that display ratios, as well as for charts whose y axis unit is different from the unit of the values in the chart, because it allows you to see in the badge the precise value of any data point in the unit of the y axis.
 
-![contentId-783943016](/cms_trial/assets/d5d7ab97-f4a2-41b9-9292-cc961f8b88c6.png)
+![Y axis badge on line chart in Rich Filters for Jira Dashboards indicating metric aggregation level.](/cms_trial/assets/d5d7ab97-f4a2-41b9-9292-cc961f8b88c6.png)

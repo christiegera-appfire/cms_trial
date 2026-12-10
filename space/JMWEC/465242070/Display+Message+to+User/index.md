@@ -10,7 +10,7 @@ When you add this post function to a transition and trigger the transition, a m
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 
-![contentId-465242070](/cms_trial/assets/598010ec-f740-4545-aaff-57a4f326eedb.png)
+![JMWE error message displayed on a Jira issue for administrators.](/cms_trial/assets/598010ec-f740-4545-aaff-57a4f326eedb.png)
 
 ## Options
 
