@@ -8,7 +8,7 @@ Foxly allows users to review the history of prioritization directly from the iss
 2. Select **history.**
 3. View prioritization history.
 
-![Screenshot showing Jira ticket prioritization history.](/cms_trial/assets/9a2d17dc-827a-4d84-a263-4af4a6b87f98.png)
+![Foxly prioritization history view showing changes to issue priority over time.](/cms_trial/assets/9a2d17dc-827a-4d84-a263-4af4a6b87f98.png)
 
 ## View from ticket
 
@@ -16,4 +16,4 @@ Foxly allows users to review the history of prioritization directly from the iss
 2. Click the **History**[history icon icon]icon.
 3. View prioritization history.
 
-![Screenshot of the Issue options.](/cms_trial/assets/df6d8ed4-42e2-474e-914d-f44f821b22c5.png)![Viewing the prioritization history through a Jira ticket.](/cms_trial/assets/abb6cca2-a164-4cc6-9e23-917597dcf262.png)
+![Foxly prioritization history accessed from ticket issue options menu.](/cms_trial/assets/df6d8ed4-42e2-474e-914d-f44f821b22c5.png)![Viewing the prioritization history through a Jira ticket.](/cms_trial/assets/abb6cca2-a164-4cc6-9e23-917597dcf262.png)

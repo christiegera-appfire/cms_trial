@@ -9,14 +9,14 @@ If you have a different project, issue type, or any other parameters applied in 
 1. In the Risk Register, click **Clear filters**.
 2. Reapply filters, making sure to only apply filters that match the parameters of your risks.
 
-![Screenshot of a Risk Register showing the Clear filters button.](/cms_trial/assets/518d136e-1d99-453d-b852-cf0a940d273e.png)
+![Hedge Risk Register with Clear filters button to remove applied filters.](/cms_trial/assets/518d136e-1d99-453d-b852-cf0a940d273e.png)
 
 ## Select the correct issue types in Risk Register settings
 
 1. In the Risk Register, click **Settings** > **General settings** > **Issue Types.**
 2. Add the issue types you want displayed on the register. Make sure the issue types you want to display are selected.
 
-![Screenshot of a Risk Register showing the Settings and the Issue Types field.](/cms_trial/assets/7ba365f0-0b93-49cf-9055-65aa55aa745e.png)
+![Hedge Risk Register settings showing Issue Types field for display configuration.](/cms_trial/assets/7ba365f0-0b93-49cf-9055-65aa55aa745e.png)
 
 ## Check the register's JQL query
 

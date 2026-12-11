@@ -6,7 +6,7 @@ You can reorder metrics by dragging and dropping them in **Customize settings**.
 
 1. Click the *Priorities* tab > **Customize**.
 
-   ![Screenshot of Priority matrix showing the Customize button.](/cms_trial/assets/62867b1f-ede2-4d6b-99bb-6567c1a3a7e4.png)
+   ![Foxly Priorities tab with Customize button to rearrange column order.](/cms_trial/assets/62867b1f-ede2-4d6b-99bb-6567c1a3a7e4.png)
 2. Drag and drop the metric you want to reorder and click **Save changes**.
 
    ![Gif of reordering your metrics in the Edit template window.](/cms_trial/assets/bc77e746-a587-4df3-9475-64c888326a3b.gif)

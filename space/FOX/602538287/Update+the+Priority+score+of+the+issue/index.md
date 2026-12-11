@@ -18,7 +18,7 @@ Navigate to the project, and in the project menu, find the *Priorities* tab. Her
 
 ## Update priorities from the issue detail
 
-![Screenshot of the Priorities score box.](/cms_trial/assets/e4999f03-e8e0-4e2b-802f-2fe77e1118a1.png)
+![Foxly Metrics section showing fields to assign priority score values.](/cms_trial/assets/e4999f03-e8e0-4e2b-802f-2fe77e1118a1.png)
 
 Navigate to the issue detail. The **Priority score** field is in the right panel.
 

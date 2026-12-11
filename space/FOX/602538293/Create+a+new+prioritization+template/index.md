@@ -17,7 +17,7 @@ To make your prioritization template unique, Foxly lets you select from differen
 
 From the Project menu, navigate to the *Priorities* tab.
 
-![Screenshot of the Priorities tab showing the Customize button.](/cms_trial/assets/118a35b2-c37f-4dff-a215-fe946cbe92c4.png)
+![Project menu Priorities tab in Foxly with Customize button to create a new template.](/cms_trial/assets/118a35b2-c37f-4dff-a215-fe946cbe92c4.png)
 
 1. Click **Customize** in the top-right corner.
 2. Click the **Select prioritization template** drop-down.

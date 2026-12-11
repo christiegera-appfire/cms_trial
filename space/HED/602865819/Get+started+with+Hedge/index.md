@@ -11,13 +11,13 @@ Hedge provides a complete and engaging risk management tool for Jira Cloud, and 
 3. Allow access if you’re accessing the app for the first time. This needs to be done by anyone who accesses the app in your instance.
 4. Click **Create risk register**.
 
-![Screenshot of the Risk Register page showing the Create Risk Register button.](/cms_trial/assets/a19956c5-5dd4-43e3-a9d2-b22d3aceb87f.png)![Screenshot of the Create new risk register page.](/cms_trial/assets/692b043b-14d0-4e4f-8b79-85503e9b326f.png)
+![Hedge Risk Register page with Create risk register button.](/cms_trial/assets/a19956c5-5dd4-43e3-a9d2-b22d3aceb87f.png)![Hedge Create new risk register form for setting up a risk register.](/cms_trial/assets/692b043b-14d0-4e4f-8b79-85503e9b326f.png)
 
 1. In your newly created risk register, [create a new risk](/cms_trial/space/HED/602865793/Create+a+new+risk/) by clicking **Create New Risk**.
 
 1. Once you have your list of risks ready, start assessing them by filling in your risk metrics, such as *Probability* or *Impact*. Hedge then automatically assigns risk scores and risk levels to each one.
 
-![Screenshot of Risk management in Jira with the Choose options column shown.](/cms_trial/assets/5cd81c57-fe41-4b81-9c5f-525961d92b60.png)
+![Hedge Risk Register with risk metrics columns for Probability, Impact and risk scoring.](/cms_trial/assets/5cd81c57-fe41-4b81-9c5f-525961d92b60.png)
 
 ## What’s next?
 

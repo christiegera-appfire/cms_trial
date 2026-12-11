@@ -15,7 +15,7 @@ There are two ways to change the name of a Risk Register:
 4. Edit the name in the *Name* field.
 5. Click **Save changes*****.***
 
-![contentId-638255252](/cms_trial/assets/6273bf66-5503-43ad-b431-8ac544cf66b3.png)![contentId-638255252](/cms_trial/assets/6917e539-40eb-4d5c-ad00-2a371df504c6.png)
+![Hedge Risk Register editing interface with save options.](/cms_trial/assets/6273bf66-5503-43ad-b431-8ac544cf66b3.png)![Hedge Risk Register dialog with the Save changes button highlighted.](/cms_trial/assets/6917e539-40eb-4d5c-ad00-2a371df504c6.png)
 
 ## Edit from the Risk list
 
@@ -25,4 +25,4 @@ There are two ways to change the name of a Risk Register:
 4. Edit the name in the *Name* field.
 5. Click **Save changes**.
 
-![contentId-638255252](/cms_trial/assets/c6fe7c78-eee9-4f04-b36f-8083c08a5bff.png)![Status-transistion-count-2 (1).png](/cms_trial/assets/968c1fc1-13ef-4081-928c-0e84b781e1f9.png)
+![Hedge Risk list with the Save changes button highlighted.](/cms_trial/assets/c6fe7c78-eee9-4f04-b36f-8083c08a5bff.png)![Hedge status transition count chart displaying risk metrics data.](/cms_trial/assets/968c1fc1-13ef-4081-928c-0e84b781e1f9.png)
