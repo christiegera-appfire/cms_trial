@@ -132,7 +132,7 @@
       </div>
     </div>
     <h1>on attachment changed</h1>
-    <div class="page-meta">Updated today · 1 min read</div>
+    <div class="page-meta">Updated yesterday · 1 min read</div>
     <h2 id="overview">Overview</h2><p>The <code>on-attachment-changed</code> trigger event runs when an attachment is added, updated, or removed from a page. Use this event to automate workflow actions in response to attachment changes.</p><p>The event fires once for each affected attachment, including when multiple attachments change in one operation.</p><p>You can add the <a href="/cms_trial/space/CDMC/3862626334/File+name/"><strong>File Name</strong></a> condition to restrict the trigger to specific attachments.</p><img alt="image-20261210-102809.png" class="doc-image" loading="lazy" src="/cms_trial/assets/dd4d384f-b3b9-4013-9c8f-fa217f27960a.png"/><h2 id="example-on-attachment-changed-event">Example: <code>on-attachment-changed</code> event</h2><p>In this example, a workflow trigger adds the <code>review-document-changed</code> label to a page whenever an attachment named <code>review.pdf</code> is added, updated, or removed.</p><div class="code-block"><div class="code-block-header"><span class="code-block-lang">json</span><button class="copy-code-btn" type="button">Copy</button></div><pre><code class="language-json">"triggers": [
     {
       "event": "on-attachment-changed",

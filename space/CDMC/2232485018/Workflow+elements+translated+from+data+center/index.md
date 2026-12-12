@@ -8,6 +8,8 @@ Comala Document Management Cloud workflows have different features and functiona
 
 Workflow Translator for Cloud translates the following elements and their parameters of the hosted app workflow into cloud-compatible code.
 
+Data Center value references are automatically translated into their equivalent cloud variables during migration. For a complete list of supported translations and references that require attention after migration, see [Migrate data center value references to cloud](/cms_trial/space/CDMC/3844177948/Migrate+data+center+value+references+to+cloud/).
+
 - Workflow
 
   - name
@@ -87,7 +89,16 @@ The following are translated but have different functionalities in the cloud:
   - [Workflow parameters](/cms_trial/space/CDMC/2192837939/Parameters/) can be created and used in the cloud workflow, but have different functionality from those in the server app workflow.
 - **Approvals**
 
-  - [Approvals](/cms_trial/space/CDMC/2193195490/Approvals/) are available in the cloud, but there are different options for managing reviewers.
+  - [Approvals](https://support.appfire.com/space/CDMC/2193195490/Approvals) are available in cloud, but reviewer and assigner settings differ from Data Center. During migration:
+
+    - **Who can review:** Users and groups allowed to review are migrated. Lists containing both users and groups are supported.
+    - **Who cannot review:** Users excluded from reviewing, such as the page author, are migrated as excluded reviewers.
+    - **Everyone except these people:** Migrated as excluded reviewers. Cloud does not support this configuration as an allow-list.
+    - **Who can assign reviewers:** Users and groups allowed to assign reviewers, including configurations that exclude specific users or groups, are migrated.
+
+    User and group names are converted to their cloud equivalents during migration.
+
+    When an approval does not allow reviewer assignment, the migration report warns that copied assigner restrictions are not enforced in cloud.
 - **Workflow triggers**
 
   - [Workflow triggers](/cms_trial/space/CDMC/2192967825/Triggers/) are translated into corresponding workflow events in the cloud, but function differently compared to the hosted app
@@ -112,7 +123,7 @@ This approach simplifies migration while allowing flexibility for future customi
 
 In addition, the workflow visual editor in the Confluence Cloud app now includes an option to add and edit a workflow trigger:
 
-![contentId-2232485018](/cms_trial/assets/5394cef3-5810-403f-aa00-09e898cb693f.png)
+![contentId-2232485018](/cms_trial/assets/3a72e04d-ad8f-4b4f-b68d-fbdc9cc3b556.png)
 
 #### Translation of workflow trigger events
 
@@ -132,7 +143,21 @@ The following workflow trigger events are translated into their equivalent Cloud
 | `labeladded` | `on-label-added` | v9.2.0+ / v10.2.0+ |
 | `labelremoved` | `on-label-removed` | v9.2.0+ / v10.2.0+ |
 
-In cloud, approval, rejection, and content update events apply to both pages and blog posts. The migration combines equivalent page and blog post triggers where possible. Triggers with different actions or conditions may remain separate or require review. Check the migration report for warnings about changes in trigger behavior.
+**Label event filters**
+
+- - **Label added (**`labeladded`**):** The `label` filter is translated into an `added-label` condition. Multiple labels and negated filters are supported.
+  - **Label removed (**`labelremoved`**):** The `label` filter is translated into a `removed-label` condition. Only a single label with the `equals` operator is supported.
+
+Approval triggers also retain their Data Center approval filter. During migration, the `approval` filter is translated into an `approval-name` condition in cloud, so the trigger continues to run only for the specified approval.
+
+In cloud, approval, rejection, and content update events apply to both pages and blog posts.
+
+During migration:
+
+- Equivalent page and blog post triggers are combined into a single trigger.
+- Page-only or blog-post-only triggers are migrated with a warning that they also apply to the other content type in cloud.
+- Page and blog post triggers for the same event with different conditions or actions are both migrated. The migration report includes a warning about possible duplicate execution.
+- When one trigger covers all the cases handled by another trigger with the same actions, only the broader trigger is migrated. The migration report includes a warning about this change.
 
 #### **Translation of workflow trigger conditions**
 
@@ -143,6 +168,8 @@ Cloud supports the `state`, `final`, and `initial` conditions for workflow trigg
 | `state` | `state` | Checks the current workflow state. | v7.6.3+ |
 | `final` | `final` | Checks whether the current workflow state is a final state. | v7.6.3+ |
 | `haslabel` | `has-label` | Checks whether the page has any of the specified labels. Supports multiple labels and negated values. | v9.2.0+ / v10.2.0+ |
+
+Conditions that compare a value against multiple values retain all configured values during migration. The cloud `equals` and `not-equals` operators preserve the Data Center behavior: `=` matches any of the specified values, while `!=` matches none of the specified values.
 
 The Cloud `initial` condition checks whether the workflow is in its initial state. It is not equivalent to the Data Center `initial` condition, which checks the first occurrence of a named state in the workflow.
 

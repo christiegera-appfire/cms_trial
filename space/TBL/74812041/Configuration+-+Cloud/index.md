@@ -4,7 +4,7 @@ Check out this video for detailed configuration guidance, including how to set u
 
 ## Advanced Tables Configuration
 
-After [installing](/cms_trial/space/TBL/74814028/Installation/) or updating the Advanced Tables for Confluence app, configure the app settings in the Advanced Table Configuration screen.
+After installing or updating the Advanced Tables for Confluence app, configure the app settings in the Advanced Table Configuration screen.
 
 You can navigate to the configuration screen from either **Settings** or the **App connections** section.
 
