@@ -9,11 +9,11 @@ Only Jira and App Admins can access global security settings.
 1. Click the **App settings** button.
 2. Select **Administration** > **Security** from the dropdown.
 
-![Screenshot of the Security tab under Administration.](/cms_trial/assets/867cea6c-9b97-4b96-9e4c-114cbfafbaba.png)
+![Screenshot of the Security tab under Administration.](/cms_trial/assets/709d48b0-7854-403c-913f-cc158d8c7289.png)
 
 You are now on the **Administration** > **Security** page.
 
-![Screenshot of the Security page in the BigPicture Administration.](/cms_trial/assets/03d76532-0f1f-46cc-8811-f4fe50e593ba.png)
+![Screenshot of the App roles.](/cms_trial/assets/80bcc510-66cd-4407-8cd2-83bfd121a2c7.png)
 
 ## App Security (page)
 
@@ -21,7 +21,7 @@ You are now on the **Administration** > **Security** page.
 
 This toggle switch changes permissions in BigPicture only. It doesn't affect user permissions in Jira.
 
-![Screenshot of the Every user is the App Admin toggle switch.](/cms_trial/assets/756af147-9929-46b5-966b-96a4f086d404.png)
+![Screenshot of the Every user is the App Admin toggle switch.](/cms_trial/assets/68fc289b-1053-4a80-a8d8-6a7ec51b708a.png)
 
 #### Toggle switched ON
 
@@ -48,15 +48,15 @@ If you want your users to view and manage all boxes in BigPicture, ensure you ha
 
 When the **Every user is the App Admin** option is disabled, Jira/App Admins can manage global role permissions on the **Administration** > **Security** page. The security settings on the **box configuration** > **Security** page are also enabled.
 
-### Role permissions
+## App roles
 
 The following security roles are available in BigPicture:
 
 | **Role name** | **Description** |
 | --- | --- |
 | App Admin | Owns the entire application configuration and governance. Can access and manage any box. Grants full control over all settings, modules, and boxes, including permissions, structure, and data access. |
-| App Financial Admin | Controls financial planning and management. Provides full access to create, edit, and manage financial data in the boxes they have access to.  The App Financial Viewer and App Financial Admin are [Financials module-specific roles](/cms_trial/space/SPM/1918765525/Financials+module+permissions/). |
-| App Financial Viewer | Provides read-only access to financial data. Allows visibility into budgets and financial metrics without the ability to modify them in the boxes they have access to.  The App Financial Viewer and App Financial Admin are [Financials module-specific roles](/cms_trial/space/SPM/1918765525/Financials+module+permissions/). |
+| App Financial Admin | Controls financial planning and management. Provides full access to create, edit, and manage financial data in the boxes they have access to. |
+| App Financial Viewer | Provides read-only access to financial data. Allows visibility into budgets and financial metrics without the ability to modify them in the boxes they have access to. |
 | App OKR Admin | Manages strategic objectives and key results. Allows creation, editing, and maintenance of OKRs across the organization. |
 | App OKR User | Can view and edit Objectives and Key Results based on the permission settings of the OKR module. |
 | App Priorities Admin | Manages prioritization frameworks and data. Allows configuration and maintenance of priorities used for planning and decision-making. |
@@ -65,15 +65,14 @@ The following security roles are available in BigPicture:
 
 **OKR permissions migration for older installations**
 
-For installations created before November 25, 2025, OKR access was managed through [Jira Global Permissions](/cms_trial/space/SPM/1918765815/OKR+module+permissions/), which are no longer used for this purpose.
+For installations created before November 28, 2025, OKR access was managed through Jira Global Permissions, which are no longer used for this purpose.
 
 As of October 21, 2026, **existing users retain their OKR access, but group permissions must be reassigned manually** to the new BigPicture app-level roles.
 
-An App Admin must reassign groups to ensure new members receive access and manually revoke individual permissions when users leave those groups.
+An App Admin must reassign groups to ensure new members receive access and manually revoke individual permissions when users leave those groups.  
+This change doesn't affect groups or teams used in the [OKR module advanced permissions](/cms_trial/space/SPM/1918767695/OKR+module+advanced+permissions/).
 
-This change doesn't affect groups or teams configured within the OKR module.
-
-#### App Admin
+### App Admin
 
 App Admins have full access to the *App Configuration,* *App Administration*, and every box and gadget. They can create new boxes and view and configure every existing box in the [box hierarchy](/cms_trial/space/SPM/1918535907/Box+hierarchy/).
 
@@ -87,7 +86,7 @@ When a Jira Admin grants someone the App Admin role, that user can manage the ap
 | --- | --- |
 | App security page. | Box security page. |
 
-#### App User
+### App User
 
 The App User is the basic global role that allows Jira users to:
 
@@ -109,7 +108,7 @@ A Jira user was not assigned the App User role. As a result, they:
 
 - Can't see BigPicture under Jira’s **Apps**
 
-![A spalsh screen informing about insufficient permission to access BigPicture.](/cms_trial/assets/59cd34f8-4f83-49a4-ad73-a26e1e9091ac.png)
+![A spalsh screen informing about insufficient permission to access BigPicture.](/cms_trial/assets/7d41a8dd-5e4e-4fbf-91e1-b9f54a35e9f9.png)
 
 A Jira user was assigned the App User role, but not a box-level security role to any of the boxes. As a result, they:
 
@@ -117,9 +116,9 @@ A Jira user was assigned the App User role, but not a box-level security role to
 - Can open BigPicture
 - Can't access any box data in BigPicture
 
-![A spalsh screen informing about insufficient permission to see box data BigPicture.](/cms_trial/assets/392431e6-136a-4530-abd7-ab7b3289157d.png)
+![A spalsh screen informing about insufficient permission to see box data BigPicture.](/cms_trial/assets/ca67bad0-283b-47ec-8bec-2ef527cdf0d3.png)
 
-#### App Resource Admin
+### App Resource Admin
 
 This role grants you access to and management of all resource-related pages within the app’s *Administration* section. The Resource Admin role builds upon the App User role, meaning that users with this role:
 
@@ -137,10 +136,10 @@ Jira and App Admins can grant global roles in BigPicture in the following ways:
 1. On the *Security* page, find the security role you want to assign.
 2. Click **Manage assignments** next to the role.
 
-   ![Screenshot of the Manage assignments button.](/cms_trial/assets/a8b06b4f-5637-49c4-b804-d5570dd02ff9.png)
+   ![Screenshot of the Manage assignments button.](/cms_trial/assets/aa8bd9ff-4558-44ba-98a4-ee3c1e2d241a.png)
 3. From the dropdown, under **Users**, select a Jira user or multiple users in one go; if you want to add a Jira group or groups to a specific role, select them from the list under **Groups**.
 
-   ![Screenshot of the Manage assignments window.](/cms_trial/assets/1a66de67-e950-49bc-8aa3-9e2ddab808cf.png)
+   ![Screenshot of the Manage assignments window.](/cms_trial/assets/85339c68-de20-4eeb-a6b4-44cb342c7549.png)
 
 The roles are assigned, and you don't need to confirm them with any additional buttons.
 
@@ -149,7 +148,7 @@ Alternatively:
 1. Click the **+Assign role** button.
 2. A dialog appears. Select whether you want to assign a user or a group.
 
-   ![Screenshot of the Assign security role window.](/cms_trial/assets/3a71edde-2b6a-400a-ae57-472a2c92c8d9.png)
+   ![Screenshot of the Assign security role window.](/cms_trial/assets/f645f83d-0cb1-47a0-b727-7ae2416a2a58.png)
 
 1. Next, select the global role from the list.
 

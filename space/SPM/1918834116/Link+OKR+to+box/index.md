@@ -30,16 +30,16 @@ You can add OKRs to a box on the Add work items from Jira page. And then, use a 
    2. The **All child items** option lets you select individual Key Results. Since KRs cannot exist without their parent, the Strategic themes/Objectives which they belong to will also be added to the box.
 2. Click **Save**.
 
-![OKR linked work section on the scope definition page. In the new navigation, the scope definition page is called Work items from Jira.](/cms_trial/assets/453d4b40-2040-43c3-818b-91f0f651a76e.png)
+![OKR linked work section on the scope definition page. In the new navigation, the scope definition page is called Work items from Jira.](/cms_trial/assets/e688ef9a-1294-4bed-8222-3e73b90c2308.png)
 
 1. Build a structure. Go to **box configuration** > **Tasks** > **Task structure** > select [**Objective & Key Result**](/cms_trial/space/SPM/1918863661/OKRs+as+task+structure+builders/) [structure builder](/cms_trial/space/SPM/1918863661/OKRs+as+task+structure+builders/).
 
-![Task structure builder templates.](/cms_trial/assets/06c573a1-3ce0-4d62-b61e-6c594060cba6.png)
+![Task structure builder templates.](/cms_trial/assets/0cc68404-e0ea-4b52-98a6-6e46464765d9.png)
 
 1. Click **Save**.
 2. Go to the Gantt or Scope module. Your OKRs are now displayed in the task list. If any of the OKRs you defined in the box scope are linked to Jira work items, they will also display and nest under their respective Key Result.
 
-![okr-list.png](/cms_trial/assets/2c5e9172-27f9-4b38-a7a3-e8d5307451a2.png)
+![okr-list.png](/cms_trial/assets/25623091-feed-43a4-be94-39de02fd20a4.png)
 
 ### OKR module
 
@@ -65,7 +65,7 @@ If someone has already created OKRs or linked work items from that box to some K
 1. On the [*Overview*](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918408551) page, click the **Add** > **Link to box** button.
 2. The **Manage connected OKRs** modal displays.
 
-![The Manage connected OKRs modal with a list of available OKRs.](/cms_trial/assets/fa98198d-b965-4e80-8dcb-04764db49ab9.png)
+![The Manage connected OKRs modal with a list of available OKRs.](/cms_trial/assets/feec979b-4003-47e7-823c-5ec9179e8a83.png)
 
 1. Select the OKRs you want to add to a box:
 

@@ -62,7 +62,7 @@ See you in the next video!
 
 The OKR report respects your OKR permissions. You can only see Strategic Themes, Objectives, and Key Results that you have permission to access.
 
-![Screenshot of the OKR report in the Reports module.](/cms_trial/assets/3151673d-6247-48a8-857e-cebb0bb1fcfa.png)
+![Screenshot of the OKR report in the Reports module.](/cms_trial/assets/96092147-c68c-4b8b-9464-905874d08891.png)
 
 ## Add OKR report
 
@@ -70,7 +70,7 @@ To add the OKR report to your dashboard:
 
 1. In **Edit mode**, click **+Add report**.
 
-   ![Screenshot of the Add report button in the Reports module.](/cms_trial/assets/42e2a704-9515-431d-a885-6d2445f54519.png)
+   ![Screenshot of the Add report button in the Reports module.](/cms_trial/assets/0deae13f-f89b-4e7d-911d-fe8612102d52.png)
 2. Select **OKR** from the list.
 
 1. In the *OKR report configuration* window, configure the report by selecting one or more filters:
@@ -84,7 +84,7 @@ To add the OKR report to your dashboard:
    7. **Expected start date** – specify a date range for the expected start date.
    8. **Expected end date** – specify a date range for the expected end date.
 
-![Screenshot of the OKR report configuration window in the Reports module.](/cms_trial/assets/012f4007-ec8d-441c-9d82-6fc9819ee9a4.png)
+![Screenshot of the OKR report configuration window in the Reports module.](/cms_trial/assets/8a911f12-bcf2-498f-9535-5f58efa629ec.png)
 
 1. When ready, click **Save**.
 2. The OKR report will be added to your dashboard.
@@ -100,7 +100,7 @@ The OKR report consists of the following sections:
 
 At the top of the report, donut charts summarize the status of Objectives and Key Results separately. The charts also display the number and percentage of items in each status, making it easier to assess overall OKR performance.
 
-![Screenshot of the OKR status overview section.](/cms_trial/assets/7af4a12c-d947-4520-94e1-2227869ea0cc.png)
+![Screenshot of the OKR status overview section.](/cms_trial/assets/e6faf4a8-f350-4a22-8858-46b2eea6bf5f.png)
 
 ### Detailed OKR breakdown
 
@@ -108,7 +108,7 @@ Below the charts, the report displays the OKR hierarchy, including Strategic The
 
 Each Strategic Theme and Objective is presented with its name, description, progress percentage, and status, helping you understand how progress is distributed across different levels of your OKR hierarchy.
 
-![Screenshot of the Strategic theme description in the Reports module.](/cms_trial/assets/444263b0-7947-4ac6-a9da-0e9953ec6000.png)
+![Screenshot of the Strategic theme description in the Reports module.](/cms_trial/assets/3e824612-8212-4f64-a0a1-e57149fa9b42.png)
 
 The associated OKRs are displayed in tables with the following information:
 
@@ -118,4 +118,4 @@ The associated OKRs are displayed in tables with the following information:
 - Owner
 - Expected start and end dates
 
-![Screenshot of the OKR report with the OKR table highlighted.](/cms_trial/assets/b82912c9-18b2-47fb-982c-c33b82c48727.png)
+![Screenshot of the OKR report with the OKR table highlighted.](/cms_trial/assets/4618a16a-4d66-4f95-b3a3-877d03eefffe.png)

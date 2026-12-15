@@ -109,7 +109,7 @@ Make sure the initiative has tasks (with dates and effort estimations). You can 
 
 ![initiative-onboarding.png](/cms_trial/assets/d69bc45c-d3b4-40de-b3d8-6b18ace118e8.png)
 
-Click **Create new** to add a single task. Click **Define scope** and complete the [Scope definition](/cms_trial/space/SPM/1918634319/Populate+a+box+with+tasks+(work+items+from+Jira)/).
+Click **Create new** to add a single task. Click **Define scope** and complete the [Scope definition](/cms_trial/space/SPM/1918634319/Populate+a+box+with+work+items+from+Jira/).
 
 ### Financials onboarding
 
@@ -281,7 +281,7 @@ Make sure the initiative has tasks (with dates and effort estimations). You can 
 
 ![Screenshot of the onboarding for an initiative in the Financials module.](/cms_trial/assets/fc414943-9d69-4b5d-ac47-fdc668932376.png)
 
-Click **Define scope** and complete the [add work items from Jira](/cms_trial/space/SPM/1918634319/Populate+a+box+with+tasks+(work+items+from+Jira)/).
+Click **Define scope** and complete the [add work items from Jira](/cms_trial/space/SPM/1918634319/Populate+a+box+with+work+items+from+Jira/).
 
 ### Financials onboarding
 

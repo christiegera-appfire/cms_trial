@@ -1,9 +1,5 @@
 # Create teams based on Jira teams
 
-**Functionality unavailable**
-
-The current Forge API doesn't support the same Jira team synchronization you experienced on the Connect version of the app. We are actively working with Atlassian and exploring internal solutions to restore this functionality as soon as possible.
-
 ## Initial setup
 
 The setup is described on the following page: [Jira Teams](/cms_trial/space/SPM/1918538178/Teams+based+on+Jira+teams/).
@@ -15,27 +11,27 @@ In the Teams module:
 1. Click the **+** button.
 2. Select **Create new team based on Jira team**
 
-   ![image-20250127-124104.png](/cms_trial/assets/d1b62344-d962-4f50-9db1-79195c353296.png)
+   ![image-20250127-124104.png](/cms_trial/assets/8404a694-b003-44d1-b8d6-d4d080ae93fd.png)
 3. Select a Jira Cloud team and fill out the required fields.
 
-![image-20250127-124325.png](/cms_trial/assets/ebe8eeb7-4eb0-42ce-8ed9-4e7ac44b77fc.png)
+![image-20250127-124325.png](/cms_trial/assets/6e6ecc8b-4ffe-4453-aea2-7943ce8385dd.png)
 
 1. Click **Create**.
 
 **Result**: new team appears on the list.  
 Memberships and availability of team members are managed as normal.
 
-![image-20250127-124434.png](/cms_trial/assets/768eab67-9482-4fc2-ae67-85696b570395.png)
+![image-20250127-124434.png](/cms_trial/assets/37cce271-204a-4063-8c81-97900cf7da57.png)
 
 ## Using the same Jira team in multiple boxes
 
 You can’t create multiple box teams based on a single Jira team:
 
-![image-20250127-125220.png](/cms_trial/assets/32fe1df9-6199-42c9-80b1-c81eaaf3828b.png)
+![image-20250127-125220.png](/cms_trial/assets/a1856d32-2255-44ef-9699-6d3f789a65a5.png)
 
 You **can** assign the same BigPicture team to multiple boxes.
 
-![Team based on Jira in multiple boxes.mp4](/cms_trial/assets/69e2128b-1290-4b76-aa7f-cbd45e53762d.mp4)
+![Team based on Jira in multiple boxes.mp4](/cms_trial/assets/9f50e2e2-fa09-44d3-aad4-0658bed06141.mp4)
 
 ## Synchronization
 
@@ -46,4 +42,4 @@ In a Teams module of a box:
 1. Click **Synchronize**
 2. Select Synchronize with Jira Cloud Teams.
 
-![image-20250127-124900.png](/cms_trial/assets/e535c0e5-834d-400d-a400-7c8597730c55.png)
+![image-20250127-124900.png](/cms_trial/assets/d2b0b012-788a-4210-b201-e6d594b61878.png)

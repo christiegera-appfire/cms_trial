@@ -67,15 +67,15 @@ With OKR restrictions, you can ensure that your macro strategy remains cleanly i
 
 ## Allow restricting OKRs
 
-The OKR module’s **Settings** are **global**—any changes you make also apply to the organization's settings.
+The OKR module’s **settings** are **global**—any changes you make also apply to the organization's settings.
 
-Permitted users can restrict OKRs only when the **Allow restricting OKRs** feature is enabled on the **Settings** > **General** page. This feature is enabled by default.
+Permitted users can restrict OKRs only when the **Allow restricting OKRs** feature is enabled on the **Administration** > **Security** > **OKR module permissions** > **OKRs restrictions** page. This feature is enabled by default.
 
 You can choose to completely hide or partially show restricted OKRs.
 
 In both cases, the progress of such OKRs will contribute to the completion of the parent OKR, while partial visibility lets you ensure that the progress of all top-level elements is coherent.
 
-![General settings in the OKR module.](/cms_trial/assets/2efb1798-b2e5-47bc-bb5b-34945e5f4d79.png)
+![Screenshot of the OKR module permissions tab under BigPicture Security.](/cms_trial/assets/e002ffa2-73b6-4d06-b986-09e8764798fd.png)
 
 ## Restrictions inheritance
 
@@ -93,7 +93,7 @@ Based on this setup, you can:
 - Restrict only **Key Result1** and/or **Key Result2** (if the Strategic theme or Objective is not restricted).
 - Restrict only the **Objective** (if the Strategic theme is not restricted). This action will also cause Key Result1 and Key Result2 to be restricted.
 
-  ![A hierarchy of restricted OKRs.](/cms_trial/assets/7b54cce6-82bd-49b6-96ff-5915f0244c08.png)
+  ![A hierarchy of restricted OKRs.](/cms_trial/assets/10097a5d-d270-4278-b7dc-b009da083e8d.png)
 - Restrict the **Strategic theme**. This action will also cause Objective, Key Result1, and Key Result2 to be restricted.
 
 ## Required permissions
@@ -110,32 +110,32 @@ OKR restrictions can be allowed and applied only by individuals with the require
 
 ## Restrict an OKR
 
-- If you want to restrict an existing OKR, go to its [**OKR detail page**](https://appfire.atlassian.net/wiki/spaces/SPMDRAFT/pages/1673724393/OKR+details+page?search_id=6353a544-ff22-4545-8f66-2040d9836863&additional_analytics=queryHash---ea7faa255dec6d7df3c4947162e52221c33182d6e35050a8b5d9e9d6ac4cf439) and click the **padlock icon**.
+- If you want to restrict an existing OKR, go to its [**OKR detail page**](/cms_trial/space/SPM/1918536390/OKR+details+page/) and click the **padlock icon**.
 
-  ![Restrict OKR modal with all three restriction options listed in the dropdown.](/cms_trial/assets/9f55a2bb-a218-488d-b211-d22d67d1dc8c.png)
+  ![Restrict OKR modal with all three restriction options listed in the dropdown.](/cms_trial/assets/afdd3e79-fe41-49e0-8f68-3cf0fb4994b7.png)
 - If you want to restrict a new OKR, open the new OKR creation screen and click the **Restrict** button.
 
-  ![Restrict OKR modal with all three restriction options listed in the dropdown.](/cms_trial/assets/fa9266e4-a8ba-4b91-9757-83e8eae3dfda.png)
+  ![Restrict OKR modal with all three restriction options listed in the dropdown.](/cms_trial/assets/e3085e0f-871f-461d-a567-78dc1f8cdcc0.png)
 
 1. A **Restrict OKR** modal displays. Select the restriction type:
 
    1. **Anyone can view and edit** (default state). This option does not introduce any restrictions.
    2. **Anyone can view, specific people or teams can edit**. This option allows all users and teams to view an OKR, but only selected users and teams can edit it.
 
-      ![restrict-okr-anyone-view-selected-edit.png](/cms_trial/assets/57c7e537-8534-4c22-adec-c31271c87002.png)
+      ![restrict-okr-anyone-view-selected-edit.png](/cms_trial/assets/d5e57243-a8e4-4e57-8048-e207f12eb759.png)
    3. **Only specific people or teams can view or edit**. This option allows only selected users and/or teams to view and edit an OKR. Select users/teams and grant them either a **View** or an Edit permission.
 
-      ![Only specific people or teams can view or edit option.](/cms_trial/assets/defb2f33-2cb5-44d9-acb0-9ec8e82b16ce.png)
+      ![Only specific people or teams can view or edit option.](/cms_trial/assets/ada1e3cc-a839-4425-9c63-2d25d94fbad0.png)
 2. **Save** to finish the process.
 
 The restricted OKR is now marked with the **closed padlock icon**, indicating that it is restricted to some users.
 
 If you restrict a parent OKR and open the restriction settings for a child OKR, a modal will display a message informing you that the parent OKR is already restricted. To change the child OKR’s restrictions, edit the restriction settings of the parent OKR.
 
-![okr-restrictions-inherited.png](/cms_trial/assets/4d545e8c-0bf9-4ffb-aeef-cab20d4c0e9b.png)
+![okr-restrictions-inherited.png](/cms_trial/assets/bf28eef2-dc3d-4b3e-a145-35944083089b.png)
 
 ## Permissions precedence
 
-- Only users who were added to the restricted OKRs can see/edit that OKR. The **Administer data of OKRs for Jira** global permission or in-module admin permission **does not grant** the ability to view or edit Restricted OKRs.
+- Only users who were added to the restricted OKRs can see/edit that OKR. The **App OKR Admin** role or in-module admin permission **does not grant** the ability to view or edit Restricted OKRs.
 - Contextual permissions for Owners and Collaborators do not override OKR restrictions.
-- The **Administer data of OKRs for Jira** global permission overrides all in-module permissions, granting full module access (except for Restricted OKRs).
+- The **App OKR Admin** role overrides all in-module permissions, granting full module access (except for Restricted OKRs).

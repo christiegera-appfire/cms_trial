@@ -36,4 +36,4 @@ If you’re using time-based units, you can provide task estimates in:
 
 Select **Modes** in the header to access effort modes and units.
 
-![resources-modes-units (1).png](/cms_trial/assets/bc27a2d1-f2df-45a4-9b43-06fd9bf23973.png)
+![resources-modes-units (1).png](/cms_trial/assets/1beb8452-fda3-4a38-a6d9-cd8edfa1a4ed.png)

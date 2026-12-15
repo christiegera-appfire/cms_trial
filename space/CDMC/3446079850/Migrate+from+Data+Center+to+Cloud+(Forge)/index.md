@@ -40,13 +40,17 @@ Use the minimum CDM Data Center version that matches your Confluence Data Center
 
 | **Component** | **Included in migration** | **Details** |
 | --- | --- | --- |
-| Global workflows | ✅ | Translated to cloud-compatible equivalents |
-| Space workflows | ✅ | Label conditions and invert labels preserved |
-| Current workflow state | ✅ | State, expiration date, approvers, approval statuses |
-| Workflow parameter values (space-level) | ✅ | Migrated with the workflow |
-| Document metadata and page parameters | ✅ | Migrated automatically via CCMA |
-| User and group references | ✅ | Mapped to Cloud user IDs automatically |
-| Page workflows | ❌ | Must be consolidated as space workflows before migration (see Step 2) |
+| Global workflows | ✅ | Translated to cloud-compatible equivalents. |
+| Space workflows | ✅ | Label conditions and invert labels are preserved. |
+| Workflow triggers | ✅ | Additional trigger events are supported, including label-added, label-removed, approval, rejection, and content update events. |
+| Workflow trigger conditions | ✅ | Additional label conditions and multiple-value comparisons are supported. |
+| Approval settings | ✅ | Additional reviewer and assigner settings, including eligible and excluded users and groups, are migrated. |
+| Value references | ✅ | Supported Data Center value references are automatically translated into cloud variables. |
+| Current workflow state | ✅ | State, expiration date, approvers, and approval statuses. |
+| Workflow parameter values (space-level) | ✅ | Migrated with the workflow. |
+| Document metadata and page parameters | ✅ | Migrated automatically via CCMA. |
+| User and group references | ✅ | Mapped to cloud IDs automatically. |
+| Page workflows | ❌ | Must be consolidated as space workflows before migration (see Step 2). |
 
 ---
 
@@ -75,9 +79,9 @@ Go to **Confluence Global Administration** > **Comala Document Management** > **
 - **Space Workflows Report**: lists global and space workflows across your instance.
 - **Page Workflows Report**: lists page workflows that need consolidation before migration.
 
-![Migration CDM Usage page showing the available migration reports, including Space Workflows and Page Workflows.](/cms_trial/assets/553a1960-80b1-48f0-b887-c236025a8b52.png)
+![Migration CDM Usage page showing the available migration reports, including Space Workflows and Page Workflows.](/cms_trial/assets/cb35b292-0b2d-4211-bd31-7e0aeced98e9.png)
 
-Some workflow features work differently in the cloud. Use the [Workflow Translator for Cloud](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649924970) tool in your Data Center app to preview how each workflow translates to cloud-compatible JSON. This helps you identify any elements that will be adapted or removed during migration.
+Some workflow features work differently in cloud. Use the [Workflow Translator for Cloud](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649924970/Workflow+translator+for+cloud?utm_source=chatgpt.com) tool in your Data Center app to preview how each workflow translates to cloud-compatible JSON. The preview helps you identify supported workflow elements, elements that are adapted during migration, and elements that are omitted.
 
 For details on which elements are translated and which aren't, see [Workflow elements translated from Data Center](/cms_trial/space/CDMC/2232485018/Workflow+elements+translated+from+data+center/).
 
@@ -95,16 +99,16 @@ To generate the page workflows report:
 
 1. Go to **Space tools** at the bottom-left corner of the page and select **Document management.**
 
-   ![Space tools menu showing the Document management option.](/cms_trial/assets/4898cf9a-1ffa-4f91-bf0c-4125ccc67983.png)
+   ![Space tools menu showing the Document management option.](/cms_trial/assets/d67aaa0b-ef8e-42e8-9b96-4be64331fee6.png)
 2. Navigate to the *Document Management* tabandchoose **Page Workflows** from thedropdown menu.
 
-   ![Document Management tab showing the Page Workflows option selected.](/cms_trial/assets/114bad3e-6d20-404d-a97e-db811ec03db5.png)
+   ![Document Management tab showing the Page Workflows option selected.](/cms_trial/assets/10c7c35c-5988-4614-91c0-308d043cde17.png)
 3. For each page workflow, select **Consolidate** from the **Actions** menu.
 
-   ![Document Management Dashboard showing the Consolidate action in the Actions menu.](/cms_trial/assets/9fee8914-2a55-4bfc-a459-4416787b9270.png)
+   ![Document Management Dashboard showing the Consolidate action in the Actions menu.](/cms_trial/assets/1196bc95-7aa3-426d-a9ed-fc5a73516339.png)
 4. Enter a label string; this becomes the content label filter.
 
-   ![Consolidate workflow dialog showing the label field with a label string.](/cms_trial/assets/dbcdc736-4f9d-4dcd-b827-c6044b2c586d.png)
+   ![Consolidate workflow dialog showing the label field with a label string.](/cms_trial/assets/18faf7a7-7c5a-4e53-8164-e33c679db1a9.png)
 
 The page workflow is removed from individual pages and added as a space workflow with the label condition.
 
@@ -128,13 +132,13 @@ To assess your apps:
 
 1. Go to **Confluence Global Administration** > **Migration Assistant** in your Data Center instance.
 
-   ![Confluence Global Administration showing the Migration Assistant page.](/cms_trial/assets/20b5e230-b90f-4e5f-96f5-cf6b557546bd.png)
+   ![Confluence Global Administration showing the Migration Assistant page.](/cms_trial/assets/05f9a3ad-91d4-40b3-9475-28a294382cb7.png)
 2. Click **View app assessment** under *Assess your apps.*
 
-   ![Migration Assistant showing the View app assessment option.](/cms_trial/assets/3b99376f-a400-46a5-ada4-157030c52b09.png)
+   ![Migration Assistant showing the View app assessment option.](/cms_trial/assets/56ec3b9d-48c0-4266-909d-471011e6fe38.png)
 3. Set Comala Document Management as **Needed in Cloud** using the Decision menu.
 
-   ![App assessment page showing Comala Document Management marked as Needed in Cloud.](/cms_trial/assets/a9a0e887-aa95-4d25-b231-932d79e26a5e.png)
+   ![App assessment page showing Comala Document Management marked as Needed in Cloud.](/cms_trial/assets/f0e0d980-e4a9-405b-bbf3-b86897f4707b.png)
 
 1. Review other apps for cloud availability.
 2. Click **Done.**
@@ -147,33 +151,33 @@ To prepare your apps,
 
 1. Click **Begin preparing** under *Prepare your apps* in the Migration assistant page.
 
-   ![Migration Assistant showing the Begin preparing option.](/cms_trial/assets/86a6884b-15a0-4b12-b6af-007a4822476d.png)
+   ![Migration Assistant showing the Begin preparing option.](/cms_trial/assets/6531e52b-3bb6-45a4-8b43-60e50e6a802c.png)
 2. Connect to your Cloud site and click **Continue**.
 3. **Install** apps marked as Needed in Cloud.
 4. **Agree to app migration** to allow the CCMA to transfer app data. Click **Done**.
 
-   ![App preparation page showing the Agree to app migration step before continuing.](/cms_trial/assets/c610200f-eda3-4e5f-a165-bd6e45669c6d.png)
+   ![App preparation page showing the Agree to app migration step before continuing.](/cms_trial/assets/cee2c082-182c-4abb-9569-52f51fd279b8.png)
 
 ### Review users and email domains
 
 1. Click **Review all email domains** in the *Migration Assistant Home.*
 
-   ![Migration Assistant showing the Review all email domains option.](/cms_trial/assets/9cad277b-5a64-4d10-8b12-02fa4b93e450.png)
+   ![Migration Assistant showing the Review all email domains option.](/cms_trial/assets/9524aea4-f197-4ebd-819a-5f5964243d6b.png)
 2. Confirm all email addresses are valid and unique.
 3. Set email domains as trusted or blocked. Review and click **Done**.
 
-   ![Email domain review page showing trusted and blocked domain settings.](/cms_trial/assets/05b13a1b-66a2-427d-8ebf-a5e3ffe9c1f4.png)
+   ![Email domain review page showing trusted and blocked domain settings.](/cms_trial/assets/5185767a-599c-4950-826e-1694650fa62a.png)
 
 ### Create and configure a migration plan
 
 1. Select **Migrate your data** on the *Migration Assistant* homescreen.
 2. Click **Continue with Migration Assistant.**
 
-   ![Migration Assistant showing the Continue with Migration Assistant button.](/cms_trial/assets/ca7620c5-0691-4889-b29d-ea1612428e0f.png)
+   ![Migration Assistant showing the Continue with Migration Assistant button.](/cms_trial/assets/7622b777-c388-47d9-9a3b-eca5cd70c2d1.png)
 
 1. Click **Connect to Cloud.**
 
-   ![How it works page showing the migration steps and the Connect to Cloud button.](/cms_trial/assets/cceef217-365b-4f8a-b551-9c445e174d9f.png)
+   ![How it works page showing the migration steps and the Connect to Cloud button.](/cms_trial/assets/289bdbb3-6649-47a0-a2f2-ceb4191aeec1.png)
 
 1. In the *Connect to your Cloud site* page:
 
@@ -183,11 +187,11 @@ To prepare your apps,
 - **Select spaces** to include in your migration.
 - **Choose what to migrate**: spaces, pages, attachments, users, groups, and vendor apps.
 
-![Connect to your Cloud site page showing migration name, stage, destination site, and space selection.](/cms_trial/assets/2665b326-ec0e-4d6d-87c4-7f387db9a499.png)
+![Connect to your Cloud site page showing migration name, stage, destination site, and space selection.](/cms_trial/assets/a662380e-f0d5-4929-9e55-ba902d766fdf.png)
 
 1. Review and click **Check for errors**.
 
-![Migration summary page showing the Check for errors option before validation.](/cms_trial/assets/686d6d20-2a70-4241-b272-441723024c69.png)
+![Migration summary page showing the Check for errors option before validation.](/cms_trial/assets/e87c58f9-8729-4378-bd68-70439dc0eec8.png)
 
 ### Run pre-migration checks
 
@@ -203,15 +207,15 @@ To run pre-migration checks,
 
 1. Click **Continue** in the *App vendor checks* page.
 
-![App vendor checks page showing the Continue button.](/cms_trial/assets/3e5b5505-002f-401a-8ba5-1ffeb6d38573.png)
+![App vendor checks page showing the Continue button.](/cms_trial/assets/4e1d4dfa-9a2d-4213-a630-4dd32ce9a7cd.png)
 
 1. In the pre-migration checks page, click **Review migration** if there are no blocking errors.
 
-![Pre-migration checks results showing Review migration when no blocking errors are found.](/cms_trial/assets/1c603ca1-d164-4e1e-aa33-f38f70ef2342.png)
+![Pre-migration checks results showing Review migration when no blocking errors are found.](/cms_trial/assets/a9ae6008-c5c8-4135-b8a8-15ff17971871.png)
 
 1. With no blocking errors, choose **Run now** to start or **Save** the plan to run later.
 
-![Migration review page showing the Run now and Save options.](/cms_trial/assets/6c8565b8-a02a-4c54-8367-343fce5ab031.png)
+![Migration review page showing the Run now and Save options.](/cms_trial/assets/6afc434e-93eb-4c6b-bf55-b479da080686.png)
 
 Data is migrated in this order:
 
@@ -231,7 +235,7 @@ You can do the following:
 - See the status of each batch (Succeeded / Failed).
 - **Retry only failed batches**: successfully migrated data is retained.
 
-![Migration Dashboard showing batch progress and migration status for each batch.](/cms_trial/assets/3e5bdc71-900d-4681-9ecf-dbad8309005c.png)
+![Migration Dashboard showing batch progress and migration status for each batch.](/cms_trial/assets/32cc97f7-2313-45f2-8808-2b9222d70ef6.png)
 
 There is no need to restart the entire migration or clear cloud data if a batch fails.
 
@@ -245,7 +249,7 @@ In the Migration logs dashboard, you can:
 - Review completed migrations with status badges (SUCCESS / FAILED).
 - Search by migration name, transfer name, or status.
 
-![Migration Logs page showing active and completed migrations with searchable status information.](/cms_trial/assets/3f968ddb-a7fb-4b09-83b4-58e7413ef4a7.png)
+![Migration Logs page showing active and completed migrations with searchable status information.](/cms_trial/assets/29e53b34-65ab-426a-9b6b-0c2b782ef740.png)
 
 ---
 
@@ -262,7 +266,7 @@ You can also edit pages to add the [Document metadata macro](https://appfire.atl
 
 Reapply workflows in each space using the app space settings.
 
-![Space Workflows tab showing where to enable or manage workflows after migration.](/cms_trial/assets/bfcdf3b9-0f70-4952-82c2-f8e3446a4218.png)
+![Space Workflows tab showing where to enable or manage workflows after migration.](/cms_trial/assets/b6c50634-e46d-4b30-bfb2-9b4f341010ba.png)
 
 Refer to [Apply workflows at the space level](/cms_trial/space/CDMC/2193033075/At+space+level/) for more details
 
@@ -271,8 +275,10 @@ Refer to [Apply workflows at the space level](/cms_trial/space/CDMC/2193033075/A
 Some workflows might have been identified as not fully cloud-compatible during the **Migration Assistant** vendor app checks or when using the Workflow Translator for Cloud tool. Review and edit these workflows to ensure the functionality meets your needs in Confluence Cloud:
 
 - Open each flagged workflow in the **visual editor** or **code editor**
-- Review workflow triggers. The Cloud supports a different set of trigger events and actions. You might need to update [workflow trigger events](/cms_trial/space/CDMC/2193950329/Trigger+events/) or [workflow trigger actions](/cms_trial/space/CDMC/2193950329/Trigger+events/).
-- Check for triggers with empty actions (unsupported actions were omitted during translation)
+- **Review workflow triggers:** Cloud supports a different set of trigger events, conditions, and actions. Trigger events without a corresponding cloud event are not migrated.
+- **Check unsupported conditions and actions:** If a trigger contains an unsupported condition, the entire trigger is omitted from the translation, and a migration message explains why. If a trigger contains an unsupported action, only that action is omitted. Review the translated workflow and add or update trigger actions as needed.
+- **Review approval settings:** Check the migrated reviewer and assigner restrictions. If an approval does not allow reviewer assignment, its assigner restrictions are copied during migration but are not enforced in cloud. Review the migration warning and adjust the approval settings if needed.
+- **Review value references:** Supported Data Center value references are automatically translated into cloud variables. References without a cloud equivalent remain unchanged and are reported as unmapped value references. Review these references in your migrated workflows and replace or remove unsupported references as needed. See [Migrate data center value references to cloud](/cms_trial/space/CDMC/3844177948/Migrate+data+center+value+references+to+cloud/) for details.
 
 See: [Workflow elements translated from Data Center](/cms_trial/space/CDMC/2232485018/Workflow+elements+translated+from+data+center/)
 
@@ -283,13 +289,13 @@ If any documents have mismatched workflow states:
 - **Per page**: use the Workflow State Dialog on each document.
 - **In bulk**: Use the space settings to initialize states for all documents with an active workflow.
 
-  ![Space workflow settings showing the option to initialize workflow states.](/cms_trial/assets/8030c23d-7c0d-416b-b033-64522a4ca555.png)
+  ![Space workflow settings showing the option to initialize workflow states.](/cms_trial/assets/078035db-b75f-4a3b-8b07-c33ca9fee0c2.png)
 
 ### Verify metadata
 
 Metadata is migrated automatically. To display it on a page, add the **Document Metadata Get** macro and specify the metadata name.
 
-![Page showing the Document Metadata Get macro used to display migrated metadata.](/cms_trial/assets/4834328d-977d-4626-8145-dae516f939ac.png)
+![Page showing the Document Metadata Get macro used to display migrated metadata.](/cms_trial/assets/a6e4fbb7-0972-40d4-8823-09a3235f510e.png)
 
 The following types are preserved:
 
@@ -308,7 +314,7 @@ The Document Activity report on each migrated page shows the full workflow activ
 The current Cloud version introduces capabilities that were not available in the previous version:
 
 - **Workflow Version Control**: [Global Workflows](/cms_trial/space/CDMC/2276786309/Global+workflows/) now keep a full version history. Administrators can view and revert to previous versions.
-- **Advanced Approvals**: redesigned approval builder with participation requirements (all, minimum participants) and decision types (unanimity, majority, minimum approvals/rejections).
+- **Advanced Approvals**: configure approval participation requirements and decision types, pre-assign reviewers, control who is eligible or excluded from reviewing, and restrict who can assign reviewers using eligible and excluded assigner settings.
 - **Manual state override**: administrators can force a document into any workflow state, bypassing standard transitions. Overrides are logged in Document Activity.
 - **Document Report CSV export**: export the space-wide Document Report with full metadata.
 - **Document Activity CSV export**: export activity logs. State expiration events are now recorded.

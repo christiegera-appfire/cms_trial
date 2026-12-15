@@ -19,5 +19,6 @@ This page provides a brief overview of the release notes for individual releases
 
 | **Title** | **Release date** | **Highlights** |
 | --- | --- | --- |
+| [Release notes 4.0.6 and 3.1.6](https://appfire.atlassian.net/wiki/spaces/PP/pages/edit-v2/4015194569?draftShareId=b5f35744-fc77-4cfb-b4c2-6cc14f690b71) | December 15, 2026 | - Bug fixes for mobile app connections, card deck updates, and renamed project keys - Security fixes |
 | [Release notes 4.0.2 and 3.1.2](https://support.appfire.com/space/PP/3426058544/Release+notes+4.0.2+and+3.1.2) | July 2, 2026 | - Bug fixes for polling mode session state and replay behavior |
 | [Release notes 3.0.53](/cms_trial/space/PP/1336443112/Release+notes+3.0.53/) | October 11, 2024 | - "Last used" filter added |

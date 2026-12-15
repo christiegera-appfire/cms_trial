@@ -21,8 +21,8 @@ Rich Filters supports migrating app data from one data location to another, so y
 Each realm is a geographical area containing specific Amazon Web Services (AWS) regions where your data can be hosted. Rich Filters currently offers these realms:
 
 - **Global:** Your in-scope data is hosted in realms determined by Atlassian. Data can be moved between realms as needed to ensure optimal performance and availability.
-- **US:** In-scope data is hosted in the US East and US West AWS regions.
-- **EU:** In-scope data is hosted in AWS regions within the European Union, currently Frankfurt and Dublin.
+- **US:** In-scope data is hosted in the US East.
+- **EU:** In-scope data is hosted in AWS regions within the European Union, currently Frankfurt.
 
 #### Realm persistence helps maintain your app's data location when you uninstall and reinstall Rich Filters.
 

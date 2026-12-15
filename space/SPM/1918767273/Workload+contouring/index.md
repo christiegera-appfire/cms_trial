@@ -21,23 +21,27 @@ You can set a workload contouring mode of a task to:
 - Back-loaded
 - Manual
 
+The workload contouring aggregation matches the Resource’s module timeline aggregation, such as daily, weekly, monthly, etc.
+
+![Resources module timeline aggregation matches workload contouring aggregation.](/cms_trial/assets/4b39e1f0-14b8-4019-b457-81ec93dae287.png)
+
 ### Auto flat mode
 
 The **flat mode** means that if a task duration lasts for five days and the original estimate to complete the work is 20 hours, the assignee's effort is distributed evenly. For example, 20 hours spread over five days results in 4 hours of work per day. This mode is shown on the Gantt chart in the Resources panel. If you adjust the task duration, the effort will be reallocated evenly.
 
-![workload-counturing.png](/cms_trial/assets/f7386bae-7103-4068-ad39-5b36c875e971.png)
+![workload-counturing.png](/cms_trial/assets/dd245a2c-7bf8-4d73-a041-5aea95e6651e.png)
 
 ### Auto front-loaded mode
 
 In **front-loaded** mode, additional effort is progressively allocated from the task's start date. The assignee is assigned as many hours per day as their capacity permits (for example, 8 hours per day) until the total effort is fully distributed.
 
-![workload-countouring-front-loaded.png](/cms_trial/assets/c1aca00e-74c1-4341-a7b9-39a208bb49de.png)
+![workload-countouring-front-loaded.png](/cms_trial/assets/61276997-b3b4-4ba9-a35b-9442b5ef3ec0.png)
 
 ### Auto back-loaded mode
 
 In the **back-loaded mode**, extra effort is gradually added, beginning at the task's end date. The assignee is assigned as many hours per day as their capacity allows (for example, 8 hours), going backward until the estimate is fully allocated.
 
-![countouring-back-loaded.png](/cms_trial/assets/d4116812-a570-4e0a-b705-c4ac0ef808a7.png)
+![countouring-back-loaded.png](/cms_trial/assets/5eecab53-7d5f-4620-b6ae-97a9bfe22c50.png)
 
 ### Manual contouring mode
 
@@ -51,7 +55,7 @@ This feature offers flexibility and helps ensure you can achieve the desired all
 
 See the video on how to manually adjust workload contour.
 
-![workload-countouring-manual.png](/cms_trial/assets/9ad9c718-d254-44ac-b0aa-7fbdc4309d50.png)
+![workload-countouring-manual.png](/cms_trial/assets/976d67ed-8fe2-4da6-99c8-1bc1d10c7251.png)
 
 ## Edit workload contouring
 

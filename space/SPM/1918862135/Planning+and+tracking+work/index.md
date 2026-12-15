@@ -89,3 +89,11 @@ In this section, you can find the warning messages that can appear in the app. T
 A marker is a cross-module feature that highlights key dates—like events or deadlines—and serves as a reminder for those that require special attention.
 
 [**Read more**](/cms_trial/space/SPM/1918699490/Markers/)
+
+---
+
+## Data quality
+
+The data quality scanner in the Data Quality tab in the Infobar automatically audits your Gantt schedule against established governance standards, catching scheduling conflicts, broken dependencies, and incomplete metadata before they derail delivery.
+
+[**Read more**](/cms_trial/space/SPM/4014211402/Data+quality+(Infobar)/)
