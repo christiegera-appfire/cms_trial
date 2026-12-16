@@ -1,4 +1,4 @@
-# Release notes December 2026
+# Release notes 7 December 2026
 
 **Release date**: December 7, 2026
 

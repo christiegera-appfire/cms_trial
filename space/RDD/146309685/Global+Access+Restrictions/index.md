@@ -34,8 +34,8 @@ Enable AI Beta to allow users to use AI dashboard insights. This setting is on b
 
 ### Subscriptions
 
-- Turn on **Require a password for email subscriptions** to ensure all subscriptions are password proetected.
-- If you turn on **Allow AI insights in subscriptions**, users can add an AI summary to the subscription emails when they create a subscription. This setting is off by default.
+- Turn on **Require a password for email subscriptions** to ensure all subscriptions are password-protected.
+- If you turn on **Allow AI insights in subscriptions**, users can add an AI summary to the subscription emails when they create a subscription. This setting is on by default.
 
 ## Related pages
 

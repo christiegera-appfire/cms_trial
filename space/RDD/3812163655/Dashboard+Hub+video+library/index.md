@@ -4,6 +4,7 @@ On this page, you’ll find a collection of video tutorials covering available f
 
 | **Feature** | **Video** |
 | --- | --- |
+| [Dashboard Hub Copilot](/cms_trial/space/RDD/3860365399/AI+Copilot+and+Insights/) |  |
 | [Dashboard Hub audit log](/cms_trial/space/RDD/3659464768/Dashboard+Hub+audit+log/) |  |
 | [Worklog Insights gadet](/cms_trial/space/RDD/2987327745/Worklog+Insights/) |  |
 | [Gadget selector](/cms_trial/space/RDD/146309915/Dashboard+gadgets+-+KPIs+and+metrics/) |  |
