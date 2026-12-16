@@ -41,11 +41,11 @@ Upon successful creation, an *Issue created successfully* message is shown.
 
 ### Tiles view
 
-![2026-01-16_09-58-41.png](/cms_trial/assets/1607b4bd-0b21-4589-a34e-400c9ff3c970.png)
+![Success message after creating a Jira issue from Salesforce in Connector for Salesforce and Jira (Cloud) tiles view.](/cms_trial/assets/1607b4bd-0b21-4589-a34e-400c9ff3c970.png)
 
 ### Table view
 
-![2026-01-16_09-59-11.png](/cms_trial/assets/f3d5bd84-6a73-4da3-87f9-5d27f6f50c8b.png)
+![Success message after creating a Jira issue from Salesforce in Connector for Salesforce and Jira (Cloud) table view.](/cms_trial/assets/f3d5bd84-6a73-4da3-87f9-5d27f6f50c8b.png)
 
 ## Notes on supported fields
 

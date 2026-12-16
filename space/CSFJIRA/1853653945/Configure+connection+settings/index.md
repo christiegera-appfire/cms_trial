@@ -14,7 +14,7 @@ Make sure you have:
 1. Select **Apps** from the left sidebar in Jira.
 2. Next to *Connector for Salesforce,* click **Menu** (▢) > **App settings**.
 
-   ![Appsettings.png](/cms_trial/assets/01d3c642-d271-44b4-b808-f67febaa8cb2.png)
+   ![Jira app menu showing App settings option next to Connector for Salesforce.](/cms_trial/assets/01d3c642-d271-44b4-b808-f67febaa8cb2.png)
 3. Under *Connector for Salesforce*, click **Connections**.
 4. Select a connection, then click **Configure**.
 
@@ -48,7 +48,7 @@ For more information, see [Configuring Field Displays and accessing the Details
 
 ## Jira Notification Settings
 
-![contentId-1853653945](/cms_trial/assets/6ee65969-6fc6-483d-bcfe-1c38a483e6b6.png)
+![Jira Notification Settings screen in Connector for Salesforce and Jira configuration.](/cms_trial/assets/6ee65969-6fc6-483d-bcfe-1c38a483e6b6.png)
 
 These settings enable the configuration of notifications when a comment is added for Jira users in a Salesforce Case.
 
@@ -65,7 +65,7 @@ For more information, see [Configuring email notifications to notify Jira users
 
 ## Connection Settings
 
-![contentId-1853653945](/cms_trial/assets/fd30c322-bfcc-4564-ad2f-6bff3cbd107a.png)
+![Connection Settings panel with notification configuration options in Connector.](/cms_trial/assets/fd30c322-bfcc-4564-ad2f-6bff3cbd107a.png)
 
 Enable or disable the **Connection Settings** options:
 
@@ -93,7 +93,7 @@ If enabled, active [assignment rules](https://help.salesforce.com/articleView?id
 
 ## Attachment Settings
 
-![contentId-1853653945](/cms_trial/assets/1296ecd6-a7fb-4508-a5b1-f7927f654f27.png)
+![Attachment Settings with active assignment rules option for Case and Lead objects.](/cms_trial/assets/1296ecd6-a7fb-4508-a5b1-f7927f654f27.png)
 
 For more information about file attachments, view [Working with attachments](/cms_trial/space/CSFJIRA/1754432218/Work+with+attachments/).
 
@@ -141,13 +141,13 @@ With Lightning Experience, the way you can view Chatter feeds is different. For 
 
 If enabled, this option can help improve performance by fine-tuning the JQL query that retrieves Salesforce and Jira associations, where it will be limited to projects with active binding. This option is disabled by default because the issue usually only affects projects with a very large number of Jira issues (around 5,000 or more).
 
-![Query Optimization.png](/cms_trial/assets/236d3914-7e4c-48d8-948c-de0210a958dc.png)
+![Query Optimization option for JQL refinement in Connector for Salesforce and Jira.](/cms_trial/assets/236d3914-7e4c-48d8-948c-de0210a958dc.png)
 
 ## Default Presets
 
 These settings allow admins to set defaults for what happens when a user creates or associates a Jira Issue/Salesforce Object.
 
-![Default presets.png](/cms_trial/assets/90b8e082-b203-4058-b67c-9d628258b015.png)
+![Default Presets settings panel for Jira Issue and Salesforce Object creation.](/cms_trial/assets/90b8e082-b203-4058-b67c-9d628258b015.png)
 
 ### Limit the "Associate" feature to project / issue type with binding only
 
@@ -203,7 +203,7 @@ Available Values:
 
 Before you start [creating Jira work items](/cms_trial/space/CSFJIRA/3091792703/Create+a+Jira+work+item+from+Salesforce/) from Salesforce, you can choose how to display the multiline fields editor in the **Create Jira issue** window. By default, all multiline fields use a rich text editor. If you prefer plain text formatting, you can disable the rich text editor, and the plain text setting will apply to all Jira work items you create from Salesforce.
 
-![rich text setting.png](/cms_trial/assets/0378754e-393b-410d-91f5-79793f07bca7.png)
+![Rich text setting toggle for multiline fields editor in Create Jira issue window.](/cms_trial/assets/0378754e-393b-410d-91f5-79793f07bca7.png)
 
 ## Apply changes
 

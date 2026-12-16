@@ -16,10 +16,10 @@ Make sure you have:
 3. Under *Connector for Salesforce*, click **Connections**.
 4. Choose your **Connection**, then click the **three dot menu** (▢) > **API Access Token.**
 
-   ![API access token.png](/cms_trial/assets/b7909149-751e-4beb-93fc-e858122a3cf6.png)
+   ![Connection menu in Connector for Salesforce and Jira with API Access Token option.](/cms_trial/assets/b7909149-751e-4beb-93fc-e858122a3cf6.png)
 5. For the REST API token, select the token lifespan. (**15 minutes to 365 days**).
 
-   ![image-20250224-142516.png](/cms_trial/assets/91c0b66c-9b06-4f32-87db-ce501f85aff5.png)
+   ![REST API token lifespan selection dialog with 15-minute to 365-day range options.](/cms_trial/assets/91c0b66c-9b06-4f32-87db-ce501f85aff5.png)
 6. Copy the generated **REST API token**.
 7. Use the REST token for API requests.
 
@@ -35,7 +35,7 @@ Make sure you use the proper Connector for Salesforce and Jira Cloud instance UR
    2. In Jira, go to **Apps** > **Connector for Salesforce Menu** (▢) > **App settings** > **Connections**.  
       Make sure you do this *after* opening the developer tools in the previous step. The tools only capture network traffic from the moment they're opened, so opening them beforehand is essential.
 
-      ![connect.png](/cms_trial/assets/a3a9c349-81a5-4942-8ae5-6c9ac703ca18.png)
+      ![Jira Apps menu showing Connector for Salesforce and Jira and Connections setting.](/cms_trial/assets/a3a9c349-81a5-4942-8ae5-6c9ac703ca18.png)
    3. Go to the **Network** tab, and search for `/addon/api/connection` in the **Filter** field.
    4. Look for the **Requests URL** to find either:
 
@@ -43,7 +43,7 @@ Make sure you use the proper Connector for Salesforce and Jira Cloud instance UR
       - eu-sfjc.integration.appfire.app
    5. Copy the URL you found and use it for your API authentication setup.
 
-      ![developer tools.png](/cms_trial/assets/79cc8083-0859-4062-91c8-d1f55e0df0bd.png)
+      ![Developer tools showing captured network traffic URL for API authentication setup.](/cms_trial/assets/79cc8083-0859-4062-91c8-d1f55e0df0bd.png)
 
 ```text
 // API Access Token from authorized connection on the configuration page

@@ -45,10 +45,10 @@ By default the fields are empty, but they will be populated when the Jira Issue 
 
 1. Open a Jira issue from a project that is bound with Salesforce. You can see the **Associations**and **Associations Count**fields are empty.
 
-   ![contentId-3092219354](/cms_trial/assets/9464d33e-1dde-4470-bc96-7d5843de54a5.png)
+   ![Jira issue detail showing empty Associations and Associations Count fields in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/9464d33e-1dde-4470-bc96-7d5843de54a5.png)
 2. If they are already populated, go to the next step. Otherwise, to populate those fields, check out [Configuring an association](/cms_trial/space/CSFJIRA/3091956652/Configure+an+association/) on how to create an association between Jira issues and Salesforce.
 
-   ![screenshot of populated fields,](/cms_trial/assets/c85fb7d6-87e8-4307-8913-4b184c3f3cad.png)
+   ![Jira issue detail with populated Associations and Associations Count fields in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/c85fb7d6-87e8-4307-8913-4b184c3f3cad.png)
 
 If the association has been created before this feature was implemented, the Associations and Association Count fields will still be empty despite having an association. You will have to [Create a Salesforce record from Jira](/cms_trial/space/CSFJIRA/3091465546/Create+a+Salesforce+record+from+Jira/) or [Configure a new association with a Salesforce](/cms_trial/space/CSFJIRA/3091956652/Configure+an+association/) record.
 
@@ -59,13 +59,13 @@ We recommend unlinking the existing association and linking it back again to tri
 1. In Jira, select **Filters** > select **Advanced issue search**.
 2. Next, select **More**> check **Associations** and **Association Count** options. Filter the other fields relevant to your report.
 
-   ![screenshot of Associations and Association Count options](/cms_trial/assets/dd78b7bd-ce35-4e01-aa7d-45dd637eceb2.png)
+   ![Jira filter options menu with Associations and Association Count checkboxes selected in Connector for Salesforce and Jira.](/cms_trial/assets/dd78b7bd-ce35-4e01-aa7d-45dd637eceb2.png)
 3. Search for work item associated with a Salesforce record with a specific Object ID.
 
-   ![Screenshot of Search for work items with association](/cms_trial/assets/35cd4d85-2e52-4265-9e41-946eaed62ba4.png)
+   ![JQL query searching for Jira work items associated with a specific Salesforce Object ID in Connector for Salesforce and.](/cms_trial/assets/35cd4d85-2e52-4265-9e41-946eaed62ba4.png)
 4. Search for work items with specific counts of association.
 
-   ![Screenshot of Search for work items association count](/cms_trial/assets/d4ddc1f5-7f63-49f3-81a3-4aebede86ff8.png)
+   ![JQL query filtering Jira work items by specific association count in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/d4ddc1f5-7f63-49f3-81a3-4aebede86ff8.png)
 
 ## Related information
 

@@ -72,7 +72,7 @@ Update the necessary user to have **"Edit Issue"** permission in the project.
 4. Click on **Actions > Edit Permissions**.
 5. Find **Edit Issues** and click **Edit**.
 
-   ![image-20241217-073700.png](/cms_trial/assets/85c46353-2127-4067-9d66-db6a85435c7e.png)
+   ![Jira permission dialog showing Edit Issues option with Edit button.](/cms_trial/assets/85c46353-2127-4067-9d66-db6a85435c7e.png)
 6. Add the necessary user into the permission.
 
 For example:

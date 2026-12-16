@@ -37,7 +37,7 @@ The IT Responsiveness Tracker dashboard is a Salesforce dashboard built from fiv
 
 The data tells a clear story: three High-priority, dealer-facing work items have been Blocked for 28–42 days with no recent activity. Workload skews heavily toward a few engineers, and four work items have gone stale with no Jira updates in over a week. Managers can see exactly which work items are stuck, who owns them, and how long they’ve been waiting, all without leaving Salesforce or sending a single follow-up email.
 
-![image-20260610-074359.png](/cms_trial/assets/1f713604-bd3c-4836-ab31-2e73b1bf7b13.png)
+![Salesforce dashboard showing Jira priority, status, and workload data with blocked items and stale work.](/cms_trial/assets/1f713604-bd3c-4836-ab31-2e73b1bf7b13.png)
 
 ## Reports
 
@@ -87,11 +87,11 @@ Compare Target End Date vs. today. Chart % on-time vs. overdue by team, project,
 
 Every status change, comment, or field update in Jira flows into native Salesforce fields using automated field mapping and Auto Push. There are no manual steps once configured.
 
-![image-20260515-203052.png](/cms_trial/assets/05de8342-74fc-4eeb-b276-4ff6c5627abe.png)
+![Jira-to-Salesforce sync flow diagram showing field mapping and Auto Push of status and comment updates.](/cms_trial/assets/05de8342-74fc-4eeb-b276-4ff6c5627abe.png)
 
-![image-20260514-162715.png](/cms_trial/assets/ce149a5d-29eb-484a-8513-c59e2100873d.png)
+![Jira custom field icon or label representing Connector for Salesforce and Jira integration.](/cms_trial/assets/ce149a5d-29eb-484a-8513-c59e2100873d.png)
 
-![image-20260514-162725.png](/cms_trial/assets/fe77f137-c7a4-4ab2-8090-a946326f8eff.png)
+![Salesforce custom field icon or label showing synchronized Jira data in Connector for Salesforce and Jira.](/cms_trial/assets/fe77f137-c7a4-4ab2-8090-a946326f8eff.png)
 
 Comments sync separately from field mappings. When comment synchronization is enabled in the Connection settings, Jira comments appear as Case Comments on the linked Salesforce Case. Each comment includes the author name and timestamp. This is automatic, and no custom field is needed.
 

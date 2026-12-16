@@ -6,11 +6,11 @@ After the Salesforce package is installed successfully, clicking on the configur
 
 In Chrome:
 
-![contentId-3092056313](/cms_trial/assets/4a62282e-b907-4b0c-8210-7440b945522a.png)
+![Chrome browser error when accessing Connector for Salesforce and Jira package configuration.](/cms_trial/assets/4a62282e-b907-4b0c-8210-7440b945522a.png)
 
 In Firefox:
 
-![contentId-3092056313](/cms_trial/assets/ed5f74d7-1c1d-40af-a38a-6180dd9f6270.png)
+![Firefox browser security warning blocking access to Salesforce Package configuration in Connector for Salesforce and Jira.](/cms_trial/assets/ed5f74d7-1c1d-40af-a38a-6180dd9f6270.png)
 
 ## Environment
 
@@ -37,4 +37,4 @@ Not applicable.
 2. In the Clickjack Protection section, deselect **Enable clickjack protection for customer Visualforce pages with headers disabled**.
 3. Save your settings.
 
-   ![Enable Clickjack protection for customer Visualforce.png](/cms_trial/assets/a7f5d138-d797-43cb-ad21-e8720428c2d6.png)
+   ![Salesforce setting to enable Clickjack protection for Visualforce in Connector for Salesforce and Jira (Cloud) configuration.](/cms_trial/assets/a7f5d138-d797-43cb-ad21-e8720428c2d6.png)

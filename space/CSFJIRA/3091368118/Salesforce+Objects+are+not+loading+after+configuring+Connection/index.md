@@ -4,7 +4,7 @@
 
 After configuring the Salesforce Connection in JIRA, the Salesforce Objects are not loading:
 
-![contentId-3091368118](/cms_trial/assets/a76f41e5-8d7b-43f0-806e-cffdb2cb35ed.png)
+![Salesforce Objects not loading error in Connector for Salesforce and Jira (Cloud) after configuration.](/cms_trial/assets/a76f41e5-8d7b-43f0-806e-cffdb2cb35ed.png)
 
 ## Environment
 

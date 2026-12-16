@@ -2,7 +2,7 @@
 
 ## Summary
 
-![contentId-3091957372](/cms_trial/assets/f1409f1a-fb5b-48bc-aa05-c7dc61d562f8.jpg)
+![Error message URL No Longer Exists displayed when loading VisualForce page.](/cms_trial/assets/f1409f1a-fb5b-48bc-aa05-c7dc61d562f8.jpg)
 
 If you are getting a "URL No Longer Exists" error when trying to load Visualforce pages, you may need to check your security settings.
 
@@ -22,7 +22,7 @@ Clickjack Protection for Visualforce pages is enabled.
 
 Go to **Security Controls > Session Settings > Clickjack Protection** and make sure the following option is unchecked:
 
-![Enable Clickjack protection for.png](/cms_trial/assets/fdd249df-9eaf-4ba2-a284-0fa0d3eb5392.png)
+![Salesforce Security Controls Session Settings with Clickjack Protection unchecked.](/cms_trial/assets/fdd249df-9eaf-4ba2-a284-0fa0d3eb5392.png)
 
 ## Resolution
 

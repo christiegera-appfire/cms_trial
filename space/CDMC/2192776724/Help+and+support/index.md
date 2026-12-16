@@ -8,3 +8,4 @@
 - [Use the Comala Document Management App with Confluence Live Pages](/cms_trial/space/CDMC/2420670735/Use+the+Comala+Document+Management+App+with+Confluence+Live+Pages/)
 - [End of support for the Connect framework](/cms_trial/space/CDMC/3412264373/End+of+support+for+the+Connect+framework/)
 - [Workflow trigger action failures – error codes and solutions](/cms_trial/space/CDMC/3881926679/Workflow+trigger+action+failures+%E2%80%93+error+codes+and+solutions/)
+- [Why am I seeing a permission approval banner in Comala Document Management?](/cms_trial/space/CDMC/4022567094/Why+am+I+seeing+a+permission+approval+banner+in+Comala+Document+Management%3F/)

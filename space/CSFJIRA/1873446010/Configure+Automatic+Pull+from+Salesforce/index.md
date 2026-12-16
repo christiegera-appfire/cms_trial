@@ -30,7 +30,7 @@ Make sure you have:
 2. Under *Connector for Salesforce*, click **Connections**.
 3. On the *Salesforce Connections* window, navigate to the Connectionyou want to configure and click **Configure.**
 
-   ![image-20260916-113601.png](/cms_trial/assets/e3a89a00-b864-4740-a349-2f0dfb74403f.png)
+   ![Salesforce Connections window with Configure button for a selected connection.](/cms_trial/assets/e3a89a00-b864-4740-a349-2f0dfb74403f.png)
 4. On the*Connection Configuration* window, find the *Connection Settings* and enable the **Allow Automatic Pull** option.
 5. Make sure the **Allow Modification** option is enabled.
 

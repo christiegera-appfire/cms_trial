@@ -24,7 +24,7 @@ To sync the **Flagged** status into Salesforce, follow this approach:
    2. Map the custom Jira text field (for example, `Jira Flagged Status`) to the appropriate **Salesforce field** (for example, a text or boolean field).  
       Example mapping:
 
-      ![2025-09-24_07-34-11.png](/cms_trial/assets/4c93c670-3d53-480b-9e67-d6726dd76329.png)
+      ![Example field mapping between Jira Flagged Status and Salesforce text field.](/cms_trial/assets/4c93c670-3d53-480b-9e67-d6726dd76329.png)
 4. Configure **Value mapping** forthe **Flagged** field**.**
 
    1. Navigate to the **Field Mapping Configuration**.
@@ -58,7 +58,7 @@ To sync the **Flagged** status into Salesforce, follow this approach:
         - **Field**: **Flagged**
         - **Condition**: **is empty**
 
-          ![2025-09-23_14-19-49.png](/cms_trial/assets/8ecb663f-2cc2-45bd-ac46-50c39d53e096.png)
+          ![Condition rule set to is empty for syncing Jira Flagged status.](/cms_trial/assets/8ecb663f-2cc2-45bd-ac46-50c39d53e096.png)
       - **THEN: Add an action**: **Edit work item**: Select the Jira custom field and set the value to “no”
 
         ![Edit work item example](/cms_trial/assets/4c71f879-d8d3-4290-b279-05fd5efd22bd.png)

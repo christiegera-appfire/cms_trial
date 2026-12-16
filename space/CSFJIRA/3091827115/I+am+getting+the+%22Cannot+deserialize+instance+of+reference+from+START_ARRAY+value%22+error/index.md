@@ -4,7 +4,7 @@
 
 When creating a Salesforce Record from Jira, the user gets the "Error when trying to create Case: Cannot deserialize instance of reference from START\_ARRAY value [line:1, column:38]" error.
 
-![contentId-3091827115](/cms_trial/assets/9e069e69-4b96-45e0-88cf-0dcbb8c25cbd.png)
+![Error message when creating a Salesforce record from Jira citing deserialization failure on array reference.](/cms_trial/assets/9e069e69-4b96-45e0-88cf-0dcbb8c25cbd.png)
 
 ## Environment
 

@@ -18,7 +18,7 @@ If you encounter this error **while configuring a connection**, refer to <https:
 - The **Connector for Salesforce** panel is infinitely loading.
 - The browser network tab shows a `400 Bad Request` for the `associatedObjects` API endpoint.
 
-![image-20260728-000034.png](/cms_trial/assets/5cb02cdb-71bd-46bb-a03e-b664781c4772.png)
+![Browser network tab showing 400 Bad Request error for associatedObjects API endpoint in Connector for Salesforce and Jira.](/cms_trial/assets/5cb02cdb-71bd-46bb-a03e-b664781c4772.png)
 
 ## Cause
 
@@ -37,7 +37,7 @@ To resolve this, you must remove the problematic field from the Connection confi
 4. Click on the **Fields** button for that object.
 5. Review the field list and identify any invalid fields (shown in red), or fields that no longer exist in Salesforce.
 
-   ![image-20260728-001200.png](/cms_trial/assets/8f0a405b-e406-44ec-ad81-cdbb9da71744.png)
+   ![Connector for Salesforce and Jira panel showing field list with invalid fields highlighted in red.](/cms_trial/assets/8f0a405b-e406-44ec-ad81-cdbb9da71744.png)
 6. **Remove** the problematic field(s) from the selection.
 7. Click **Apply Changes** at the bottom of the configuration page to save.
 

@@ -76,7 +76,7 @@ This helps to verify that the added ID is the correct length.
    - Jira Cloud Rest of the World: `https://sfjc.integration.appfire.app/external/api/association?allowUpsert=true`
 2. In a new tab, navigate to **Jira > Apps > Connector for Salesforce > Connections** > click the 3 dots next to your connection > **API Access Token** > Select the **REST API token** lifespan and copy the token shown at the bottom.
 
-   ![image-20250722-141733.png](/cms_trial/assets/0bb9d925-afc2-4780-8ed1-4970e5ec48e4.png)
+   ![Connector for Salesforce and Jira API Access Token dialog showing REST API token lifespan options.](/cms_trial/assets/0bb9d925-afc2-4780-8ed1-4970e5ec48e4.png)
 3. Go back to the automation and in the *Headers* section, set the **Key** name as `Authorization`.
 4. Set the **Value** as `JWT <REST API Token>`
 5. Set the **HTTP Method** to `POST` and select the **Delay execution** option.
@@ -95,11 +95,11 @@ This helps to verify that the added ID is the correct length.
 
    The web request component up to this point looks like the following:
 
-   ![image-20250722-142144.png](/cms_trial/assets/065eb4d4-4606-4325-bd36-762548f24c8b.png)
+   ![Jira automation web request component configuration with headers, authentication, and body parameters.](/cms_trial/assets/065eb4d4-4606-4325-bd36-762548f24c8b.png)
 7. Click **Next** > **Add Component** > **THEN: Add an action** > **Re-fetch issue data**.  
    Overview of the final automation:
 
-   ![image-20250723-134035.png](/cms_trial/assets/f12c0b7d-26c8-48b3-8cda-69a568d468ee.png)
+   ![Jira automation workflow showing THEN action with Re-fetch issue data component.](/cms_trial/assets/f12c0b7d-26c8-48b3-8cda-69a568d468ee.png)
 
    Now, if you add the Salesforce Object ID within the Case ID field after creating a Jira issue, the automation associates that record with the created Jira issue.
 

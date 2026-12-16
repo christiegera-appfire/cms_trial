@@ -20,17 +20,17 @@ Note that **Request type fields** are only supported in Lightning Web Components
 1. In a Salesforce record, click **Associate/Create.**  
    The **Associate/Create Jira Issue** pop-up window appears.
 
-   ![image-20250605-055500.png](/cms_trial/assets/18a1a00d-46ff-4ba6-821f-703c625aede4.png)
+   ![Associate - Create Jira Issue pop-up for creating JSM request from Salesforce record.](/cms_trial/assets/18a1a00d-46ff-4ba6-821f-703c625aede4.png)
 2. Click **Create Jira Issue.**
 
-   ![req.png](/cms_trial/assets/b9ab737b-9ab2-4409-a389-eb711fd1e9f5.png)
+   ![Create Jira Issue dialog in Connector for Salesforce and Jira with request type selection.](/cms_trial/assets/b9ab737b-9ab2-4409-a389-eb711fd1e9f5.png)
 3. Select your **Project** and **Issue Type**. All field and value mappings set by your administrator will be used to create the issue.
 4. Select the **Request type** and enable the **Use Request type fields** toggle.
 
    - Click **Required Fields** and provide the required information.  
      The fields change depending on the configuration of the request type.
 
-     ![fields.png](/cms_trial/assets/a56e85d6-99c0-4dc1-b095-5f9a2a173552.png)
+     ![JSM required fields form populated with inputs based on selected request type.](/cms_trial/assets/a56e85d6-99c0-4dc1-b095-5f9a2a173552.png)
 5. Set the **Association Configuration**.   
    For detailed instructions, see [Associate a Jira Issue with a Salesforce record.](/cms_trial/space/CSFJIRA/3092284698/Associate+a+Jira+work+item+from+Salesforce+with+Jira+Issues+(NextGen)/)
 6. Click **Create**.  

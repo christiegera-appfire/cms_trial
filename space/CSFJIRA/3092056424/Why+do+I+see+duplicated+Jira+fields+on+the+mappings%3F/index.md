@@ -6,7 +6,7 @@ When you click **Mappings** in the Salesforce configuration page to map Jira fie
 
 When checking for the duplicate field in the [Custom field](https://support.atlassian.com/jira-software-cloud/docs/customize-an-issues-fields-in-team-managed-projects/?__hstc=72543820.f6d28dbcf919a81908b4de18f3e84150.1659559279276.1671207991541.1671221421386.153&__hssc=72543820.28.1671221421386&__hsfp=4274870856) section, the same field shows up only once.
 
-![contentId-3092056424](/cms_trial/assets/f210effd-9f24-41b6-a7cb-cfc244608dd8.png)
+![Connector for Salesforce and Jira (Cloud) custom fields section showing a single field entry, not duplicated.](/cms_trial/assets/f210effd-9f24-41b6-a7cb-cfc244608dd8.png)
 
 ## Answer
 

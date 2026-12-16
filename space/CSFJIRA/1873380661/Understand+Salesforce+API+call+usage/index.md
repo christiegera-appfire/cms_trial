@@ -11,10 +11,10 @@ As an admin, you can see API call usage from within Salesforce. This process all
 1. In Salesforce, go to **Settings** > **Setup**.
 2. In the sidebar, under *SETTINGS*, click **Company Settings** > **Company Information**.
 
-   ![2025-10-16_11-27-51.png](/cms_trial/assets/0d3501d3-cfcc-404c-942e-4428daf87242.png)
+   ![Salesforce Settings menu path to Company Information](/cms_trial/assets/0d3501d3-cfcc-404c-942e-4428daf87242.png)
 3. Under *Organization Detail*, you can see the number of API Requests for the past 24 hours.
 
-   ![64dcf649-7bf2-424e-9291-90a8be6be772.png](/cms_trial/assets/fc795b16-4224-456f-86f0-055a0b5c53a9.png)
+   ![Salesforce Organization Detail showing API Requests count for past 24 hours](/cms_trial/assets/fc795b16-4224-456f-86f0-055a0b5c53a9.png)
 
 ## Estimate Salesforce API call usage
 

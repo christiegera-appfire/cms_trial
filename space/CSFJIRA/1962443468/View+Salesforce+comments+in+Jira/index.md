@@ -9,15 +9,15 @@ Though pulled from Salesforce, these Salesforce Comments are not stored in Jira.
 1. Go to a Jira Issue with which you’ve already associated a Case.
 2. Scroll down and click the **Salesforce Comments** tab in the **Activity** section.
 
-![Salesforce comments.png](/cms_trial/assets/57c09814-cd93-42f0-940c-2eb2ae155b67.png)
+![Jira issue Activity section with Salesforce Comments tab selected.](/cms_trial/assets/57c09814-cd93-42f0-940c-2eb2ae155b67.png)
 
 If the associated **Salesforce Case** has any comments, they are shown here.
 
-![private comment.png](/cms_trial/assets/2f0de14d-41c1-4340-ab96-006023d7842f.png)
+![Salesforce comment displayed with Private tag in Jira Activity section.](/cms_trial/assets/2f0de14d-41c1-4340-ab96-006023d7842f.png)
 
 A Salesforce Comment is displayed with a tag to show whether it is **Private** or **Public**. Click the upper section of the *Salesforce Comment* to expand or contract the comment panel.
 
-![View Replies.png](/cms_trial/assets/e6cac35d-e951-49ce-9d3b-82199efb9c1a.png)
+![Salesforce comment with expandable section to show replies in Jira.](/cms_trial/assets/e6cac35d-e951-49ce-9d3b-82199efb9c1a.png)
 
 ## View Chatter (Case Feed) comments in Jira
 
@@ -33,13 +33,13 @@ You will see Chatter comments in Jira if:
 - The Chatter comment satisfies Jira comment privacy and hashtag filters set by your administrator.
 - The Chatter post is made in the Case object (another object is not supported).
 
-![contentId-1962443468](/cms_trial/assets/e5bc106f-4c67-4084-a7cb-9b3383817858.png)
+![Chatter post from Case object displayed in Jira.](/cms_trial/assets/e5bc106f-4c67-4084-a7cb-9b3383817858.png)
 
 ### Nested comments
 
 Replies posted to Case Feed (Chatter) comments are automatically nested in Jira but are expanded.
 
-![contentId-1962443468](/cms_trial/assets/d4e328c5-c13f-4f43-bc63-b2e487082930.png)
+![Nested Chatter comments displayed in Jira via Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/d4e328c5-c13f-4f43-bc63-b2e487082930.png)
 
 Click **View Replies** to expand all available replies from the Case Feed (Chatter) comments:
 

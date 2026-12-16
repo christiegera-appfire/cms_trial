@@ -13,7 +13,7 @@ The dropdown will not show if the Salesforce instance has only one Jira connecti
 
 1. Switching the connection will switch the content within the panel. A tick symbol indicates which Jira connection issues you are currently viewing. 
 
-   ![contentId-2258010468](/cms_trial/assets/7e6b11a4-cac0-4880-a84f-d984c64456cd.png)
+   ![Jira connection picker showing tick symbol next to active connection in Connector for Salesforce and Jira.](/cms_trial/assets/7e6b11a4-cac0-4880-a84f-d984c64456cd.png)
 
 ## Creating and associating Jira Issues in Salesforce
 

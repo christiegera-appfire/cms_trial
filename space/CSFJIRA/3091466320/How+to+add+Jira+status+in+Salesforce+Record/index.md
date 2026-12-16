@@ -19,7 +19,7 @@ The connector comes with the "Jira Issues" lightning component to show the list 
      
    Check the **Jira Issues** section of a linked Salesforce Record to check the changes. Example:
 
-   ![contentId-3091466320](/cms_trial/assets/cb840c8c-e1f4-490c-a6ea-1548fce7a585.png)
+   ![Jira Issues section in Salesforce record displaying Status field.](/cms_trial/assets/cb840c8c-e1f4-490c-a6ea-1548fce7a585.png)
 
    For more details about configuring the package: [Configuring settings in the Salesforce Package](/cms_trial/space/CSFJIRA/1873445530/Configure+settings+in+the+Salesforce+package/)
 
@@ -36,12 +36,12 @@ By mapping the two fields, when pushing the update of a Jira ticket to the Sales
 7. Click **Add**.
 8. Click on the"←" arrow to disable "Incoming Sync" as it is not supported.
 
-   ![02-How to add Jira status in Salesforce Record.png](/cms_trial/assets/efebd72f-3874-49ea-a493-8cd1a61fe742.png)
+   ![Left arrow toggle to disable Incoming Sync for Jira Status field mapping.](/cms_trial/assets/efebd72f-3874-49ea-a493-8cd1a61fe742.png)
 9. Save the settings.
 
 With this, when pushing the update to the associated Salesforce Record, the "Jira Status" field will be updated with the status.
 
-![03-How to add Jira status in Salesforce Record.png](/cms_trial/assets/ed71d8a9-a362-406c-a8d0-54f12c23f480.png)![04-How to add Jira status in Salesforce Record.png](/cms_trial/assets/7d145057-418e-487e-8cb6-b3d5be174eeb.png)
+![Field mapping configuration showing Jira Status syncing to Salesforce record.](/cms_trial/assets/ed71d8a9-a362-406c-a8d0-54f12c23f480.png)![Jira Status field update result after pushing changes to Salesforce record.](/cms_trial/assets/7d145057-418e-487e-8cb6-b3d5be174eeb.png)
 
 ## Disadvantage
 

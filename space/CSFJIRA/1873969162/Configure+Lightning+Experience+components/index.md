@@ -22,7 +22,7 @@ If the Salesforce domain has not been published yet,  custom components are not
 1. In your Salesforce, load a record page.
 2. Click **Settings** > **Edit Page**.
 
-   ![contentId-1873969162](/cms_trial/assets/df5193ac-7c64-46b6-9723-9f323001a494.png)
+   ![Salesforce Settings menu with Edit Page option for Lightning Experience configuration.](/cms_trial/assets/df5193ac-7c64-46b6-9723-9f323001a494.png)
 
    The Lightning App Builder loads.
 3. In the sidebar, scroll to the bottom to find the following two components:
@@ -30,7 +30,7 @@ If the Salesforce domain has not been published yet,  custom components are not
    - **Jira Comments**
    - **Jira Issues**
 
-     ![2025-10-15_13-25-21.png](/cms_trial/assets/b40129b0-3f61-4a72-9ef8-24ff12261ec3.png)
+     ![Lightning App Builder showing Jira Issues component in page layout editor.](/cms_trial/assets/b40129b0-3f61-4a72-9ef8-24ff12261ec3.png)
 4. Drag the components onto the desired location for your page layout.
 
    ![drag components to the desired location for your page layout](/cms_trial/assets/bb8458a2-b424-434f-a171-8cd1a089ec48.gif)

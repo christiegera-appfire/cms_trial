@@ -12,15 +12,15 @@ This guide will help you configure Connection search results by setting up what 
    ![Configure Connection](/cms_trial/assets/c17e4e28-7674-4e09-8351-357cefa37d20.png)
 5. Click **+Add Salesforce Object**.
 
-   ![Add Salesforce object.png](/cms_trial/assets/7c3c2163-4fd4-4854-9fca-732aa30c8e0e.png)
+   ![Add Salesforce Object button in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/7c3c2163-4fd4-4854-9fca-732aa30c8e0e.png)
 6. At the *Add Salesforce Object* window, select a Salesforce object type you want to make available in Jira.
 
-   ![contentId-1873347420](/cms_trial/assets/95e72ad3-a6a8-48d2-9af7-6d5c2912bba9.png)
+   ![Add Salesforce Object dialog to select object type.](/cms_trial/assets/95e72ad3-a6a8-48d2-9af7-6d5c2912bba9.png)
 7. Click **Next**.
 8. Select the **Salesforce Field** you want to add and click **Add.**   
    Repeat for each field you want to include.
 
-   ![Salesforce Field](/cms_trial/assets/b924da53-6e3f-4789-84be-d3f50b8e5da6.png)
+   ![Salesforce Field selection dropdown and Add button.](/cms_trial/assets/b924da53-6e3f-4789-84be-d3f50b8e5da6.png)
 
 Fields added here will appear to end users in record views and mapping screens.
 
@@ -28,7 +28,7 @@ Fields added here will appear to end users in record views and mapping screens.
    The *Connection Configuration* page opens with the list of Salesforce objects.
 2. To save your configuration, click **Apply Changes**.
 
-   ![Apply changes.png](/cms_trial/assets/e74f4038-1b58-4383-b0e1-38d3d17f71a2.png)
+   ![Apply Changes button after adding Salesforce field.](/cms_trial/assets/e74f4038-1b58-4383-b0e1-38d3d17f71a2.png)
 
    The Salesforce object types you just added now appear as a [searchable Salesforce Object in the Associate Object window](/cms_trial/space/CSFJIRA/3092284964/Associate+a+Salesforce+record+from+Jira/).
 
@@ -36,17 +36,17 @@ Fields added here will appear to end users in record views and mapping screens.
 
 1. At the Salesforce *Connections* screen, click **Configure** next to the connection you want to modify.
 
-   ![Connections.png](/cms_trial/assets/6b6b4c01-67ec-427e-a2f5-762e6d904641.png)
+   ![Salesforce Connections screen with Configure option.](/cms_trial/assets/6b6b4c01-67ec-427e-a2f5-762e6d904641.png)
 2. At the*Connection Configuration* screen, click **Fields** next to the Salesforce object you want to configure.
 
-   ![fields.png](/cms_trial/assets/f1586f40-49ab-44b8-a5ac-3969ad8793f4.png)
+   ![Connection Configuration screen with Fields option for Salesforce objects.](/cms_trial/assets/f1586f40-49ab-44b8-a5ac-3969ad8793f4.png)
 3. Select the Salesforce field you want to add from the **Salesforce Field** dropdown and click **Add**.
 
-   ![Salesforce Fields](/cms_trial/assets/3ec76868-0cb4-49ad-a000-0bde579faba4.png)
+   ![Salesforce Field dropdown and Add button in configuration.](/cms_trial/assets/3ec76868-0cb4-49ad-a000-0bde579faba4.png)
 4. Click **Next**.
 5. When the new **Salesforce Field** is added, click **Apply Changes**.
 
-   ![Apply changes.png](/cms_trial/assets/e74f4038-1b58-4383-b0e1-38d3d17f71a2.png)
+   ![Apply Changes button after adding Salesforce field.](/cms_trial/assets/e74f4038-1b58-4383-b0e1-38d3d17f71a2.png)
 
 ## Render Object primary field instead of Object ID
 

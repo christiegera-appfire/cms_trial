@@ -12,7 +12,7 @@ This occurs even if **Sync email attachments** is disabled in the Connector set
 
 To prevent this from happening, you should also disable **Save email attachments as Salesforce Files** (uncheck it) in the Salesforce settings.
 
-![contentId-3100541911](/cms_trial/assets/54b601ff-53cf-4bfd-90ad-a2d2805f220c.png)
+![Salesforce settings panel showing Save email attachments as Salesforce Files checkbox.](/cms_trial/assets/54b601ff-53cf-4bfd-90ad-a2d2805f220c.png)
 
 The following tables show what happens with various combinations of Salesforce and Connector settings.
 

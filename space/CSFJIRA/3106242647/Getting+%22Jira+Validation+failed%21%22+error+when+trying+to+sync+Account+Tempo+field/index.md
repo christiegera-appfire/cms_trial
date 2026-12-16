@@ -31,5 +31,5 @@ Tempo will not be able to update the Tempo Account field without mapping the ID 
 2. Map the Tempo Account with the Account ID(Salesforce) and map the ID values.
 3. In Jira, add the Tempo Account ID and map it to the Salesforce Account ID, then click **Save**.
 
-   ![contentId-3106242647](/cms_trial/assets/1b879ef7-1dbc-404b-ba3f-34dbf736c065.png)
+   ![Connector for Salesforce and Jira mapping dialog showing Tempo Account ID and Salesforce Account ID fields.](/cms_trial/assets/1b879ef7-1dbc-404b-ba3f-34dbf736c065.png)
 4. You will be able to sync the Tempo "Account" field with your Salesforce accounts successfully.

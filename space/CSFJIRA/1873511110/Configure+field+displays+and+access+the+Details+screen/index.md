@@ -13,16 +13,16 @@ It also guides you on how to access the **Details** screen.
 3. Under *Connector for Salesforce*, select **Connections**.
 4. On the **Salesforce Connections** screen, navigate to the **Connection** you want to configure and select **Menu** (▢) > **Configure.**
 
-   ![image-20260915-160219.png](/cms_trial/assets/f1606376-3f19-464b-a6b0-8b3aabf04ddc.png)
+   ![Salesforce Connections screen with Menu and Configure option.](/cms_trial/assets/f1606376-3f19-464b-a6b0-8b3aabf04ddc.png)
 5. On the **Connection Configuration** screen, navigate to the Salesforce Object desired and click **Fields** to continue configuration.
 
-   ![contentId-1873511110](/cms_trial/assets/40f8b4c7-8f83-451f-a53b-52bb7210ee01.png)
+   ![Connection Configuration screen showing Salesforce Object with Fields button](/cms_trial/assets/40f8b4c7-8f83-451f-a53b-52bb7210ee01.png)
 6. In the **Salesforce Field** search box, enter the **Salesforce Field** you want to add, and click **Add**.
 
-   ![contentId-1873511110](/cms_trial/assets/37533a34-b01e-4944-ac4d-6d114cae6ab3.png)
+   ![Salesforce Field search box and Add button in Connector for Salesforce and Jira (Cloud) configuration](/cms_trial/assets/37533a34-b01e-4944-ac4d-6d114cae6ab3.png)
 7. Click **Apply Changes** when all **Salesforce fields** are added.
 
-   ![Apply changes](/cms_trial/assets/faae6acd-0753-424a-bff1-63264c2a0a15.png)
+   ![Apply Changes button in field configuration](/cms_trial/assets/faae6acd-0753-424a-bff1-63264c2a0a15.png)
 
    When the changes have been applied successfully, the Salesforce Fields you just added are visible on the **Details** screen.
 
@@ -34,7 +34,7 @@ It also guides you on how to access the **Details** screen.
    ![Case in Jira work item](/cms_trial/assets/18e1e82c-bd3d-4e7c-a50f-954ad9ee4655.png)
 3. Click **Details**.
 
-   ![Details.png](/cms_trial/assets/1ca17e83-17f3-4235-b644-268f3813a001.png)
+   ![Details button in Connector for Salesforce and Jira (Cloud) configuration](/cms_trial/assets/1ca17e83-17f3-4235-b644-268f3813a001.png)
 
     The **Details** screen appears.
 

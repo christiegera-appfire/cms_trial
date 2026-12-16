@@ -22,4 +22,4 @@ Confirm the following Jira permission settings:
 1. Results based on your JQL query search are displayed in a table on the screen.  
    If you are satisfied with your JQL Query search, click **Bulk Push** to update the related Salesforce records.
 
-   ![Screenshot of Bulk operations window](/cms_trial/assets/5f48ca24-08f9-42b6-9ff9-ad3239dced09.png)
+   ![Connector for Salesforce and Jira (Cloud) bulk push table with JQL results and Bulk Push button.](/cms_trial/assets/5f48ca24-08f9-42b6-9ff9-ad3239dced09.png)

@@ -42,10 +42,10 @@ In this scenario, we will be using the Case object type.
 3. Click **New** to add a new Record Type: **Supply Chain**.  
    Apply a proper page layout to the record type you created.
 
-   ![Screenshot showing the Supply Chain Record Type you just created.](/cms_trial/assets/b70eadc2-ee22-4d11-9a33-61d2912ab8ef.png)
+   ![Salesforce Manufacturing request record type creation form for two-way Connector for Salesforce and Jira (Cloud) workflow.](/cms_trial/assets/b70eadc2-ee22-4d11-9a33-61d2912ab8ef.png)
 4. Having two **Record Types** allows you to create cases with different page layouts, similar to *Work Item Types* in Jira.
 
-   ![Screenshot of the Legal Case and Supply Chain Record Types.](/cms_trial/assets/15d391a3-6f2c-43a9-8e00-3ec8074761fb.png)
+   ![Legal Case and Supply Chain record type options in Salesforce for Connector for Salesforce and Jira.](/cms_trial/assets/15d391a3-6f2c-43a9-8e00-3ec8074761fb.png)
 5. To create custom Case fields in Salesforce, navigate to **Setup** > **Object Manager** > **Case** > **Fields & Relationships**.
 6. Click **New** and create:
 
@@ -61,7 +61,7 @@ In this scenario, we will be using the Case object type.
 
    The **Supply Chain** record type now has custom fields for the Manufacturing Team, such as: **Item Request #1** and **Item Request #1 Amount**.
 
-![Screenshot showing New Case Supply Chain with custom fields for the Manufacturing Team..](/cms_trial/assets/49e4a225-efe9-4bec-9182-efe2d2003a96.png)
+![Supply Chain record type form with custom fields for Manufacturing Team in Salesforce.](/cms_trial/assets/49e4a225-efe9-4bec-9182-efe2d2003a96.png)
 
 ### 2. Set up Jira
 

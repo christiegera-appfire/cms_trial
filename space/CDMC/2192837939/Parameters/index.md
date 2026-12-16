@@ -33,16 +33,16 @@ To add a parameter to your workflow:
 1. Log in to your Confluence space.
 2. Choose **Comala document management** under *Space Apps*.
 
-   ![Comala Document Management listed under Space apps.](/cms_trial/assets/6d03a625-f376-462c-8f2c-81834e1dfb6b.png)
+   ![Comala Document Management listed under Space apps.](/cms_trial/assets/d1b6f2e9-e764-4069-9f29-defcd8347ab4.png)
 3. Click **Create new workflow** or edit an existing custom workflow. For example, when editing an existing workflow, click the **Edit** icon next to the workflow you want to edit.
 
-   ![Workflow list with the Edit option for an existing workflow.](/cms_trial/assets/0d288b97-ac6f-45e2-b8d0-b429bdf523fe.png)
+   ![Workflow list with the Edit option for an existing workflow.](/cms_trial/assets/3254e819-5a50-453c-befb-557327ee749f.png)
 
    This opens the [visual builder editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/).
 4. In the visual builder editor, click **Parameters** to add or edit a parameter.
 5. You can click the existing parameter value and edit it, or click **+ Add Parameter** to create a new parameter.
 
-   ![Parameters panel in the visual builder editor showing existing parameters.](/cms_trial/assets/31f66e44-7fc2-4f8d-9d6e-a5d4d376a68b.png)
+   ![Parameters panel in the visual builder editor showing existing parameters.](/cms_trial/assets/5009bd7f-4a09-4119-a5a3-659880e7a5f1.png)
 6. In the **Add parameter** dialog, enter the following details.
 
    - **Name:** Enter a unique name for your parameter.
@@ -52,7 +52,7 @@ To add a parameter to your workflow:
    - **Description:** Enter a description for your parameter.
    - **Scope**: The `scope` attribute defines where a parameter’s value is accessible. This allows greater flexibility and control over how workflow parameters behave across a space or a specific page. See [scope options](#Scope-options) below for more details.
 
-     ![Add parameter dialog showing the Name, Type, Label, Initial value, Description, and Scope fields.](/cms_trial/assets/d1a24afb-5121-405c-9fc6-4bfa11e4c840.png)
+     ![Add parameter dialog showing the Name, Type, Label, Initial value, Description, and Scope fields.](/cms_trial/assets/9cad3604-dc0a-413e-b1c9-503d24ceb01e.png)
 
 ### **Scope options**
 
@@ -85,7 +85,7 @@ See [Manage workflow parameters](#Manage-workflow-parameters) for more details.
 
 Page parameters with `scope=page` are not displayed in the **Workflow Parameters** form within **Space Settings**. You can only edit them at the individual page level.
 
-![Workflow Parameters page in Space Settings displaying page-level parameter values.](/cms_trial/assets/3907c33a-f359-4652-94be-8ec3e935b572.png)
+![Workflow Parameters page in Space Settings displaying page-level parameter values.](/cms_trial/assets/1c58203e-ce71-404c-8d1c-e1e0ada933dc.png)
 
 ### **Initializing page parameters**
 
@@ -95,7 +95,7 @@ This message includes:
 - A brief prompt explaining that the parameters need to be set.
 - A **Page Parameters** button to begin initialization.
 
-  ![Workflow dialog with the Page Parameters button.](/cms_trial/assets/142b204a-b76b-4e5e-9c53-eb7244a74989.png)
+  ![Workflow dialog with the Page Parameters button.](/cms_trial/assets/b9f83086-e310-498d-a0b9-b02e89e8b52e.png)
 
 ### **Setting Page Parameters values**
 
@@ -105,7 +105,7 @@ After clicking the **Parameters** button:
 - If initialization values are defined in the workflow, they will be pre-filled in the form.
 - Users can review and customize these values before the workflow proceeds.
 
-![Page Parameters dialog with Document Group Reviewers field and the Save Parameters button.](/cms_trial/assets/dfe6efd9-33f3-4868-9d1c-808a002c3760.png)
+![Page Parameters dialog with Document Group Reviewers field and the Save Parameters button.](/cms_trial/assets/17d40f85-5f89-4ed8-a8b9-f94dd3f8885b.png)
 
 ## Manage workflow parameters
 
@@ -125,7 +125,7 @@ To manage workflow parameters on the page workflow
 1. In the *Workflow Parameters* dialog box, the current parameters values are displayed. Edit the required values for the applied workflow.
 2. Click **Save Parameters**.
 
-   ![Page Parameters option selected from the Workflow dialog and the Page Parameters dialog underneath.](/cms_trial/assets/0f75fd20-7ac8-44a9-ae23-9b47e6dff6a9.png)
+   ![Page Parameters option selected from the Workflow dialog and the Page Parameters dialog underneath.](/cms_trial/assets/e8b8b410-5cfc-4371-b9ae-eee638718d8e.png)
 
    **Related topics**
 

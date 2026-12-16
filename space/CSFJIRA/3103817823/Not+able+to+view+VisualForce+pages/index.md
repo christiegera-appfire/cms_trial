@@ -4,7 +4,7 @@
 
 When trying to view a VisualForce page, an *Insufficient Privileges* error is shown, so the user can't see the related Jira Issues and can't create or associate issues.
 
-![contentId-3103817823](/cms_trial/assets/3afe3b05-c221-491f-9165-f40fb62aac61.png)
+![Insufficient Privileges error message when accessing VisualForce page in Salesforce.](/cms_trial/assets/3afe3b05-c221-491f-9165-f40fb62aac61.png)
 
 ## Environment
 

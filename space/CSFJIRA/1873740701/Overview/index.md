@@ -24,19 +24,19 @@ Here's how:
 
 Close the gap between the platforms you love to increase productivity and transparency across teams.
 
-![icon-feature-supplier-blue-light.png](/cms_trial/assets/85fcbaf9-df74-43da-b043-83fe0b5301bc.png)
+![Connector for Salesforce and Jira icon representing supplier or business integration.](/cms_trial/assets/85fcbaf9-df74-43da-b043-83fe0b5301bc.png)
 
 **Demo**
 
 Want to see how Connector for Salesforce & Jira can help you? Schedule a demo!
 
-![icon-feature-support-blue-light.png](/cms_trial/assets/0e9261df-7704-4d35-ab2a-2b29ed9d932d.png)
+![Demo icon for Connector for Salesforce and Jira product information.](/cms_trial/assets/0e9261df-7704-4d35-ab2a-2b29ed9d932d.png)
 
 **Support**
 
 Stuck with something? Raise a ticket with our support team
 
-![icon-feature-satisfaction-blue-light.png](/cms_trial/assets/49054dc4-968d-47e5-8ca6-5890ef2bdf56.png)
+![Support icon for raising a ticket with the Connector for Salesforce and Jira team.](/cms_trial/assets/49054dc4-968d-47e5-8ca6-5890ef2bdf56.png)
 
 **Review**
 

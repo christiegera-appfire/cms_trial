@@ -4,11 +4,11 @@
 
 After applying the [API access token](/cms_trial/space/CSFJIRA/1873346949/Set+up+a+connection+to+Jira/) on the Salesforce package an *Unauthorized Endpoint* message appears, and the page is stuck in a loop.
 
-![contentId-3100410230](/cms_trial/assets/50f21f3d-2e3f-4753-908b-f909684daf0d.png)
+![Unauthorized Endpoint error message shown after applying Salesforce API token.](/cms_trial/assets/50f21f3d-2e3f-4753-908b-f909684daf0d.png)
 
 Another error that can be seen after adding the API token:
 
-![contentId-3100410230](/cms_trial/assets/e648e999-dc05-494e-852d-ac94eb33f450.png)
+![Session expired error message displayed after adding Salesforce API token.](/cms_trial/assets/e648e999-dc05-494e-852d-ac94eb33f450.png)
 
 ## Environment
 

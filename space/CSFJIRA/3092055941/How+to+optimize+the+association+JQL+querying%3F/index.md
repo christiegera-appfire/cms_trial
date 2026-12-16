@@ -4,4 +4,4 @@ If you are managing projects with large numbers of Jira issues, enabling the que
 
 Go to **Apps**> **Salesforce** > **Connections** > **Configure** and scroll down to the **Query Optimization** section and enable the toggle.
 
-![contentId-3092055941](/cms_trial/assets/51ebd846-f8a5-4d7c-9265-fb01cd31dcd1.png)
+![Connector for Salesforce and Jira Query Optimization toggle in Apps configuration.](/cms_trial/assets/51ebd846-f8a5-4d7c-9265-fb01cd31dcd1.png)

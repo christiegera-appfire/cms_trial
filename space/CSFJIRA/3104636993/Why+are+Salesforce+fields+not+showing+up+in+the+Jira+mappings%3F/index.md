@@ -15,7 +15,7 @@ If the knowledge base above do not solve the issue for you. The next solution to
 3. In the **User Count**column, click the number and click on the user.
 4. Check and make sure the profile shows "System Administrator".
 
-   ![system admin.png](/cms_trial/assets/9b235f8e-7f6f-4055-8f35-82c24ad9c2d5.png)
+   ![Salesforce user profile showing System Administrator role required for Connector for Salesforce and Jira.](/cms_trial/assets/9b235f8e-7f6f-4055-8f35-82c24ad9c2d5.png)
 5. Next, go to **Setup** > in the Quick Find Box search for **Object Manager** and click on it.
 6. Select the object with the fields that you want to map and click **Fields & Relationships**.
 7. Click the field name > **Edit** > Change Type File.

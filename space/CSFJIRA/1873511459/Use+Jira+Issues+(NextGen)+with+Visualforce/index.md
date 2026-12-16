@@ -15,7 +15,7 @@ The package is shipped with ready-made Visualforce pages for **Case**. If you p
 1. Go to **Setup** and type `Visualforce Pages`in the quick find box.
 2. Click **New**.
 
-   ![Visualforce Pages.png](/cms_trial/assets/01ddc85c-fb2b-48b7-8be1-ca8baac1aa94.png)
+   ![Visualforce Pages list with New button to create Jira Issues (NextGen) page.](/cms_trial/assets/01ddc85c-fb2b-48b7-8be1-ca8baac1aa94.png)
 3. Provide a name and a label for the Visualforce page.   
    We recommend *Jira Issues* as the label and *ObjectNameJiraIssuesPage* as the name. Replace *ObjectName*accordingly. For example:
 
@@ -23,7 +23,7 @@ The package is shipped with ready-made Visualforce pages for **Case**. If you p
    - *OpportunityJiraIssuesPage* for **Opportunity**
    - *MyCustomObject\_\_cJiraIssuesPage* for**MyCustomObject\_\_c**
 
-     ![visual page.png](/cms_trial/assets/203226d4-06e3-495a-97e2-9ccf355852fc.png)
+     ![Visualforce page creation form for MyCustomObject__c Jira Issues page.](/cms_trial/assets/203226d4-06e3-495a-97e2-9ccf355852fc.png)
 4. Paste the following into the **Visualforce Markup**editor:  
      
    **Cloud**
@@ -71,7 +71,7 @@ The package is shipped with ready-made Visualforce pages for **Case**. If you p
 
    Remember to replace **ObjectName**accordingly.
 
-   ![Screenshot of Visualforce page editing](/cms_trial/assets/a8568187-75ac-4553-9547-3f2fce4f43b4.png)
+   ![Visualforce page code editor showing Connector for Salesforce and Jira (Cloud) markup.](/cms_trial/assets/a8568187-75ac-4553-9547-3f2fce4f43b4.png)
 5. Click **Save**.
 
 ## Step 2: Add a Visualforce page to Object Layout
@@ -82,20 +82,20 @@ The package is shipped with ready-made Visualforce pages for **Case**. If you p
 3. Choose the layoutyou want to edit in the list, then click **Edit**.   
    Here's an example for Case:
 
-   ![contentId-1873511459](/cms_trial/assets/f96ddb44-ca53-4f4a-8e04-ef1390dfb1c8.png)
+   ![Object layout editor with layout options for Case record type.](/cms_trial/assets/f96ddb44-ca53-4f4a-8e04-ef1390dfb1c8.png)
 4. Under the**Layout** panel, scroll until you find **Visualforce Pages**.
 
-   ![contentId-1873511459](/cms_trial/assets/96aa75ed-569b-4d32-baff-429667a54c65.png)
+   ![Layout panel showing Visualforce Pages section.](/cms_trial/assets/96aa75ed-569b-4d32-baff-429667a54c65.png)
 
    If you don't see the Visualforce page you're looking for, review the steps in "Step 1: Creating a Visualforce Page".
 5. Click *and*drag **Section**to a preferred section in the layout. Give this section a name, in this case, we've named it "Jira Issues (NextGen)" and configured it as a one-column layout.  
    Now click *and* drag **Jira Issues(NextGen)** onto the newly-created "Jira Issues (NextGen)" section. You may also want to adjust the properties so that you get a panel with a size you'll be more comfortable working in (a minimum height of 500px is recommended).
 
-   ![contentId-1873511459](/cms_trial/assets/8db70f37-25f7-4164-b512-f12f9a09e060.png)
+   ![Layout panel with Jira Issues (NextGen) section configured for display.](/cms_trial/assets/8db70f37-25f7-4164-b512-f12f9a09e060.png)
 6. Click **Save**.  
    Now when you load a record page, you can see Jira issues associated with the record.
 
-   ![2025-10-16_08-01-20.png](/cms_trial/assets/508d3352-7431-4f50-bb61-4b7ecffc65e5.png)
+   ![Jira issues displayed on Salesforce record page after Visualforce configuration.](/cms_trial/assets/508d3352-7431-4f50-bb61-4b7ecffc65e5.png)
 
 ## Next steps
 

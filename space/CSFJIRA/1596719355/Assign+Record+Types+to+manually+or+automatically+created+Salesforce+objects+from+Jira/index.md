@@ -19,14 +19,14 @@ This article helps you understand how to select the record type during the creat
 7. Search for the field you have created and click **Contexts and default value**.   
    Edit the default value or options necessary.
 
-   ![Edit Optins.png](/cms_trial/assets/2005ca7c-1b9a-4852-ace8-f12d3d385f96.png)
+   ![Salesforce field editor showing Record Type options and default values.](/cms_trial/assets/2005ca7c-1b9a-4852-ace8-f12d3d385f96.png)
 8. Map the **Record Type** Jira field with the **Record Type ID** Salesforce field. 
 
-   ![contentId-1596719355](/cms_trial/assets/dccc9f5e-3288-44b5-a85a-20eec0eceee0.png)
+   ![Connector for Salesforce and Jira mapping between Record Type Jira and Salesforce ID fields.](/cms_trial/assets/dccc9f5e-3288-44b5-a85a-20eec0eceee0.png)
 9. In Salesforce, go to **Setup** > **Object Manager** > **Case** > **Record types** and click the **Record type** name. The ID of that Record type can be taken from the URL:
 
-   ![ID.png](/cms_trial/assets/f5018470-1b5f-4af7-af42-b49a5a4f7a3c.png)
+   ![Salesforce URL bar showing Record Type ID in the address.](/cms_trial/assets/f5018470-1b5f-4af7-af42-b49a5a4f7a3c.png)
 10. Map the options of the **Record Type** field with the ID of the Case Record Types and click **Save**.
 
-    ![Stor to Cae Configuration.png](/cms_trial/assets/5f3ceba6-e7ef-4c23-9739-fcf67197d176.png)
+    ![Connector for Salesforce and Jira mapping configuration linking Record Type options to Case Record Type IDs.](/cms_trial/assets/5f3ceba6-e7ef-4c23-9739-fcf67197d176.png)
 11. Now, by manually or automatically creating a Salesforce Record from the association tab in Jira issues, the Record type will be assigned to the created Salesforce Objects from Jira.

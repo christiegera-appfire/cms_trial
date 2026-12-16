@@ -14,7 +14,7 @@ To associate push or pull data:
 1. In a Jira work item, look under *Connector for Salesforce* section on the right side of the screen.
 2. Click **Associate**.
 
-   ![contentId-3092284964](/cms_trial/assets/248b303d-7fc3-4db8-92a3-9d3ec4112463.png)
+   ![Associate button in Jira interface for linking Salesforce records.](/cms_trial/assets/248b303d-7fc3-4db8-92a3-9d3ec4112463.png)
 
 The **Associate Salesforce record** window opens.
 

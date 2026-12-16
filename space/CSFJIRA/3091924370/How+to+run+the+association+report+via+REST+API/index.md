@@ -22,7 +22,7 @@ The association report lists all Jira work items associated with Salesforce reco
 salesforceAssociatedIds ~ 5000K00002c6XA5QAM
 ```
 
-![reports.png](/cms_trial/assets/54272fb0-4539-4d79-a2c3-63d6d9237aae.png)
+![REST API response showing JQL query results filtered by Salesforce record ID for the connector.](/cms_trial/assets/54272fb0-4539-4d79-a2c3-63d6d9237aae.png)
 
 ### For REST API calls
 

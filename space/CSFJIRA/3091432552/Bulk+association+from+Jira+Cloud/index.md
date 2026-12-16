@@ -23,7 +23,7 @@ To use the bulk associate feature:
 3. Select the records to associate with the Jira issue. Click a page number or **Next** to move through the pages of results.   
    If you select a record from one object type and attempt to change to another object type, you will see a message indicating that your selected records will be lost. Click **Yes** to continue to the new object type, or **No** to return to the current object type.
 
-   ![sfjc-lost-object-message.png](/cms_trial/assets/ac45d1a6-b900-4ce6-94dd-361b274bdd1c.png)
+   ![Warning message when switching object types during bulk association in Connector.](/cms_trial/assets/ac45d1a6-b900-4ce6-94dd-361b274bdd1c.png)
 4. Click between *Results* and *Selected records* to move between the list of all results that match your search and the list of selected records.
 5. Once you have selected all the records you want to associate with your Jira issue, click **Next** in the lower left side of the page.
 6. Review the selected records. If the selected records are correct, click **Next** in the lower left corner to proceed to *Step 2 of 3: Overview*.
@@ -32,7 +32,7 @@ To use the bulk associate feature:
 7. Confirm the records you have selected are the ones you want to associate with the Jira issue. If you need to make a change, click **Back** to return to the *Step 1 of 3* page. Otherwise, click **Bulk Associate** to associate your selected records to the Jira issue. Depending on the number of records you are associating with this Jira issue, this can take some time to complete.
 8. When successful, you will see a success message indicating the number of successful associations between the Salesforce records and the Jira issue. If the association is not successful, you will see a message indicating the number of Salesforce records that were not associated. Click **Contact support** in the message box to proceed to **Support** where you can submit a ticket.
 
-   ![sfjc-step3.png](/cms_trial/assets/9db87fc6-c3b9-466d-bfa5-c29c75e76f61.png)
+   ![Success confirmation showing number of records associated via bulk association.](/cms_trial/assets/9db87fc6-c3b9-466d-bfa5-c29c75e76f61.png)
 9. Click **Finish** to return to the Jira issue.
 
 Each Jira issue can be associated with a maximum of 1000 Salesforce records.

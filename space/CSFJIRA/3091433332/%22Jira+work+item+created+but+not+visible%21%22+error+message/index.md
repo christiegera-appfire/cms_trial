@@ -4,7 +4,7 @@
 
 A "Jira work item created but not visible!" message is displayed after a Jira work item is created from Salesforce. Even after the Jira work item is successfully created, it is not displayed in the *Jira Issues* section in Salesforce, and it does not appear in searches either.
 
-![image-20250603-121047.png](/cms_trial/assets/c5092104-4319-4644-a536-3d8e1e440146.png)
+![Jira work item created but not visible error message from Salesforce integration.](/cms_trial/assets/c5092104-4319-4644-a536-3d8e1e440146.png)
 
 ## Environment
 

@@ -13,7 +13,7 @@ In a typical scenario, this is useful when a support agent in Salesforce wants t
 
 ## Configure attachments settings
 
-![contentId-1754432218](/cms_trial/assets/ec8a4395-9a9b-41f8-8080-22f7df22aa02.png)
+![Attachment settings example showing support agent workflow between Salesforce Cases and Jira.](/cms_trial/assets/ec8a4395-9a9b-41f8-8080-22f7df22aa02.png)
 
 The admin must turn on the attachment synchronization feature through a Connection setting called **Synchronize Attachments**.
 

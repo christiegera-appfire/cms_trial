@@ -19,7 +19,7 @@ This post function creates a Salesforce Object from the Jira issue. This is to 
 
 Important: If there is already an existing association (previously created), the post-function won't trigger.
 
-![image-20251015-134546.png](/cms_trial/assets/16f187c5-d5ba-4b38-8e8b-4e57f08e1293.png)
+![Warning message about existing associations preventing Salesforce Object post function trigger.](/cms_trial/assets/16f187c5-d5ba-4b38-8e8b-4e57f08e1293.png)
 
  It requires these parameters:
 
@@ -53,7 +53,7 @@ You may choose the transition of your choice and apply the same steps:
 2. In the sidebar, under *Workflows*, click **Workflow schemes**.
 3. Choose the project you'd like to customize, and click the associated **Workflow**.
 
-   ![Screenshot of Workflow schemes](/cms_trial/assets/7937e782-a6d8-4e37-b10d-c9105a85eea3.png)
+   ![Jira project selection with associated workflow link for customization.](/cms_trial/assets/7937e782-a6d8-4e37-b10d-c9105a85eea3.png)
 4. Click the **Edit** button to create a workflow draft or resume editing a draft.
 
 You may be in Diagram view at first. Proceed to change to Text view if so.
@@ -62,13 +62,13 @@ You may be in Diagram view at first. Proceed to change to Text view if so.
 2. On the next screen, click **Add Rule** tab.
 3. Click **Add Post Function**.
 
-   ![Screenshot of  Post Function for Create](/cms_trial/assets/a985c684-662e-4377-aef4-8ba65dd55f44.png)
+   ![Jira post function configuration screen with Add Post Function button visible.](/cms_trial/assets/a985c684-662e-4377-aef4-8ba65dd55f44.png)
 4. Choose **Create Salesforce Object** or **Push to Salesforce,** then click **Add**.
 
-   ![Screenshot of Add Post Function To Transition](/cms_trial/assets/667474a8-ed96-4ae7-916c-cd39e79ea00e.png)
+   ![Post function options showing Create Salesforce Object and Push to Salesforce choices.](/cms_trial/assets/667474a8-ed96-4ae7-916c-cd39e79ea00e.png)
 5. On the next screen, configure the parameters if required. Click **Done**.
 6. Remember to publish the draft.
 
-   ![contentId-1873969278](/cms_trial/assets/1a2e84bd-30c3-4339-a2d6-4e34ae6b83ab.png)
+   ![Publish draft button for workflow post function configuration in Jira.](/cms_trial/assets/1a2e84bd-30c3-4339-a2d6-4e34ae6b83ab.png)
 
 If these post functions fail, the workflow transition will still be completed.

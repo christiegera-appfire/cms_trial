@@ -7,7 +7,7 @@
 2. Search for "*Package*" and go to **Installed Packages**.
 3. Look for "*Jira for Salesforce*" and click **Configure**.
 4. Select **Add Connection** on the top right and a pop-up will appear.
-5. ![image-20241213-091308.png](/cms_trial/assets/e9af3041-de0c-411d-a0d6-1fd8d7eacf1f.png)
+5. ![Connector for Salesforce and Jira (Cloud) settings page with Add Connection button highlighted in top right.](/cms_trial/assets/e9af3041-de0c-411d-a0d6-1fd8d7eacf1f.png)
 
    Enter the **Connection Name** and **Access Token**:
 
@@ -21,7 +21,7 @@
    4. Copy the **API Access Token** and paste it into the Salesforce screen from Step 4 and click **Save**.
 6. The first connection created is marked as *default*. Repeat Step 4 - Step 5 to add additional Jira connections from different sites.
 
-   ![contentId-3091827403](/cms_trial/assets/f40e899a-2098-48d6-8542-b871a331faa9.png)
+   ![New Jira connection successfully created and marked as default in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/f40e899a-2098-48d6-8542-b871a331faa9.png)
 7. For each Jira connection added to this page, you will be able to perform the following operations:
 
    1. **Configure** - To configure the settings of the configuration made. For more information, read [Configuring settings in the Salesforce Package](/cms_trial/space/CSFJIRA/1873445530/Configure+settings+in+the+Salesforce+package/).

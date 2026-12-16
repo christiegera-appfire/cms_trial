@@ -8,8 +8,8 @@ There are several REST APIs available for your integration; check the pages belo
 
 - [Associate API](/cms_trial/space/CSFJIRA/1684308828/Associate+API%3A+POST+%2Fexternal%2Fapi%2Fassociation/)
 - [Push API](/cms_trial/space/CSFJIRA/1685258704/Push+API%3A+POST+%2Fexternal%2Fapi%2Fpush%2Fproject/)
-- [Bulk associations: GET /external/api/associations](https://appfire.atlassian.net/wiki/spaces/470745117/pages/1831928784/Bulk+associations+GET+external+api+associations?atlOrigin=eyJpIjoiNTg0OGE3ZmUyZDQ4NGU5ZmE5Y2FmZmQ0ODY0NDQ3NDEiLCJwIjoiYyJ9)
-- [Bulk associations: POST /external/api/associations](https://appfire.atlassian.net/wiki/spaces/470745117/pages/1832615937/Bulk+associations+POST+external+api+associations?atlOrigin=eyJpIjoiMWE2Njg0NDRlZTQxNDhkNzhhZWQ4NmM1ZWRlMjZkZGYiLCJwIjoiYyJ9)
+- [Bulk associations: GET /external/api/associations](https://appfire.atlassian.net/wiki/spaces/470745117/pages/1831928784)
+- [Bulk associations: POST /external/api/associations](https://appfire.atlassian.net/wiki/spaces/470745117/pages/1832615937)
 
 ## Use case
 
@@ -35,15 +35,15 @@ Make sure you have:
 
 - Choose your **Connection**, then click menu▢ > **API Access Token.**
 
-  ![API access token.png](/cms_trial/assets/cb34094a-0d1e-4186-b89a-50d114464b41.png)
+  ![Connector for Salesforce and Jira Connection menu showing API Access Token option.](/cms_trial/assets/cb34094a-0d1e-4186-b89a-50d114464b41.png)
 - Select the token lifespan and copy the **REST API token**.
 
-  ![image-20250224-142516.png](/cms_trial/assets/f28c8718-8b3c-443c-a8f8-52dd240f9488.png)
+  ![API Access Token dialog with token lifespan selection and copy button.](/cms_trial/assets/f28c8718-8b3c-443c-a8f8-52dd240f9488.png)
 
 1. For `const projectId`, replace `FILL_ME_IN` with the project ID for the issues you want to associate with.
 2. At line 73 hardcode the **Jira issue ID**, **Salesforce Object Name,** and the **Salesforce Object ID.**
 
-   1. To do this in bulk, use the [Bulk associations: POST /external/api/associations](https://appfire.atlassian.net/wiki/spaces/470745117/pages/1832615937/Bulk+associations+POST+external+api+associations?atlOrigin=eyJpIjoiMWE2Njg0NDRlZTQxNDhkNzhhZWQ4NmM1ZWRlMjZkZGYiLCJwIjoiYyJ9).
+   1. To do this in bulk, use the [Bulk associations: POST /external/api/associations](https://appfire.atlassian.net/wiki/spaces/470745117/pages/1832615937).
 3. Set up API details.  
    Modify the script to call the `POST/external/api/association` endpoint with the `allowUpsert` query parameter set to `true` if upserting is required.
 4. Run the script.

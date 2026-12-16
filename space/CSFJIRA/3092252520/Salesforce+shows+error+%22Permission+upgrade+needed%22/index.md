@@ -6,7 +6,7 @@ Due to certain configurations or validations on the workflow some modifications 
 
 When unlinking the issue from the Salesforce case, errors are triggered as shown in the images below.
 
-![image-20250603-135841.png](/cms_trial/assets/be2d65c1-1501-4f73-b440-9f0d071c2cab.png)
+![Permission upgrade needed error message from Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/be2d65c1-1501-4f73-b440-9f0d071c2cab.png)
 
 ## Answer
 
@@ -28,7 +28,7 @@ The integration user is missing the **Edit** issue permission in Jira.
 1. In Jira, go to **Project Settings** > **Project** **permissions**.
 2. Search for *Edit Issues* permission and check if the project role **atlassian-addons-projects-access** is listed there.
 
-   ![project permissions.png](/cms_trial/assets/d011db08-e345-4283-b80f-e71f8dc1a636.png)
+   ![Jira Cloud project permissions with atlassian-addons-projects-access project role in Connector for Salesforce and Jira.](/cms_trial/assets/d011db08-e345-4283-b80f-e71f8dc1a636.png)
 3. If the role is missing, click **Actions** > **Edit Permission**.
 4. Search for **Edit Issues** permission and click **Update.**
 5. Grant the permission to the required project role and click **Update**.

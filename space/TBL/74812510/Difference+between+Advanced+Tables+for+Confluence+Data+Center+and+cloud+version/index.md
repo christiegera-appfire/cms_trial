@@ -1,17 +1,20 @@
 # Difference between Advanced Tables for Confluence Data Center and cloud version
 
-## Why migrate to the Cloud?
+## Why migrate to the cloud?
 
-The Advanced Table for Confluence, hosted on the cloud, is the future of Advanced Tables. The Cloud version is where active development is happening.
+The Advanced Tables for Confluence, hosted on the cloud, is the future of Advanced Tables. The Cloud version is where active development is happening.
 
-- On cloud, you get access to the **Advanced Table Viewer macro** – a new macro exclusive to the cloud, which represents the next generation of Advanced Tables functionality.
-- The Advanced Table Viewer macro currently supports CSV, Excel, and JSON data sources. Support for Jira work items will be released soon.
-- The Advanced Table Viewer macro provides an intuitive and responsive user interface.
-- All core macros, Table Plus, CSV, JSON Table, and Attachment Table are supported except JQL Table.
+- On the cloud, you get access to the **Advanced Table Viewer macro** – which is exclusive to the cloud and represents the next generation of Advanced Tables functionality.
+
+  - The Advanced Table Viewer macro currently supports CSV, Excel, JSON, Jira work items, and Page properties data sources.
+  - You can import, format, and display data as structured tables using an intuitive and responsive user interface.
+- You also get access to the **Native Table Enhancer [Beta] macro**. Use this macro to enhance native Confluence tables with advanced formatting and calculations, and create custom views for data analysis.
+- The Table Plus, CSV, JSON Table, and Attachment Table macros are supported on cloud. The JQL Table macro is not available on cloud.
 
 | **Macro/Features** | **Cloud** | **Data Center** |
 | --- | --- | --- |
 | Advanced Table Viewer macro | ✅ | ❌ |
+| Native Table Enhancer [Beta] macro | ✅ | ❌ |
 | Table Plus macro | ✅ | ✅ |
 | CSV (Comma Separated values) macro | ✅ | ✅ |
 | JSON Table macro | ✅ | ✅ |
@@ -19,7 +22,7 @@ The Advanced Table for Confluence, hosted on the cloud, is the future of Advance
 | JQL Table macro | ❌ | ✅ |
 | Custom macro editor | ✅ | ✅ |
 | New feature development | ✅ | ❌ |
-| One macro for different data sources (Advanced Table Viewer macro currently supports CSV, Excel, and JSON data sources, and support for Jira work items will be released soon.) | ✅ | ❌ |
+| One macro for different data sources (Advanced Table Viewer macro supports CSV, Excel, JSON, Jira work items, and Page properties data sources.) | ✅ | ❌ |
 
 All parameters function the same in both Cloud and Data Center, except for a few, as listed in [Differences between the Data Center and cloud versions](#).
 
@@ -59,7 +62,7 @@ Last updated February 3, 2026
 | --- | --- | --- | --- | --- |
 | Visual styling | Full screen view (Advanced Table Viewer macro) | ✅ | ❌ | The Advanced Table Viewer macro provides full screen view. |
 |  | Using customized CSS for tables in macros | ⚠️ | ✅ | The Advanced Table Viewer macro includes a row styling feature that lets you apply custom styles to table headers and rows using a simple, intuitive interface.  Other cloud macros do not support this feature |
-| Core functionality | Upload file (CSV, Excel, and JSON) | ✅ | ❌ | The Advanced Table Viewer macro lets you upload a CSV, Excel and JSON file. |
+| Core functionality | Upload file (CSV, Excel, and JSON) | ✅ | ❌ | The Advanced Table Viewer macro lets you upload a CSV, Excel, and JSON file. |
 | Display data filter for each column | ✅  Flexibility to apply a data filter to the required column. | ✅  By default, the data filter is applied to all columns. | The Advanced Table Viewer macro provides the flexibility to apply a data filter only to the required column. |
 | Preview in the macro editor | ⚠️ | ✅ | The Advanced Table Viewer macro provides a preview in the macro editor  For more information, refer to [CE-13](https://ecosystem.atlassian.net/browse/CE-13). |
 | URL whitelisting | ❌ | ✅  Supported natively by Confluence and configured using the [Global Configuration](https://appfire.atlassian.net/wiki/x/qp51B) page | For more information, refer to [CLOUD-2636](https://jira.atlassian.com/browse/CLOUD-2636?_ga=2.132608974.1394606258.1569218293-232908448.1565943714). |

@@ -6,22 +6,29 @@ Global administration is available to Confluence site administrators.
 
 Navigate to **Apps** > **Comala Document Management** to access the global settings.
 
-Global settings are organized into three tabs:
+Global settings are organized into five tabs:
 
-- **Global Workflows**: Create, manage, and version-control workflows that can be linked or copied across multiple spaces. See [Global workflows](/cms_trial/space/CDMC/2276786309/Global+workflows/) for details.
-- **E-Signatures**: Manage signing tokens for all reviewers in the instance. See [E-signatures](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) for details.
-- **Settings**: Configure content restriction controls and other global preferences.
+- **Get Started**: Explore the app, discover popular use cases, and find support resources.
+- **Global Document Report**: View documents across spaces and filter by space, workflow, state, assigned reviewers, or pending reviewers. Export the report to CSV.
 
-![Comala Document Management page showing the Global Workflows, E-Signatures, and Settings tabs.](/cms_trial/assets/10105b3a-e619-48f8-af3d-942efeff95ea.png)
+- **Global Workflows**: Create, manage, and version-control workflows that can be linked or copied across multiple spaces. See [Global workflows](/cms_trial/space/CDMC/2276786309/Global+workflows/) for more details.
+- **Global Settings**: Configure content restriction controls and other global preferences.
+- **OTP Administration** (**E-Signatures)**: Manage signing tokens for all reviewers in the instance. See [E-signatures](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) for details.
 
-## Approval signing code admin
+![image-20261023-055355.png](/cms_trial/assets/fdf81029-4ba1-49e6-ada2-e61a98414b23.png)
 
-If [E-signature](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) is enabled for an approval, reviewers must set up a signing token using an authenticator app. Administrators can manage all signing tokens from the *E-Signatures* tab.
+Comala Document Management updates automatically. However, when an update introduces new app permissions, a Confluence site administrator must approve them before the app can use them. Until approval, features that depend on these permissions may be unavailable or have limited functionality.
+
+For instructions on approving new permissions, see [Why am I seeing a permission approval banner in Comala Document Management?](/cms_trial/space/CDMC/4022567094/Why+am+I+seeing+a+permission+approval+banner+in+Comala+Document+Management%3F/).
+
+## OTP Administration: Users with signing tokens
+
+If [E-signature](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) (OTP Administration) is enabled for an approval, reviewers must set up a signing token using an authenticator app. Administrators can manage all signing tokens from the *OTP Administration* tab.
 
 In global administration, to access the **Users with signing tokens** screen:
 
 - Navigate to **Apps** > **Comala Document Management** to access the global settings.
-- Go to the *E-signatures* tab. You’ll find the list of users with approval signing tokens.
+- Go to the *OTP Administration* tab. You’ll find the list of users with approval signing tokens.
 
 The screen displays the following:
 
@@ -31,25 +38,25 @@ The screen displays the following:
 - Last token usage attempt by each user
 - Number of failed token authentication attempts by each user
 
-![E-Signatures tab listing users with signing tokens and their token status information.](/cms_trial/assets/6b234296-726a-4714-924a-bf15053a7838.png)
+![image-20261023-111439.png](/cms_trial/assets/396eb6ef-9964-457d-8e8b-2d4671909088.png)
 
 As a global administrator, you can also set an expiry date for a user token or remove the token.
 
 - **Set expiry date**: To amend a token's expiration date. Click the **X** icon to clear the existing expiration value. However, *the token expiration date* *can't be blank*.
 
-  ![Edit token expiration date dialog for a user's signing token.](/cms_trial/assets/bf3be9e0-e770-4e25-a22a-0d9f871049d2.png)
+  ![image-20261023-111745.png](/cms_trial/assets/e93fdd81-7e1d-4a3a-b29b-5642e5b6e6ab.png)
 - **Remove token:** To remove the user’s approval signing token from the site. When a user’s signing token is removed, they must set up a new token using a third-party authentication app.
 
-![Actions menu for a signing token showing options to set an expiry date or remove the token.](/cms_trial/assets/18ccf275-4a0b-45b5-9b52-4574802c4196.png)
+![image-20261023-111901.png](/cms_trial/assets/2501c82f-dbd1-4e2e-be59-5378408d55d6.png)
 
 ### Content restriction settings
 
-**Configure how CDM handles restricted pages** from the *Content Restrictions* section under *Settings*. Two toggles are available:
+**Configure how CDM handles restricted pages** from the *Content Restrictions* section under *Global* *Settings*. Two toggles are available:
 
 - **Grant Automatic Add-on User Access**: Automatically grants the add-on edit access when users restrict a document. Turn this off to prevent the add-on from accessing restricted pages (workflows stop functioning on those pages).
 - **Enforce & Lock Space-Level Override**: Enforces the above setting globally and locks it for space admins, preventing them from overriding it at the space level.
 
-![Comala 2026 release notes dialog update](/cms_trial/assets/99d296ee-d249-464a-be9f-35939ee53143.png)
+![image-20261023-112007.png](/cms_trial/assets/c4fe0a88-a366-431e-abde-32e1b5e04961.png)
 
 Settings visibility is based on user permissions. Each tab in *Space Settings* and *Global Settings* is shown or hidden depending on the user’s role:
 
@@ -59,7 +66,7 @@ Settings visibility is based on user permissions. Each tab in *Space Settings* a
 
 ## Global permissions configuration
 
-Installing the app will also automatically add the Comala Approvals for the Confluence Cloud app system user and [configure the global and space permissions for the app system user](/cms_trial/space/CDMC/2192870224/App+scope+and+permissions/).
+Installing the app also automatically adds Comala Approvals for the Confluence Cloud app system user and [configures global and space permissions for the app system user](/cms_trial/space/CDMC/2192870224/App+scope+and+permissions/).
 
 ## App access for a Confluence site accessed behind a company firewall
 

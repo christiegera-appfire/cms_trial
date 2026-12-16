@@ -4,7 +4,7 @@
 
 The buttons to create and associate a Salesforce Object are not visible in the **Associations** section of the Jira issue. 
 
-![contentId-2257911925](/cms_trial/assets/9a98c1dc-e181-4495-89ca-0ac63fa73ff7.png)
+![Jira issue Associations section without Create and Associate buttons visible.](/cms_trial/assets/9a98c1dc-e181-4495-89ca-0ac63fa73ff7.png)
 
 ## Diagnostics Steps
 

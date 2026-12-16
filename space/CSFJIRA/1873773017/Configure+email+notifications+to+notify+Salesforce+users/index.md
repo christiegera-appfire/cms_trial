@@ -7,12 +7,12 @@ It is possible to configure a connection to send email notifications to all Case
 1. Select **Apps** from the left sidebar in Jira.
 2. Next to *Connector for Salesforce,* click **Menu** (▢) > **App settings**.
 
-   ![Appsettings.png](/cms_trial/assets/9892acbf-a412-44f8-8814-b63decd03be9.png)
+   ![App settings menu option for Connector for Salesforce in Jira.](/cms_trial/assets/9892acbf-a412-44f8-8814-b63decd03be9.png)
 3. Under *Connector for Salesforce*, click **Connections**.
 4. Choose the connection to configure, then under *Operations*, click **Configure**.
 5. Scroll down to *Salesforce Notification Settings* and toggle **Simple Email Notification** to enable the feature.
 
-   ![ae4ce806-633c-4842-9e5b-242f363255c4.png](/cms_trial/assets/54bf14f5-cdbf-4048-8eae-89915be53fe2.png)
+   ![Salesforce Notification Settings with Simple Email Notification toggle in Connector.](/cms_trial/assets/54bf14f5-cdbf-4048-8eae-89915be53fe2.png)
 6. Select a **Sender Type.**  
    The email address used as the email's *From* and *Reply-To* addresses can be one of the following:
 

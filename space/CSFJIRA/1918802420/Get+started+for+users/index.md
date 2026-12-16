@@ -13,7 +13,7 @@ Associating a Jira issue with a Salesforce record creates a direct link between 
 
 1. Click **Associate Jira issue.**
 
-   ![image-20260320-061229.png](/cms_trial/assets/9508fce4-ba7e-478c-841b-d3599ff8d099.png)
+   ![Associate Jira issue button in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/9508fce4-ba7e-478c-841b-d3599ff8d099.png)
 2. In the **Associate Jira issue** window, search for a Jira issue you want to associate.
 3. Select the issue.
 4. Click **Go to Jira issue.**  

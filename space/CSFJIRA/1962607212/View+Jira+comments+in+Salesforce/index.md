@@ -32,7 +32,7 @@ Your administrator must have also [set up the Jira Comments panel with Visualfo
 
 1. View a Salesforce Case that has an [association](/cms_trial/space/CSFJIRA/3091760268/Work+with+associations/). Depending on how your administrator configured the view, the Jira Issue comments are displayed in their own section within the Case, similar to this:
 
-   ![csfjira-global-list.png](/cms_trial/assets/7aafbabd-03f5-4b2e-bec8-d2d2a2e7838d.png)![salesforce and jira comments](/cms_trial/assets/d1235dd6-522c-4ac5-a829-ed6e1479c967.png)
+   ![Salesforce Case record displaying Jira Issue comments section below standard case fields.](/cms_trial/assets/7aafbabd-03f5-4b2e-bec8-d2d2a2e7838d.png)![salesforce and jira comments](/cms_trial/assets/d1235dd6-522c-4ac5-a829-ed6e1479c967.png)
 
    The comments in blue are from Salesforce, and the comments in grey are from Jira.
 

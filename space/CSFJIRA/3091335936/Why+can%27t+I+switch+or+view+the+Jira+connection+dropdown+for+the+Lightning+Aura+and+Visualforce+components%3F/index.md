@@ -4,7 +4,7 @@
 
 The Jira Issues and Jira Comments components do not have the option to switch the Jira connection via the dropdown option as shown in the following screenshot.
 
-![image-20241213-094024.png](/cms_trial/assets/f4c83586-7bd1-47c3-b876-3d789d60aee7.png)
+![Jira Issues and Jira Comments components in Connector for Salesforce and Jira (Cloud) without connection dropdown.](/cms_trial/assets/f4c83586-7bd1-47c3-b876-3d789d60aee7.png)
 
 ## Answer
 

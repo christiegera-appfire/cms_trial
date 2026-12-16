@@ -14,7 +14,7 @@ To create a Salesforce object:
 1. In a Jira work item, look under the *Connector for Salesforce* section on the right side of the screen.
 2. Click **Create Salesforce Object**.
 
-   ![2025-10-16_13-12-27.png](/cms_trial/assets/e8d0ed03-ec71-4467-b7f1-162ef7141559.png)
+   ![Create Salesforce Object button in Connector for Salesforce and Jira interface.](/cms_trial/assets/e8d0ed03-ec71-4467-b7f1-162ef7141559.png)
 
    The **Create Salesforce record** window opens.
 

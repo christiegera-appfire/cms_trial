@@ -8,11 +8,11 @@ The Connector automatically pulls Contact fields correctly, but it doesn’t aut
 
 **Case mapping**
 
-![contentId-3091892143](/cms_trial/assets/88be4efa-37ab-4356-9299-c7c041c939ad.png)
+![Case mapping diagram showing Salesforce to Jira association in the Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/88be4efa-37ab-4356-9299-c7c041c939ad.png)
 
 **Contact Mapping**
 
-![contentId-3091892143](/cms_trial/assets/c755ca17-481c-4365-9a70-f7c53e75b7e4.png)
+![Contact Mapping configuration in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/c755ca17-481c-4365-9a70-f7c53e75b7e4.png)
 
 ## Solution
 
@@ -29,11 +29,11 @@ Because of this safeguard, you cannot auto-push other association fields back at
    1. The Logic is to create a separate Jira Custom Field that will be updated with the Account ID/Contact ID value from the Contact Record using Jira Automation. This automation ensures the update happens separately from the auto-push/pull process.
    2. For the Jira-Contact association, maintain the Mappings to a designated field (for example, Jira Text Read Only Custom Field 2 or 3)
 
-      ![contentId-3091892143](/cms_trial/assets/0f2237dd-d868-4f37-9a2f-ff29e5a385d2.png)
+      ![Jira Text Read Only Custom Field mapping options in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/0f2237dd-d868-4f37-9a2f-ff29e5a385d2.png)
 
 c. Create a new Jira Custom Field that will be updated with the value from Jira Custom Field A using Jira Automation, and add this into the Mappings (for *example, Jira Text Read Only Custom Field*)
 
-![contentId-3091892143](/cms_trial/assets/f523240a-a391-49b0-9a95-32b95c7ee691.png)
+![Jira Automation rule configuration to sync custom field values in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/f523240a-a391-49b0-9a95-32b95c7ee691.png)
 
 d. When you associate with the Contact Record, which pulls in the data, this data will be copied to the new custom field, which will act as a manual update to the field and push to Salesforce.
 

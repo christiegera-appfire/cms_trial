@@ -16,11 +16,11 @@ Jira groups can be specified at the Connection level. This affects each binding 
 1. Select **Apps** from the left sidebar in Jira.
 2. Next to *Connector for Salesforce,* click **Menu** (▢) > **App settings**.
 
-   ![Appsettings.png](/cms_trial/assets/af6d1b71-9a03-46ee-b03f-c4f707383654.png)
+   ![Menu options for Connector for Salesforce and Jira (Cloud) app showing App settings](/cms_trial/assets/af6d1b71-9a03-46ee-b03f-c4f707383654.png)
 3. Under *Connector for Salesforce*, click **Connections**.
 4. On the *Salesforce Connections* screen, navigate to the **Connection** you want to configure and select **Menu** (▢) > **Configure.**
 
-   ![image-20260915-160132.png](/cms_trial/assets/51500f6d-fdd4-413e-8544-020f845180e6.png)
+   ![Salesforce Connections screen with Menu options for Connector for Salesforce and Jira configuration.](/cms_trial/assets/51500f6d-fdd4-413e-8544-020f845180e6.png)
 5. Under **Notification Settings**, choose who you want to send notifications to by selecting:
 
    - **All recipients of Issue Commented event**
@@ -30,7 +30,7 @@ Jira groups can be specified at the Connection level. This affects each binding 
    - **Groups**  
      For more information about **All recipients of Issue Commented event**, see *Sending Notifications Based on a Project's Notification Scheme***.**
 
-     ![contentId-1873413074](/cms_trial/assets/c4f6bbd9-4016-4a24-8fb2-8cd9ed734bb9.png)
+     ![Notification Settings section with Jira groups selection in Connector for Salesforce and Jira.](/cms_trial/assets/c4f6bbd9-4016-4a24-8fb2-8cd9ed734bb9.png)
 6. Click **Save**.
 
 ## Send notifications based on a project's notification scheme
@@ -65,7 +65,7 @@ Note that the email notification will be sent:
 
 A successful email notification may look like this:
 
-![contentId-1873413074](/cms_trial/assets/ec530e8a-8795-40af-8887-a2c6ee07160b.png)
+![Example email notification from Jira about a new comment on a Salesforce case.](/cms_trial/assets/ec530e8a-8795-40af-8887-a2c6ee07160b.png)
 
 ## Add CaseComment trigger
 

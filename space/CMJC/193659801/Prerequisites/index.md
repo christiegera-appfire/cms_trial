@@ -13,6 +13,7 @@ Migrations to Jira Cloud on the Free plan are **not supported**. [Learn more](h
 ### Prerequisites
 
 - You need to have **User access admin** or **Organization admin** permissions on both Jira Cloud sites to deploy configurations between them. Alternatively, if you’re still using the original user management content, you need to have **Site admin** or **Organization Admin** permissions. You can learn more about the different admin roles in [Atlassian’s documentation](https://support.atlassian.com/user-management/docs/what-are-the-different-types-of-admin-roles/#Admin-roles).
+- You need to have the **Browse users and groups** global permission in Jira Cloud.
 - You need to have the **Service project agent** permission if you want to deploy Jira Service Management (JSM) configurations.
 - If any of your Cloud instances are using a **Premium Cloud plan** with the*Allowlist*option turned on, then you’ll need to add the following IP addresses to their allowlist - **23.23.215.132** and **52.205.121.251.**
 - You must install **Configuration Manager for Jira Cloud** on both of your sites. Visit the [installation instructions](/cms_trial/space/CMJC/194183182/Installation+guide/) for the exact steps.

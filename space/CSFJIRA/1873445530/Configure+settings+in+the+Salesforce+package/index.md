@@ -10,7 +10,7 @@ To find the settings:
 2. In the sidebar, use **Quick Find,** type *Package,* and go to **Installed Packages**.
 3. Look for *Jira Cloud for Salesforce* (for Jira Cloud) and click **Configure**.
 
-   ![2025-10-15_12-23-49.png](/cms_trial/assets/9ca0eb3d-b610-475a-93ce-6df5586cfa3d.png)
+   ![Configure button for Jira Cloud for Salesforce package.](/cms_trial/assets/9ca0eb3d-b610-475a-93ce-6df5586cfa3d.png)
 
 ## Feature Toggles
 

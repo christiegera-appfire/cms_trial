@@ -6,7 +6,7 @@ If there are two sites connected in the Salesforce environment, Jira Site A has 
 
 For more information on how to configure the attachment syncs, read [Working with attachments in Salesforce](/cms_trial/space/CSFJIRA/3091695099/Work+with+attachments+in+Salesforce/).
 
-![contentId-3092252732](/cms_trial/assets/8b81306e-68c1-411e-8c32-c3518f64c168.png)
+![Attachment sync configuration settings for Connector for Salesforce and Jira integration.](/cms_trial/assets/8b81306e-68c1-411e-8c32-c3518f64c168.png)
 
 ## Related content
 

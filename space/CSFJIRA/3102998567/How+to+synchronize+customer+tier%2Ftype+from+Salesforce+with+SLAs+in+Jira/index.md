@@ -26,7 +26,7 @@ This integration allows you to automatically apply appropriate SLA policies to c
       - Create filters based on your custom field values
       - Assign appropriate timeframes for each customer category
 
-        ![tier.jpeg](/cms_trial/assets/08e8549c-6445-4b0d-8a0c-58f74b269471.jpeg)
+        ![Connector for Salesforce and Jira SLA configuration showing customer tier timeframes.](/cms_trial/assets/08e8549c-6445-4b0d-8a0c-58f74b269471.jpeg)
 
 As shown in the image, the Customer Tier (custom field) is the filter to apply the different goals.
 

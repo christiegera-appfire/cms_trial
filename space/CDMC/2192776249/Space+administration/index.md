@@ -12,7 +12,13 @@ Space settings are organized into three tabs:
 - **Settings** - configure space-level preferences, such as how restrictions are handled when a document reaches a final state.
 - **Document Report** - view a report of all approval activities in the space, filter by status, and export to CSV.
 
-![Comala Document Management space administration page showing the Space Workflows, Settings, and Document Report tabs.](/cms_trial/assets/76d85847-e0be-493f-abce-36d70a468e74.png)
+![Comala Document Management space administration page showing the Space Workflows, Settings, and Document Report tabs.](/cms_trial/assets/e5dcb5e7-4278-4361-8536-05e6a1787626.png)
+
+Comala Document Management updates automatically. However, when an update introduces new app permissions, a Confluence site administrator must approve them before the app can use them. Until approval, features that depend on these permissions may be unavailable or have limited functionality.
+
+If you don't have Confluence site administrator permissions, the permission banner asks you to contact your Confluence administrator to approve the new permissions.
+
+For more information, see [Why am I seeing a permission approval banner in Comala Document Management?](/cms_trial/space/CDMC/4022567094/Why+am+I+seeing+a+permission+approval+banner+in+Comala+Document+Management%3F/).
 
 ## Space workflows
 
@@ -23,10 +29,10 @@ The *Space Workflows* tab displays all workflows in the space, including built-i
 - Built-in workflow templates are fully editable. You can customize or delete them to match your process. Deleted workflows can't be restored through the app, so consider the impact on existing configurations before deleting.
 - Workflow actions (edit, duplicate, delete, initialize states, view details) are grouped under the **three-dot menu** (⋯) for each workflow.
 
-  ![Comala Document Management space administration page showing the Space Workflows, Settings, and Document Report tabs.](/cms_trial/assets/76d85847-e0be-493f-abce-36d70a468e74.png)![Space workflow list with the More actions menu open for a workflow.](/cms_trial/assets/8b15d0e1-65df-43c4-b062-07e6bcf911bf.png)
+  ![Comala Document Management space administration page showing the Space Workflows, Settings, and Document Report tabs.](/cms_trial/assets/e5dcb5e7-4278-4361-8536-05e6a1787626.png)![Space workflow list with the More actions menu open for a workflow.](/cms_trial/assets/cd4fdabd-f773-4eb8-be1d-058c95eafee2.png)
 - Drag and drop workflows to set evaluation priority. Enabled workflows are evaluated from top to bottom, and evaluation stops at the first match. Disabled workflows are skipped. Changes take effect after you save the new order.
 
-![Comala 2026 release notes updated settings view](/cms_trial/assets/529fd8b2-da5e-4dcf-96f2-3ab94dfb1956.png)
+![Comala 2026 release notes updated settings view](/cms_trial/assets/d1eb43d7-9fbe-4b2b-96f9-e36b7c27a3c9.png)
 
 See [Apply workflows](/cms_trial/space/CDMC/2192870271/Apply+workflows/) for detailed steps on enabling and applying workflows to your space.
 
@@ -37,7 +43,7 @@ You can link or copy a global workflow to your space from the *Space Workflows* 
 - **Link** - creates a reference to the global workflow. A linked workflow can't be edited at the space level and automatically syncs future updates.
 - **Copy** - creates an independent copy of the workflow that you can edit without affecting the original.
 
-![Link or Copy Workflow dialog listing available global workflows.](/cms_trial/assets/93d08968-8345-448a-9c22-7aa204362418.png)
+![Link or Copy Workflow dialog listing available global workflows.](/cms_trial/assets/7d3b80d9-8fe6-45ff-a227-cf0545536c95.png)
 
 See [Global workflows](/cms_trial/space/CDMC/2276786309/Global+workflows/) for more details.
 
@@ -47,7 +53,7 @@ See [Global workflows](/cms_trial/space/CDMC/2276786309/Global+workflows/) for m
 
 Applies all current space-level workflows to uninitialized documents in the space. This scans every page and blog post to assign the correct workflow and state based on your current configuration.
 
-![Space utilities page showing the Apply workflow updates option.](/cms_trial/assets/e2a29eed-da97-4136-aaca-3a28ce19ebfa.png)
+![Space utilities page showing the Apply workflow updates option.](/cms_trial/assets/02641400-4cf2-4534-8e5e-1aaa7f456bfe.png)
 
 ### Initialize states
 
@@ -59,7 +65,7 @@ Set a specific workflow state across all pages and blog posts for an active work
 
 Unprocessed pages are pages with an applied workflow where no workflow events or actions have occurred since the workflow was applied. The progress of the bulk state override is displayed in the dialog. You can click **Stop** to exit the process, but this doesn't undo changes to pages already processed.
 
-![Initialize states dialog for selecting a workflow state and overriding existing states.](/cms_trial/assets/c61831a1-9b94-492d-8089-ad041e5e9da4.png)
+![Initialize states dialog for selecting a workflow state and overriding existing states.](/cms_trial/assets/102aacc8-d2e6-4287-adcf-12eafc912ed0.png)
 
 ### Reindex workflows
 
@@ -76,7 +82,7 @@ Enable this setting to automatically remove page-level restrictions when a docum
 1. In the *Settings* tab, enable the **Remove restrictions** toggle.
 2. Confirm the setting in the dialog. Once enabled, restrictions are automatically removed when any workflow in the space transitions to a final state. This setting can only be changed when a workflow is active in the space.
 
-![Settings tab showing the Remove restrictions toggle.](/cms_trial/assets/06b04239-a45b-413b-b123-fec8fd5f3082.png)
+![Settings tab showing the Remove restrictions toggle.](/cms_trial/assets/dbd1325d-41a2-4957-a243-a0948a7db6b5.png)
 
 ### Content restrictions
 
@@ -87,7 +93,7 @@ Two toggles are available:
 - **Grant Automatic Add-on User Access**: automatically grants the add-on edit access when you restrict a document. This ensures workflows continue to function on restricted pages. Turn this off to prevent the add-on from accessing restricted pages. When disabled, workflows stop functioning on those pages.
 - **Enforce & Lock Space-Level Override**: enforces the above setting globally and locks it for space admins, preventing them from overriding it at the space level. When this toggle is enabled, the **Grant Automatic Add-on User Access** setting can’t be changed from the space settings.
 
-![Content Restrictions settings showing Grant Automatic Add-on User Access and Remove Restrictions options.](/cms_trial/assets/219e7518-4490-424a-99ca-e05923e7e86a.png)
+![Content Restrictions settings showing Grant Automatic Add-on User Access and Remove Restrictions options.](/cms_trial/assets/32eb3790-7868-43aa-ae33-cae7e323785b.png)
 
 These settings are configured at the global level by site administrators. Space admins can adjust the **Grant Automatic Add-on User Access** toggle at the space level only if the **Enforce & Lock Space-Level Override** toggle is disabled in [Global administration](/cms_trial/space/CDMC/2193129643/Global+administration/).
 
@@ -95,7 +101,7 @@ These settings are configured at the global level by site administrators. Space 
 
 The *Document Report* tab displays a report of all approval activities in the space. You can export the report to CSV, filter by status, and view your assigned or pending approvals.
 
-![Document Report tab displaying approval activity with filtering and export options.](/cms_trial/assets/64c053dd-dbd8-4bc9-801f-6f6b6da72c09.png)
+![Document Report tab displaying approval activity with filtering and export options.](/cms_trial/assets/ece736f4-6c52-42a5-b067-b347cbef523b.png)
 
 ## Set workflow parameter values
 

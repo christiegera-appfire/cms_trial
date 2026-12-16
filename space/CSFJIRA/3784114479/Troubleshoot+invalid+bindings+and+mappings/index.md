@@ -24,7 +24,7 @@ You can use the filter on the Bindings page to identify bindings that contain in
 2. Under **Connector for Salesforce**, select **Bindings**.
 3. Click the **Show only invalid bindings** filter to display bindings that contain invalid items.
 
-   ![contentId-3784114479](/cms_trial/assets/07a3e52c-1df7-4cae-b464-fcc3866eebb2.png)
+   ![Show only invalid bindings filter on Connector for Salesforce and Jira Bindings page.](/cms_trial/assets/07a3e52c-1df7-4cae-b464-fcc3866eebb2.png)
 4. Review the bindings displayed in the list:
 
    1. If the Jira space no longer exists, the binding is grayed out and cannot be edited.   

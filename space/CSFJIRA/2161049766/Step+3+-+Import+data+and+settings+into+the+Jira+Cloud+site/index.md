@@ -20,7 +20,7 @@ As soon as JCMA completes the migration process in Jira Data Center, the Jira pr
 5. Wait for the migration to complete and refresh the page.
 6. When the *Project Bindings Status* changes to ready, click **Start Connector Migration** to migrate application-related data to Cloud.
 
-   ![image-20260519-115923.png](/cms_trial/assets/41d5d98c-0808-4b9f-bebe-2c4d65c092cb.png)
+   ![Project Bindings Status indicator and Start Connector Migration button in import settings.](/cms_trial/assets/41d5d98c-0808-4b9f-bebe-2c4d65c092cb.png)
 
 If you only see a greyed-out **Start Connector Migration** button and there are no projects listed, refer to [Step 2](/cms_trial/space/CSFJIRA/2160754916/Step+2+-+Prepare+your+Jira+Data+Center+migration+data/) to upload your project data from Data Center to Cloud first.
 
@@ -30,11 +30,11 @@ If you only see a greyed-out **Start Connector Migration** button and there are
    ![Select project binding](/cms_trial/assets/f45f8104-a9d7-4d8e-9c37-97e9e24c9eeb.png)
 3. Review the Connector-related projects ready to be migrated and click **Migrate**.
 
-   ![image (13).png](/cms_trial/assets/42580ab0-ee46-4b57-a146-d8004bfa7c3b.png)
+   ![Connector project migration list ready to migrate to Jira Cloud with Migrate button.](/cms_trial/assets/42580ab0-ee46-4b57-a146-d8004bfa7c3b.png)
 
    The project status changes from Ready to In Progress in the **New** tab.
 
-   ![image-20260519-120413.png](/cms_trial/assets/0dbea880-0733-483b-aba6-438a43762b24.png)
+   ![Migration status showing project moved from New tab to progress state.](/cms_trial/assets/0dbea880-0733-483b-aba6-438a43762b24.png)
 
 Status definition:
 
@@ -45,7 +45,7 @@ Status definition:
 
 When the Connector-related project is completely migrated to the Cloud, it moves to the **Completed**tab. The Connector for Salesforce & Jira data, including bindings, connections, and associations, has been successfully migrated to Cloud.
 
-![image-20260519-120622.png](/cms_trial/assets/47a26f75-5922-4907-ba5f-a66d6eb21da6.png)
+![Completed tab showing Connector for Salesforce and Jira project migration finished.](/cms_trial/assets/47a26f75-5922-4907-ba5f-a66d6eb21da6.png)
 
 ## Next steps
 
@@ -56,7 +56,7 @@ After the migration, the Connector for Salesforce & Jira data, including binding
 1. Set up and reauthorize the connection to Salesforce.   
    For instructions, see [Set up a connection to Salesforce (Jira Cloud)](/cms_trial/space/CSFJIRA/1873379599/Set+up+a+connection+to+Salesforce+(Jira+Cloud)/).
 
-   ![image-20260519-120839.png](/cms_trial/assets/809d6232-bfa7-41c8-ad2c-7b494064aeb4.png)
+   ![Salesforce connection setup page for Connector for Salesforce and Jira in Jira Cloud.](/cms_trial/assets/809d6232-bfa7-41c8-ad2c-7b494064aeb4.png)
 
 ### Install and configure the Connector for Salesforce and Jira (Cloud) package in Salesforce
 

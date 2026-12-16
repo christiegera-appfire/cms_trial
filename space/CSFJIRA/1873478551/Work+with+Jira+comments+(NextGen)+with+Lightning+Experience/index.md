@@ -30,7 +30,7 @@ Make sure you have:
 1. Associate a Jira work item to the Salesforce record by following this guide: [Create a Jira work item from Salesforce.](/cms_trial/space/CSFJIRA/3091792703/Create+a+Jira+work+item+from+Salesforce/)
 2. In Jira, write a comment on the Jira work item. The comment is synced to Salesforce and shown in the **Jira Comments** component.
 
-   ![screenshot of Jira Comments component](/cms_trial/assets/bc5f98fd-4d87-4b60-a8a4-a1b7155eb7a7.png)
+   ![Salesforce Jira Comments component displaying synced comment from Jira work item.](/cms_trial/assets/bc5f98fd-4d87-4b60-a8a4-a1b7155eb7a7.png)
 
 ## Add comments in Salesforce (Chatter Feed and Case)
 
@@ -44,7 +44,7 @@ Make sure you have:
    2. Under **All Updates**, write a comment under the Chatter Post and click **Comment**. The comment is included in the Jira Comment component.
 3. The **Jira Comment** component tags the comment according to where the comment was made.
 
-   ![screenshot of Jira Comment component tags the comment according to where the comment was made.](/cms_trial/assets/7aed0224-9af1-4a62-a34c-7875f70d0ae7.png)
+   ![Jira Comment component in Salesforce displaying tagged comments from Chatter and Cases.](/cms_trial/assets/7aed0224-9af1-4a62-a34c-7875f70d0ae7.png)
 
 ## Change connections
 

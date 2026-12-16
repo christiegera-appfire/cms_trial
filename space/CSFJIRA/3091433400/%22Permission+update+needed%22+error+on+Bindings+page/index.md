@@ -4,7 +4,7 @@
 
 When configuring or adding entity mappings in the **Bindings** page, the user gets the "Permission update needed" error message.
 
-![image-20250826-141717.png](/cms_trial/assets/2592f2e9-bc9a-4de5-909c-23ff0cdd0f58.png)
+![Permission update needed error on Connector Bindings page entity mapping.](/cms_trial/assets/2592f2e9-bc9a-4de5-909c-23ff0cdd0f58.png)
 
 ## Environment
 

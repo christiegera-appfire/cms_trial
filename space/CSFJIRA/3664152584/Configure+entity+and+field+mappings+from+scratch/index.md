@@ -112,13 +112,13 @@ For example:
 
 1. Map the **Components** Jira field to the **Case Reason** Salesforce field separately for each direction (inbound or outbound).
 
-   ![Separate inbound and outbound mappings for Components and Case Reason.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
+   ![Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
 2. For inbound-only mapping, map, for example, **UI** Jira task value with the **User Interface** Case Reason Salesforce value.
 
-   ![Inbound mapping between the Jira UI component and Salesforce User Interface case reason.](/cms_trial/assets/57485172-9edb-480c-8f5d-63f3a6d9741e.png)![contentId-3664152584](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
+   ![Inbound mapping between the Jira UI component and Salesforce User Interface case reason.](/cms_trial/assets/57485172-9edb-480c-8f5d-63f3a6d9741e.png)![Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
 3. For outbound-only mapping, map, for example, **Installation** Jira task value with the **Packaging** Case Reason Salesforce value.
 
-   ![Outbound mapping between the Jira Installation component and Salesforce Packaging case reason.](/cms_trial/assets/365e8261-152e-4e00-b083-5a6e33f5b89b.png)![contentId-3664152584](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
+   ![Outbound mapping between the Jira Installation component and Salesforce Packaging case reason.](/cms_trial/assets/365e8261-152e-4e00-b083-5a6e33f5b89b.png)![Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
 
 ## Next steps
 

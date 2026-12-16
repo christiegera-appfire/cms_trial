@@ -4,7 +4,7 @@
 
 Searching for Jira issues doesn't populate any results neither in the Salesforce Visualforce page nor in the Jira Issues component.
 
-![contentId-3102834715](/cms_trial/assets/fd9740ce-44ea-4795-847d-4110dca9faae.png)![contentId-3102834715](/cms_trial/assets/b62828a0-22fa-4548-a69a-135ce9ca2d12.png)
+![Salesforce Visualforce page showing empty search results for Jira issues.](/cms_trial/assets/fd9740ce-44ea-4795-847d-4110dca9faae.png)![Jira Issues component in Connector for Salesforce and Jira with no search results.](/cms_trial/assets/b62828a0-22fa-4548-a69a-135ce9ca2d12.png)
 
 ## Environment
 

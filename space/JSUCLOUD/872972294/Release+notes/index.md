@@ -4,6 +4,7 @@ This page provides a brief overview of the release notes for individual releases
 
 | Title | Release date | Highlights |
 | --- | --- | --- |
+| [Release notes 16 November 2026](/cms_trial/space/JSUCLOUD/3880353795/Release+notes+16+November+2026/) | 2026-11-16 | Hotfix to resolve migrations timing out. |
 | [Release notes 7 September 2026](/cms_trial/space/JSUCLOUD/3828023354/Release+notes+7+September+2026/) | 2026-09-07 | Improved JCMA migration experience including reliability of migrations and post-migration reporting, and bug fixes. |
 | [Release notes 2 September 2026 (Hotfix)](/cms_trial/space/JSUCLOUD/3829497861/Release+notes+2+September+2026+(Hotfix)/) | 2026-09-02 | Hotfix to resolve an error blocking some app updates |
 | [Release notes 2 September 2026](/cms_trial/space/JSUCLOUD/3828023302/Release+notes+2+September+2026/) | 2026-09-02 | In-app guidance for new and returning users, UI improvements to the Conditions builder, and bug fixes |
