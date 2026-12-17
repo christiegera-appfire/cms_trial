@@ -34,15 +34,15 @@ The Buy subscription button is available for admins only.
 
 ## Purchase
 
-After an organization admin starts the trial, buy a subscription from **Organization settings** > **Planning Poker** > **Subscription**:
+After starting the trial, buy a subscription from Organization settings > Planning Poker > Subscription:
 
 - Two plans (**Team** and **Organization**) and two billing options (**monthly** and **annual**) are available.
 - The free trial is always created as an **Organization** plan with **annual** billing.
 - After selecting a plan and billing cycle and completing checkout (providing billing details), the trial continues. **The first charge is applied 30 days after the trial start date**.
 
-**Annual billing** costs **10×** the monthly rate (equivalent to **two months free** per year).
+Annual billing costs 10 times the monthly rate, equivalent to two months free per year.
 
-After the purchase, manage your subscription (seats, tier, renewal, cancellation) using **Manage subscription** on the same tab (**Organization settings** >**Planning Poker** > **Subscription**).
+After the purchase, manage your subscription (seats, tier, renewal, cancellation) using **Manage subscription** on the same tab (**Organization settings** > **Planning Poker** > **Subscription**).
 
 Only **one subscription** exists per Azure DevOps organization.
 
@@ -51,9 +51,9 @@ Only **one subscription** exists per Azure DevOps organization.
 ### Team plan
 
 - Pay for named seats (max **100**).
-- Only **assigned** users can use the app.
-- Assign seats in **User Management** after purchase.
-- Need more than 100 users>switch to the Organization plan.
+- Only assigned users can use the app.
+- Assign seats in User Management after purchase.
+- Need more than 100 users? Switch to the Organization plan.
 
 ### Organization plan
 

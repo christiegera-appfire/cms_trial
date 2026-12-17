@@ -10,8 +10,8 @@ Views allow you to display large amounts of information logically organized and 
 
 For this tutorial, you need to have already created:
 
-- a *rich filter*
-- a dashboard with one *Rich Filter Controller* gadget and one *Rich Filter Filter Results* gadget based on your *Rich Filter*.
+- A *rich filter*
+- A dashboard with one *Rich Filter Controller* gadget and one *Rich Filter Results* gadget based on your *Rich Filter*.
 
 We have used the dashboard created in [the previous tutorial](/cms_trial/space/RFCDOC/783941937/Build+a+simple+interactive+Jira+dashboard/).
 
@@ -38,11 +38,11 @@ You can keep the dashboard open in the current tab and open the *Rich filters* 
 
 ![Rich Filters for Jira Dashboards gadget showing two available views - Requester and Delivery.](/cms_trial/assets/fd5fb6ec-5dce-4994-9394-2623ede973ce.png)
 
-1. Return to your dashboard and refresh it. The two views you have defined are now available in the *Rich Filter Results* gadget, which allows you to switch easily between views.
+1. Return to your dashboard and refresh it. The two views you have defined are now available in the *Rich Filter Results* gadget, which allows you to switch between views.
 
 ![Rich Filter Results gadget with a dropdown menu showing Requester and Delivery view options.](/cms_trial/assets/4ad3aab2-dfd3-4c7e-af6d-4b40fa4aedc4.png)
 
-You can reorder the columns within a view. You can also reorder the views.
+You can now reorder columns within each view, and reorder the views themselves. See [Configuring Views](/cms_trial/space/RFCDOC/783941729/Configure+views/) for details.
 
 ### See also
 

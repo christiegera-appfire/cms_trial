@@ -22,7 +22,7 @@ The **key attributes** of a custom value are:
 | **Color** | The selected color will be used to display the value in some of the rich filter gadgets. |
 | **Base value** | The value on which your custom value is based is selected among Issue Count or numeric and time-tracking fields. Custom values configuration showing base value selection options in Rich Filters for Jira Dashboards. |
 | **Total formula** | The formula used for aggregation. The possible options are sum, average, minimum, and maximum. Custom values aggregation formula options (sum, average, minimum, maximum) in Rich Filters for Jira Dashboards. |
-| **Display** | The display format of the custom value. The available options are   - For numeric fields:    - Thousand separators on/off   - Number of decimals: none or maximum 3, 2 or 1 or exactly 3, 2 or 1  Custom values configuration showing decimal number formatting options (none, 3, 2, or 1). **What's the difference between maximum 2 and exactly 2 decimals?**  If you select *exactly 2* options, the value will always be displayed in 2 decimals. This is achieved by rounding to 2 decimals if more than 2 are available (e.g., 23.4567 → 23.46) or padding with zeros up to a total of 2 decimals if fewer than 2 are available (e.g., 23.4 → 23.40).  Selecting the maximum 2 option will display the value *with 0, 1,* or 2 decimals. This is achieved by rounding to 2 decimals if more than 2 are available (e.g., 23.4567 → 23.46) and leaving the value as it is if 2 or fewer decimals are available (e.g., 23.4 → 23.4).   - For time-tracking fields, you can select the **Time display format**:    - **Jira's time display format** – uses the time format as configured in Jira by the administrator of the instance:   - Years, weeks, days, hours, minutes, or seconds |
+| **Display** | The display format of the custom value. The available options are   - For numeric fields:    - Thousand separators on/off   - Number of decimals: none or maximum 3, 2 or 1 or exactly 3, 2 or 1  Custom values configuration showing decimal number formatting options (none, 3, 2, or 1). **What's the difference between maximum 2 and exactly 2 decimals?**  If you select *exactly 2* options, the value will always be displayed in 2 decimals. This is achieved by rounding to 2 decimals if more than 2 are available (for example, 23.4567 → 23.46) or padding with zeros up to a total of 2 decimals if fewer than 2 are available (for example, 23.4 → 23.40).  Selecting the maximum 2 option will display the value *with 0, 1,* or 2 decimals. This is achieved by rounding to 2 decimals if more than 2 are available (for example, 23.4567 → 23.46) and leaving the value as it is if 2 or fewer decimals are available (for example, 23.4 → 23.4).   - For time-tracking fields, you can select the **Time display format**:    - **Jira's time display format**: uses the time format as configured in Jira by the administrator of the instance:   - Years, weeks, days, hours, minutes, or seconds |
 | **JQL** | You can optionally define a JQL query to filter the issues contributing to the custom value. Only the issues satisfying this query will be taken into account when calculating the custom value. |
 
 ## Add and edit custom values
@@ -64,7 +64,7 @@ Click the **Delete** (▢) icon next to the custom value name.
 
 *Computed custom values* are a special case of custom values having a computed base value. Like any other custom value, computed custom values can be used in views and rich filter gadgets.
 
-The *Rich Filter app* provides two computed duration custom values:
+Rich Filters for Jira provides two computed duration custom values:
 
 - *Issue age / resolution time* - predefined duration value calculated as the time elapsed between the *resolution time (*or *now* for unresolved issues*)* and the *created date*
 - *Custom duration* - duration value calculated as the time elapsed between any two date/date time fields or between a date/date time field and now
@@ -75,8 +75,8 @@ The *Rich Filter app* provides two computed duration custom values:
 
 Issue age / resolution time is a predefined computed duration value based on the issue created and resolved dates. The issue age / resolution time is calculated as:
 
-- for unresolved issues – the time elapsed between now and the created date (issue age)
-- for resolved issues – the time elapsed between the resolution date and the created date (resolution time)
+- For unresolved issues: the time elapsed between now and the created date (issue age)
+- For resolved issues: the time elapsed between the resolution date and the created date (resolution time)
 
 To create a custom value based on the issue age / resolution time, select the **Issue age / resolution time** option in the**Base value** drop-down menu. The option is available under the **Duration (computed)** category:
 
@@ -98,7 +98,7 @@ The **Duration display format** field is duration-specific and lets you choose b
 ![Base value dropdown menu in Rich Filters for Jira Dashboards showing Custom duration option under Duration computed category.](/cms_trial/assets/3f50eae4-4d0b-40cb-991b-feb11677dcf2.png)
 
 1. Select the **Start** and **End**, which can be a date/date-time field or the **Current time***.*   
-   If the selected date/date-time field can be empty, an extra checkbox becomes available in the selection window, allowing the current day to be used instead of an empty value:
+   If the selected date or date-time field can be empty, a checkbox appears, letting you use the current day instead of an empty value:
 
 ![Custom duration configuration form in Rich Filters for Jira Dashboards with Start and End field selectors and optional.](/cms_trial/assets/c21f96e9-d9c8-4581-bcaa-df24e2b247fd.png)
 
@@ -108,7 +108,7 @@ The **Duration display format** field is duration-specific and allows you to cho
 
 ![Duration display format field in Rich Filters for Jira Dashboards custom value configuration with Days and Hours options.](/cms_trial/assets/979b7543-23d3-47a7-9e16-f5116b8a3f8f.png)
 
-If one of the selected values for the start or end date is of type date, the display format is automatically set to **Days – non fractional**. In this case, the computed value is a non-fractional number of days.
+If one of the selected values for the start or end date is of type date, the display format is automatically set to **Days: non fractional**. In this case, the computed value is a non-fractional number of days.
 
 ![Custom duration configuration showing non-fractional days display format in Rich Filters for Jira Dashboards.](/cms_trial/assets/437e8404-7b53-49a3-8c7b-ac9c8b09bb44.png)
 
@@ -130,7 +130,7 @@ Below are some examples of rich filter gadgets configured to display custom valu
 
 Look at the Rich Filter Results Gadget documentation page to find out how to configure the gadget.
 
-The display format settings can be very handy if you wish to display some numeric or time-tracking fields in a particular format, e.g., hours for a time-tracking field.
+The display format settings can be handy if you wish to display some numeric or time-tracking fields in a particular format, e.g., hours for a time-tracking field.
 
 - **Rich Filter Simple Counters** gadget displaying four custom values:
 

@@ -24,7 +24,7 @@ When activated, dynamic filters limit the results to only the issues that match 
 
 ![Option-based dynamic filter interface showing predefined values for filtering in Rich Filters.](/cms_trial/assets/0ceebfd1-15ae-4d4d-8dfa-e4b4dddccb4f.png)
 
-The list of options in the drop-down menu is populated only with the values in the issues returned by the base Jira filter. This means that the list doesn’t show options defined by the field configurations, but they do not occur among your issues. Not showing irrelevant options improves the user experience. For example, this is very useful if you add a dynamic filter for the *Assignee* field – the drop-down menu displays only the users who have at least one issue assigned.
+The list of options in the drop-down menu is populated only with the values in the issues returned by the base Jira filter. This means that the list doesn’t show options defined by the field configurations, but they do not occur among your issues. Not showing irrelevant options improves the user experience. For example, this is useful if you add a dynamic filter for the *Assignee* field: the drop-down menu displays only the users who have at least one issue assigned.
 
 When you click a dynamic filter option, the button turns into a search box, making it easier to find the options you are looking for. The options can be checked / unchecked one by one with a click or as a range using Shift + click. These mechanisms are particularly useful for fields with a large number of options.
 
@@ -45,16 +45,16 @@ If you want to use *now* as an input in *From* or *To*, you can enter the value 
 
 ## Text dynamic filters
 
-Text dynamic filters are used for string and text fields, system fields (such as summary and description), and custom fields. Text filters don’t use a menu—instead, they display a text box for the search query input. When activated, text dynamic filters limit the results to only the issues that match the search query, that is, that contain the entered text.
+Text dynamic filters are used for string and text fields, system fields (such as summary and description), and custom fields. Text filters don’t use a menu: instead, they display a text box for the search query input. When activated, text dynamic filters limit the results to only the issues that match the search query, that is, that contain the entered text.
 
-Jira has two text searchers, one for exact string search and one for full-text search. Each dynamic filter will use the searcher associated with the underlying field. Advanced full-text search features such as wildcard searches and Boolean operators are supported – see Jira’s [documentation page](https://support.atlassian.com/jira-work-management/docs/search-syntax-for-text-fields/) for the syntax.
+Jira has two text searchers, one for exact string search and one for full-text search. Each dynamic filter will use the searcher associated with the underlying field. Advanced full-text search features such as wildcard searches and Boolean operators are supported: see Jira’s [documentation page](https://support.atlassian.com/jira-work-management/docs/search-syntax-for-text-fields/) for the syntax.
 
 ![Text dynamic filter interface with search input field in Rich Filters for Jira Dashboards.](/cms_trial/assets/c005fc43-416b-4a0d-b930-82e8896550c0.png)
 
 Besides issue fields, there are two extra text dynamic filters that you can add to your rich filters:
 
-- *Contains text* – full-text search in all text fields: summary, environment, description, the comments of the issue, as well as all the custom text fields
-- *Comment* – full-text search in all the comments on the issue.
+- *Contains text*: full-text search in all text fields: summary, environment, description, the comments of the issue, as well as all the custom text fields
+- *Comment*: full-text search in all the comments on the issue.
 
 When configuring dynamic filters on fields of type Short text, you can also choose the **Filter behavior:**
 
@@ -65,9 +65,9 @@ When configuring dynamic filters on fields of type Short text, you can also choo
 
 Number dynamic filters are used for custom number fields, such as **Story Points** or **Business Value**, and the number of votes or watchers. Number filters display a text box for the search query input. The search query can contain one or multiple space-separated terms (numeric values or ranges) as described below:
 
-1. Search by *value*: enter one or several space-separated values to search for – for example, `1 2 3` for the issues having the values 1, 2, or 3;
-2. Search by *comparison*: the operators `<`, `>`, `<=`, and `>=` are accepted – for example, `>=1` for the issues having values greater than or equal to 1;
-3. Search by *range*: use the form `a:b` to search by values between a and b included – e.g., `1:10` for issues having values between 1 and 10;
+1. Search by *value*: enter one or several space-separated values to search for: for example, `1 2 3` for the issues having the values 1, 2, or 3;
+2. Search by *comparison*: the operators `<`, `>`, `<=`, and `>=` are accepted: for example, `>=1` for the issues having values greater than or equal to 1;
+3. Search by *range*: use the form `a:b` to search by values between an and b included: for example, `1:10` for issues having values between 1 and 10;
 4. Search by *empty* or *not empty*: type `empty` for issues with the field empty or “!empty“ for issues with the field empty.
 
 At execution, the terms are joined using OR operators. For example, the query `1 2 <0 4:8` returns the issues having the values 1 or 2, or values less than 0, or in the range 4–8.

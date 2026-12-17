@@ -30,20 +30,20 @@ To provide a solution to satisfy the use case detailed above, we are going to sh
 
 But first, let's explore how this dashboard works and how it can help support teams efficiently manage their support request queues. Later on, we'll walk you through how to build it.
 
-### Managing support issues
+### Manage support issues
 
 The gadget below is a [Rich Filter Results](/cms_trial/space/RFCDOC/783941759/The+Rich+Filter+Results+Gadget/) gadget we have named *Support queues.* This is where most of the action happens on this dashboard.Multiple rich filter queues represent each stage of the support process.
 
 ![Rich Filters Results gadget showing Support queues with Unassigned queue list.](/cms_trial/assets/b5868da0-23f4-4c0a-838f-4179c7965089.png)
 
-1. Your support agents will look at the *Unassigned queue* and assign appropriate issues to themselves.
+1. Your support agents will look at the *Kate Svenson queue* and assign appropriate issues to themselves.
 2. Next, your support agents would focus on the *Waiting for support* queue, look at the SLAs view, and see what issues are closest to breaching the SLAs to determine what should be worked on first.
 
    ![Waiting for support queue displaying issues with SLA breach indicators.](/cms_trial/assets/33b7abc6-8a64-4942-a1f5-fcaeec7aee93.png)
 3. Rich filters allow you to provide multiple views for each queue, all in one place. In our example, the support agents can use the *Detailed* view of the *Waiting for support* queueto get more details on what needs to be done and start actioning support requests.
 
    ![Detailed view of Waiting for support queue with expanded issue information.](/cms_trial/assets/5c59701f-954c-4031-ba79-416b57c067d6.png)
-4. Your support agents can also look at the *Waiting for customer* queue and see whether any issues have been stalled for a long time. Those customers could perhaps use a ping, which could be easily automated.
+4. Your support agents can also look at the *Waiting for customer* queue and see whether any issues have been stalled for a long time. Those customers could perhaps use a ping, which could be automated.
 
    ![Waiting for customer queue showing stalled support issues over time.](/cms_trial/assets/d438aa3c-7a2f-418c-b7fa-fe689f7eefd0.png)
 5. The *Recently closed* queue has a number of potential uses. For example, your team could use it to plan a retrospective meeting in which you highlight issues and discuss how to improve in the future.
@@ -58,7 +58,7 @@ Hovering over a row in a Rich Filter Results gadget highlights the row, plus it 
 
 Clicking this button opens up the detail page for that particular issue in a dialog box overlay, allowing you to update and reply to support requests directly from the dashboard.
 
-### Filtering your support queues
+### Filter your support queues
 
 Rich filters provide a controller gadget containing quick filters that can be defined in any way you want.
 
@@ -73,9 +73,9 @@ The quick filters can be used to slice your data further, allowing each rich fil
 
   ![Support queues filtered by Fox Service Desk project in Rich Filters dashboard.](/cms_trial/assets/89fd684e-0be8-43ac-a660-16b907e53600.png)
 
-### Filtering the list of all issues to search for related solutions
+### Filter the list of all issues to search for related solutions
 
-One of the most valuable tools in your service management toolbox is your knowledge base, a large part of which will be your support history. Your support agents need an effective way of searching through previous issues to find related information to help them resolve current support issues—this is what the gadget we named *All support issues* is for (this, too, is a Rich Filter Results gadget).
+One of the most valuable tools in your service management toolbox is your knowledge base, a large part of which will be your support history. Your support agents need an effective way of searching through previous issues to find related information to help them resolve current support issues: this is what the gadget we named *All support issues* is for (this, too, is a Rich Filter Results gadget).
 
 ![All Support Issues queue in Rich Filters for searching through support history.](/cms_trial/assets/b5987d34-3e46-4d76-a961-83a8767a568c.png)
 
@@ -98,7 +98,7 @@ Rich filters include a text panel gadget to give users easy access to important 
 
 This can be fully customized with colors, fonts, expanding/collapsing panels, and more per your needs.
 
-## Rich filter features resources.
+## Rich filter features resources
 
 The following links provide information on the fundamentals of each rich filter feature used in this dashboard in case you need more information:
 
@@ -140,16 +140,16 @@ You should now have a basic dashboard that looks like this:
 
 Important time-saving tips:
 
-1. When you need to configure an existing gadget further, don't do it via dashboard edit mode—you can do it more quickly and with fewer dashboard refreshes using the [*rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) available on each gadget.
+1. When you need to configure an existing gadget further, don't do it via dashboard edit mode:you can do it more and with fewer dashboard refreshes using the [*rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) available on each gadget.
 2. The *Rich filter menu* also contains an option to open the config for the rich filter on which the gadget is based. For convenience, we recommend keeping the dashboard open in one browser tab, keeping the rich filter configuration open in another tab, and moving between the two as required.
-3. When you've changed the rich filter config in one tab and want to see those changes reflected in the dashboard in the other tab, refresh your dashboard quickly and conveniently using your controller's [*Optimized refresh*](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) [button](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/).
+3. When you've changed the rich filter config in one tab and want to see those changes reflected in the dashboard in the other tab, refresh your dashboard and conveniently using your controller's [*Optimized refresh*](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) [button](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/).
 
 ## Set up your filters
 
-In this section, you will create all the quick filters you'll use in your dashboard. The static and dynamic filters will be usable from your controller and provide a lot of power — they filter the content shown in all other rich filter gadgets based on the same rich filter as the controller (for more information on static and dynamic filters, have a look at [Get started with Rich Filters for Jira Dashboards](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=rfcdoc&title=Get%20started%20with%20Rich%20Filters%20for%20Jira%20Dashboards&linkCreation=true&fromPageId=783942749) and [Enhance your Jira dashboards with dynamic filters](/cms_trial/space/RFCDOC/783942548/Enhance+your+Jira+dashboards+with+dynamic+filters/)).
+In this section, you will create all the quick filters you'll use in your dashboard. The static and dynamic filters will be usable from your controller and provide a lot of power: they filter the content shown in all other rich filter gadgets based on the same rich filter as the controller (for more information on static and dynamic filters, have a look at [Get started with Rich Filters for Jira Dashboards](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=rfcdoc&title=Get%20started%20with%20Rich%20Filters%20for%20Jira%20Dashboards&linkCreation=true&fromPageId=783942749) and [Enhance your Jira dashboards with dynamic filters](/cms_trial/space/RFCDOC/783942548/Enhance+your+Jira+dashboards+with+dynamic+filters/)).
 
 1. Go to the *Static Filters* tab of your rich filter config (accessed via the [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)) and create a new static filter called "Assigned to me", with the *JQL* "`assignee = currentUser()`".
-2. Go to the Dynamic Filters tab and add filters based on the Jira fields — *Project*, *Created*, *Priority*, *Customer Request Type*, *Organizations*, *Assignee*, *Issue Type*, and *Contains text*
+2. Go to the Dynamic Filters tab and add filters based on the Jira fields: *Project*, *Created*, *Priority*, *Customer Request Type*, *Organizations*, *Assignee*, *Issue Type*, and *Contains text*
 
 These provide useful filters for focusing on different issue sets, but the *Contains text* filter deserves a special callout. This provides a full-text search of the *Summary*, *Description*, comment, and any other text fields that might be used in the support requests. This is critical for searching through historical issues to help with answering new, related support requests.
 
@@ -162,7 +162,7 @@ In our scenario, we have two support teams. Let's create a "Team" smart filter t
    1. "Green Team": Give it a green color and JQL to filter by members of that team, for example "`assignee in membersOf("green-team")`".
    2. "Orange Team": Give it an orange color and JQL to filter by members of that team, for example, "`assignee in membersOf("orange-team")`"
 
-As an alternative to the above JQL, you might want to filter each team's JIRA issues using JQL like "`assignee in (a,b,c)`", where the letters are different assignee IDs.
+As an alternative to the above JQL, you might want to filter each team's Jira issues using JQL like "`assignee in (a,b,c)`", where the letters are different assignee IDs.
 
 Go back to your dashboard and refresh it; your controller should look like this:
 
@@ -194,34 +194,34 @@ Here, you'll set up rich filter views to provide different views of your issues 
 Rich filter queues are more flexible and convenient than native Jira queues in several ways:
 
 - You can use them in any Jira product, not just Jira Service Management.
-- They are cross-project — they can list issues from multiple projects at once.
+- They are cross-project: they can list issues from multiple projects at once.
 - They can be filtered using quick filters, which means they are interactive. Each one can do the job of several Jira Service Management queues.
 - They are conveniently available in your dashboards to combine with other useful information.
 
 Now, you'll set up your queues to represent each stage in your support management process (for more information on configuring queues, see our [Manage lists of issues with rich filter queues](/cms_trial/space/RFCDOC/783942658/Manage+lists+of+issues+with+rich+filter+queues/) article).
 
 1. Go to the *Queues* tab in your rich filter configuration.
-2. Create a queue called "Unassigned". This will act as a queue for support requests that have not yet been assigned to anyone. Support agents will pick their next task from this pool.
+2. Create a queue called "Kate Svenson". This will act as a queue for support requests that have not yet been assigned to anyone. Support agents will pick their next task from this pool.
 
    1. Give it a red color.
-   2. Give it the JQL `status = "Waiting for support" AND assignee is EMPTY`—you want this queue to display issues that are waiting for support but have no assignee.
+   2. Give it the JQL `status = "Waiting for support" AND assignee is EMPTY`:you want this queue to display issues that are waiting for support but have no assignee.
    3. Click the *Customize shown views* radio button to select only the useful views in this queue. In the resulting *Select one of More views* dropdown, select the *Main, Details, and SLAs* views.
    4. Check the *Static queue* checkbox. This is an important set of issues, and you don't want to filter out any of them when quick filters are applied; you can prevent this by making this queue a static queue.
-3. Create a queue called "Waiting for support". This is also an important queue, as it will display all of the open items waiting for support, ordered by *Time to first response so that* you can see the most critical items at the top of the list.
+3. Create a queue called "Waiting for support". This is also an important queue, as it displays all of the open items waiting for support, ordered by *Time to first response so that* you can see the most critical items at the top of the list.
 
    1. Give it an orange color.
-   2. Give it the JQL `status = "Waiting for support" AND assignee is not EMPTY ORDER BY "Time to first response"` — you want this queue to display issues that are assigned and waiting for support, ordered ascending by *Time to first response*.
+   2. Give it the JQL `status = "Waiting for support" AND assignee is not EMPTY ORDER BY "Time to first response"`: you want this queue to display issues that are assigned and waiting for support, ordered ascending by *Time to first response*.
    3. Click the *Customize shown views* radio button. In the resulting *Select one of more views...* dropdown, select the *Main, Details, and SLAs* views.
    4. Check the *Fixed-order queue* checkbox. This set of issues is ordered in a specific way for a specific purpose; by making it a fixed-order queue, you can prevent it from being reordered.
 4. Create a queue called "Waiting for customer" to monitor the status of support requests that are waiting for more input from customers.
 
    1. Give it a blue color.
-   2. Give it the JQL `status = "Waiting for customer" ORDER BY updated DESC`—this will filter for all issues waiting for customer input and order them descending by the time of the last update.
+   2. Give it the JQL `status = "Waiting for customer" ORDER BY updated DESC`:this will filter for all issues waiting for customer input and order them descending by the time of the last update.
    3. Click the *Customize shown views* radio button. In the resulting *Select one of more views...* dropdown, select the *Main* view. You don't need to access quite as much information about issues that aren't waiting on your team.
 5. Create a "Recently closed" queue to view the issues closed in the last week and review whether they met their SLAs and whether the customers were satisfied.
 
    1. Give it a green color.
-   2. Give it the JQL "`status = Closed AND resolutiondate > -7d`"—this will filter for all issues resolved within the last week.
+   2. Give it the JQL "`status = Closed AND resolutiondate > -7d`":this will filter for all issues resolved within the last week.
    3. Click the *Customize shown views* radio button. In the resulting *Select one of more views...* dropdown, select the *Closed* view. You are interested in monitoring customer satisfaction information in this queue.
 
 Your Queues tab should look like this:
@@ -273,7 +273,7 @@ We won't tell you exactly what to write in your text panel, as every set of requ
 
 Morning checklist:
 
-1. Look at the *Unassigned* queue. Assign yourself relevant issues.
+1. Look at the *Kate Svenson* queue. Assign yourself relevant issues.
 2. Look at *the Waiting for support queue and SLAs view; find the next work with the Assigned to me* filter.
 3. Start on the highest-priority issues.
 

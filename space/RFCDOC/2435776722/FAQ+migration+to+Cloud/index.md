@@ -6,12 +6,12 @@ The most effective way to optimize performance is to focus your dashboards on th
 
 - Review your current dashboards and remove gadgets you rarely use
 - Split large dashboards into smaller, focused ones
-- Upgrade to the latest browser versions
-- Use recent workstations (above i5 processors)
+- Upgrade to the latest browser version.
+- Use a workstation with an i5 processor or newer.
 
 ### **2. Why does my dashboard take time to load initially?**
 
-Dashboards with multiple gadgets and high data volumes (that is, high number of issues, fields and JQL queries) require time to set up during initial load. The good news is that, once loaded, data refreshes happen much faster! The data is refreshed every time you filter in the controller, and you can also trigger it with the optimized refresh button in the controller.
+Dashboards with multiple gadgets and high data volumes (for example, many issues, fields and JQL queries) require time to set up during initial load. The good news is that, once loaded, data refreshes happen much faster! The data is refreshed every time you filter in the controller, and you can also trigger it with the optimized refresh button in the controller.
 
 ### **3. How long should I expect my dashboard to load?**
 
@@ -150,33 +150,35 @@ fetchAllResults().then(results => {
 });
 ```
 
-**Is the 50,000 work item limit a hard limit? What happens if we exceed it?**  
+#### **Is the 50,000 work item limit a hard limit? What happens if we exceed it?**
+
 Yes, this is a hard limit. If a rich filter returns more than 50,000 work items, the dashboards will show an error. Since most gadgets display aggregated results, using a soft limit would result in incomplete or misleading values.
 
-**How can we verify whether any of our current rich filters exceed the limit?**  
+#### **How can we verify whether any of our current rich filters exceed the limit?**
+
 You can verify this by opening the base Jira filter behind each rich filter in the Work item Navigator and checking the work item count. You can also use the script mentioned [**above**](https://appfire.atlassian.net/wiki/spaces/RFCDOC/pages/edit-v2/2548040102#2.-Script-to-find-Rich-Filters-with-more-than-50%2C000-work-items) in the DC instance to find any rich filters that exceed this limit.
 
 ### 10. The 7500 total rich filter limit
 
-**What happens when we reach the 7500 filter threshold?**
+#### **What happens when we reach the 7500 filter threshold?**
 
 On Cloud, rich filters support soft delete, meaning you can move filters to the trash before permanent deletion. The rich filters present in the trash do not count toward the limit. During migration, all filters are moved over, even if the total exceeds 7,500.
 
 Once the limit is reached, you won’t be able to create new rich filters until enough existing ones are moved to the trash to free up space. If you notice any filters that didn’t migrate, please reach out to us so we can take a closer look at your configuration.
 
-**Is there a way to identify inactive or unused filters on DC so we can safely remove them?**
+#### **Is there a way to identify inactive or unused filters on DC so we can safely remove them?**
 
 Starting with version 2.2.0 of the Data Center app, every rich filter has a “last used date” stored in the database. This timestamp updates whenever a filter is edited or loaded in a dashboard. Although this field isn’t displayed in the DC UI, it can be queried directly from the database.
 
-**See the SQL listed** [**above**](https://appfire.atlassian.net/wiki/spaces/RFCDOC/pages/edit-v2/2548040102#1.-Find-rich-filters-with-SQL)**.**
+#### **See the SQL listed** [**above**](https://appfire.atlassian.net/wiki/spaces/RFCDOC/pages/edit-v2/2548040102#1.-Find-rich-filters-with-SQL)**.**
 
 A clean-up of unused rich filters before migrating to Cloud is strongly recommended.  
 The “last used date” is migrated to Cloud, where it becomes visible in the UI and powers the automatic archiving feature. See more, [Archived rich filters](/cms_trial/space/RFCDOC/783941683/Manage+Rich+Filters/).
 
-**The documentation says we can request a limit increase. How does that process work, and is there a maximum?**
+#### **The documentation says we can request a limit increase. How does that process work, and is there a maximum?**
 
 You can request a limit increase by opening a [support ticket](https://appfire.atlassian.net/servicedesk/customer/portal/11) with us. We routinely test the Cloud app with several thousand rich filters. Our recommended approach is to clean up unused filters before migration, then request a reasonable increase (we’ll help determine the appropriate number), and use cloud-side tools such as auto-archiving and bulk actions to maintain a healthy environment.
 
 ---
 
-**Need help?** Contact our support team—we're happy to work with you on optimizing your dashboard experience!
+**Need help?** Contact our support team: we're happy to work with you on optimizing your dashboard experience!

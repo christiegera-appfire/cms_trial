@@ -36,7 +36,7 @@ The **key attributes** of hierarchies are:
 
 ## Manage hierarchies
 
-The **Lists > Hierarchies** section of your rich filter lets you perform the following operations:
+The **Lists** > **Hierarchies** section of your rich filter lets you perform the following operations:
 
 ### **Add a hierarchy**
 

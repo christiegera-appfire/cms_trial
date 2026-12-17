@@ -53,7 +53,7 @@ First of all, we show the issue count, TTR % breached, and customer satisfaction
 
 ![Rich Filter Statistics gadget showing customer satisfaction metrics by team.](/cms_trial/assets/a4a252e4-dc95-43ed-87f4-ec0ea457462a.png)
 
-We can also show a two-dimensional breakdown—in the next statistic gadget; we show the TTFR % met for each combination of team and customer request type, so we can see how each team is performing in each kind of request and where potential weaknesses are. The customer request types are ordered, ascending from lowest performance to highest.
+We can also show a two-dimensional breakdown: in the next statistic gadget; we show the TTFR % met for each combination of team and customer request type, so we can see how each team is performing in each kind of request and where potential weaknesses are. The customer request types are ordered, ascending from lowest performance to highest.
 
 ![Rich Filter Two-Dimensional Statistics gadget with two-way data breakdown.](/cms_trial/assets/2b7dbbbb-e250-45cf-a3df-047e7f1ae9d0.png)
 
@@ -77,7 +77,7 @@ Note that chart gadgets (e.g., Rich Filter Flexi Charts, Rich Filter Time Series
 
 ### Show historical progress against targets.
 
-Our last category of gadgets in this dashboard provides breakdowns and views of historical data from various time series — a powerful way to check on trends and progress.
+Our last category of gadgets in this dashboard provides breakdowns and views of historical data from various time series: a powerful way to check on trends and progress.
 
 First, we've got another statistics gadget showing columns for several useful statistic types: number of created issues, TTFR % met, TTFR average, TTR % met, TTR average, and customer satisfaction. We show historic monthly totals for each statistic type in each row, with the most recent month at the top.
 
@@ -119,16 +119,16 @@ You should now have a basic dashboard that contains a single Rich Filter Control
 
 Important time-saving tips:
 
-1. When you need to further configure an existing gadget, don't do it via dashboard edit mode—you can do it more quickly and with fewer dashboard refreshes using the [*rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) available on each rich filter gadget.
+1. When you need to further configure an existing gadget, don't do it via dashboard edit mode:you can do it more and with fewer dashboard refreshes using the [*rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) available on each rich filter gadget.
 2. The *Rich filter menu* also contains an option to open the config for the rich filter the gadget is based on. For convenience, we recommend keeping the dashboard open in one browser tab, keeping the rich filter configuration open in another tab, and moving between the two as needed.
-3. When you've changed the rich filter config in one tab and want to see those changes reflected in the dashboard in the other tab, refresh your dashboard quickly and conveniently using your controller's [*Optimized refresh*](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) [button](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/).
+3. When you've changed the rich filter config in one tab and want to see those changes reflected in the dashboard in the other tab, refresh your dashboard and conveniently using your controller's [*Optimized refresh*](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) [button](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/).
 
 ## Set up your filters
 
-In this section, you will create all the quick filters you'll use in your dashboard. The static and dynamic filters will be usable from your controller and provide a lot of power — they filter the content shown in all other rich filter gadgets based on the same rich filter as the controller (for more information on static and dynamic filters, have a look at [Get started with Rich Filters for Jira Dashboards](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) and [Enhance your Jira dashboards with dynamic filters](/cms_trial/space/RFCDOC/783942548/Enhance+your+Jira+dashboards+with+dynamic+filters/)).
+In this section, you will create all the quick filters you'll use in your dashboard. The static and dynamic filters will be usable from your controller and provide a lot of power: they filter the content shown in all other rich filter gadgets based on the same rich filter as the controller (for more information on static and dynamic filters, have a look at [Get started with Rich Filters for Jira Dashboards](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) and [Enhance your Jira dashboards with dynamic filters](/cms_trial/space/RFCDOC/783942548/Enhance+your+Jira+dashboards+with+dynamic+filters/)).
 
 1. Go to the *Static Filters* tab of your rich filter config (accessed via the [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)) and create a new static filter called "Assigned to me", with the *JQL* "`assignee = currentUser()`".
-2. Go to the Dynamic Filters tab and add dynamic filters based on the Jira fields — *Created*, *Priority*, *Customer Request Type*, *Organizations*, *Assignee*, *Issue Type*, and *Project.*
+2. Go to the Dynamic Filters tab and add dynamic filters based on the Jira fields: *Created*, *Priority*, *Customer Request Type*, *Organizations*, *Assignee*, *Issue Type*, and *Project.*
 
 In our scenario, we have two support teams. Let's create a "Team" smart filter to allow you to display a quick filter in your controller to filter by team (for more information on configuring and using smart filters, see our [Use custom smart filters and smart columns on your dashboard](/cms_trial/space/RFCDOC/783942590/Use+custom+smart+filters+and+smart+columns+on+your+dashboard/)article).
 
@@ -139,9 +139,9 @@ In our scenario, we have two support teams. Let's create a "Team" smart filter t
    1. "Green Team": Give it a green color and JQL to filter by members of that team, for example "`assignee in membersOf("green-team")`".
    2. "Orange Team": Give it an orange color and JQL to filter by members of that team, for example, "`assignee in membersOf("orange-team")`"
 
-As an alternative to the above JQL, you might want to filter each team's JIRA issues using JQL like "`assignee in (a,b,c)`", where the letters are different assignee IDs.
+As an alternative to the above JQL, you might want to filter each team's Jira issues using JQL like "`assignee in (a,b,c)`", where the letters are different assignee IDs.
 
-Go back to your dashboard and refresh it; your controller should look like this:
+Go back to your dashboard and refresh it. Your controller should now look like this:
 
 ![Configured Rich Filter Controller gadget with filters applied and refreshed.](/cms_trial/assets/019e4aa9-92f9-4735-b888-93fa4f4e8232.png)
 
@@ -151,7 +151,7 @@ In this section, you'll create some custom time series that you can use in your 
 
 1. Go to the *Time Series* tab in your rich filter configuration.
 2. Create a new time series called "Created", with a custom pink color.
-3. Choose the **Created field** to show the Series.
+3. Choose the **Created** field for the **Series**.
 4. Choose **Issue Count** for the **Base value**. This series will provide an issue count for created issues over time.
 5. Click **Create**.
 
@@ -260,16 +260,16 @@ Your right-hand Rich Filter Two-Dimensional Statistics gadget should look like t
 
 ## Set up the second Rich Filter Statistics gadget
 
-Your next gadget will be another Rich Filter Statistics gadget. With this, you'll see how powerful rich filters can be for showing trends over time: let's play with some time series. This gadget will provide a breakdown over time of created issues, TTFR % met, average TTFR, TTR % met, average TTR, and customer satisfaction — all by month.
+Your next gadget will be another Rich Filter Statistics gadget. With this, you'll see how powerful rich filters can be for showing trends over time: let's play with some time series. This gadget will provide a breakdown over time of created issues, TTFR % met, average TTFR, TTR % met, average TTR, and customer satisfaction: all by month.
 
 1. Go to dashboard edit mode and add another Rich Filter Statistics gadget to your dashboard.
 2. Position it in the right-hand column below the Rich Filter Two-Dimensional Statistics gadget.
 3. In the gadget config form, select your **Support request reporting** rich filter in the **Rich filter** dropdown.
 4. In **Breakdown by** > **Statistic type**, select **Time series**. This means you'll choose a time series to display trends over time in this gadget.
-5. Select Months for Aggregation periods — we want to show a data breakdown by each month.
+5. Select Months for Aggregation periods: we want to show a data breakdown by each month.
 6. In the fields below, select **Time range: Number of months, Number: 6, Direction: Past**. We want to show totals for each of the last six months.
 7. Check the **Reverse sort order** checkbox so that the most recent month appears at the top of the list.
-8. Choose the following **Time series** in the **Pick a time series***...* dropdown:
+8. Choose the following **Time series** in the **Pick a time series** dropdown:
 
    1. **Created**
    2. **Time to first response - % Met**
