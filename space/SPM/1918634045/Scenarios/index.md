@@ -2,57 +2,56 @@
 
 ## About the scenario mode
 
-The Scenarios feature is available in the **Gantt** and **Resources modules**. You can create an unlimited number of private and public scenarios per box.
+The Scenarios feature is available in the **Gantt** and **Resources modules**. You can create unlimited private and public scenarios per box.
 
-To find the optimal version of your plan, you have to consider multiple factors, such as risks and delays, and pay close attention to the availability and workload of your resources.
+To find the optimal version of your plan, you have to consider multiple factors, such as risks and delays, and pay close attention to your resources' availability and workload.
 
-With the **Scenarios** feature, you can easily try out different variants of your plan, compare the results, and find the best one.
+With the Scenarios feature, you can easily test different variants of your plan, compare the results, and choose the best one.
 
 See the video to learn more.
 
-### Synchronization
-
-When you create a scenario, changes to your tasks will only be synchronized with Jira or connected tools, such as Trello, **after merging**. All changes made to tasks are stored in the Scenario history, and you can easily undo them.
-
-### Undo
-
-The Undo operation appears when you switch to the scenario mode.  
-If you have two tabs open (in one tab, Resources is in the "Live" mode and, in another one, in the "Scenario" mode), the undo option is not available.
-
-![image-20250303-104931.png](/cms_trial/assets/a1bcd2f5-d409-4d38-aef2-86e4ce7d80be.png)
-
-## Plan work with scenarios
+## Plan your work with scenarios
 
 ### Create a new scenario
 
-1. Click the scenario drop-down at the top.
+1. In the Gantt or Resources module, click **Change scenario**.
 2. Select **Create new scenario**.
 
-   ![Screenshot of creating a new scenario in the Gantt module.](/cms_trial/assets/a73c45be-4a9d-4e36-a62c-bad753220b21.png)
-3. Complete:
+![A dropdown menu under the Change Scenario button in the Gantt module.](/cms_trial/assets/9621ad56-b0f0-456c-8d2b-3eb23e1e2f13.png)
 
-   1. Scenario name
-   2. Color
-   3. Adjust scenario visibility (toggle switch private/public)
+1. On the **New scenario** modal:
+2. 1. Add a scenario name.
+   2. Customize color.
+   3. Toggle scenario visibility (Private/Public).
 
-      ![Screenshot of completing the scenario details in the Gantt module.](/cms_trial/assets/6425bcd2-bf36-4aee-8ee0-73d577d55c2f.png)
-4. Click **Create**.
+![The New scenario modal in the Gantt module.](/cms_trial/assets/4b182fb3-8c37-424b-85ee-e51d2affe548.png)
 
-### Edit scenario details
+1. Click **Create**.
 
-Click **Edit details** to change the scenario name, color, and public/private settings.
+### Edit current scenario
 
-![Screenshot of editing scenario details in the Gantt module.](/cms_trial/assets/2a6c9a43-d92d-43b4-98c3-8be921fc4aad.png)
+1. Click **Change scenario** > **Edit details**.
+2. On the modal, change the scenario name, color, and public/private visibility.
 
-### Adjust visibility
+You can only edit the active scenario. To edit a different one, select it from the list first.
 
-**Method 1**
+![gantt-manage-scenarios.png](/cms_trial/assets/b9881cfb-8a3d-4f6f-88db-8d43c26ed883.png)
 
-Go to **Edit details** and adjust the toggle switch (see above).
+### Change scenario visibility (private/public)
 
-**Method 2**
+Private scenarios are visible only to the person who created them. Make a scenario public to share it with other users.
 
-Adjust directly in the scenario dropdown by clicking on the eye icon [eye icon]
+#### Method 1
+
+1. Click **Change scenario** > **Edit details**.
+2. On the scenario’s details modal, switch the toggle to make your scenario private or public.
+
+#### Method 2
+
+1. Click **Change scenario**.
+2. On the dropdown, click the **eye icon** next to the scenario to make it private or public.
+
+![An eye icon next to the scenario on the dropdown menu.](/cms_trial/assets/97c648d2-05f5-4158-89e7-054668d2d343.png)
 
 ### Delete a scenario
 
@@ -60,26 +59,34 @@ This action can't be reversed.
 
 To delete a scenario:
 
-1. Click the scenario drop-down at the top.
-2. Click **Delete scenario**.
-
-   ![Screenshot of deleting a scenario in the Gantt module.](/cms_trial/assets/f99b795b-d8d6-46b3-aff1-455ad5f9acdc.png)
+1. Click **Change scenario** > **Delete scenario**.
+2. Confirm with the **Delete** button.
 
 ### Switch between scenarios
 
-Use the scenario drop-down at the top to switch between different scenarios and the live version.
+Click **Change scenario**, then select the scenario you want to switch to from the dropdown list. You can also select **Live** to exit the scenario mode and return to the live version of your project.
 
-**Note**:
+### Synchronize scenario changes with your live Jira project
 
-Private scenarios are visible only to the person who created them. Make a scenario public to share it with other users.
+When you create a scenario, changes to your tasks are synchronized with Jira or connected tools, such as Trello, only after merging. All changes made to tasks are stored in the Scenario history, and you can undo them.
+
+### Undo scenario changes
+
+The **Undo** operation appears when you switch to Scenario mode. If you have two tabs open (one in **Live** mode and another in **Scenario** **mode**), the Undo option is not available.
 
 ### Scenario history
 
-The scenario history lets you track changes. Click on the change counter at the top-right corner of the scenario box to see the list.
+The scenario history lets you track changes. The change counter tracks the number of changes introduced to the current scenario.
 
-![Screenshot of the scenario history button in the Gantt module.](/cms_trial/assets/e0a9c188-1263-49ea-9ef6-0c945e2239d4.png)
+![Scenario changes counter.](/cms_trial/assets/fc61b085-7f7d-48a9-8d30-032b0e67b344.png)
 
-For each change, the following information will be displayed in the history dialog:
+To review those changes, click it. Alternatively, select **Scenario history** from the dropdown under the **Change scenario** button.
+
+The **Scenario history** modal displays.
+
+![Scenario history.](/cms_trial/assets/bd4987a8-0b42-468a-b9d9-12117d59e081.png)
+
+For each change, the following information displays in the history modal:
 
 - Order of changes
 - Key and summary — issue key and summary of the changed task
@@ -88,57 +95,43 @@ For each change, the following information will be displayed in the history dial
 - Live—the actual (live) period mode or period
 - Scenario—period mode and period change
 
-![Screenshot of the scenario history window in the Gantt module.](/cms_trial/assets/d4c09047-5a6f-4e37-8966-2176f4ca1119.png)
-
 ## Changes supported by the scenario mode
+
+All fields shown in the task modal are supported in both Gantt and Resources modules.
 
 | **Change** | **Gantt module** | **Resources module** |
 | --- | --- | --- |
-| **Start date**  Updates made in Task details or drag and drop action on the timeline + resizing. | ✅ | ✅ |
-| **End date**  Updates made in Task details or drag and drop on the timeline + resizing. | ✅ | ✅ |
-| **Scheduling mode**  Updates made in task details pop-up. | ✅ | ✅ |
-| **Original estimate, Remaining estimate, Story points**  Updates made in task details pop-up. | ❌ | ✅ |
-| **Contouring mode, Workload contour**  Updates made in task details pop-up. | ❌ | ✅ |
-| **Summary**  Updates made in task details pop-up. | ❌ | ✅ |
+| **Start date**  Updates made in task details or using the taskbar dragging or resizing action on the timeline. | ✅ | ✅ |
+| **End date**  Updates made in task details or using the taskbar dragging or resizing action on the timeline. | ✅ | ✅ |
+| **Scheduling mode**  Updates made in the task details dialog. | ✅ | ✅ |
+| **Original estimate, Remaining estimate, Story points**  Updates made in the task details dialog. | ✅ | ✅ |
+| **Contouring mode, Workload contour**  Updates made in the task details dialog. | ✅ | ✅ |
+| **Summary**  Updates made in the task details dialog. | ✅ | ✅ |
 
-To compare scenarios, you open a new window of your browser and set to “Live”.
+## Merge changes to live
 
-## Merge to live
+This action can't be reversed. Changes made in scenario mode are not in hte effect until you merge the scenario with the live version.
 
-This action can't be reversed.
+To compare scenarios, open a new window of your browser and set it to **Live**.
 
-Changes are synchronized with Jira or connected tools, such as Trello.
+The **Merge to live** option synchronizes scenario changes with Jira or other connected tools, such as Trello.
 
-**Method 1**
+### Method 1
 
-Click **merge to live** at the top.
+Click the **Merge to live** optionnext to the **Change scenario** button.
 
-![Screenshot of the Merge to live button.](/cms_trial/assets/82161ad1-5b4d-4a73-a07b-d3a56510965c.png)
+![gantt-merge-scenario-live.png](/cms_trial/assets/959e63d3-c07b-41e9-b650-7168be183d28.png)
 
 **Method 2**
 
-Select **merge to live** from the scenario drop-down.
-
-![Screenshot of the Merge to live option from the scenario drop-down in the Gantt module.](/cms_trial/assets/e3767743-a91e-4527-9347-77a3f2a14ed1.png)
+Select **Merge to live** from the dropdown under the **Change scenario** button.
 
 **Method 3**
 
-Click **Merge to live** in the **Scenario history** pop-up.
+Click **Merge to live** on the **Scenario history** modal.
 
-![Screenshot of the Merge to live button in the Scenario history window.](/cms_trial/assets/7e8e2aec-9dd4-4d58-a84d-3e1ecf4ba1c8.png)
+## Disabled options
 
-## Affects
+When scenario mode is activated, some actions are disabled in the task’s context menu.
 
-### Undo
-
-If you have two tabs open (in one tab, Gantt is in the "Live" mode and, in another one, in the "Scenario" mode), the undo option is not available.
-
-### Disabled options
-
-When scenario mode is activated, some actions are disabled in a right-click menu, and a tooltip appears as below.
-
-![Screenshot of disabled options when the scenario mode is in use in the Gantt module.](/cms_trial/assets/30f36c45-90a2-43f7-b886-514fdc64668d.png)
-
-### Change history
-
-Changes made in scenario mode are not logged until a scenario is merged into the live version.
+![Screenshot of disabled options when the scenario mode is in use in the Gantt module.](/cms_trial/assets/1d8011a8-4abc-424f-b3d7-4ca8e52d1981.png)

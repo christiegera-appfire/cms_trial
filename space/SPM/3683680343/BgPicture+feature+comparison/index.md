@@ -16,7 +16,7 @@ The table on the [BigPicture Standard vs Advanced](/cms_trial/space/SPM/34516173
 | [Financials](https://appfire.atlassian.net/wiki/spaces/SPM/pages/2269806655) | ✅ | ✅ |  |
 | [Risks](/cms_trial/space/SPM/1918699830/Risks+module+(old+module)/) | ❌ | ✅ | The old Risks module is available only for legacy customers. The Risks module is not available for new installations. |
 | [Integrations](/cms_trial/space/SPM/1918633230/Integrations/) | Tempo | ✅ | ✅ |  |
-| Workday | ✅ | ✅ |  |
+| Workday | ✅ | ✅ | Workday integration is available in both Standard and Advanced editions of BigPicture cloud. |
 | DashboardHub Pro | ✅ | ❌ |  |
 | 7pace Timetracker | ✅ | ❌ |  |
 | BigTemplate | ✅ | ✅ |  |

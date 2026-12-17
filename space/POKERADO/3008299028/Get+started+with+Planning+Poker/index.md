@@ -10,7 +10,7 @@
 >
 > Planning Poker turns work item estimation into a live, consensus-based team activity, right inside Azure DevOps, no separate tool or spreadsheet.
 
-![PPADO.gif](/cms_trial/assets/a9e46c2c-152b-46e1-b4b0-25c877e32590.gif)
+![Planning Poker for Azure DevOps team estimation session with live consensus-based voting interface.](/cms_trial/assets/a9e46c2c-152b-46e1-b4b0-25c877e32590.gif)
 
 ## Before you begin
 
@@ -41,7 +41,7 @@ Before you start, confirm that:
 
    Pick a card from your deck ([Fibonacci, T-shirt sizes, or whatever your team has configured](/cms_trial/space/POKERADO/3562700831/Configure+game+settings+and+card+decks/)) to vote for the first item.
 
-   ![contentId-3008299028](/cms_trial/assets/d067b941-ff80-4c7f-b9b9-4ba4a32a08d4.png)
+   ![Card selection screen in Planning Poker for Azure DevOps showing voting deck options.](/cms_trial/assets/d067b941-ff80-4c7f-b9b9-4ba4a32a08d4.png)
 
    **Playing solo right now?** Open the game's participant link in a second browser window (or hand it to a teammate). The reveal step is more meaningful with a second vote to compare against.
 6. 6
