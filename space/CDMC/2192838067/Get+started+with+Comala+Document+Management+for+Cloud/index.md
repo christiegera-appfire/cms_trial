@@ -2,9 +2,9 @@
 
 **Action required: Upgrade to the Forge version**
 
-Atlassian will end [support](https://www.atlassian.com/blog/developer/announcing-connect-end-of-support-timeline-and-next-steps) for the Connect framework in late 2026. After that date, the Connect version of Comala Document Management for Confluence Cloud will no longer receive security updates, new features, or ongoing support.
+Atlassian has announced the [end of support](https://www.atlassian.com/blog/developers/announcing-connect-end-of-support-timeline-and-next-steps) for the Connect framework. After the end of support, the Connect version of Comala Document Management for Confluence Cloud will no longer receive security updates, new features, or ongoing support.
 
-To continue receiving updates and support, you must upgrade to the Forge version of Comala Document Management. [Learn more about the upgrade.](https://support.appfire.com/space/CDMC/3412264373/End+of+support+for+the+Connect+framework)
+To continue receiving updates and support, you must upgrade to the Forge version of Comala Document Management. [Learn more about the upgrade](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=cdmc&title=Transition%20from%20Connect%20to%20Forge&linkCreation=true&fromPageId=2192838067&unresolvedPageRef=relative).
 
 Comala Document Management adds review and approval workflows to Confluence Cloud. Teams can assign reviewers, set deadlines, and track a document's lifecycle. Integrated reporting tools provide oversight of all status changes and approvals within a space.
 
@@ -22,23 +22,23 @@ Run one page through a full review to see how the app works. You apply a workflo
 1. Open a page in a space where Comala Document Management is enabled, or create a test page. When the app is on, a **Document Management** indicator appears in the page byline.
 2. In the page byline, select the **Document Management** status indicator to open the *Workflow State* dialog.
 
-   ![Workflow State Dialog with the Apply to Content and Apply to Space options.](/cms_trial/assets/2c4ae264-3249-4ffa-80f8-09a22eed3385.png)
+   ![Workflow State Dialog with the Apply to Content and Apply to Space options.](/cms_trial/assets/e3d98f61-c53c-427e-a74d-0d2d34a87a32.png)
 3. Select **Apply to Content**, then pick a workflow. Comala includes ready-made example workflows, so choose one that includes a review and an approval, then select **Apply Workflow**.
 
-   ![image-20260914-201044.png](/cms_trial/assets/6806b550-e21f-457a-9e95-4f86e970de99.png)
+   ![image-20260914-201044.png](/cms_trial/assets/528277fc-dc07-4963-83e5-1ae772fe4635.png)
 4. Confirm the first state (for example, **In Review**) in the page byline.
 
-   ![image-20260914-201208.png](/cms_trial/assets/6c882d4d-90e2-4000-8e4a-f61691c93b9c.png)
+   ![image-20260914-201208.png](/cms_trial/assets/ef511159-52ff-4983-93ef-cd76c57f2923.png)
 5. In the dialog, assign a reviewer. To test the full flow yourself, assign your own account. Reviewers are notified by email and an on-screen alert.
 6. As a reviewer, open the dialog and select **Approve**.
 
-   ![image-20260914-201431.png](/cms_trial/assets/d5033b58-b871-47d4-a582-4c5ab39644b8.png)
+   ![image-20260914-201431.png](/cms_trial/assets/f9d9d801-4e3c-4763-8582-c8dc4762b7c0.png)
 7. The status badge changes to **Approved** in the byline.
 
-   ![image-20260915-041038.png](/cms_trial/assets/4254e3ad-b735-43ed-af52-ccd8145e5a87.png)
+   ![image-20260915-041038.png](/cms_trial/assets/4e5f3289-eec4-4318-b409-e7cf0dbdcd64.png)
 8. Go to **Space Apps > Comala Document Management > Document Report** to review the audit trail. The report lists each page’s title, applied workflow, scope, workflow state, and reviewers (click a reviewer to see who approved and when). If your workflow uses due dates, an **Expiration** column also appears.
 
-![image-20260629-053807.png](/cms_trial/assets/a40ca97e-40f0-46dd-a5f8-835b1f08aa5e.png)
+![image-20260629-053807.png](/cms_trial/assets/72ad5258-cf42-4716-ac29-54eea86fd8ab.png)
 
 Your page now shows a live status and records every decision. No spreadsheets, no email chase.
 
@@ -48,7 +48,7 @@ Your page now shows a live status and records every decision. No spreadsheets, n
 
 Each page with an active workflow shows its current state in the byline. Anyone who opens the page knows whether it is in review or approved.
 
-![image-20260616-132413.png](/cms_trial/assets/69966fa0-87e2-49cd-845a-66ad41b75641.png)
+![image-20260616-132413.png](/cms_trial/assets/e41b4c15-c90c-4872-a591-7ad0297ec46a.png)
 
 [Learn more about workflow states](/cms_trial/space/CDMC/2193066115/States/)
 
@@ -57,7 +57,7 @@ Each page with an active workflow shows its current state in the byline. Anyone 
 Assign reviewers, set deadlines, and record decisions from the *Workflow State* dialog. Reviewers act without leaving the page.   
 You can also require reviewers to authenticate their decisions using [e-signature capabilities](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) to ensure secure and verifiable approvals.
 
-![Add Approval dialog displaying configuration options for approval settings, outcome criteria, and reviewers.](/cms_trial/assets/faec4898-aebf-43e2-94df-4b6712c21036.png)
+![Add Approval dialog displaying configuration options for approval settings, outcome criteria, and reviewers.](/cms_trial/assets/0c399d7d-cde1-4f8f-9dc0-cfb4332a3719.png)
 
 [Learn more about approvals](/cms_trial/space/CDMC/2193195490/Approvals/)
 
@@ -65,7 +65,7 @@ You can also require reviewers to authenticate their decisions using [e-signatur
 
 Triggers run actions on workflow events, such as emailing a reviewer, locking a page during approval, or setting an expiry date on approved content.
 
-![image-20260629-053111.png](/cms_trial/assets/1d8ea523-c473-455d-a44a-9e88447eee35.png)
+![image-20260629-053111.png](/cms_trial/assets/2be0e3f9-c6b6-4d56-be03-5c52ddf71c66.png)
 
 [Learn more about triggers](/cms_trial/space/CDMC/2192967825/Triggers/)
 
@@ -78,7 +78,7 @@ For example,
 - Assignees are notified when assigned to review a page or blog
 - Notifications are sent when the expiry date is reached for content with the *Content Expiry workflow*.
 
-![CDM workflow notifications.](/cms_trial/assets/add470e1-3fc7-4e3b-8fb1-6c87d2939d7f.png)
+![CDM workflow notifications.](/cms_trial/assets/52580e76-0ab9-4955-9b2f-710e65aebbc0.png)
 
 [Learn more about notifications](/cms_trial/space/CDMC/2193001238/Notifications/)
 
