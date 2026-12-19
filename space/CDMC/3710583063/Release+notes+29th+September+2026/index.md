@@ -20,7 +20,8 @@ This release requires additional app permissions and does not upgrade automatica
 
 - View the status of documents and approvals across all your spaces in a single global report, instead of checking each space individually.
 
-![Global Document Report showing document and approval status across spaces.](/cms_trial/assets/27753eba-cfdc-4adb-94d3-078426c1dcc0.png)
+Image — asset pipeline pending  
+Global Document Report showing document and approval status across spaces.
 
 [Learn more about the Global Document Report](/cms_trial/space/CDMC/3713531915/Document+report+-+Global+level/)
 
@@ -28,7 +29,8 @@ This release requires additional app permissions and does not upgrade automatica
 
 - A new onboarding experience helps you get started faster, with use-case cards and a guided Get Started flow that applies a recommended workflow to your space.
 
-![Onboarding experience with use-case cards and the guided Get Started flow.](/cms_trial/assets/257b9af7-66f0-4763-a0b3-44f1ec33d65c.png)
+Image — asset pipeline pending  
+Onboarding experience with use-case cards and the guided Get Started flow.
 
 ### Workflow engine improvements
 
