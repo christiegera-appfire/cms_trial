@@ -20,7 +20,7 @@ On the **Background Reports** page, you can:
 
 Background reports are not available for **Status** and **Durations** reports.
 
-1. Configure your report according to its type. For more details, refer to the related documentation: [**Summary**](/cms_trial/space/TTSC/36044860/Summary+report/), [**Detail**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36143159).
+1. Configure your report according to its type. For more details, refer to the related documentation: [**Summary**](/cms_trial/space/TTSC/36044860/Summary+report/), [**Detail**](/cms_trial/space/TTSC/36143159/Detail+report/).
 2. Once you’re satisfied with your configuration, click the chevron next to **Generate** to reveal the dropdown menu.
 
    ![image-20260714-152933.png](/cms_trial/assets/280057cf-e926-4d2c-af43-f2e504f7a542.png)

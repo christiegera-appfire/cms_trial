@@ -9,7 +9,7 @@ To get started, connect Time to SLA to Connector for Salesforce & Jira, create a
 To display SLA information in Salesforce, make sure you have:
 
 - [Installed the Time to SLA app](/cms_trial/space/TTSC/35684371/Installation/).
-- [Defined SLAs in Time to SLA](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35651691).
+- [Defined SLAs in Time to SLA](/cms_trial/space/TTSC/35651691/Define+SLAs/).
 - Jira administrator access on the Jira instance with Connector for Salesforce & Jira.
 - Salesforce administrator access to edit record pages.
 - [Set up a connection to Salesforce in Jira](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/1873379599).

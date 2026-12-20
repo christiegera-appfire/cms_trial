@@ -6,14 +6,14 @@ Review [**Changes after the Forge migration**](/cms_trial/space/TTSC/2513797296/
 
 |  |  |  |
 | --- | --- | --- |
-| [**Get started**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35456108) Time to SLA Get started icon. | [**Use cases**](/cms_trial/space/TTSC/36110821/Use+cases/) Time to SLA Use cases icon. | [**Integrations**](/cms_trial/space/TTSC/36012527/App+integrations/) Time to SLA Integrations icon. |
-| [**Migrations**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36209166/DC+to+Cloud+migration+guide?atl_f=PAGETREE) Time to SLA Migrations icon. | [**Release notes**](/cms_trial/space/TTSC/860717625/Release+notes/) Time to SLA Release notes icon. | [**Help and support**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/1669595182) Time to SLA Help and support icon. |
+| [**Get started**](/cms_trial/space/TTSC/35456108/Get+started+with+Time+to+SLA+for+Cloud/) Time to SLA Get started icon. | [**Use cases**](/cms_trial/space/TTSC/36110821/Use+cases/) Time to SLA Use cases icon. | [**Integrations**](/cms_trial/space/TTSC/36012527/App+integrations/) Time to SLA Integrations icon. |
+| [**Migrations**](/cms_trial/space/TTSC/36209166/DC+to+Cloud+migration+guide/) Time to SLA Migrations icon. | [**Release notes**](/cms_trial/space/TTSC/860717625/Release+notes/) Time to SLA Release notes icon. | [**Help and support**](/cms_trial/space/TTSC/1669595182/Help+and+support/) Time to SLA Help and support icon. |
 
 ---
 
 ### Does your company already use Time to SLA?
 
-If you're new to Time to SLA, use the [**Get started with Time to SLA for Cloud**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35456108) guide to create your first SLA.
+If you're new to Time to SLA, use the [**Get started with Time to SLA for Cloud**](/cms_trial/space/TTSC/35456108/Get+started+with+Time+to+SLA+for+Cloud/) guide to create your first SLA.
 
 ### Looking to set up Time to SLA for your company?
 
@@ -21,4 +21,4 @@ Check out our [Atlassian marketplace listing](https://marketplace.atlassian.com/
 
 ### Need help?
 
-If you need assistance with Time to SLA, contact [support](https://appfire.atlassian.net/servicedesk/customer/portals) or review [**Help and support**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/1669595182)**.**
+If you need assistance with Time to SLA, contact [support](https://appfire.atlassian.net/servicedesk/customer/portals) or review [**Help and support**](/cms_trial/space/TTSC/1669595182/Help+and+support/)**.**

@@ -23,4 +23,4 @@ If you open Time to SLA before its initial setup finishes, you may see Time To S
 
 ## Next step
 
-After installation completes, see [**Get started with Time to SLA for Cloud**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35456108) to configure the app and create your first SLA.
+After installation completes, see [**Get started with Time to SLA for Cloud**](/cms_trial/space/TTSC/35456108/Get+started+with+Time+to+SLA+for+Cloud/) to configure the app and create your first SLA.

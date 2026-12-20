@@ -70,4 +70,4 @@ For example:
 
 Dashboard reports use their saved configurations and refresh automatically. Dashboard tables are read-only. To change a report configuration or export its results, open the report in Time to SLA.
 
-For more information about each report type, see [Summary report](/cms_trial/space/TTSC/36044860/Summary+report/), [Detail report](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36143159), [Durations report](/cms_trial/space/TTSC/36077648/Durations+report/), and [Status report](/cms_trial/space/TTSC/44761089/Status+report/).
+For more information about each report type, see [Summary report](/cms_trial/space/TTSC/36044860/Summary+report/), [Detail report](/cms_trial/space/TTSC/36143159/Detail+report/), [Durations report](/cms_trial/space/TTSC/36077648/Durations+report/), and [Status report](/cms_trial/space/TTSC/44761089/Status+report/).

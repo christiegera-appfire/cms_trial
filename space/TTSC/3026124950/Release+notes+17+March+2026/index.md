@@ -14,7 +14,7 @@ We introduced a new custom field that stores the calculated duration of selected
 
 ![Time to SLA release notes March 2026 showing SLA configuration update](/cms_trial/assets/203222e3-e830-4e58-a298-1be9703be579.png)
 
-For more information, refer to the [documentation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/2969239557).
+For more information, refer to the [documentation](/cms_trial/space/TTSC/2969239557/SLA+Duration+field/).
 
 ---
 

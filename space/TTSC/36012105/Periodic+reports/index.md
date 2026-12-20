@@ -18,7 +18,7 @@ Select a report type that supports periodic reports: **Summary, Detail, SLA Dura
 
 Periodic reports are not available for **Executive** reports.
 
-1. Configure your report according to its type. For more details, refer to the documentation for [**Summary**](/cms_trial/space/TTSC/36044860/Summary+report/), [**Detail**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36143159), [**SLA Durations**](/cms_trial/space/TTSC/36077648/Durations+report/), or [**SLA Status**](/cms_trial/space/TTSC/44761089/Status+report/) reports.
+1. Configure your report according to its type. For more details, refer to the documentation for [**Summary**](/cms_trial/space/TTSC/36044860/Summary+report/), [**Detail**](/cms_trial/space/TTSC/36143159/Detail+report/), [**SLA Durations**](/cms_trial/space/TTSC/36077648/Durations+report/), or [**SLA Status**](/cms_trial/space/TTSC/44761089/Status+report/) reports.
 2. Once you’re satisfied with your configuration, click the chevron next to **Generate** to reveal the dropdown menu.
 
    ![Screenshot 2026-07-14 at 15.52.50.png](/cms_trial/assets/ec379646-1d37-4c7e-86d4-6c113291c311.png)

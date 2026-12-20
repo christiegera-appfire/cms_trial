@@ -8,7 +8,7 @@
 
 You can track cycle time through the SLA history feature, which is a helpful tool that displays a record of all the states of your SLA, organized into cycles. Here you can select which SLA’s history you want to view, as well as export it.
 
-Each cycle is made up of a Start and End condition, and by examining your SLA history, on the [SLA History tab](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35456368), you can easily see how long people spent between those conditions, along with all the different statuses of the SLA, like met or exceeded. Whenever an SLA is stopped, the existing cycle will be completed as met or exceeded. And when the work item is reopened, a new cycle starts.
+Each cycle is made up of a Start and End condition, and by examining your SLA history, on the [SLA History tab](/cms_trial/space/TTSC/35456368/SLA+History+tab/), you can easily see how long people spent between those conditions, along with all the different statuses of the SLA, like met or exceeded. Whenever an SLA is stopped, the existing cycle will be completed as met or exceeded. And when the work item is reopened, a new cycle starts.
 
 ![Time to SLA cycle and lead time report configuration](/cms_trial/assets/dedc1f93-787f-4b65-b62c-c9d56a77a6b6.png)
 

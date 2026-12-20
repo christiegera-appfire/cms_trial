@@ -101,7 +101,7 @@ To populate the field with SLA values, you can either:
 
 Once populated, the SLA Indicator field can display SLA information in the work item navigator, dashboards, queues, and gadgets.
 
-For more information, see [Recalculation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35456416).
+For more information, see [Recalculation](/cms_trial/space/TTSC/35456416/Recalculation/).
 
 Once you configure the field in Jira, and open the work item:
 
