@@ -18,7 +18,7 @@ Going forward, once an SLA has been breached, any subsequent pause condition wil
 
 This change reinforces clear SLA tracking and aligns Time to SLA’s behavior with legal best practices, ensuring that post-breach actions do not alter contractual deadlines.
 
-For more details, you can refer to the [SLA goals](/cms_trial/space/TTSC/35390901/SLA+goals/) and [SLA custom field](/cms_trial/space/TTSC/35684678/SLA+custom+field/) pages.
+For more details, you can refer to the [SLA goals](/cms_trial/space/TTSC/35390901/SLA+goals/) and [SLA custom field](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35684678) pages.
 
 ---
 

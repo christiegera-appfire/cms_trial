@@ -68,4 +68,4 @@ The page will refresh automatically after recalculation.
 
 #### **Mute SLA**
 
-Mute SLA notifications for the selected work item. To learn how, refer to [this documentation](/cms_trial/space/TTSC/169978040/Mute+notifications/).
+Mute SLA notifications for the selected work item. To learn how, refer to [this documentation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/169978040).

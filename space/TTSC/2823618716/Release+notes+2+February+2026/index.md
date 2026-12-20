@@ -29,7 +29,7 @@ With the new **Exceptions** tab in calendar configuration, you can:
 
 Exceptions give you greater flexibility to model real-world support scenarios, such as on-call shifts, seasonal coverage, or special events, while keeping SLA calculations transparent and predictable for agents.
 
-To get started, open **Apps** > **Time to SLA** > **Calendars**, create or edit a calendar, and switch to the **Exceptions** tab. Refer to the [documentation](/cms_trial/space/TTSC/35750012/Create+calendars/) to learn how you can configure the feature.
+To get started, open **Apps** > **Time to SLA** > **Calendars**, create or edit a calendar, and switch to the **Exceptions** tab. Refer to the [documentation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35750012) to learn how you can configure the feature.
 
 ## Bug fixes
 

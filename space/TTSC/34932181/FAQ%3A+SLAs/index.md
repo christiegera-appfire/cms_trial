@@ -55,7 +55,7 @@ You should also make sure that the parameters you put in the subject or body are
 
 Answer:
 
-We recommend you set a higher target date refresh interval number to solve that problem. [Here’s how](/cms_trial/space/TTSC/35684678/SLA+custom+field/).
+We recommend you set a higher target date refresh interval number to solve that problem. [Here’s how](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35684678).
 
 #### Why do I get a “429 Too Many Requests” error with automation rules?
 
@@ -63,7 +63,7 @@ Answer:
 
 This error happens when too many automation rules or scripts run at the same time, creating excessive API calls. To fix this, you can do the following:
 
-- Run rules that don’t affect SLA calculations as the Automation user and add this user as *ignored* in Time to SLA. Updates from ignored users won’t trigger SLA recalculations, reducing API calls. To learn how, refer to [this documentation](/cms_trial/space/TTSC/37290034/Administration/).
+- Run rules that don’t affect SLA calculations as the Automation user and add this user as *ignored* in Time to SLA. Updates from ignored users won’t trigger SLA recalculations, reducing API calls. To learn how, refer to [this documentation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/37290034/Administration#:~:text=Exclude%20automated%20users,Open%20Details%20Panel).
 - Run rules that do affect SLA calculations as a Jira administrator (or another user with access), so they are processed correctly.
 
 By separating automation users from SLA-impacting users, you’ll reduce unnecessary API calls and avoid hitting Atlassian’s rate limits.

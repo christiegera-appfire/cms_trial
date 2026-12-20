@@ -26,7 +26,7 @@ Ensure that:
 - You have created or identified the Assets objects you want to associate with calendars.
 - You have configured the required calendars in Time to SLA.
 
-For more information about creating calendars, see [**Calendars**](/cms_trial/space/TTSC/35750012/Create+calendars/).
+For more information about creating calendars, see [**Calendars**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35750012/Create+calendars?atl_f=PAGETREE).
 
 ## Step 1: Prepare calendar objects in Assets
 
@@ -129,4 +129,4 @@ This allows the organization to maintain its asset-specific service requirements
 ## Related pages
 
 - [Configure Assets-based SLA goals](/cms_trial/space/TTSC/4002709817/Configure+Assets-based+SLA+goals/)
-- [Calendars](/cms_trial/space/TTSC/35750012/Create+calendars/)
+- [Calendars](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35750012)

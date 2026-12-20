@@ -16,7 +16,7 @@ The *SLAs* page displays your configured SLAs and provides options to search, re
 6. **SLA options menu:** Expand an SLA and click the **More** (three-dot) menu to access the following actions:
 
    ![A screenshot showing the SLA options menu.](/cms_trial/assets/9a9b4ef2-1619-428e-9d2b-c6416e9eea77.png)
-   - **Edit:** Open the SLA configuration for editing. After making changes that affect existing SLA calculations, [recalculate SLA data](/cms_trial/space/TTSC/35456416/Recalculation/) to update affected work items.
+   - **Edit:** Open the SLA configuration for editing. After making changes that affect existing SLA calculations, [recalculate SLA data](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35456416) to update affected work items.
    - **Manage notifiers:** Configure and manage notifications for the selected SLA.
    - **Clone:** Create a copy of an existing SLA. SLAs created using the old interface (created before June 20, 2024) cannot be cloned. You must create new ones using the new system.
    - **Enable/Disable:** Click to enable or disable the SLA. When an SLA is disabled, all SLA actions are stopped. The SLA won’t appear in fields, reports, and other configurations.   

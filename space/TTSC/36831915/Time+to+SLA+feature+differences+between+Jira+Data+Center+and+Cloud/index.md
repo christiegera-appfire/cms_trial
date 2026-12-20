@@ -2,7 +2,7 @@
 
 Last updated: November 19, 2026
 
-This page provides a high-level overview of Data Center and Cloud feature differences. If you’d like a more detailed breakdown, refer to the in-depth [feature comparison page](/cms_trial/space/TTSC/2760802311/Detailed+feature+comparison/).
+This page provides a high-level overview of Data Center and Cloud feature differences. If you’d like a more detailed breakdown, refer to the in-depth [feature comparison page](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/2760802311).
 
 ## Advantages of Product for Jira Cloud
 
@@ -63,10 +63,10 @@ For details on how the Data Center and Cloud versions compare, refer to the tabl
 | Built-in notifiers automatically created after SLA creation | ❌ | ✅ |  |
 | Calendar definition | ✅ | ✅ | Unlike the 24-hour shifts in DC, a maximum shift in the cloud runs from 00:00 to 23:59. |
 | Dynamic calendar selection via issue | ❌ | ✅ |  |
-| SLA fields | ✅ | ✅\* | \*Cloud currently supports the **SLA Date**, **SLA Indicator**, **SLA Duration**, and **Dynamic Calendar** fields.  Since the functionality differs, please refer to the [documentation](/cms_trial/space/TTSC/2875654192/SLA+fields/) for full details. |
+| SLA fields | ✅ | ✅\* | \*Cloud currently supports the **SLA Date**, **SLA Indicator**, **SLA Duration**, and **Dynamic Calendar** fields.  Since the functionality differs, please refer to the [documentation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/2875654192/Custom+fields?atl_f=PAGETREE) for full details. |
 | SLA Panels | ✅ | ✅ |  |
 | Permissions | ✅ | ✅ |  |
-| SLA Reports | ✅ | ✅\* | \*Cloud also supports [Executive reports](/cms_trial/space/TTSC/3404431363/Executive+reports/) and [Workflow Intelligence reports](/cms_trial/space/TTSC/3637936320/Workflow+Intelligence+report/). |
+| SLA Reports | ✅ | ✅\* | \*Cloud also supports [Executive reports](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3404431363/Executive+reports?atl_f=PAGETREE) and [Workflow Intelligence reports](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3637936320). |
 | SLA Recalculation | ✅ | ✅ |  |
 | Integrity Checker | ✅ | ❌ |  |
 | Settings | ✅ | ✅ |  |
@@ -75,7 +75,7 @@ For details on how the Data Center and Cloud versions compare, refer to the tabl
 | Product preferences | ✅ | ✅ |  |
 | Features in Project Settings | Customer Portal SLAs | ✅ | ✅ |  |
 | Features in Workflow | Post function (Reset SLA) | ✅ | ✅ |  |
-| Features in Dashboards | Gadgets | ✅ | ✅\* | In the cloud, Time to SLA provides the [**Periodic Met vs. Exceeded SLA**](/cms_trial/space/TTSC/35815718/Periodic+Met+vs.+Breached+SLA+gadget/) and [**SLA/Assignee Performance**](/cms_trial/space/TTSC/182780060/SLA%2FAssignee+Performance+gadget/) gadgets. You can also display saved **Duration**, **Status**, **Summary**, and **Detail** reports as Jira dashboard gadgets or widgets.  For setup instructions, see [**Display SLA reports on Jira dashboards**](/cms_trial/space/TTSC/3869049192/Display+SLA+reports+on+Jira+dashboards/). |
+| Features in Dashboards | Gadgets | ✅ | ✅\* | In the cloud, Time to SLA provides the [**Periodic Met vs. Exceeded SLA**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35815718/Periodic+Met+vs.+Breached+SLA+gadget?atl_f=PAGETREE) and [**SLA/Assignee Performance**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/182780060) gadgets. You can also display saved **Duration**, **Status**, **Summary**, and **Detail** reports as Jira dashboard gadgets or widgets.  For setup instructions, see [**Display SLA reports on Jira dashboards**](/cms_trial/space/TTSC/3869049192/Display+SLA+reports+on+Jira+dashboards/). |
 | Features in Issue Search | JQL Functions | ✅ | ❌ |  |
 | Features in Issue View | Issue Actions | ✅ | ✅ | In the cloud, you can [trigger Jira automation rules via notifiers](https://appfire.atlassian.net/wiki/x/kgVEVw). |
 | SLA History | ✅ | ✅ |  |

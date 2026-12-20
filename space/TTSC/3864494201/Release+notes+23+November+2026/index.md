@@ -31,7 +31,7 @@ You can now use Jira Service Management (JSM) Organizations to configure SLA goa
 
 You can also combine JSM Organization with other grouping fields in Executive reports for a more detailed breakdown.
 
-For more information, see [SLA goals](/cms_trial/space/TTSC/35390901/SLA+goals/) and [Executive reports](/cms_trial/space/TTSC/3404431363/Executive+reports/).
+For more information, see [SLA goals](/cms_trial/space/TTSC/35390901/SLA+goals/) and [Executive reports](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3404431363).
 
 ### Extend SLA contracts through REST API
 
@@ -43,7 +43,7 @@ You can now extend SLA contracts through the Time to SLA REST API. This feature 
 - Extend an SLA deadline for a specific work item.
 - Undo an existing SLA extension.
 
-For more information, refer to the [SLA contract extension](/cms_trial/space/TTSC/2001470255/SLA+contract+extension/) and [REST APIs](/cms_trial/space/TTSC/36209134/REST+APIs/). For endpoint details and request examples, see the [Work item SLA API](https://docs.timetosla-appfire.com/).
+For more information, refer to the [SLA contract extension](/cms_trial/space/TTSC/2001470255/SLA+contract+extension/) and [REST APIs](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36209134). For endpoint details and request examples, see the [Work item SLA API](https://docs.timetosla-appfire.com/).
 
 ### Clone calendars
 

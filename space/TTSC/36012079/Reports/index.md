@@ -20,7 +20,7 @@ The **Generate new report** page opens by default. From this page, you can choos
 Use the sidebar to generate new reports, access generated reports, and manage report configurations and subscriptions.
 
 - **Generate new report:** Click **Generate new report** to choose and create a new report.
-- **Executive reports:** Shows saved Executive reports. Executive reports provide a high-level overview of SLA performance using completed SLA data, allowing you to spot where SLA performance breaks down and why. For more information, see the [documentation](/cms_trial/space/TTSC/3404431363/Executive+reports/) and the [use case](/cms_trial/space/TTSC/3426714512/I+want+to+review+cross-project+SLA+compliance+data+without+manual+spreadsheet+exports/).
+- **Executive reports:** Shows saved Executive reports. Executive reports provide a high-level overview of SLA performance using completed SLA data, allowing you to spot where SLA performance breaks down and why. For more information, see the [documentation](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3404431363) and the [use case](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3426714512).
 - **Periodic reports:** Shows periodic reports that are generated and delivered at regular intervals. Use this page to view and download your periodic reports. For more information, refer to the [documentation](https://support.appfire.com/space/TTSC/36012105).
 - **Background reports:** Shows reports generated asynchronously in the background. Use background reports when your report includes a large number of work items to avoid potential timeout errors. For more information, refer to the [documentation](https://support.appfire.com/space/TTSC/36241436).
 - **Report configurations:** Access saved and default report configurations. Saved configurations can retain the report filters and, for table-based reports, the column order and sorting. The default options are:
@@ -38,8 +38,8 @@ Available report types include:
 
 | **Report type** | **Description** |
 | --- | --- |
-| [**Workflow Intelligence**](/cms_trial/space/TTSC/3637936320/Workflow+Intelligence+report/) | Analyze how work moves through your Jira workflows. Compare time across assignees, statuses, and time periods, identify bottlenecks, and investigate the work item activity behind SLA performance. |
-| [**Executive**](/cms_trial/space/TTSC/3404431363/Executive+reports/) | Analyze SLA performance using completed SLA data. Executive reports are useful for high-level trend analysis and stakeholder reporting. Refer to the [use case](/cms_trial/space/TTSC/3426714512/I+want+to+review+cross-project+SLA+compliance+data+without+manual+spreadsheet+exports/) to learn more. |
+| [**Workflow Intelligence**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3637936320) | Analyze how work moves through your Jira workflows. Compare time across assignees, statuses, and time periods, identify bottlenecks, and investigate the work item activity behind SLA performance. |
+| [**Executive**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3404431363) | Analyze SLA performance using completed SLA data. Executive reports are useful for high-level trend analysis and stakeholder reporting. Refer to the [use case](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3426714512/I+want+to+review+cross-project+SLA+compliance+data+without+manual+spreadsheet+exports?focusedCommentId=3429597251) to learn more. |
 | [**Summary**](https://support.appfire.com/space/TTSC/36044860) | View a high-level overview of SLA performance. Summary reports are useful for work item-based reporting. |
 | [**Detail**](https://support.appfire.com/space/TTSC/36143159) | Review granular SLA data for in-depth work item analysis. Detail reports are useful for SLA-based reporting. |
 | [**Duration**](https://support.appfire.com/space/TTSC/36077648) | Track SLA duration trends over a selected time period using chart-based reports. |
@@ -55,8 +55,8 @@ To generate a report:
 2. Choose the report type you want to create.
 3. Configure the report fields and filters. For detailed instructions, see:
 
-   - [**Executive**](/cms_trial/space/TTSC/3404431363/Executive+reports/)
-   - [**Workflow Intelligence**](/cms_trial/space/TTSC/3637936320/Workflow+Intelligence+report/)
+   - [**Executive**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3404431363)
+   - [**Workflow Intelligence**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3637936320)
    - [**Summary**](https://support.appfire.com/space/TTSC/36044860)
    - [**Detail**](https://support.appfire.com/space/TTSC/36143159)
    - [**Duration**](https://support.appfire.com/space/TTSC/36077648)

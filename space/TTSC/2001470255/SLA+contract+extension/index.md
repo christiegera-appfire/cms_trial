@@ -43,7 +43,7 @@ Once SLA tracking has started for a work item, you'll see an **Extend SLA** icon
 
 Admins can require users to provide a reason whenever they extend an SLA. To make extension reasons required:
 
-1. Go to **Time to SLA** > **Settings** >[**General Settings**](/cms_trial/space/TTSC/37290034/Administration/).
+1. Go to **Time to SLA** > **Settings** >[**General Settings**](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/37290034/Administration#:~:text=General%3A%20From%20this%20section%2C%20you%20can%20select%20a%20time%20zone%20for%20the%2024/7%20calendar%2C%20which%20allows%20the%20app%20to%20make%20calculations%20based%20on%20that%20specified%20time%20zone.).
 2. Enable the option to require an extension reason.
 3. Save your changes.
 
@@ -99,4 +99,4 @@ All SLA extension activity is recorded in the **SLA History** tab:
 
 You can also extend an SLA for a specific Jira work item using the Time to SLA REST API. This lets you manage SLA deadline extensions programmatically without opening the SLA panel.
 
-For authentication instructions and endpoint details, see [REST APIs](/cms_trial/space/TTSC/36209134/REST+APIs/).
+For authentication instructions and endpoint details, see [REST APIs](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/36209134).
