@@ -4,6 +4,7 @@
   - [Created vs Resolved Work Items](/cms_trial/space/RDD/2710011923/Created+vs+Resolved+Work+Items/)
   - [Cycle Time](/cms_trial/space/RDD/195952643/Cycle+Time/)
   - [Formula Cards](/cms_trial/space/RDD/146309496/Formula+Cards/)
+  - [Historical Insights](/cms_trial/space/RDD/3058532407/Historical+Insights/)
   - [Jira Custom Charts](/cms_trial/space/RDD/146309431/Jira+Custom+Charts/)
   - [JQL Custom Segments](/cms_trial/space/RDD/3362816011/JQL+Custom+Segments/)
   - [Lead Time](/cms_trial/space/RDD/195952856/Lead+Time/)
