@@ -18,7 +18,7 @@ See [Adaptive Filters](/cms_trial/space/RDD/146309549/Adaptive+Filters/) to lear
 
 ## Historical Insights gadget
 
-The Historical Insights gadget lets you visualize how specific Jira field values or numeric totals have changed over time. Unlike standard gadgets that display the current state of your data, this gadget samples historical data at defined intervals to show you exactly what your space looked like on a specific date. See [Historical Insights](/cms_trial/space/RDD/3058532407/Historical+Insights/) to learn more.
+The Historical Insights gadget lets you visualize how specific Jira field values or numeric totals have changed over time. Unlike standard gadgets that display the current state of your data, this gadget samples historical data at defined intervals to show you exactly what your space looked like on a specific date. See [Historical Insights](https://appfire.atlassian.net/wiki/spaces/RDD/pages/3058532407) to learn more.
 
 ### **When to use the gadget**
 

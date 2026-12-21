@@ -91,7 +91,7 @@ The Historical Insights gadget aligns with the following Dataplane reports:
 - Issue Values Snapshots By Date
 - Issue Values Snapshots Sum By Date
 
-See [Historical Insights](/cms_trial/space/RDD/3058532407/Historical+Insights/) to learn how to display your data in Dashboard Hub.
+See [Historical Insights](https://appfire.atlassian.net/wiki/spaces/RDD/pages/3058532407/Historical+Insights#Migrations-from-Dataplane-Reports) to learn how to display your data in Dashboard Hub.
 
 ### When to use Jira Custom Charts
 
