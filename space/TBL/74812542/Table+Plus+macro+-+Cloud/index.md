@@ -20,8 +20,8 @@ This macro can be added to a page using one of the following methods:
 
 |  |  |
 | --- | --- |
-| **Select from the macro browser (Insert elements)** | *Table Plus* Insert Table plus macro from the macro browser |
-| **Markup shortcut (New editor -** **case insensitive)** | */Table Plus* Insert Table Plus macro using the macro shortcut |
+| **Select from the macro browser (Insert elements)** | *Table Plus*  Image — asset pipeline pending Insert Table plus macro from the macro browser |
+| **Markup shortcut (New editor -** **case insensitive)** | */Table Plus*  Image — asset pipeline pending Insert Table Plus macro using the macro shortcut |
 
 In the body of the macro, insert a Confluence table as you normally would and edit the row and columns as needed. You can just simply copy the relevant table(s) from other Confluence spaces or pages, and paste the table(s) directly into the macro body. On rendering or preview, the *Table Plus* macro processes the table to add the advanced capabilities according to the parameters specified in the macro editor.
 
@@ -29,7 +29,8 @@ In the body of the macro, insert a Confluence table as you normally would and ed
 
 The macro parameters are categorized into various tabs, such as **Structure and Data**, **Sort** **and Filter**, **Style**, and **Export**.
 
-![Table plus macro configuration ](/cms_trial/assets/0f3b0e49-f2e1-4739-a19a-b47c4109e744.jpg)
+Image — asset pipeline pending  
+Table plus macro configuration
 
 ## Macro specific parameters
 

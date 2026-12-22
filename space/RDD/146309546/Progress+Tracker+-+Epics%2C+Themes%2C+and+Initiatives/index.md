@@ -16,13 +16,15 @@ This gadget offers two ways to track progress: **Extended view** and **List view
 
 This view displays fewer items but in a graphical format to track progress at a glance . The completion status is displayed as a donut chart with the percentage value in the center.
 
-![The Progress Tracker gadget showing progress across Epics as a percentage complete.](/cms_trial/assets/cbc57b84-32b9-47bb-90e6-342b61f20c53.png)
+Image — asset pipeline pending  
+The Progress Tracker gadget showing progress across Epics as a percentage complete.
 
 ### List view
 
 This view is intended for when you need to display several items at once. All the key information is still available, but using a lean design.
 
-![Example of a List view showing Epics progress for more granular views.](/cms_trial/assets/d2583df2-f539-4af9-a210-1777c159da87.png)
+Image — asset pipeline pending  
+Example of a List view showing Epics progress for more granular views.
 
 ## Customizable date fields
 
@@ -30,7 +32,8 @@ In the gadget configuration, select which date fields will be used as the Start 
 
 You can customize the labels shown in the gadget by editing the displayed names. If you map the **Due Date** field to a custom field called **Last final date**, you can rename it to display as **Project end** in the gadget. Or use the **Created** date as the **Start Date** and the **Updated** as the **Due Date**.
 
-![Example of adding Created and Updated dates on the Progress Tracker.](/cms_trial/assets/a5762b24-93a4-4581-b174-9ce8ff1401dc.jpg)
+Image — asset pipeline pending  
+Example of adding Created and Updated dates on the Progress Tracker.
 
 ## How to configure the gadget
 

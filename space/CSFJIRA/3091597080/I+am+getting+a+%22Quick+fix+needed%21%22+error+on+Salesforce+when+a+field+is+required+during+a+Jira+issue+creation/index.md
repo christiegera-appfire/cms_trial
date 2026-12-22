@@ -6,7 +6,8 @@ The "Quick fix needed" error message is commonly seen on Salesforce when creatin
 
 However, sometimes the mappings are correct,d and the issue is instead related to the "Required fields" of the Jira issue we are working with.
 
-![Salesforce error message 'Quick fix needed' from Jira issue creation.](/cms_trial/assets/c9cf9fa9-1a6f-4c83-80d5-5b1dbc9620de.png)
+Image — asset pipeline pending  
+Salesforce error message 'Quick fix needed' from Jira issue creation.
 
 ## Environment
 

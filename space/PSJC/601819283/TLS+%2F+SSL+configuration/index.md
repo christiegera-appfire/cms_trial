@@ -7,7 +7,8 @@ Starting with engine version 3.0.13, support was added for:
 - Deploying a private key with TLS/SSL configuration.
 - Secure Cloud communications with various resources, including databases, LDAP, and other REST endpoints.
 
-![Power Scripts for Jira Cloud listener issue update interface](/cms_trial/assets/cc2bb821-7893-46c5-8b56-dd84bf18c3be.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud listener issue update interface
 
 The following components are required to use this feature:
 
@@ -84,7 +85,8 @@ In the example above, the bag attribute information was removed. However, the pr
 
 After successfully uploading PEM content, the screen looks similar to the following example:
 
-![Power Scripts for Jira Cloud script execution success display](/cms_trial/assets/78583926-f591-4bae-ba50-782a275f6b8b.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud script execution success display
 
 The **Delete** icon removes the entire configuration, including the certificate and private key.
 

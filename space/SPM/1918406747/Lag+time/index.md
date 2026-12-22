@@ -16,19 +16,23 @@ For example, a period almost always exists between sending out a Request for Quo
 
 For example, a lag of one week is shown as +5.
 
-![Dependency details modal. A lag time is set to five.](/cms_trial/assets/1616a31b-03f0-4ea2-aa61-249a32444fc7.png)
+Image — asset pipeline pending  
+Dependency details modal. A lag time is set to five.
 
 As a result, a 5-day gap will be maintained by the App, and when the ASAP mode is enabled, the tasks will be scheduled such that the gap is reduced to the set minimum:
 
-![5-day-gap.png](/cms_trial/assets/9ed6842c-5029-4b28-ab0d-58a6ad9f7f7b.png)
+Image — asset pipeline pending  
+5-day-gap.png
 
 Another common case is sequential tasks starting on the same date or a couple of days before the predecessor's end date. Let's set a negative Lag time (-1):
 
-![edit-dependency-lag.png](/cms_trial/assets/e99503a1-360a-4140-8271-b4ae1c67877a.png)
+Image — asset pipeline pending  
+edit-dependency-lag.png
 
 As a result, both tasks can start on the same date while having the 'End to start' dependency:
 
-![end-to-start.png](/cms_trial/assets/51f84f56-6851-43aa-8dc7-c5330f1ce06c.png)
+Image — asset pipeline pending  
+end-to-start.png
 
 ## Lag time and non-working days
 
@@ -36,7 +40,8 @@ When you set the Task Period to one of the auto-modes, the App will move the lin
 
 For example: You can set the Lag time to +1, +2, or +3, but if there are non-working days, the result position of the tasks remains unchanged:
 
-![lag-time.png](/cms_trial/assets/c3e614ad-4515-4b84-94a3-cf478889bf27.png)
+Image — asset pipeline pending  
+lag-time.png
 
 ## Lag time and scheduling mode
 

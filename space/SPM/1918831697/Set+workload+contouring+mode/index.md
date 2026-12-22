@@ -17,8 +17,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Workload contouring**. Box type configuration page. | For a box type (all boxes of a given type), you can configure:   - Default workload contouring mode |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Workload contouring**. image-20250327-084640.png | For a particular box, you can configure:   - Box workload contouring mode |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Workload contouring**.  Image — asset pipeline pending Box type configuration page. | For a box type (all boxes of a given type), you can configure:   - Default workload contouring mode |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Workload contouring**.  Image — asset pipeline pending image-20250327-084640.png | For a particular box, you can configure:   - Box workload contouring mode |
 
 ## Default workload contouring mode
 
@@ -33,19 +33,22 @@ You can set a workload contouring mode of a task to:
 
 The **flat mode** means that if a task duration lasts for five days and the original estimate to complete the work is 20 hours, the assignee's effort is distributed evenly. For example, 20 hours spread over five days results in 4 hours of work per day. This mode is shown on the Gantt chart in the Resources panel. If you adjust the task duration, the effort will be reallocated evenly.
 
-![Flat mode shown in the resources module.](/cms_trial/assets/6ed88641-43e1-4a8f-bb42-5fe0be6d79a5.png)
+Image — asset pipeline pending  
+Flat mode shown in the resources module.
 
 ### Auto front-loaded mode
 
 In **front-loaded** mode, additional effort is progressively allocated from the start date of the task. The assignee is assigned as many hours per day as their capacity permits (for example, 8 hours per day) until the total effort is fully distributed.
 
-![Front-loaded mode shown in the resourced module.](/cms_trial/assets/fcc24093-bc2c-41e8-9ef2-92763864b26a.png)
+Image — asset pipeline pending  
+Front-loaded mode shown in the resourced module.
 
 ### Auto back-loaded mode
 
 In the **back-loaded mode**, extra effort is gradually added, beginning at the task's end date. The assignee is assigned as many hours per day as their capacity allows (for example, 8 hours), going backward until the estimate is fully allocated.
 
-![Back-loaded mode shown in the resources module.](/cms_trial/assets/9928e37a-b99d-49e2-b901-89fc42803a13.png)
+Image — asset pipeline pending  
+Back-loaded mode shown in the resources module.
 
 ### Manual Contouring Mode
 
@@ -57,4 +60,5 @@ As you modify the workload, the original estimate will be updated accordingly. T
 
 This feature offers flexibility and helps ensure you can achieve the desired allocation. For example, if you want to assign someone 7 hours of work each day while leaving 1 hour for miscellaneous tasks, you can easily manage that, even if they have multiple commitments.
 
-![Manual mode shown in the resources module.](/cms_trial/assets/c74fe98e-4f14-4844-a732-16b39f5279e3.mp4)
+Image — asset pipeline pending  
+Manual mode shown in the resources module.

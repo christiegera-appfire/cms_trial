@@ -14,7 +14,8 @@ We’ve added a new game setting that allows moderators to prevent participants 
 
 As a moderator, you can now disable vote editing to follow the classic Planning Poker workflow with structured re-estimation rounds, instead of allowing post-reveal changes. You’ll find this option under the **Basic settings** panel when creating or editing a game.
 
-![image-20250717-200911.png](/cms_trial/assets/a6dcff2a-c783-495b-9971-13e34b91f9ea.png)
+Image — asset pipeline pending  
+image-20250717-200911.png
 
 ---
 

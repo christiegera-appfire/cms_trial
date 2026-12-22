@@ -8,7 +8,8 @@ To create a custom chart:
 2. Select a View Type, for example, a pie chart.
 3. Customize your visual metaphor by selecting the appropriate aggregations, for example, count, sum, or max.
 
-![Dashboard Hub Jira Custom Charts gadget configuration with JQL filter and chart options](/cms_trial/assets/04fc8f48-1900-4ca3-847b-f9160d9e26f1.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira Custom Charts gadget configuration with JQL filter and chart options
 
 To learn more about all the options available, see [Jira Custom Charts](/cms_trial/space/RDD/146309431/Jira+Custom+Charts/).
 

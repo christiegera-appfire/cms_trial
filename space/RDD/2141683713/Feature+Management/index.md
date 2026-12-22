@@ -14,7 +14,8 @@ Navigate to the global settings, to the Dashboard Hub section, and navigate to *
 
 Roll back to the legacy version of Jira Custom Charts: As part of the release, we introduced an improved engine for rendering charts. Given the wide range of use cases it supports, we’ve included a toggle that allows you to roll back to the previous version when our support team advises you to do so.
 
-![Dashboard Hub feature management settings page](/cms_trial/assets/0b71d402-088f-4042-a082-782cbcfbf1e8.png)
+Image — asset pipeline pending  
+Dashboard Hub feature management settings page
 
 #### Data Center only! Analytics
 

@@ -23,7 +23,8 @@ Watch the [interactive tutorial](https://demo.arcade.software/KdZ1NZsOHucyTdcfbr
 
 Above the box switcher, you can see the breadcrumb trail: a path that leads from the root box to the current box, showing every level. Each element is a clickable link that leads to the corresponding level.
 
-![Breadcrumbs above the box switcher.](/cms_trial/assets/3cce0b6c-10d8-4587-a096-026341ef75b0.png)
+Image — asset pipeline pending  
+Breadcrumbs above the box switcher.
 
 ## Box details
 
@@ -35,7 +36,8 @@ The box IDs are composed of a box type prefix and a sequentially generated numbe
 
 For example, the Hybrid Project’s box ID is HYBR-1, as this box was created based on the Hybrid box type.
 
-![Search bar in the box switcher.](/cms_trial/assets/a7c4baa4-62ae-46fc-b60c-6466cc40cc73.png)
+Image — asset pipeline pending  
+Search bar in the box switcher.
 
 ### Box name
 
@@ -53,7 +55,8 @@ The status is indicated using colors, and the following color-coded statuses are
 - **In progress** (blue)
 - **Done** (green)
 
-![Box status displayed next to the box breadcrumbs.](/cms_trial/assets/7ae81065-ff6a-4665-9c84-ed6e615c396e.png)
+Image — asset pipeline pending  
+Box status displayed next to the box breadcrumbs.
 
 ### Favorite (star)
 
@@ -79,7 +82,8 @@ In the filtered view, the box tree structure is not shown (only the boxes that m
 
 Click the star button next to the search bar to narrow the list to your favorite boxes.
 
-![Filtering boxes by favorite.](/cms_trial/assets/9d566b70-6daf-4f34-a22f-743d09d55602.png)
+Image — asset pipeline pending  
+Filtering boxes by favorite.
 
 The favorite filters are found in the box switcher and the Overview module.
 
@@ -104,7 +108,8 @@ The box switcher is displayed in the app’s header for each module, as well as 
 
 Above the box switcher, you can see the breadcrumb trail: a path that leads from the root box to the current box, showing every level. Each element is a clickable link that leads to the corresponding level.
 
-![Box navigation breadcrumbs.](/cms_trial/assets/5f551010-8cd6-4f5f-9e55-eb6e1e55b98b.png)
+Image — asset pipeline pending  
+Box navigation breadcrumbs.
 
 If the path is long, you might see **triple dots** (**…**) instead of **Main**. Click it to reveal the entire breadcrumbs trail.
 
@@ -118,7 +123,8 @@ The box IDs are composed of a box type prefix and a sequentially generated numbe
 
 For example, the Program box ID is PROG-24, as this box was created based on the Program box type.
 
-![Box switcher expanded.](/cms_trial/assets/e103a0b7-a629-4b7f-a36c-988c5c7579f2.png)
+Image — asset pipeline pending  
+Box switcher expanded.
 
 ### Box name
 
@@ -136,7 +142,8 @@ The status is indicated using colors, and the following color-coded statuses are
 - **In progress** (blue)
 - **Done** (green)
 
-![Dropdown with box statuses.](/cms_trial/assets/5bec0bbe-9d84-44f5-99d6-943dcf54e556.png)
+Image — asset pipeline pending  
+Dropdown with box statuses.
 
 ### Favorite (star)
 
@@ -164,4 +171,5 @@ Click the star button next to the search bar to narrow the list to your favorite
 
 The favorite filters are in the box switcher and the Overview module.
 
-![Boxes marked with a star as favorite.](/cms_trial/assets/ec0ede21-ab5e-4510-ac3e-fa80b60d337d.png)
+Image — asset pipeline pending  
+Boxes marked with a star as favorite.

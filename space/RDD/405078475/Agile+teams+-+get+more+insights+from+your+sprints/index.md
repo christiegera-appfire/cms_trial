@@ -2,7 +2,8 @@
 
 Agile teams can get the most powerful insights from their sprints with highly customizable and shareable dashboards. No technical skills are needed; anyone on the team can create them.
 
-![Dashboard Hub Agile teams get more insights from your sprints dashboard preview](/cms_trial/assets/f89508ff-c74c-4975-9803-21b5c116bc37.png)
+Image — asset pipeline pending  
+Dashboard Hub Agile teams get more insights from your sprints dashboard preview
 
 ## Benefits for Scrum teams
 

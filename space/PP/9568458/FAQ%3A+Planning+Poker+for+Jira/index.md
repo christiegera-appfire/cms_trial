@@ -22,7 +22,7 @@ Once installed, the Planning Poker will add a new menu item in the Jira top menu
 
 | **Jira top menu App > Planning Poker** | **Software project sidebar** |
 | --- | --- |
-| contentId-9568458 | contentId-9568458 |
+| Image — asset pipeline pending contentId-9568458 | Image — asset pipeline pending contentId-9568458 |
 
 #### **Why can’t I vote for issues in the P**l**anning Poker session?**
 
@@ -41,19 +41,24 @@ This error happens when it is not possible to set the custom field. In most case
 1. Go to **Project Settings.**
 2. Click **Screens** from the sidebar.
 
-   ![contentId-9568458](/cms_trial/assets/2f9689f7-08e3-4f4b-9121-cb2ed3b946e8.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 3. Click the Screen name of the needed Issue Type.
 
-   ![contentId-9568458](/cms_trial/assets/c137247d-4e1c-4904-b1f0-faa3f62041c1.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 4. Add your field via the **Select Field** search box.
 
-   ![contentId-9568458](/cms_trial/assets/ad735c51-3db4-456e-a7ce-d3a5cb3a2f7f.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 5. If you're using **Issue New Layout**, click on the **Issue Layout**.
 
-   ![contentId-9568458](/cms_trial/assets/d9a55bcf-01a1-43fe-871d-3063731ec1b9.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 6. Make sure the **Story Points** field is always visible.
 
-   ![contentId-9568458](/cms_trial/assets/9a42711c-1f21-4add-8524-dd6cfc906dcc.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 
 #### **Why do I only see the message "Wait for the admin to start" while I'm in the session?**
 
@@ -67,7 +72,8 @@ Answer:
 
 Simply go to the project sidebar and click **Project Settings** > **Planning Poker**. Then turn on the **Hide Planning Poker button in the sidebar** toggle.
 
-![contentId-9568458](/cms_trial/assets/2ad0d0d2-7d73-494c-889e-9320e80f2466.png)
+Image — asset pipeline pending  
+contentId-9568458
 
 #### **Is it possible to disable the mobile version of Planning Poker?**
 
@@ -77,7 +83,7 @@ Certainly! Navigate to **Manage Apps** > **Planning Poker** > **Configure**, and
 
 |  |  |
 | --- | --- |
-| contentId-9568458 | contentId-9568458 |
+| Image — asset pipeline pending contentId-9568458 | Image — asset pipeline pending contentId-9568458 |
 
 #### **Is there a way to restrict access to Planning Poker for specific user groups?**
 
@@ -128,21 +134,25 @@ Answer:
 
 This error happens when it is not possible to set the custom field.
 
-![contentId-9568458](/cms_trial/assets/17120831-02c8-432d-8510-c419f72eb14c.png)
+Image — asset pipeline pending  
+contentId-9568458
 
 In most cases, this is about the Story Points field, which is by default not visible on the issue detail view. To fix this problem, do the following steps:
 
 1. Click the Jira cog icon, and then **Issues.**
 2. Click **Screens** from the sidebar.
 
-   ![contentId-9568458](/cms_trial/assets/1e24b24e-9575-48b4-bd49-c0bae002cdf3.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 3. Navigate to the Screen name of the needed Issue Type, and click **Configure**.
 4. Add your field via the **Select Field** search box.
 
-   ![contentId-9568458](/cms_trial/assets/c8e034c5-2fe1-4d82-a3a4-727f1ba69082.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 5. Go to any issue in that project, and click **Edit Issue** > **Configure Fields** to make sure the Story Points field is always visible.
 
-   ![contentId-9568458](/cms_trial/assets/204ca7eb-a02f-49b0-b0a9-88af04cd0a14.png)
+   Image — asset pipeline pending  
+   contentId-9568458
 
 #### **How can I remove the Planning Poker icon from the navigation bar?**
 
@@ -150,7 +160,8 @@ Answer:
 
 Simply go to the global settings and click **Manage app** > **OTHER > Planning Poker Configuration**. Then turn on the **Hide top menu "Planning Poker” link** box**.**
 
-![contentId-9568458](/cms_trial/assets/43cc31d5-22af-45b2-a481-850d68eb2931.png)
+Image — asset pipeline pending  
+contentId-9568458
 
 #### **Is it possible to disable the mobile version of Planning Poker?**
 

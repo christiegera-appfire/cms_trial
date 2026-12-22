@@ -17,7 +17,8 @@ See how it works in the video below.
 1. Right-click on a task or taskbar you want to convert to prompt the context menu.
 2. From the menu, select **Convert to Jira issue**.
 
-![A context menu for converting basic task to jira issue in the Gantt module.](/cms_trial/assets/514a3ef8-77ea-4281-a3ea-227ae532056c.png)
+Image — asset pipeline pending  
+A context menu for converting basic task to jira issue in the Gantt module.
 
 1. On the **Convert Basic task to Jira issue** screen:
 
@@ -31,7 +32,8 @@ See how it works in the video below.
 1. Select a task or taskbar to highlight it and prompt the editor slider.
 2. From the editor slider, select **More actions** (**…**) > **Convert to Jira issue**.
 
-![contentId-1918863006](/cms_trial/assets/3bfa929b-bb0a-4196-b188-0bf9fda0080b.png)
+Image — asset pipeline pending  
+contentId-1918863006
 
 1. On the **Convert Basic task to Jira issue** screen:
 
@@ -50,7 +52,8 @@ Here you can choose:
 - **Issue Type** - The list is based on the space’s issue types. Choose one for all tasks.
 - **Label** - An optional field to help you mark converted tasks.
 
-![image-20260116-114928.png](/cms_trial/assets/4147e1d4-ade1-4047-85f2-b93bfa7e1ecc.png)
+Image — asset pipeline pending  
+image-20260116-114928.png
 
 ## Convert BigPicture task to Jira work item (new navigation)
 
@@ -64,20 +67,24 @@ See how it works in the video below.
 
 1. Right-click on the BigPicture task in the WBS and select **Convert to Jira work item.**
 
-   ![Screenshot of the Convert to Jira work item option.](/cms_trial/assets/8ed3baa7-989b-4bb7-a663-4a8b6a775239.png)
+   Image — asset pipeline pending  
+   Screenshot of the Convert to Jira work item option.
 2. Select a Jira space and work item type.
 
-   ![Screenshot of the convert to Jira work item window.](/cms_trial/assets/f3e4f679-4252-46c7-a57b-e728451ce1a3.png)
+   Image — asset pipeline pending  
+   Screenshot of the convert to Jira work item window.
 3. The Jira work item creation dialog opens. Fill out and modify the fields. Once you're done, click **Create**.
 
-   ![Screenshot of the Jira work item creation dialog.](/cms_trial/assets/99df7b3b-3297-4277-8b07-9274386627c8.png)
+   Image — asset pipeline pending  
+   Screenshot of the Jira work item creation dialog.
 
 ## [Editor slider](/cms_trial/space/SPM/1918635307/Editor+slider/)
 
 1. Select a BigPicture task or taskbar to highlight it and prompt the editor slider.
 2. From the Editor slider, select **More actions** (**…**) > **Convert to Jira work item**.
 
-   ![Screenshot of the Convert to Jira work item option.](/cms_trial/assets/51c45c77-34b9-4783-be6c-7e6ed26d99ce.png)
+   Image — asset pipeline pending  
+   Screenshot of the Convert to Jira work item option.
 
 1. On the **Convert BigPicture task to Jira work item** screen:
 
@@ -96,4 +103,5 @@ Here you can choose:
 - **Work item type** - The list is based on the space’s issue types. Choose one for all the tasks.
 - **Label** - An optional field to help you mark converted tasks.
 
-![Screenshot of the bulk conversion of BigPicture tasks to Jira work items.](/cms_trial/assets/49b9bcd4-21cc-43de-9daf-c5e85a6f6c2b.png)
+Image — asset pipeline pending  
+Screenshot of the bulk conversion of BigPicture tasks to Jira work items.

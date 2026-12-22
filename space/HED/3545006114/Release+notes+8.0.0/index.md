@@ -14,7 +14,8 @@ Version: 8.0.0
 
 Your risk insights are no longer isolated from your everyday work. Risk data now appears alongside your Jira views, improving visibility, supporting better reporting, and keeping risk top of mind without switching context.
 
-![Use Hedge to synchronize your risk metrics with Jira fields](/cms_trial/assets/c531de7e-7269-4e00-af8d-5cbd17ede186.png)
+Image — asset pipeline pending  
+Use Hedge to synchronize your risk metrics with Jira fields
 
 ---
 

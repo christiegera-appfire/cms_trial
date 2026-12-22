@@ -20,7 +20,8 @@ The Workload plan restriction will not be applied to parent tasks in [auto botto
 
 The non-working days are displayed on the timeline of the Gantt and Resources modules as grey cells. By default, only the weekend is marked as non-working:
 
-![contentId-1918504137](/cms_trial/assets/2613abca-1d81-4a91-9a2e-c8b772b20d93.png)
+Image — asset pipeline pending  
+contentId-1918504137
 
 ## Calculating tasks period based on assignee's working days
 

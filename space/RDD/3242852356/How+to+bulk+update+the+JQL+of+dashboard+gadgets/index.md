@@ -39,7 +39,8 @@ If you’re a dashboard editor, follow the steps below to apply a JQL query or f
 1. Click **Edit** in your dashboard.
 2. Click **Bulk update JQL** in the dashboard top bar. A JQL input field appears at the top of the dashboard, and compatible gadgets are highlighted with a blue border.
 
-   ![The Bulk update JQL input field shown in Dashboard Hub with selected compatible gadgets.](/cms_trial/assets/c669f594-4a9f-4ab4-baf5-28cd7d92c9fe.png)
+   Image — asset pipeline pending  
+   The Bulk update JQL input field shown in Dashboard Hub with selected compatible gadgets.
 3. Type your JQL query or select a saved filter. The input field displays the current queries or filters applied to gadgets if configured.
 4. Click **Preview**. The query validates in real time. All your compatible Jira gadgets will be filtered.
 5. If you don’t want to update the JQL of any of the compatible gadgets, clear the corresponding checkbox.

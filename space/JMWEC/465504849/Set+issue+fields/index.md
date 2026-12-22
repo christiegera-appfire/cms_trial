@@ -17,7 +17,8 @@ After adding, move the post function to the appropriate position according to [
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. This message is only displayed if the current user is a Jira administrator.
 
-![Post function configuration to set field values on work item transition](/cms_trial/assets/ec63a499-71e3-42c4-a412-80184d848ab2.png)
+Image — asset pipeline pending  
+Post function configuration to set field values on work item transition
 
 ## Issue(s) to operate on
 

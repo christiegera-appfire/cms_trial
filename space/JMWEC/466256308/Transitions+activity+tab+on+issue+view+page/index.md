@@ -6,7 +6,8 @@ The JMWE app provides an overview of the transitions triggered on the issue on t
 2. Go to the Issue View screen
 3. Locate the *Transitions* tab under **Activity**
 
-![Transitions tab in the Activity section of a Jira issue.](/cms_trial/assets/264fc2dd-877f-4999-b43a-c28606637ebd.png)
+Image — asset pipeline pending  
+Transitions tab in the Activity section of a Jira issue.
 
 The tab includes the following information:
 

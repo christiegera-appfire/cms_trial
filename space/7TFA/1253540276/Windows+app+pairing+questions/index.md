@@ -22,7 +22,8 @@ Please perform the following steps to see if this solves the problem:
 
 Example:
 
-![Windows_App_Pairing.png](/cms_trial/assets/5d573564-99f0-476b-8e6b-de04a4c5dcbc.png)
+Image — asset pipeline pending  
+Windows\_App\_Pairing.png
 
 ## Question
 
@@ -38,7 +39,8 @@ I am trying to pair the 7pace Windows App but it keeps asking for my credentials
 
 When I try to pair my desktop app with my Azure DevOps (ADO) org, I get a message that says “Pairing … Please click **Open Timetracker or Yes** to pair your client. If nothing prompts from browser, download it and run 7pace Timetracker.”
 
-![App_Pairing.png](/cms_trial/assets/19c86076-a78f-4188-9741-33821cb12a6e.png)
+Image — asset pipeline pending  
+App\_Pairing.png
 
 But there is no extra “window” or prompts from the browser. Can you help?
 

@@ -24,7 +24,8 @@ The module allows you to create as many risk registers and calculations per box 
 - [Risk reports](/cms_trial/space/SPM/1918670055/Risks+table+-+reports/)
 - Customizable [risk column views](/cms_trial/space/SPM/1918799528/Risks+table+(Risks+Management)/)
 
-![Screenshot of the Risk Management module.](/cms_trial/assets/0be84c2e-6fe2-450e-a826-a83529af787a.png)
+Image — asset pipeline pending  
+Screenshot of the Risk Management module.
 
 [**Risks module**](/cms_trial/space/SPM/1918699830/Risks+module+(old+module)/)
 
@@ -37,7 +38,8 @@ The key features include:
 - Display of [issues as risks and risks as issues](/cms_trial/space/SPM/1918701278/Manage+risks/)
 - Customizable risk register [column view](/cms_trial/space/SPM/1918504788/Customize+column+views/)
 
-![Screenshot of the Risks module.](/cms_trial/assets/9845d45b-0927-4b79-8252-f4c9ce9d0dcf.png)
+Image — asset pipeline pending  
+Screenshot of the Risks module.
 
 ## Comparison of Risks and Risk Management modules
 
@@ -81,7 +83,8 @@ The module allows you to create as many risk registers and calculations per box 
 - [Risk reports](/cms_trial/space/SPM/1918670055/Risks+table+-+reports/)
 - Customizable [risk column views](/cms_trial/space/SPM/1918799528/Risks+table+(Risks+Management)/)
 
-![Screenshot of the Risk Management module.](/cms_trial/assets/663aa2f9-39d0-414b-aca0-ec5ac72f2fd4.png)
+Image — asset pipeline pending  
+Screenshot of the Risk Management module.
 
 [**Risks module**](/cms_trial/space/SPM/1918699830/Risks+module+(old+module)/)
 
@@ -94,7 +97,8 @@ The key features include:
 - Display of [issues as risks and risks as issues](/cms_trial/space/SPM/1918701278/Manage+risks/)
 - Customizable risk register [column view](/cms_trial/space/SPM/1918504788/Customize+column+views/)
 
-![Screenshot of the Risks module.](/cms_trial/assets/49a3568e-9b14-4d14-8493-82ee4b4d4020.png)
+Image — asset pipeline pending  
+Screenshot of the Risks module.
 
 ## Comparison of Risks and Risk Management modules
 

@@ -22,7 +22,8 @@ datasource required VARS required
    - For more details, see: <https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account/>.
 4. Once you have obtained your token, create a Dashboard Hub datasource using basic authentication, specifying your email as the username and the access token as the password.
 
-![Dashboard Hub Custom Report datasource setup for Hedge risk pie chart](/cms_trial/assets/99a85b1d-c5d5-4898-bcad-c60d652e0092.png)
+Image — asset pipeline pending  
+Dashboard Hub Custom Report datasource setup for Hedge risk pie chart
 
 ## Configure
 
@@ -36,4 +37,5 @@ You should now see your data.
 
 See, [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) for a video demonstration on how to configure your report.
 
-![An example Portfolio risk register graph.](/cms_trial/assets/6bb01c8f-8208-47d0-9b27-6eb4b43830a2.png)
+Image — asset pipeline pending  
+An example Portfolio risk register graph.

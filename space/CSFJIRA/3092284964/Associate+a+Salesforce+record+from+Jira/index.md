@@ -14,17 +14,20 @@ To associate push or pull data:
 1. In a Jira work item, look under *Connector for Salesforce* section on the right side of the screen.
 2. Click **Associate**.
 
-   ![Associate button in Jira interface for linking Salesforce records.](/cms_trial/assets/248b303d-7fc3-4db8-92a3-9d3ec4112463.png)
+   Image — asset pipeline pending  
+   Associate button in Jira interface for linking Salesforce records.
 
 The **Associate Salesforce record** window opens.
 
-![Associate Salesforce record](/cms_trial/assets/47d15761-c0ac-4804-b30c-389adc56891f.png)
+Image — asset pipeline pending  
+Associate Salesforce record
 
 1. From the **Object type** dropdown, select the Salesforce Object type.  
    The available Salesforce Object types depend on how the [mapping configuration is set up](/cms_trial/space/CSFJIRA/1854180614/Configure+entity%2C+field%2C+and+value+mappings/).
 2. In the **Salesforce record** field, start typing the name of the Salesforce record you want to associate the Jira work item with.
 
-   ![Salesforce record dropdown](/cms_trial/assets/88b5cd72-976d-4928-8414-83dde5da1449.png)
+   Image — asset pipeline pending  
+   Salesforce record dropdown
 3. Configure your association with the following options:
 
    - **View only** - Manual and automatic synchronization are disabled.
@@ -40,13 +43,15 @@ The **Associate Salesforce record** window opens.
 5. Click **Associate**.
 6. The associated Salesforce record appears in the list in the *Connector for Salesforce* section:
 
-   ![associated Salesforce record](/cms_trial/assets/d8f3b782-682c-44db-9d24-50f59a5cf343.png)
+   Image — asset pipeline pending  
+   associated Salesforce record
 
 ## View Salesforce record options
 
 Click a listed Salesforce record to view the following options:
 
-![Salesforce record options](/cms_trial/assets/0a085bee-70e5-4a3b-ab3e-ec3c814e4b1c.png)
+Image — asset pipeline pending  
+Salesforce record options
 
 - **Details** - Opens a window showing details of the Salesforce record.
 - **Configure** - Opens configuration options for this association. See [Configuring an association](/cms_trial/space/CSFJIRA/3091956652/Configure+an+association/) for more information.

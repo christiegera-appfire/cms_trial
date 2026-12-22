@@ -24,7 +24,8 @@ This solution uses the Transition issue post function and requires conditional e
    2. When viewing the Workflow in **Text** view, click the name of the Transition then select the **Post Functions** tab. Click **Add post function** at the top of the list of existing post functions.
 6. Select ***Transition Issue(s) (JMWE app)*** from the list of post-functions and click **Add**.
 
-![Edit Transition](/cms_trial/assets/1fa4e481-91ec-414a-a3c1-490974dcb6fd.png)
+Image — asset pipeline pending  
+Edit Transition
 
 ### 2. Configure the post function
 
@@ -67,7 +68,8 @@ Set the following configurations:
 6. **Delayed execution** (**Point 7**, **Figure 2**, right) - Set as needed.
 7. Click **Add**.
 
-![JMWE post function configuration dialog to close a story.](/cms_trial/assets/a197b2aa-f432-4cc8-9501-0f1d0ce58dbb.png)
+Image — asset pipeline pending  
+JMWE post function configuration dialog to close a story.
 
 ### 3. Publish and verify
 
@@ -84,7 +86,8 @@ To publish your updated workflow:
 
 With the workflow published, you should test it to verify that the new extensions execute successfully and that the outcome is expected.
 
-![Publish Workflow](/cms_trial/assets/c19d70d2-ee5a-43f0-b7c1-819bd8216fc6.png)
+Image — asset pipeline pending  
+Publish Workflow
 
 ### You’re done!
 

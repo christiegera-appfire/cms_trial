@@ -9,7 +9,8 @@ If SLAs do not show on a Salesforce record, check the token, the integration, an
 3. Confirm the base URL region matches your Time to SLA instance.
 4. Confirm the integration is enabled.
 
-   ![Connector integration settings showing the token status and integration configuration.](/cms_trial/assets/969013c1-689e-4115-9d96-d47171548b74.png)
+   Image — asset pipeline pending  
+   Connector integration settings showing the token status and integration configuration.
 
 ## 2. Integration (Jira / Connector)
 
@@ -36,14 +37,16 @@ Fix:
 
 If the token is set up but the Status under Connector for Salesforce & Jira Integrations is NOT CONNECTED, the TTS integration is disabled.
 
-![Connector integration status showing NOT CONNECTED.](/cms_trial/assets/8e2d0950-28fd-417c-811b-750ddfca63c9.png)
+Image — asset pipeline pending  
+Connector integration status showing NOT CONNECTED.
 
 Fix:
 
 1. In Time to SLA, go to **Administration** > **Integrations**.
 2. Enable the integration.
 
-![Time to SLA integration settings used to enable the integration.](/cms_trial/assets/6dda5416-daf3-4bf8-80c6-a86acfdde214.png)
+Image — asset pipeline pending  
+Time to SLA integration settings used to enable the integration.
 
 Contact support with the integration name, scope, Salesforce URL, Jira work item key, token status, and region.
 

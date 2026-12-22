@@ -25,7 +25,8 @@ Watch this video to see how the Attachment Table macro displays attachments from
 
 ### Screenshot
 
-![Advanced Tables Attachment Table macro settings for attachments from a page](/cms_trial/assets/b5b8405e-5abb-476f-9fc6-207e1d80a9a1.png)
+Image — asset pipeline pending  
+Advanced Tables Attachment Table macro settings for attachments from a page
 
 ## Wiki markup input (Old editor)
 
@@ -35,7 +36,8 @@ Watch this video to see how the Attachment Table macro displays attachments from
 
 ## Example result
 
-![Advanced Tables Attachment Table macro result with page attachments](/cms_trial/assets/1eec98ff-7667-4a91-950b-d3d9ec592d9a.jpg)
+Image — asset pipeline pending  
+Advanced Tables Attachment Table macro result with page attachments
 
 ## Other examples
 

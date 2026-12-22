@@ -17,7 +17,8 @@ On this page, you can recalculate SLA data for work items created before a new S
 
 Each recalculation task can handle a maximum of 20,000 work items and 10 SLA configurations. If you have over 20,000 work items or 10 SLA configurations in your recalculation task, please break them down into smaller batches.
 
-![Time to SLA Recalculation page with recalculation settings](/cms_trial/assets/c46f6718-440e-4c37-9f8f-6235971f59f5.png)
+Image — asset pipeline pending  
+Time to SLA Recalculation page with recalculation settings
 
 1. **Recalculation –** Click to access the recalculation page.
 2. **JQL –** Type JQL for the work items that you want to recalculate SLA data for.

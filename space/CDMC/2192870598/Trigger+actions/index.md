@@ -6,11 +6,13 @@ Trigger actions let you automate tasks when a workflow event occurs, such as ass
 
 For example, the following trigger displays an on-screen notification when the state changes to **Rejected**.
 
-![Comala visual editor workflow trigger with state change event and setmessage action](/cms_trial/assets/6195521c-655f-494d-b661-19389126c520.png)
+Image — asset pipeline pending  
+Comala visual editor workflow trigger with state change event and setmessage action
 
 You can add one or more actions to a workflow trigger using the **Add Action** option in the visual editor.
 
-![Comala visual editor trigger action setmessage configuration](/cms_trial/assets/c128c88d-22b5-4e29-a3c8-7c3993e8e8ea.png)
+Image — asset pipeline pending  
+Comala visual editor trigger action setmessage configuration
 
 You can customize some workflow actions in the visual editor by setting **Action Parameters**, such as the content of a notification or the users and groups included in a page restriction.
 

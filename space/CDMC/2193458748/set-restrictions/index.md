@@ -4,7 +4,8 @@
 
 You can use the **Set Restrictions** action in a workflow trigger to remove existing Confluence page-level restrictions before applying new ones. This can be useful when an approval occurs or when a document transitions to a different workflow state.
 
-![Comala visual editor set view restrictions trigger with recipient examples](/cms_trial/assets/169659b3-6a6f-461f-b40a-2e5d49ac6437.png)
+Image — asset pipeline pending  
+Comala visual editor set view restrictions trigger with recipient examples
 
 The **Set Restrictions** trigger action lets you remove all existing page-level restrictions for a specific Confluence permission type and apply new restrictions in a single action.
 
@@ -33,7 +34,8 @@ When the workflow trigger Event occurs, the trigger checks that any required Con
 
 A **Set Restrictions** workflow trigger action added using the visual editor is automatically displayed in the workflow code editor as a `“set-restrictions”` trigger action.
 
-![Comala setrestrictions trigger action with restriction type options](/cms_trial/assets/1c08837c-253e-4de0-87b6-594e4264a60d.png)
+Image — asset pipeline pending  
+Comala setrestrictions trigger action with restriction type options
 
 You can also use the code editor to add the workflow trigger and the `“set-restrictions”` action.
 

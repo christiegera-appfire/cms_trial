@@ -15,7 +15,8 @@ This recipe assumes that you already have a project and a workflow associated wi
 3. On the **Post Functions** tab, select the **Add** checkbox.
 4. Select **(k) SIL Action** and click **Add**.
 
-![Power Scripts for Jira Cloud user assignment load balancing script results](/cms_trial/assets/804c490a-226b-4bda-ad83-32e7ec68a6e3.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud user assignment load balancing script results
 
 For more information on configuring workflows, go to the [Atlassian documentation](http://confluence.atlassian.com/display/JIRA043/Configuring+Workflow).
 
@@ -49,7 +50,8 @@ assignee = minUser;
 
 Click **Add**.
 
-![Power Scripts for Jira Cloud assignee load distribution settings](/cms_trial/assets/6989de6e-c3c5-4d21-a513-39c3674df881.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud assignee load distribution settings
 
 It is recommended that you move the SIL™ actions after all other actions. To do this, click **Move Down** until the SIL™ actions reach the bottom of the actions list.
 

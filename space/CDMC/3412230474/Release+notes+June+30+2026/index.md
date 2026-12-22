@@ -16,33 +16,40 @@ Comala Document Management is now built on the Atlassian Forge platform. This re
 
 **Global and space settings are now accessible through a new left-hand menu.** You can find global settings under the top **Apps** menu, now organized into three tabs: *Global Workflows*, *E-Signatures*, and *Settings*.
 
-![Comala 2026 release notes feature update](/cms_trial/assets/3ad072f0-f5d8-410e-a622-d685e0421492.png)
+Image — asset pipeline pending  
+Comala 2026 release notes feature update
 
 **Space settings** follow the same tabbed structure, with *Document Report* available under the *Space Settings* tab.
 
-![Comala 2026 release notes workflow enhancement](/cms_trial/assets/8d4fcc1c-00c5-49e4-b0da-ec50cb206420.png)
+Image — asset pipeline pending  
+Comala 2026 release notes workflow enhancement
 
 ### Workflow state dialog
 
 **Now manage all workflow actions from a single dialog.** The dialog handles state transitions, approvals, rejections, the View Approved Version link, Document Activity, manual state overrides, and workflow parameter updates. Open it from the **Document Management** status indicator in the page byline.
 
-![Workflow State dialog showing document actions, approvals, and workflow controls.](/cms_trial/assets/79b64a22-03d1-4758-8934-ae7ceb2bbbce.png)
+Image — asset pipeline pending  
+Workflow State dialog showing document actions, approvals, and workflow controls.
 
 The dialog now displays the title of the applied workflow. You can click the title to view the workflow details.
 
-![orkflow State dialog displaying the applied workflow name with a link to workflow details.](/cms_trial/assets/1ecb37cc-83c2-45f8-88d5-616ac753b5cf.png)
+Image — asset pipeline pending  
+orkflow State dialog displaying the applied workflow name with a link to workflow details.
 
 New dialog enhancements include:
 
 - A **visual state-flow diagram** now shows the current state and available transitions. Hover over any state to see a tooltip with the transition name.
 
-  ![Workflow State dialog showing the workflow state-flow diagram and available transitions.](/cms_trial/assets/b43c5a5a-d345-4292-8585-d5aa055013ac.png)
+  Image — asset pipeline pending  
+  Workflow State dialog showing the workflow state-flow diagram and available transitions.
 - For multi-approval workflows, approvals now appear as a **carousel** below the states diagram.
 
-  ![Animated approval carousel showing multiple approvals in the Workflow State dialog.](/cms_trial/assets/e975b561-ee90-4605-9af0-fde0c7d4ab56.gif)
+  Image — asset pipeline pending  
+  Animated approval carousel showing multiple approvals in the Workflow State dialog.
 - The **comment section** is now accessible through a button at the bottom left of the dialog, which opens a text field when clicked.
 
-  ![Workflow State dialog with the comment panel opened.](/cms_trial/assets/6f2d6654-b411-4a93-81d3-517a6df6d2ee.png)
+  Image — asset pipeline pending  
+  Workflow State dialog with the comment panel opened.
 
 [Learn more](/cms_trial/space/CDMC/2193129918/Workflow+state+dialog/) about the workflow state dialog.
 
@@ -50,13 +57,18 @@ New dialog enhancements include:
 
 **You can now reorder space workflows using drag-and-drop.** Enabled workflows are evaluated from top to bottom, and evaluation stops at the first match. Disabled workflows are skipped, and changes take effect only after you save the new order.
 
-![Comala 2026 release notes new feature interface](/cms_trial/assets/0fefd297-ebc3-4a9c-bdec-98356fdd6f9e.png)![Comala 2026 release notes updated settings view](/cms_trial/assets/708ae4ca-b186-47eb-9bf6-40376b2a2695.png)
+Image — asset pipeline pending  
+Comala 2026 release notes new feature interface
+
+Image — asset pipeline pending  
+Comala 2026 release notes updated settings view
 
 ### Updated workflows list design
 
 Workflow actions and parameters are now grouped under a three-dot menu for each workflow in the list. Newly created workflows appear at the end of the list by default.
 
-![Comala 2026 release notes workflow change](/cms_trial/assets/c83cc869-9afe-4277-9d4c-bb1c72ac342b.png)
+Image — asset pipeline pending  
+Comala 2026 release notes workflow change
 
 ---
 
@@ -68,7 +80,8 @@ You can now track the version history and revert changes for **Global Workflows*
 
 To access, open **Global Workflows** > **Three-dot menu (⋯) on any workflow** > **View History**.
 
-![Workflow version history showing saved workflow versions and available actions.](/cms_trial/assets/76a42739-1fd3-4f19-b190-c20d7c9fde8b.png)
+Image — asset pipeline pending  
+Workflow version history showing saved workflow versions and available actions.
 
 - Reverting creates a new version entry, but no history is lost.
 - Reverts apply globally to all pages and spaces using that workflow.
@@ -79,11 +92,13 @@ To access, open **Global Workflows** > **Three-dot menu (⋯) on any workflow** 
 
 In addition to existing bulk state override operations, administrators can now override a document’s workflow state for individual pages directly from the *Workflow State* dialog*.* This bypasses standard transitions (for example, moving a page from *Review* directly to *Approved*).
 
-![Manual state override dialog for changing a document workflow state.](/cms_trial/assets/f1540987-29c2-4b53-8aa9-85d020ac452a.png)
+Image — asset pipeline pending  
+Manual state override dialog for changing a document workflow state.
 
 Every override is also recorded in the **Document Activity** log.
 
-![Document Activity log showing a recorded manual state override.](/cms_trial/assets/d1c3b3d9-254e-4454-9acc-a922b5e3c5b8.png)
+Image — asset pipeline pending  
+Document Activity log showing a recorded manual state override.
 
 ### Labels and workflows stay in sync
 
@@ -101,7 +116,8 @@ Built-in global workflow templates (Basic Approval Workflow, Content Expiry Work
 
 The approvals builder now features three organized sections:
 
-![Add approval showing General Settings, Outcome Criteria, and Reviewers sections.](/cms_trial/assets/3e89542e-a5c9-4994-8a07-3391104389a4.png)
+Image — asset pipeline pending  
+Add approval showing General Settings, Outcome Criteria, and Reviewers sections.
 
 1. **General Settings**
 
@@ -135,7 +151,8 @@ You can now add or remove reviewers at any point during the approval process fro
 
 **The Document Approvals macro now includes a ‘Show version’ option.** When enabled, a Version column is added to the approvals table, showing the page version at the time each reviewer approved or rejected.
 
-![Document Approvals macro showing the Version column in the approvals table.](/cms_trial/assets/047eccfc-f7ea-4665-bdf3-a7484c6d691c.png)
+Image — asset pipeline pending  
+Document Approvals macro showing the Version column in the approvals table.
 
 [Learn more](/cms_trial/space/CDMC/2192777118/Document+Approvals/) about the Document Approvals macro.
 
@@ -148,7 +165,8 @@ You can now add or remove reviewers at any point during the approval process fro
 - **Document Report CSV** includes space name, space key, content type, title, content ID, version, creator, owner, creation date, last update date, workflow scope, workflow name, and applied workflow version.
 - **Document Activity CSV** exports the full activity log for a document. Use the CSV exports to merge reports across spaces and build custom dashboards.
 
-![Export options for Document Report and Document Activity CSV files.](/cms_trial/assets/803f9f81-6de5-41aa-8cc3-7c3f91782a37.png)
+Image — asset pipeline pending  
+Export options for Document Report and Document Activity CSV files.
 
 ### Updated Document Activity
 
@@ -160,7 +178,8 @@ Document activity now captures a richer set of events:
 - All approvers in a multi-approver transition are listed as contributors.
 - All actions are attributed to the person who performed them. The add-on account appears as the actor only for state expirations.
 
-![Updated Document Activity log displaying detailed workflow events.](/cms_trial/assets/32c8ee53-ddb2-4c32-823e-d6fa4d1dfe64.png)
+Image — asset pipeline pending  
+Updated Document Activity log displaying detailed workflow events.
 
 ## Governance and administration
 
@@ -171,7 +190,8 @@ Document activity now captures a richer set of events:
 - **Grant Automatic Add-on User Access**: Automatically grants the add-on edit access when users restrict a document. Turn this off to prevent the add-on from accessing restricted pages (workflows stop functioning on those pages).
 - **Enforce & Lock Space-Level Override**: Enforces the above setting globally and locks it for space admins, preventing them from overriding it at the space level.
 
-![Comala 2026 release notes dialog update](/cms_trial/assets/615b6a3c-ad50-4768-9706-5ed46de0e62c.png)
+Image — asset pipeline pending  
+Comala 2026 release notes dialog update
 
 ### Role-based settings visibility
 
@@ -189,7 +209,8 @@ Settings visibility is now based on user permissions. Each tab in Space Settings
 
 **OTP setup and signing now occur in a pop-up window**. You’re no longer required to open a new browser tab. Your email address is also pre-filled when signing in with OTP.
 
-![Comala 2026 release notes feature improvement](/cms_trial/assets/7b7a9b0d-671b-4a98-8e6c-79556b24af36.png)
+Image — asset pipeline pending  
+Comala 2026 release notes feature improvement
 
 Learn more about [E-signatures](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/).
 
@@ -201,7 +222,8 @@ Bulk operation errors display a clear summary. Each failed page is now listed by
 
 All views, including the Workflow Builder, now fully adapt to Confluence's dark mode theme.
 
-![Workflow Builder displayed in Confluence dark mode.](/cms_trial/assets/214f12d3-32da-4fde-bd79-8de94eef076c.png)
+Image — asset pipeline pending  
+Workflow Builder displayed in Confluence dark mode.
 
 ### Page workflow scoping
 

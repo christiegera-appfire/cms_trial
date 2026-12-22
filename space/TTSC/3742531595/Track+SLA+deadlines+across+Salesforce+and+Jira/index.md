@@ -36,7 +36,8 @@ Both SLAs have different targets depending on the priority of the Jira work item
 | P2 – High | 2 hours |
 | P3 – Low | 6 hours |
 
-![image-20260611-080619.png](/cms_trial/assets/505a347f-e86a-424c-bc9c-d3eb4927ed97.png)
+Image — asset pipeline pending  
+image-20260611-080619.png
 
 ### Time to Resolution
 
@@ -46,7 +47,8 @@ Both SLAs have different targets depending on the priority of the Jira work item
 | P2 – High | 16 hours |
 | P3 – Low | 72 hours |
 
-![image-20260611-080646.png](/cms_trial/assets/025c17da-f851-4b35-91c1-d011d9d3fe0a.png)
+Image — asset pipeline pending  
+image-20260611-080646.png
 
 Configure both SLAs with the following conditions:
 
@@ -71,12 +73,14 @@ Now that your SLAs are configured, create a Salesforce case and escalate it to J
 2. Save the case.
 3. On the case record page, find the **Jira Issue** component and click **Associate/Create**.
 
-   ![image-20261002-065523.png](/cms_trial/assets/fed3d362-248b-4463-a8b1-89f5b6216ffe.png)
+   Image — asset pipeline pending  
+   image-20261002-065523.png
 4. Select **Create Jira Issue**.
 5. Select your mapped Jira space and choose **Bug** as the work item type.
 6. Click **Create**.
 
-   ![image-20261002-071743.png](/cms_trial/assets/2a4360b0-7655-4d12-a9a9-5c4c66af3b79.png)
+   Image — asset pipeline pending  
+   image-20261002-071743.png
 
 If the **Bug** work item type isn't available, check that the Salesforce Case object is mapped to the Jira Bug work item type in Connector for Salesforce & Jira. For instructions, see [Configure entity and field mappings from templates](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/3664152459).
 
@@ -100,7 +104,8 @@ Both SLAs start tracking time from the Jira work item's creation, based on the c
 
 Support teams can now monitor these SLA deadlines directly from the Salesforce case without opening Jira.
 
-![image-20261002-072416.png](/cms_trial/assets/5e9cb7a9-1053-4712-bbb0-b412bb559994.png)
+Image — asset pipeline pending  
+image-20261002-072416.png
 
 ## Step 4: View SLAs in Jira
 

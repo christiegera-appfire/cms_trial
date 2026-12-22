@@ -11,7 +11,8 @@ The Jira expression editor in JMWE Cloud is available for all input fields that 
 - Find and Replace
 - Keyboard shortcuts
 
-![JMWE for Jira Cloud Jira expressions editor with basic configuration interface](/cms_trial/assets/fdca15dc-e73f-4eb2-9b5d-08596f0c53a3.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Jira expressions editor with basic configuration interface
 
 The Jira expression editor includes the following functions across the top of the editor window:
 

@@ -13,4 +13,5 @@ You need edit permissions to access the setup mode.
 
 - Hover any column header to view the drag icon (▢ ), then drag the column to the preferred position.
 
-  ![Column drag and drop](/cms_trial/assets/aa465d21-4ff9-4379-8d1a-988e50be9659.gif)
+  Image — asset pipeline pending  
+  Column drag and drop

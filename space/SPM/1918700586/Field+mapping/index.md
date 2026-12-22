@@ -12,7 +12,8 @@ Proper field mapping enables this synchronization. So whenever you make changes 
 
 Jira admins can configure field mapping on the **App configuration** > **General** > **Fields** page. For more details, see the [Field mapping (configuration)](/cms_trial/space/SPM/1918635376/Fields/) page.
 
-![Screenshot of the General mapping tab available in the Fields section of App configuration.](/cms_trial/assets/c6b7969f-b416-4755-a762-94cf7d5642e4.png)
+Image — asset pipeline pending  
+Screenshot of the General mapping tab available in the Fields section of App configuration.
 
 ## Field mapping (old navigation)
 
@@ -26,4 +27,5 @@ Proper field mapping enables this synchronization. So whenever you make changes 
 
 Jira admins can configure field mapping on the **App configuration** > **General** > **Fields** page. For more details, see the [Field mapping (configuration)](/cms_trial/space/SPM/1918635376/Fields/) page.
 
-![Field mapping page.](/cms_trial/assets/7db65924-d3e7-4432-8d04-96086f8c7a69.png)
+Image — asset pipeline pending  
+Field mapping page.

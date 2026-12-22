@@ -8,7 +8,8 @@ The Timesheet page provides an alternate method of viewing, managing, and enteri
 
 ### Timesheet Filters Bar
 
-![Timesheet_Filters_Bar.png](/cms_trial/assets/4474a17f-a53c-4e3c-8a2b-8e1a2a0f09c8.png)
+Image — asset pipeline pending  
+Timesheet\_Filters\_Bar.png
 
 In an effort to optimize performance on the Timesheet page, some changes have been made to the original page filters to reduce page load time, starting with Timetracker 5.1. If the DevOps organization is large, it creates requests that take a long time for DevOps Services to get information on all projects and all Iterations within those projects and then all work items within those iterations. In order to see the View by This Week's Iterations option, please ensure that the Current Project filter is checked/enabled. This will show all iteration work items, but only for the current project. You can also filter by My Items Only.
 
@@ -39,7 +40,8 @@ The Timesheet page is also keyboard-optimized. Just by using the Tab, Enter, and
 
 ## Timesheet View
 
-![Timesheet_View.png](/cms_trial/assets/8ad20938-7ade-4591-a9ab-d26efc2afde0.png)
+Image — asset pipeline pending  
+Timesheet\_View.png
 
 | **Number** | **Description** |
 | --- | --- |
@@ -53,7 +55,7 @@ The Timesheet page is also keyboard-optimized. Just by using the Tab, Enter, and
 | 8 | Image — asset pipeline pending Image  The total time that you have tracked for the work item up until the present time. |
 | 9 | The [Unmapped macro: inline-external-image — no content to fall back on]  When you click this icon, the Add Time dialog box opens with the worklog details. Here, you can add, edit or delete worklogs and it fully integrates with the rest of Dev Ops Server/Services and 7pace Timetracker.  If you make any changes, click the **Save** button to have those changes reflected on the timesheet.  For single worklogs per work item ID per day, you can directly edit or delete a worklog in the table cell, similar to an Excel spreadsheet. Simply double-click within the cell and start typing the new time from your keyboard. To delete the worklog, go to that cell and press the **Delete** key from the keyboard. |
 | 10 | The time that you tracked or added for the work item on that day. |
-| 11 | The ▢ icon indicates that you have multiple worklogs for that work item ID on that day.  When you click this icon, the Add Time dialog box opens and displays the list of worklogs for that work item. The Add Time dialog box is unique to the Timesheet page. In this dialog box, you can view multiple worklogs, make worklogs as billable or non-billable, and add, edit or delete worklogs. Any changes made are reflected throughout the rest of DevOps Server/Services and 7pace Timetracker. Add_Time_1.png If you make changes, click the **Save** button and these changes will be reflected on the page.  When there are multiple worklogs, you cannot edit or delete the worklogs directly in the cell by double-clicking the cell. Instead, the Add Time dialog box will open and you can make the necessary changes to the entries there. |
+| 11 | The ▢ icon indicates that you have multiple worklogs for that work item ID on that day.  When you click this icon, the Add Time dialog box opens and displays the list of worklogs for that work item. The Add Time dialog box is unique to the Timesheet page. In this dialog box, you can view multiple worklogs, make worklogs as billable or non-billable, and add, edit or delete worklogs. Any changes made are reflected throughout the rest of DevOps Server/Services and 7pace Timetracker.  Image — asset pipeline pending Add\_Time\_1.png  If you make changes, click the **Save** button and these changes will be reflected on the page.  When there are multiple worklogs, you cannot edit or delete the worklogs directly in the cell by double-clicking the cell. Instead, the Add Time dialog box will open and you can make the necessary changes to the entries there. |
 | 12 | Bold blue cells  Blue cells within the Timesheet table highlight Tasks, Bugs, User Stories and PBIs that are assigned to the current, logged-in user. It highlights only days when these items were In Progress (or a similar state, depending on your specific template).  If your data and sprint backlog is in good shape, the user only has to fill in the blue cells at the end of the week.  Please note that if a particular task is assigned to you until just Wednesday during a given week, for example, and then for the remainder of the week, that task is assigned to a different team member, your timesheet will only be highlighted in blue for that task until Wednesday. |
 | 13 | Week is in progress/Submit for Approval  The status of the current week's timesheet (Week is submitted for approval displays if you have already sent your timesheet to your manager).  Submit for Approval  The button to submit your timesheet for approval displays when you hover over Week is in progress. A pop-up window will then display to allow you to choose your approval manager. Once your timesheet is submitted, this button will then display as Week is submitted for approval. Hovering over this will allow you to Revoke submission any time before your manager approves your timesheet.  Once your manager approves your submitted timesheet, the Timesheet table becomes read-only for that week. If you open the Add Time dialog box, all worklogs will display in read-only mode. |
 | 14 | Image — asset pipeline pending Image  The total time that you spent on each work item during that week. |
@@ -85,7 +87,8 @@ The Timesheet page allows you to add your time on a weekly basis. You can:
 
 If Prevent Time Entry Against Closed Items is enabled under **Settings** > **Rules**, you will see This workitem is closed when you hover over a corresponding cell:
 
-![Add_Time.png](/cms_trial/assets/40ead6cf-9e70-4be5-937b-e6502fa86aee.png)
+Image — asset pipeline pending  
+Add\_Time.png
 
 ### Add time with the Add Time link
 
@@ -95,7 +98,8 @@ If Prevent Time Entry Against Closed Items is enabled under **Settings** > **Rul
 
 3. Click the **Save** button.
 
-![Add_Time_With_Time_Link.gif](/cms_trial/assets/a78c1734-e26c-42ec-a44c-eedc7b92486a.gif)
+Image — asset pipeline pending  
+Add\_Time\_With\_Time\_Link.gif
 
 ### Add time directly within the Timesheet Table
 
@@ -135,7 +139,8 @@ The Total time of all the entries also displays.
 
 4. Click **Save**.
 
-![Add_Time_Within_Timesheet_Table.gif](/cms_trial/assets/c20f0e6e-431b-4d5f-b82f-9dea924c7f34.gif)
+Image — asset pipeline pending  
+Add\_Time\_Within\_Timesheet\_Table.gif
 
 ## Edit and delete time
 
@@ -209,7 +214,8 @@ The time entry/row is removed.
 
 The deletion is saved.
 
-![Edit_&_Delete_Time.gif](/cms_trial/assets/d3cc1d0a-6f10-4918-a275-2147bbc66982.gif)
+Image — asset pipeline pending  
+Edit\_&\_Delete\_Time.gif
 
 ## Submit and revoke time
 
@@ -231,4 +237,5 @@ The timesheet is submitted for approval. The week's status and button change acc
 
 The status of the week changes to Week is reopened. The timesheet is revoked and you can now make changes to it.
 
-![Submit_&_Revoke_Time.gif](/cms_trial/assets/921c5123-ed26-44c5-bad0-13412d98e02b.gif)
+Image — asset pipeline pending  
+Submit\_&\_Revoke\_Time.gif

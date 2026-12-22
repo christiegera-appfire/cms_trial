@@ -33,15 +33,18 @@ You can also learn how to manage API tokens from [Atlassian's documentation](htt
 2. Choose the **cog icon**at the top right corner of the screen, then choose **Apps** from the menu.
 3. Go to **Apps > Configuration Manager > Authorization**.
 
-   ![image-20260520-074626.png](/cms_trial/assets/6c35fee6-e628-4ee1-878a-0127a2876858.png)
+   Image — asset pipeline pending  
+   image-20260520-074626.png
 4. Provide an API token for your Atlassian account.
 5. Click **Save token** to store the token.
 
-   ![image-20260520-074814.png](/cms_trial/assets/b64d0117-c12b-4219-9c61-3c7c37b0aaa2.png)
+   Image — asset pipeline pending  
+   image-20260520-074814.png
 
    You'll see a message indicating the API token has been stored.
 
-   ![image-20260520-074859.png](/cms_trial/assets/50950673-6c22-46bf-86c5-a2a455c7ca52.png)
+   Image — asset pipeline pending  
+   image-20260520-074859.png
 
 You're all set to start deployments to Jira Cloud sites on the **Configuration Deployment** page.
 
@@ -62,7 +65,8 @@ You can get an API token from your Atlassian account settings at [https://id.atl
 3. Choose a short and memorable label for your token from the dialog and click **Create**.
 4. Click **Copy** to clipboard, then paste the token and save it:
 
-   ![GIF showing how to create an Atlassian API token. ](/cms_trial/assets/c3da4257-7330-4397-9cd9-af5a1022a1ee.gif)
+   Image — asset pipeline pending  
+   GIF showing how to create an Atlassian API token.
 
 ## Additional Atlassian resources
 

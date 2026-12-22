@@ -33,6 +33,7 @@ BA_createSelectList("sel 1", {"option 1", "option 2"}, "option 2", true, false, 
 BA_createSelectList("sel 2", {"option 1", "option 2"}, "", false, true, "select some other options");
 ```
 
-![Power Scripts for Jira Cloud single select list form element](/cms_trial/assets/c7705839-ba07-4bd9-b788-0d82b18e512a.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud single select list form element
 
 ## See also

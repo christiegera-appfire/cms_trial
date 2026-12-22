@@ -14,7 +14,8 @@ A workflow post function that sends a message to Slack - to selected channel or 
 
 After adding the post function, move the post function to the appropriate position according to [Placing post functions in a transition](/cms_trial/space/JMWEC/466289149/Adding+extensions+to+transitions/) document.
 
-![Send Slack Message post function.](/cms_trial/assets/fbd297d9-8973-4faa-9b96-03a521ba73d1.png)
+Image — asset pipeline pending  
+Send Slack Message post function.
 
 ## Connect a Slack workspace
 

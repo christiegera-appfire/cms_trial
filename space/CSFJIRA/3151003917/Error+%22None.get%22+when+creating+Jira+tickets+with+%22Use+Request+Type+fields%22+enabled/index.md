@@ -18,7 +18,8 @@ The **Request Type** field is missing from the Jira *Create Issue* screen used w
 3. Select the *Create issue* screen of the affected issue type.  
    For example, *Developer escalation*.
 
-   ![Connector for Salesforce & Jira JSM Request Management Screens page with Create Issue screen selected](/cms_trial/assets/29a89e57-650b-432c-8230-35d01f5f3f16.png)
+   Image — asset pipeline pending  
+   Connector for Salesforce & Jira JSM Request Management Screens page with Create Issue screen selected
 4. Add the **Request Type** field to the screen.
 5. Switch back to Salesforce and refresh the *Create Jira Issue* window.
 6. Try creating the work item again with the **Use Request type fields** option enabled.

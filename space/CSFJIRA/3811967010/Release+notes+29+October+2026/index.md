@@ -16,7 +16,8 @@ We've added the **Delete all invalid** button to help you quickly remove invalid
 
 The button only removes entity mappings that can no longer work. It keeps valid mappings that contain invalid field mappings, so you can fix those field mappings yourself.
 
-![image-20261029-090519.png](/cms_trial/assets/9f918f1f-c9f2-4822-bbc4-29acbf2c4c75.png)
+Image — asset pipeline pending  
+image-20261029-090519.png
 
 For more information, see [Troubleshoot invalid bindings and mappings](/cms_trial/space/CSFJIRA/3784114479/Troubleshoot+invalid+bindings+and+mappings/).
 

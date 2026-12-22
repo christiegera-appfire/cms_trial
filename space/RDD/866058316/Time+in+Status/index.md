@@ -9,9 +9,11 @@ Use the Time in Status gadget to identify bottlenecks and gain insights into the
 - **Issue Analysis**: Dive deep into individual issues to understand how much time each issue has spent in different statuses.
 - **Cross-Project Reports**: Generate comprehensive reports across multiple projects to track time spent on each status, assignee, etc.
 
-![Dashboard Hub preview time in status by date](/cms_trial/assets/566cf428-4d4d-4d6b-9ad4-c7a1fa238f66.png)
+Image — asset pipeline pending  
+Dashboard Hub preview time in status by date
 
-![Dashboard Hub preview time in status per status](/cms_trial/assets/7281958a-d62f-4aff-8a1e-9f0130803afd.png)
+Image — asset pipeline pending  
+Dashboard Hub preview time in status per status
 
 ---
 
@@ -27,11 +29,14 @@ You can create your own status groups and merge multiple statuses into a single 
 
 Some aggregations might not make sense if you combine individual statuses with groups that include some of those included statuses, for example, a group called Already done containing Failed and Completed used together with the status Failed.
 
-![Dashboard Hub create status groups time in status](/cms_trial/assets/8cdf787a-57eb-4088-8cb7-c84f6d70837c.png)
+Image — asset pipeline pending  
+Dashboard Hub create status groups time in status
 
-![Dashboard Hub status groups time in status](/cms_trial/assets/0579d6e6-ad9e-41a7-8942-6e0f997f01ea.png)
+Image — asset pipeline pending  
+Dashboard Hub status groups time in status
 
-![Dashboard Hub status groups time in status chart](/cms_trial/assets/a5606c17-ca7d-4a6d-8f23-ed3b58072cb2.png)
+Image — asset pipeline pending  
+Dashboard Hub status groups time in status chart
 
 ## Report type
 
@@ -41,9 +46,11 @@ Analyze time distribution across statuses to identify workflow bottlenecks and o
 
 Select either of the two view types: Pie chart or 1D Pivot Table
 
-![Dashboard Hub time in status report by status pie](/cms_trial/assets/a6e59a5a-1719-42d8-9832-c3cf168fd8ab.png)
+Image — asset pipeline pending  
+Dashboard Hub time in status report by status pie
 
-![Dashboard Hub time in status report by status](/cms_trial/assets/69edf5fc-cbcf-4476-9ed7-055408c472a5.png)
+Image — asset pipeline pending  
+Dashboard Hub time in status report by status
 
 ### Report by assignee
 
@@ -51,11 +58,14 @@ Evaluate how different team members are progressing through tasks and how much t
 
 Select any of the three view types: 2D Pivot Table, Stacked Bar Chart, Grouped Bar Chart
 
-![Dashboard Hub Time in Status report preview](/cms_trial/assets/f419684c-ed10-4114-acb3-1a14fa3b2b2e.png)
+Image — asset pipeline pending  
+Dashboard Hub Time in Status report preview
 
-![Dashboard Hub Time in Status report preview](/cms_trial/assets/b96837a8-676c-403f-af8f-58dfccca9afe.png)
+Image — asset pipeline pending  
+Dashboard Hub Time in Status report preview
 
-![Dashboard Hub Time in Status report preview](/cms_trial/assets/e55a5111-541b-4016-a169-7118cb66c8e3.png)
+Image — asset pipeline pending  
+Dashboard Hub Time in Status report preview
 
 ### Report by issue
 
@@ -74,7 +84,8 @@ Then, the 'Report by date' report shows for **Last Week** 7 hours in the **To Do
 
 Select any of the four **view types**: Multi Line chart, Stacked Area chart, Grouped Bar chart, Stacked Bar chart. Each segment (e.g., each line in the multi-line) represents one status.
 
-![Dashboard Hub Time in Status gadget example](/cms_trial/assets/57c87789-c0e9-4260-87d0-c46d471aeee0.png)
+Image — asset pipeline pending  
+Dashboard Hub Time in Status gadget example
 
 ### Switch between Chart and Table view
 
@@ -82,7 +93,8 @@ A switch in the gadget header lets you choose to display the chart or a table wi
 
 This option is available in the gadget’s main view when the dashboard is not in Edit mode.
 
-![Dashboard Hub Time in Status configuration row](/cms_trial/assets/5de753d7-b347-4361-ad73-26ee618b98fb.png)
+Image — asset pipeline pending  
+Dashboard Hub Time in Status configuration row
 
 ---
 
@@ -92,7 +104,8 @@ This option is available in the gadget’s main view when the dashboard is not i
 
 To improve the precision of your report, you can trim the history of your issues to filter out historical data within a specified timeframe. Select a before and after date to exclude data, ensuring that the time in status of relevant issues during that period is excluded from calculations.
 
-![Dashboard Hub trim dates setting](/cms_trial/assets/58b8f662-8a96-48f0-a4aa-928e4858d219.png)
+Image — asset pipeline pending  
+Dashboard Hub trim dates setting
 
 ### Format
 
@@ -117,7 +130,8 @@ You can decide how to calculate the time in each status:
 
 You can select which statistics to display in the report. All available statistics are shown by default.
 
-![Available statistics for the Time in Status gadget.](/cms_trial/assets/8cb71149-9836-4f7a-b017-e0898a9827b2.png)
+Image — asset pipeline pending  
+Available statistics for the Time in Status gadget.
 
 ## Customizations
 
@@ -125,7 +139,8 @@ You can select which statistics to display in the report. All available statisti
 
 The color picker allows you to select the color of each specific segment or value either by hexadecimal code, RGB, or our pre-defined 24-color palette (selected based on the right contrasts and tones).
 
-![Dashboard Hub chart color picker](/cms_trial/assets/abe06fd9-f0c5-4584-a7bd-0f44bd2e5a8f.png)
+Image — asset pipeline pending  
+Dashboard Hub chart color picker
 
 ### Hide segments
 

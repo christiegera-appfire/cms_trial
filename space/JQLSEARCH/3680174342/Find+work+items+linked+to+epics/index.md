@@ -20,7 +20,8 @@ Note that JQL Search Extension queries can also be run directly in dashboard gad
 
 The results table lists work items linked to epics. The example image shows the query and its results.
 
-![JQL Search Extensions Extended Search showing work items linked to epics.](/cms_trial/assets/939b75c5-bd17-4987-8630-fb1e701c8dd5.png)
+Image — asset pipeline pending  
+JQL Search Extensions Extended Search showing work items linked to epics.
 
 The sample query above runs across *all* Jira projects. To limit results to a single project, change the query to (replace Project name with the name of your Jira project).
 

@@ -2,7 +2,8 @@
 
 Set the colors that will appear when the % threshold for resource workload versus capacity is exceeded.
 
-![image-20250325-143345.png](/cms_trial/assets/abbd5844-324d-4438-b57e-e8198b7611e8.png)
+Image — asset pipeline pending  
+image-20250325-143345.png
 
 ## Secrutiy and access
 
@@ -29,13 +30,15 @@ To define the levels and colors of the grid in the Resources module:
 
 1. Go to **Administration** > **Box types** > **click on a selected box type** > **Resources** > **Coloring rules.**
 
-![Screenshot of the Coloring rules page in the box type configuration.](/cms_trial/assets/177f1ccc-657b-488a-954b-525b4ba94168.png)
+Image — asset pipeline pending  
+Screenshot of the Coloring rules page in the box type configuration.
 
 #### Manage coloring rules
 
 The beginning of a range automatically becomes the end of the previous range. Click the **Edit** icon to make changes. Only the beginning value of a range can be edited.
 
-![Screenshot of editing coloring rules in the box type configuration.](/cms_trial/assets/4f483061-719f-4a77-9ecf-3c325be665c6.png)
+Image — asset pipeline pending  
+Screenshot of editing coloring rules in the box type configuration.
 
 #### Outcome - threshold values
 
@@ -43,13 +46,14 @@ The end value of a range doesn't belong to it (when it is also the start of ano
 
 **Example**: When the value is 75%, the assigned color is yellow.
 
-![Screenshot of the edge value in the configuration of coloring rules for a box type.](/cms_trial/assets/68c1cea8-736f-4cfc-85db-f385ba580f48.png)
+Image — asset pipeline pending  
+Screenshot of the edge value in the configuration of coloring rules for a box type.
 
 See the table for more information.
 
 | **Range** | **Outcome** |
 | --- | --- |
-| image-20241205-094718.png | Values from 0 to <50 are green:   - 0 included - 50 **not** included (<50) |
+| Image — asset pipeline pending image-20241205-094718.png | Values from 0 to <50 are green:   - 0 included - 50 **not** included (<50) |
 | Values from 50 to <75  are yellow:   - 50 included - 75 **not** included (<75) |
 | Values from 75 to <100 are orange:   - 75 included - 100 **not**included (<100) |
 | Values 100 and above are red:   - 100 included |

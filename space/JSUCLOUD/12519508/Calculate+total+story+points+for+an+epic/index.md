@@ -21,19 +21,22 @@
 3. Select the *Post Functions* tab, then click **Add Post Function.**
 4. Select the Calculated Field (JSU) post function then click **Add** at the bottom of the page.
 
-   ![Screenshot of the list of JSU post functions showing the Calculated Field post function selected.](/cms_trial/assets/93dab533-33e0-4c74-80e7-59ab73221f8a.png)
+   Image — asset pipeline pending  
+   Screenshot of the list of JSU post functions showing the Calculated Field post function selected.
 5. Configure the post function:
 
    1. For the *Calculate field on all issues related as* option, select **Within the same issue.**
 
-      ![Screenshot of the Calculated Fields post function configuration options.](/cms_trial/assets/fcc5f1dc-140a-436f-82b3-7f215369492f.png)
+      Image — asset pipeline pending  
+      Screenshot of the Calculated Fields post function configuration options.
    2. Select *Total story points* from the field dropdown. This is the field we created in our example setup.
    3. Define the formula:
 
       1. We want to calculate the sum of the story points in the stories of our epic, so we select the *Sum* function from the dropdown and then select the *issuesInEpic* function. When the *issuesInEpic* function is combined with a function like the *sum*, it will retrieve the values of the selected field from all issues in the epic.
       2. Select the *Story points* field to add it to the formula. 
 
-         ![Example formula for calculating the total story points for an epic.](/cms_trial/assets/ffba77a2-7771-4b36-80c3-937c86e462cc.png)
+         Image — asset pipeline pending  
+         Example formula for calculating the total story points for an epic.
 6. Click **Add**.
 7. Publish your workflow.
 8. Move the epic to In Progress and see the sum of all the story points from all the child tasks displayed in the epic’s Total Story Points field.

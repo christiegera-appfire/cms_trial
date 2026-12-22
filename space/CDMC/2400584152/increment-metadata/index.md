@@ -21,7 +21,8 @@ The metadata can be defined as:
   - Explicitly specified, or
   - Defaulted to a simple increase of the last element in the value.
 
-![Comala incrementmetadata trigger action configuration](/cms_trial/assets/23cc17fd-f984-4e71-bbbe-55807e1cd9a3.png)
+Image — asset pipeline pending  
+Comala incrementmetadata trigger action configuration
 
 - Only the dot (`.`) and hyphen (`-`) characters are supported as non-numeric separators.
 - Composite numbers are limited to three numeric elements (e.g., `1.2.3.4` is not supported).

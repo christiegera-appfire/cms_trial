@@ -10,7 +10,8 @@ This solution uses the **Scripted Datetime** custom field type which displays th
 
 **Note**: the configuration detailed below uses the **Sprint** field as both a dependency and within the script itself; however, in order to access the field value within the script, you must reference the field by the field name (e.g. `customfield_10020` in this instance) instead of its label (“Sprint”). To find the field name, check the **Dependencies** field where the **Sprint** field is listed with its field name in parentheses (Figure 1, below). You need to use this value in the script!
 
-![Field name is included in parentheses](/cms_trial/assets/fa6aff7f-981b-40fb-8f69-37f4a43b4784.png)
+Image — asset pipeline pending  
+Field name is included in parentheses
 
 You are viewing the documentation for **Jira Cloud**.
 
@@ -51,7 +52,8 @@ You are viewing the documentation for **Jira Cloud**.
 9. Optionally, you can test the results of the script by entering an issue ID in the **Test with issue** field and clicking **Test**.
 10. Click **Save**.
 
-![sprintEndDate-FieldConfiguration.png](/cms_trial/assets/9aee37b5-b595-4432-9926-5a2228fa2aa0.png)
+Image — asset pipeline pending  
+sprintEndDate-FieldConfiguration.png
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -71,4 +73,5 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![contentId-861896776](/cms_trial/assets/ddb900c6-0346-40c0-9613-b3fc942c9b94.png)
+Image — asset pipeline pending  
+contentId-861896776

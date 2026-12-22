@@ -19,13 +19,15 @@ You add a new integration using the **+Add new integration** button in:
 
 Your host platform, or, in other words, the Jira instance you are currently using.
 
-![Screenshot of the Integrations page in App Configuration.](/cms_trial/assets/6062759a-af10-4d25-b4db-9abe62c77d0d.png)
+Image — asset pipeline pending  
+Screenshot of the Integrations page in App Configuration.
 
 ### Edit connections
 
 Click the pen button (icon) to change the connection name.
 
-![Screenshot of the Edit icon in the Integrations page of App Configuration.](/cms_trial/assets/310b1ee7-d3fb-4730-935a-1d68270e454c.png)
+Image — asset pipeline pending  
+Screenshot of the Edit icon in the Integrations page of App Configuration.
 
 ### Add new connections
 
@@ -40,7 +42,8 @@ If you delete a connection, all the tasks added to the scope of the box and its 
 
 Before you terminate a connection, make sure that users confirm that it is no longer used; otherwise, they will be required to redefine the scope and lose some of the current task structure.
 
-![Screenshot of deleting a connection on the Integrations page in App Configuration.](/cms_trial/assets/1bf87d63-42ce-4d33-b39f-66327483c285.png)
+Image — asset pipeline pending  
+Screenshot of deleting a connection on the Integrations page in App Configuration.
 
 ## Integrations (App configuration) (new navigation)
 
@@ -61,13 +64,15 @@ You add a new integration using the **+Add new integration** button in:
 
 Your host platform, or, in other words, the Jira instance you are currently using.
 
-![Screenshot of the Integrations page in App Configuration.](/cms_trial/assets/6062759a-af10-4d25-b4db-9abe62c77d0d.png)
+Image — asset pipeline pending  
+Screenshot of the Integrations page in App Configuration.
 
 ### Edit connections
 
 Click the pen button (icon) to change the connection name.
 
-![Screenshot of the Edit icon in the Integrations page of App Configuration.](/cms_trial/assets/310b1ee7-d3fb-4730-935a-1d68270e454c.png)
+Image — asset pipeline pending  
+Screenshot of the Edit icon in the Integrations page of App Configuration.
 
 ### Add new connections
 
@@ -82,4 +87,5 @@ If you delete a connection, all the tasks added to the scope of the box and its 
 
 Before you terminate a connection, make sure that users confirm that it is no longer used; otherwise, they will be required to redefine the scope and lose some of the current task structure.
 
-![Screenshot of deleting a connection on the Integrations page in App Configuration.](/cms_trial/assets/1bf87d63-42ce-4d33-b39f-66327483c285.png)
+Image — asset pipeline pending  
+Screenshot of deleting a connection on the Integrations page in App Configuration.

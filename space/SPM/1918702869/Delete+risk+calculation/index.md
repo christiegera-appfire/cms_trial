@@ -32,7 +32,8 @@ When you delete a template, all metrics assigned to your issues and risks using 
 1. From the **Risk Management** module, click the risk register name.
 2. Select **Configuration** from the dropdown menu.
 
-   ![Screenshot of selecting the Configuration button from the drop-down menu in the Risk Management module.](/cms_trial/assets/173a5e07-a0be-4ddc-933f-37cc1efa5eeb.png)
+   Image — asset pipeline pending  
+   Screenshot of selecting the Configuration button from the drop-down menu in the Risk Management module.
 3. Select a template you want to delete.
 4. Click **Delete framework**.
 5. To confirm, click **Yes, delete**.

@@ -36,7 +36,8 @@ The above script assumes that there should only be one link of type “Cloners�
 5. Select **Issue Commented** for the event type
 6. *Optionally* you can add a project and issue type filter to limit the listener so it only triggers for specific project/issue types
 
-   ![Power Scripts for Jira Cloud system load monitoring display](/cms_trial/assets/d651ab83-affe-42e1-8200-818138f1f395.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud system load monitoring display
 7. Click the **Add** button to save the listener
 
 The above script attempts to add the comment to the linked issue using the same user profile as the user who created the comment originally. If that user does not have permissions to edit issues in the linked project another user profile can be used as the author for the comment. Line 5 of the script would need to be modified.

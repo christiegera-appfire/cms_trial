@@ -22,7 +22,8 @@ To learn more about templates, see the [SIL Template language](/cms_trial/space/
 4. Click **Save**.  
    The panel configuration displays as a new entry on the *SIL Issue Panels* page. Open the issue to view how the panel displays in your Jira instance.
 
-![Power Scripts for Jira Cloud panel display settings](/cms_trial/assets/ca867fe8-8f8d-4786-b42b-48b749767f02.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud panel display settings
 
 ### Panel location examples
 
@@ -30,7 +31,7 @@ The examples below show the same weather panel displayed in different locations 
 
 | **Left (main view)** | **Right (side view)** |
 | --- | --- |
-| Power Scripts for Jira Cloud SIL Runner gadget display | Power Scripts for Jira Cloud gadget configuration interface |
+| Image — asset pipeline pending Power Scripts for Jira Cloud SIL Runner gadget display | Image — asset pipeline pending Power Scripts for Jira Cloud gadget configuration interface |
 
 ---
 

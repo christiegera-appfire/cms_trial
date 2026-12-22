@@ -10,7 +10,8 @@ After adding, move the post-function to the appropriate position according to [
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 
-![Set field value from User Entity Property value configuration screen](/cms_trial/assets/1e3af605-f385-4a0e-9710-165942e98270.png)
+Image — asset pipeline pending  
+Set field value from User Entity Property value configuration screen
 
 ## Configuration
 

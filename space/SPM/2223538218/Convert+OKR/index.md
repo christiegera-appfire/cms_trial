@@ -18,7 +18,8 @@ You can change the OKR mode on the [*OKR Details*](/cms_trial/space/SPM/19185363
       1. If the OKR is in manual mode, select **Convert to auto progress tracking**.
       2. If the OKR is in auto mode, select **Convert to manual progress tracking**.
 
-         ![Context menu on the OKR details page.](/cms_trial/assets/0b69f97d-c994-4dc0-8ca7-d0c6aac5a1a0.png)
+         Image — asset pipeline pending  
+         Context menu on the OKR details page.
    2. For a Key Result:
 
       1. If the KR is in manual mode, select **Convert to auto KR**.

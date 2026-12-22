@@ -18,7 +18,8 @@ To configure the features, navigate to the macro’s setup mode. Only users with
 2. Edit the Confluence page.
 3. Edit the Native Table Enhancer macro to open the setup mode.
 
-   ![Edit the Native Table Enhancer macro](/cms_trial/assets/f1b4df4d-ca1a-4567-9436-21456920caa1.png)
+   Image — asset pipeline pending  
+   Edit the Native Table Enhancer macro
 
 1. The macro setup mode opens in full-screen view.
 
@@ -26,7 +27,8 @@ To configure the features, navigate to the macro’s setup mode. Only users with
    - The right panel displays the available feature configurations.
    - To enable or disable a feature, click the specific icon.
 
-     ![Native Table Enhancer macro setup mode](/cms_trial/assets/286ce41f-946d-4d4d-9326-276f48323d26.png)
+     Image — asset pipeline pending  
+     Native Table Enhancer macro setup mode
 2. The feature configurations are available at the table and column level. Refer to the Table and column properties section.
 
 [Unmapped macro: refined-tab — no content to fall back on]
@@ -51,7 +53,8 @@ To configure the features, navigate to the macro’s setup mode. Only users with
 - The column features apply specifically to the table columns.
 - The macro offers **column** and **group calculations**. To set up the column properties for a specific column, click *Edit column* (▢ ).
 
-  ![Click Edit column for column and group calculation](/cms_trial/assets/ea19c827-62e5-4954-ab29-f39646c2c455.png)
+  Image — asset pipeline pending  
+  Click Edit column for column and group calculation
 
 | **Column properties** | **Description** | **Default value** | **Read more…** |
 | --- | --- | --- | --- |

@@ -17,7 +17,8 @@ A common problem in cloud instances is that some firewalls identify third-party 
 
 To know if you are affected, the first thing that can happen is that an error page displays when you load our app (a blank page with the error message):
 
-![Dashboard Hub firewall issue error message](/cms_trial/assets/6392d85a-bd9f-4296-b8a3-a7cc441ec230.png)
+Image — asset pipeline pending  
+Dashboard Hub firewall issue error message
 
 If you see this page, you might be affected. To confirm that this is the case, try to open the following URLs.
 
@@ -26,7 +27,8 @@ If you see this page, you might be affected. To confirm that this is the case, t
 
 If you are unable to load it and see the following image instead, then you are affected by this issue.
 
-![Dashboard Hub firewall issue configuration example](/cms_trial/assets/c187a24f-786f-49dc-ab90-4a3c0624d192.png)
+Image — asset pipeline pending  
+Dashboard Hub firewall issue configuration example
 
 To further test if this is the problem, you can try disabling the firewall and launching the app again. Remember to enable the firewall again following the test.
 

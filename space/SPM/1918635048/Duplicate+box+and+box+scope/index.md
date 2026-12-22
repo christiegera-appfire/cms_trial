@@ -32,7 +32,8 @@ If some settings (such as [column views](/cms_trial/space/SPM/1918404907/Column+
    2. by right-clicking on a box row
 2. Select **Duplicate configuration.** A box creation pop-up appears.
 
-![Context menu in the box tree](/cms_trial/assets/8453c4b0-05f3-45bd-bb79-c3ab5eca6b1a.png)
+Image — asset pipeline pending  
+Context menu in the box tree
 
 1. The following fields arepre-filled:
 
@@ -43,14 +44,17 @@ If some settings (such as [column views](/cms_trial/space/SPM/1918404907/Column+
    - End date
    - Jira Projects(not required)
 
-     - available only for project boxes (can’t be filled in for boxes without their own scope, such as portfolio). Box scope can be adjusted later in a box configuration.![Create new box screen.](/cms_trial/assets/8142a3e5-8f9a-455e-87d0-c09429a6e518.png)
+     - available only for project boxes (can’t be filled in for boxes without their own scope, such as portfolio). Box scope can be adjusted later in a box configuration.
+
+   Image — asset pipeline pending  
+   Create new box screen.
 2. Click **Create**
 
 ### What data is duplicated
 
 | **Settings** | **Result** |
 | --- | --- |
-| **Box scope** | ❌ Not copied.  The scope configuration is not copied.  Box content is not replicated (spaces, tasks, issues etc). contentId-1918635048 |
+| **Box scope** | ❌ Not copied.  The scope configuration is not copied.  Box content is not replicated (spaces, tasks, issues etc).  Image — asset pipeline pending contentId-1918635048 |
 | **Sub boxes** | ❌ Not copied  Child boxes are not duplicated. |
 | **Reports** | ❌ Not copied  Existing reports are not duplicated. |
 | **Objectives** | ❌ Not copied  Existing objectives are not duplicated. |
@@ -81,19 +85,22 @@ Scope cloning creates **duplicates of tasks**. This action creates tasks in a bo
 
 1. Configure the box scope - cloned issues will be added to a Jira project listed in the **scope definition**.
 
-![contentId-1918635048](/cms_trial/assets/be6a65b3-248f-4137-a6ae-cbb64ec8bef5.png)
+Image — asset pipeline pending  
+contentId-1918635048
 
 1. Click the **+** button (available in Gantt and Scope modules)
 2. Select **Clone existing scope.** A dialog appears.
 
-![contentId-1918635048](/cms_trial/assets/c90284fc-9b1d-46ae-a739-0ea5b8dfe0dc.png)
+Image — asset pipeline pending  
+contentId-1918635048
 
 1. Select:
 
    1. A box that contains tasks to be copied (source of tasks)
    2. A Jira project duplicate will be created in (target project)
 
-![contentId-1918635048](/cms_trial/assets/c52c6bae-ccba-4155-a1ce-41163520b8b6.png)
+Image — asset pipeline pending  
+contentId-1918635048
 
 1. Click **Clone**
 
@@ -107,7 +114,7 @@ Scope cloning creates **duplicates of tasks**. This action creates tasks in a bo
 | Task structure | No  Structure builders aren’t cloned:   - Epics and sub-tasks are cloned as the default issue type. Therefore, it is not possible for an epic-based structure to be automatically recreated. - The position of tasks manually moved can’t be recreated. - Basic tasks aren’t cloned. Therefore, task structure based on basic tasks can’t be recreated. - Versions, Components, and Sprints aren’t cloned and are not added to the target project during cloning. Therefore, the structure based on those elements cannot be automatically recreated. |
 | **Dependencies** | yes |
 | **Summary** | yes |
-| **Start / End date** | yes  The position of tasks on the timeline is preserved.  Data is cloned according to field mapping. contentId-1918635048contentId-1918635048 |
+| **Start / End date** | yes  The position of tasks on the timeline is preserved.  Data is cloned according to field mapping.  Image — asset pipeline pending contentId-1918635048  Image — asset pipeline pending contentId-1918635048 |
 | **Baseline start/end date** | yes |
 | Other fields besides Summary and synchronized date fields | no  Examples:   - priority - assignee - labels - team |
 | Skills | no |
@@ -129,7 +136,8 @@ The app copies a limited number of fields during cloning. If any required fields
 
 **Solution 2**: import issues instead of cloning the scope
 
-![contentId-1918635048](/cms_trial/assets/591ca4d1-ad13-476c-97bb-00d158d76f00.png)
+Image — asset pipeline pending  
+contentId-1918635048
 
 ## Export and import using Jira
 
@@ -154,7 +162,8 @@ You can import data from the following files:
 3. Add the new project to the box scope
 4. Run import
 
-![contentId-1918635048](/cms_trial/assets/39b15449-7545-4af9-967e-d96e707ad7be.png)
+Image — asset pipeline pending  
+contentId-1918635048
 
 ## Duplicate box and box scope (new navigation)
 
@@ -188,7 +197,8 @@ If some settings (such as [column views](/cms_trial/space/SPM/1918404907/Column+
    2. by right-clicking on a box row
 2. Select **Duplicate configuration.** A box creation pop-up appears.
 
-![Context menu in the box tree](/cms_trial/assets/8453c4b0-05f3-45bd-bb79-c3ab5eca6b1a.png)
+Image — asset pipeline pending  
+Context menu in the box tree
 
 1. The following fields arepre-filled:
 
@@ -201,7 +211,8 @@ If some settings (such as [column views](/cms_trial/space/SPM/1918404907/Column+
 
      - available only for project boxes (can’t be filled in for boxes without their own scope, such as a portfolio). The box scope can be adjusted later in a box configuration.
 
-![Screenshot of duplicating box configuration in the Overview module.](/cms_trial/assets/80be25fa-5cd4-4ffa-aeda-c1b50bb84d5b.png)
+Image — asset pipeline pending  
+Screenshot of duplicating box configuration in the Overview module.
 
 1. Click **Create.**
 
@@ -238,17 +249,20 @@ Scope cloning creates **duplicates of tasks**. This action creates tasks in the 
 
 1. Configure the box scope - cloned work items will be added to a Jira space listed on the **Work items from Jira** page.
 
-   ![Screenshot of the Work items from Jira configuration page. ](/cms_trial/assets/fe9cd190-d244-4dd8-a49f-c49ca82882ee.png)
+   Image — asset pipeline pending  
+   Screenshot of the Work items from Jira configuration page.
 2. In the Gantt or Scope module, click **Tasks**.
 3. Select **Clone from another box.** A dialog appears.
 
-   ![Screenshot of the Clone from another box option in the Gantt module.](/cms_trial/assets/dcac2bb5-7149-4687-83d2-e9a197217f3b.png)
+   Image — asset pipeline pending  
+   Screenshot of the Clone from another box option in the Gantt module.
 4. Select:
 
    1. A box to clone the scope from.
    2. A Jira space duplicate will be created in (target space).
 
-      ![Screenshot of cloning the scope from another box.](/cms_trial/assets/00f470cf-9345-4189-972e-24f7c2ec3d6e.png)
+      Image — asset pipeline pending  
+      Screenshot of cloning the scope from another box.
 5. Click **Clone.**
 
 ### What data can be cloned
@@ -261,7 +275,7 @@ Scope cloning creates **duplicates of tasks**. This action creates tasks in the 
 | Task structure | No  Structure builders aren’t cloned:   - Epics and sub-tasks are cloned as the default issue type. Therefore, it is not possible for an epic-based structure to be automatically recreated. - The position of tasks manually moved can’t be recreated. - BigPicture tasks aren’t cloned. Therefore, a task structure based on BigPicture tasks can’t be recreated. - Versions, Components, and Sprints aren’t cloned and are not added to the target space during cloning. Therefore, the structure based on those elements cannot be automatically recreated. |
 | **Dependencies** | yes |
 | **Summary** | yes |
-| **Start / End date** | yes  The position of tasks on the timeline is preserved.  Data is cloned according to field mapping. contentId-1918635048contentId-1918635048 |
+| **Start / End date** | yes  The position of tasks on the timeline is preserved.  Data is cloned according to field mapping.  Image — asset pipeline pending contentId-1918635048  Image — asset pipeline pending contentId-1918635048 |
 | **Baseline start/end date** | yes |
 | Other fields besides Summary and synchronized date fields | no  Examples:   - Priority - Assignee - Labels - Team |
 | Skills | no |

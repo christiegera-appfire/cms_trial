@@ -12,7 +12,8 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 The [increment-metadata trigger action](/cms_trial/space/CDMC/2400584152/increment-metadata/) lets you automatically increase numeric metadata values, making it easier to manage custom versioning and other automated numbering needs.
 
-![Comala release notes September 2025 feature update](/cms_trial/assets/701bd103-bdb6-430d-bb7c-9285709395aa.png)
+Image — asset pipeline pending  
+Comala release notes September 2025 feature update
 
 ---
 

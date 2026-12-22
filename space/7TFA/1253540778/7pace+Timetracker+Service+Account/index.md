@@ -10,7 +10,8 @@ The **Service Account user** must be an ADO user who is part of the ***DevOps Pr
 
 To configure the Timetracker Service Account, the user who serves as the Service Account must log into 7pace Timetracker, navigate to**Timetracker Settings** > **Reporting and API** > **Service Account** and click ***Set Myself as Service Account***:
 
-![Service Account Settings page with the Set Myself as Service Account button.](/cms_trial/assets/05fa1c9f-fafd-4ef6-b6ef-04bb7e8b25a4.png)
+Image — asset pipeline pending  
+Service Account Settings page with the Set Myself as Service Account button.
 
 ## Optional Privacy Setting
 

@@ -36,6 +36,7 @@ There are two actions in the above example
 - the `"change-state"` action to transition the workflow to the **Review** state, and
 - `"set-message"` notification action
 
-![Comala onexpire event warning notification message](/cms_trial/assets/90901588-af2b-49ba-a414-56e347623034.png)
+Image — asset pipeline pending  
+Comala onexpire event warning notification message
 
 If a trigger action is present, it can include one or more conditions. If no conditions are added, the trigger listens for an expiration event for any state.

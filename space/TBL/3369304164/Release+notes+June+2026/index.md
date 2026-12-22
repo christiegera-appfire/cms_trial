@@ -18,7 +18,8 @@ The Advanced Table Viewer macro provides an intuitive way to reorganize table co
 
 Hover any column header to view the drag icon, then drag the column to your preferred position.
 
-![Reorganize table columns using drag and drop](/cms_trial/assets/a445844d-0e43-4ab0-9ed9-090bd836cbe0.gif)
+Image — asset pipeline pending  
+Reorganize table columns using drag and drop
 
 ---
 

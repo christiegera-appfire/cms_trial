@@ -4,7 +4,11 @@
 
 - You can open the app and see the existing box or boxes, but you cannot create any new boxes. The **+Add new** button is grayed out in the Overview module.
 
-![BigPicture user sees the plus button grayed out, which means they are not allowed to create new boxes.](/cms_trial/assets/e0a9dd23-5036-4043-89a6-9a6effb5aff3.png)![BigPicture user sees the plus button grayed out, which means they are not allowed to create new boxes.](/cms_trial/assets/01e40809-b5cb-41e1-ae79-fed36d7eb1ba.png)
+Image — asset pipeline pending  
+BigPicture user sees the plus button grayed out, which means they are not allowed to create new boxes.
+
+Image — asset pipeline pending  
+BigPicture user sees the plus button grayed out, which means they are not allowed to create new boxes.
 
 ## Solution
 
@@ -32,7 +36,8 @@ In the first scenario, a Box Admin can grant a Box Sub-creator role to another u
 
 Box Admins can add users to specific box-level roles on the [box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page.
 
-![A configuration page of the Expansion 2025 portfolio box.](/cms_trial/assets/8482807f-aa1d-4747-a151-1a89ef3cbb23.png)
+Image — asset pipeline pending  
+A configuration page of the Expansion 2025 portfolio box.
 
 For example, a Sub-box Creator of a selected Portfolio box can create project boxes, such as Agile, Classic, etc., within that portfolio. Once they create a box, they automatically become Box Admins of the boxes they create under that Portfolio box.
 
@@ -42,7 +47,8 @@ This scenario is similar to the previous one, but there is a small but significa
 
 A Jira or App Admin can assign an individual user or a team a Sub-box Creator role in the Home/root box.
 
-![A configuration page of the root box.](/cms_trial/assets/04ed0152-9c82-404c-b9f2-eb86fb5f78bf.png)
+Image — asset pipeline pending  
+A configuration page of the root box.
 
 As a result, a Sub-box Creator user on the root box level can create portfolio, program, and project boxes directly under a root box. Once they create a box, they automatically become Box Admins of the boxes they create under the Home box.
 

@@ -14,7 +14,8 @@ You can assign weights only to sub-themes, sub-objectives, and Key Results that 
 
 1. On the OKR creation screen, click the weight value next to **Contribution** to edit it.
 
-![OKR creation screen. A contribution field is highlighted.](/cms_trial/assets/b3bda821-49ef-4195-8358-9d1e4b11bbe5.png)
+Image — asset pipeline pending  
+OKR creation screen. A contribution field is highlighted.
 
 1. The **Contribution to parent Objective** modal displays. Type in the new value or use the up/down arrows to increase or decrease the weight.
 2. The app will automatically calculate the contribution.
@@ -35,13 +36,15 @@ After you create a new OKR, you automatically land on the [*Tree view*](/cms_tri
 2. On the weights edit screen, edit the weights.
 3. Click **Save** to finish the process.
 
-![Edit okrs on the tree view page.](/cms_trial/assets/c5b68465-2e76-4d97-8651-772d854325f6.png)
+Image — asset pipeline pending  
+Edit okrs on the tree view page.
 
 ### OKR details page
 
 1. On the [*OKR details*](/cms_trial/space/SPM/1918536390/OKR+details+page/) page, navigate to the **Info** section.
 2. Click the **pen icon** next to **Weight**.
 
-![Edit okrs on the okr details page.](/cms_trial/assets/5a5663dc-5df5-4c39-9267-a0efccd69d68.png)
+Image — asset pipeline pending  
+Edit okrs on the okr details page.
 
 1. Click **Save** to finish the process.

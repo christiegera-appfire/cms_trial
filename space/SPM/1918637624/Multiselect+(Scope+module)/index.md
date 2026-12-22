@@ -18,7 +18,8 @@ To select multiple tasks listed together:
 2. Press and hold the **Shift** key.
 3. Click the last task in the list to select all tasks in between.
 
-![Screenshot of the multi-select feature in the Scope module.](/cms_trial/assets/071833ec-6c6d-4532-b73c-e6c43484b19e.png)
+Image — asset pipeline pending  
+Screenshot of the multi-select feature in the Scope module.
 
 ## Select and unselect tasks
 

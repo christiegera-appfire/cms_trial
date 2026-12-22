@@ -49,7 +49,11 @@ Be sure to review the **Alternate Configuration** callouts below for suggestions
     
   <use custom issue types, labels to designate Development issues, or check User/Team assignment>
 
-![Event-based Action select event configuration](/cms_trial/assets/2839735e-89ec-4e2f-ac49-b7265380c517.png)![Event-based action select issue type configuration](/cms_trial/assets/7c20cca6-981c-4a11-ae53-b5a8e0272851.png)
+Image — asset pipeline pending  
+Event-based Action select event configuration
+
+Image — asset pipeline pending  
+Event-based action select issue type configuration
 
 ## 2. Add the *Create issue(s)* post function
 
@@ -76,7 +80,8 @@ In the first post function we will create two sub-tasks - one for the QA Team an
 
 Check labels for conditional sub-tasks (Nunjucks in the Iterator option)
 
-![Create issues post function configuration](/cms_trial/assets/b864ab6d-225a-407c-a919-4d8679446c5c.png)
+Image — asset pipeline pending  
+Create issues post function configuration
 
 ## 3. Add the *Set issue fields* post function
 
@@ -114,4 +119,5 @@ You now have a surefire way to create and assign tasks to your necessary support
 
 Combine this use case with the [Linked Issue Status Validator](/cms_trial/space/JMWEC/465504708/Linked+Issues+Status+Validator/) and you can guarantee that issues cannot be closed until all child issues (or sub-tasks) are closed!
 
-![Set issue fields post function configuration](/cms_trial/assets/58932cd5-1095-4ef9-a29c-e3b1cb937ade.png)
+Image — asset pipeline pending  
+Set issue fields post function configuration

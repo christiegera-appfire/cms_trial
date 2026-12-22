@@ -18,7 +18,8 @@ In BigPicture, you can define resource capacity based on workload plans and non-
 
 One of BigPicture’s most valuable features is tracking individual capacity. You can integrate BigPicture’s capacity features with 7pace Timetracker for Jira and quickly monitor whether team members are below, at, or above capacity, all within 7pace Timetracker’s *Times Explorer*.
 
-![7pace Timetracker for Jira release note screenshot for integrations update](/cms_trial/assets/3e136d04-af4e-4fe8-b7fa-7a2e6d94dceb.png)
+Image — asset pipeline pending  
+7pace Timetracker for Jira release note screenshot for integrations update
 
 [Learn more about integrating BigPicture and 7pace Timetracker.](https://appfire.atlassian.net/wiki/spaces/7TFJ/pages/1924595956)
 

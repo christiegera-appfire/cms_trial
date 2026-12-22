@@ -4,7 +4,8 @@
 
 A dashboard is a visualization tool for your organization’s data, like metrics and key performance indicators (KPIs). This data is displayed using gadgets which are small components that fetch data and render it appropriately, such as tables, graphs, and text.
 
-![Dashboard Hub dashboard overview](/cms_trial/assets/61771100-9985-420f-a515-abf8447eec14.png)
+Image — asset pipeline pending  
+Dashboard Hub dashboard overview
 
 1. **Dashboard selector**: Here, you’ll find all the dashboards you have access to, including those accessible to the whole organization and your private ones.
 2. **Jira** ***Apps*** **menu**: This is the main access point for your dashboards. Once your admin installs the app, Dashboard Hub will appear there. You can always bookmark your main dashboard URL in your browser.
@@ -45,7 +46,8 @@ Gadgets are the small components in a dashboard that display data. They fetch th
 Gadgets track your metrics and key performance indicators (KPIs); selecting the right gadget is the first step to creating useful dashboards that meet your goals.  
 Dashboard Hub provides a growing catalog of *ready-to-go* gadgets with the most popular metrics and KPIs. See [Dashboard gadgets - KPIs and metrics](/cms_trial/space/RDD/146309915/Dashboard+gadgets+-+KPIs+and+metrics/)for the full list.
 
-![Dashboard Hub Add gadget screen](/cms_trial/assets/0d829007-4508-493e-981a-22614333e8cd.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Add gadget screen
 
 It is important to choose the right visualization metaphor to represent your data in the most meaningful way and communicate the intended information to your audience.
 

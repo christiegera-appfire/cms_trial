@@ -15,7 +15,8 @@ The datasource restrictions must be configured in the Global Settings section. T
 5. In the *Datasource Restrictions* tab*,*use the toggle to enable **Datasource creation restrictions**.
 6. Add users or groups that you want to give permission to create new data sources.
 
-![Dashboard Hub datasource creation restrictions page](/cms_trial/assets/0a31c462-9299-4edc-b7e2-367a2658a1af.png)
+Image — asset pipeline pending  
+Dashboard Hub datasource creation restrictions page
 
 If a user doesn’t have permissions to create datasources:
 

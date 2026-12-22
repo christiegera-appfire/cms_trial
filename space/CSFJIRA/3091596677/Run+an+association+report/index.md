@@ -16,7 +16,8 @@ If you are using  Jira Cloud:
 - From a Jira work item, look under the *Connector for Salesforce* section on the right side of the screen and click **Reports**.   
   This opens the Reports page with the work item's details pre-filled in the JQL search field and the first query already run, so you can immediately see its associated Salesforce records.
 
-  ![Jira issue detail showing Connector for Salesforce section with Reports link.](/cms_trial/assets/fe2c7791-c45f-46d8-9994-4910f2d3cfd0.png)
+  Image — asset pipeline pending  
+  Jira issue detail showing Connector for Salesforce section with Reports link.
 
 If you are using*Jira DC*, click the *CONNECTOR FOR SALESFORCE* menu at the top of the screenand select **Reports**.
 
@@ -33,7 +34,8 @@ If you also filter results by Salesforce Object, additional columns appear, disp
 
 In the following screen, the last two columns are populated by the "*Subject*" field (primary field) and "*Priority*" field (secondary field) respectively.
 
-![Association report table with Subject and Priority columns populated.](/cms_trial/assets/7d809d63-f403-457e-9341-c0e70523a0f7.png)
+Image — asset pipeline pending  
+Association report table with Subject and Priority columns populated.
 
 You can’t run a report with an *ORDER BY* clause at this time.
 
@@ -41,13 +43,15 @@ You can’t run a report with an *ORDER BY* clause at this time.
 
 Specify a Salesforce Connection in this dropdown menu to filter the results by Connection.
 
-![Connector for Salesforce and Jira (Cloud) Connection dropdown filter.](/cms_trial/assets/31bada13-a75b-4cdc-b974-8fabb27ba987.png)
+Image — asset pipeline pending  
+Connector for Salesforce and Jira (Cloud) Connection dropdown filter.
 
 ## Filter reporting results by Salesforce Object
 
 To filter the results by Salesforce Object, use the **Salesforce Object** dropdown menu to choose an Object. This only works if you have specified a Connection in the **Connection** dropdown menu.
 
-![Salesforce Object dropdown filter for association report results.](/cms_trial/assets/fa7aac13-2bf7-491f-9e38-4f3a45ed0414.png)
+Image — asset pipeline pending  
+Salesforce Object dropdown filter for association report results.
 
 ## Export reporting results to a CSV file
 
@@ -56,7 +60,8 @@ An **Export** button appears on the top right after a report has been generated.
 - **This page** - If the report generates many items and the results are paginated, the exported CSV will only contain results shown on the *current* page.
 - **All results** - The exported CSV will contain all results.
 
-  ![Export options showing All results checkbox for CSV export.](/cms_trial/assets/ff799667-f589-4d1f-8bf3-895f9d64f652.png)
+  Image — asset pipeline pending  
+  Export options showing All results checkbox for CSV export.
 
 Depending on the number of results, selecting **All results** can take a while to prepare and download the file.
 

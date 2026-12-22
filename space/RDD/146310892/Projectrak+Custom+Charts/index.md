@@ -22,7 +22,8 @@ You can select any of the following visual metaphors to represent the resulted d
 
 The results of your PQL query as a table, where you can select which columns are displayed.
 
-![Dashboard Hub Project Portfolio 2021 11 08 19 38 48](/cms_trial/assets/2453068a-2ae7-4778-adc7-41b0f81e7cc7.png)
+Image — asset pipeline pending  
+Dashboard Hub Project Portfolio 2021 11 08 19 38 48
 
 ### Group results
 
@@ -30,7 +31,8 @@ The results of your PQL query as a table, where you can select which columns are
 
 For example, if we filter the previous list of issues by the column **Status**, the results will show only six rows (one per status) *vs* one status per project row otherwise.
 
-![Dashboard Hub Projectrak Custom Charts page example](/cms_trial/assets/13609c64-a9d2-4a46-aa2d-d5f9166aa476.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts page example
 
 The grouping of columns is typically combined with aggregations, which moves us to the next section.
 
@@ -46,7 +48,8 @@ Aggregations are also a common in the SQL domain. These functions get the values
 
 For example, if we want to indicate the total number of projects per status and lead:
 
-![Dashboard Hub Projectrak Custom Charts page example](/cms_trial/assets/4ea2afed-df21-41db-a71c-bab282ab3695.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts page example
 
 ---
 
@@ -64,11 +67,13 @@ Remember that:
 
 A pie chart is a visualization of your data in a circular graph, where each slice indicates the quantity of the result of your PQL. When a pie chart has several sections or slices, it’s difficult to compare one with another. To overcome this inconvenience, the pie chart comes with a table indicating the values of each slice and the % it represents.
 
-![Dashboard Hub Projects by status 2021 11 08 19 39 01](/cms_trial/assets/ee264866-d2a1-4860-b528-241b3b67c8ec.png)
+Image — asset pipeline pending  
+Dashboard Hub Projects by status 2021 11 08 19 39 01
 
 When the field selected in “Chart by” has a date format e.g., Created, a new selector appears to allow grouping by day, week, month, quarter or year, making the results easier to understand and communicate.
 
-![Dashboard Hub Projectrak Custom Charts page example](/cms_trial/assets/457c055d-ab3b-4158-bc5d-4e996c492499.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts page example
 
 ---
 
@@ -78,7 +83,8 @@ Colors have the power of communicating meaning, provoke emotions and highlight i
 
 All charts display the ability of changing the color of each specific segment or value:
 
-![Dashboard Hub Projectrak Custom Charts custom chart options](/cms_trial/assets/c77026c7-89ca-49d6-9722-9132ac6115f9.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts custom chart options
 
 The provided color picker permits the selection of colors by hexadecimal codes, RGB or our pre-defined 24 colors palette (selected based on the right contrasts and tones).
 
@@ -86,7 +92,8 @@ The provided color picker permits the selection of colors by hexadecimal codes, 
 
 The silence, as well as the absence of elements are key to properly communicate information. It’s up to the ability of the chart creator to master this skill. We just give you the tools. Clicking the **eye** icon, the corresponding segment is hidden (or shown) in the chart:
 
-![Dashboard Hub Projectrak Custom Charts table configuration](/cms_trial/assets/ac4c3889-f4bf-4875-b0e2-0ebbd1899d3e.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts table configuration
 
 ### Reorder segments
 
@@ -94,7 +101,8 @@ With a similar aim of customizing colors or hiding segments, rearranging the exi
 
 To do so, drag and drop the segments or values from the six dots on the left side of the segments, upwards or downwards, to the new position, and the chart will be updated accordingly.
 
-![Dashboard Hub Projectrak Custom Charts 2D pivot table](/cms_trial/assets/7d924a03-17d0-4791-bc0e-4d6f8021b9a4.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts 2D pivot table
 
 ### Show trend line for bar charts and stacked bar charts
 
@@ -106,7 +114,8 @@ Users can select a custom color for the trend line.
 
 Trend lines are only available for bar charts and stacked bar charts.
 
-![Dashboard Hub Projectrak Custom Charts tile chart](/cms_trial/assets/75a39916-ced7-468f-a5ae-6a3f4d10c209.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts tile chart
 
 ### Switch Between Chart and Table View
 
@@ -114,7 +123,8 @@ A switch in the gadget header lets users choose to display the chart or a table 
 
 This option is available in the gadget’s main view when the dashboard is not in **edit mode**.
 
-![Dashboard Hub Projectrak Custom Charts horizontal bar chart](/cms_trial/assets/1f425c3b-4751-4efa-a439-b8ced50cf521.png)
+Image — asset pipeline pending  
+Dashboard Hub Projectrak Custom Charts horizontal bar chart
 
 ## Configuration
 
@@ -133,7 +143,8 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
 ## Integrations
 
-- ![contentId-146310892](/cms_trial/assets/a5ca77b6-6619-481f-b0e1-1ac00ae1128a.png)
+- Image — asset pipeline pending  
+  contentId-146310892
 
 Projectrak
 

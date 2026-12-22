@@ -26,7 +26,8 @@ In addition, you can customize but cannot save column views in the following:
 
 At the top, you can find a list of available views. You can freely switch between the views without affecting other users.
 
-![Screenshot of the saved column views in the Scope module.](/cms_trial/assets/826be4f8-0958-415e-b138-cf7f00af4a50.png)
+Image — asset pipeline pending  
+Screenshot of the saved column views in the Scope module.
 
 ## Temporary changes to the current view
 
@@ -34,13 +35,15 @@ Any user can temporarily modify the current view. When you make changes to the a
 
 - An asterisk appears next to the column view name, and you’ll see the **(modified)** message**.**
 
-![Screenshot of making changes to the column view in the Scope module.](/cms_trial/assets/3fc3def2-0019-4623-90fe-9dc2d4044462.png)
+Image — asset pipeline pending  
+Screenshot of making changes to the column view in the Scope module.
 
 ### Restore
 
 To undo the temporary modifications, use the **Restore**option.
 
-![Screenshot of the Restore button available when making changes to the column view in the Scope module.](/cms_trial/assets/1647f523-c75d-46f6-ac9e-77f7fa12abe9.png)
+Image — asset pipeline pending  
+Screenshot of the Restore button available when making changes to the column view in the Scope module.
 
 ## Edit existing views
 
@@ -50,31 +53,36 @@ To permanently update a column view:
 2. Add/remove columns.
 3. Click the **Save**icon.
 
-   ![Screenshot of clicking the Save button to save changes to the existing column view in the Scope module.](/cms_trial/assets/720f8c5a-20ff-487d-9ae5-b5e4a5aca3e0.png)
+   Image — asset pipeline pending  
+   Screenshot of clicking the Save button to save changes to the existing column view in the Scope module.
 
 ## **Create a new column view**
 
 Edit a current view and use the **Save as** option to save it as a new column view.
 
-![Screenshot of saving a new column view in the Scope module.](/cms_trial/assets/fdb632c3-3965-4ab9-a55a-adabe49ec8c2.png)
+Image — asset pipeline pending  
+Screenshot of saving a new column view in the Scope module.
 
 ## Manage column views (box configuration)
 
 Complete management of the column views, including deleting the views, can be done in the [box configuration](/cms_trial/space/SPM/1918503715/Manage+column+views/).
 
-![Screenshot of the Manage column views button in the Scope module.](/cms_trial/assets/cbb66d47-b56d-4227-b3d7-9cb18a62c080.png)
+Image — asset pipeline pending  
+Screenshot of the Manage column views button in the Scope module.
 
 ## **Reorder columns**
 
 Left-click on the column name (hold the button) and drag the column into a new position.
 
-![Video of reordering columns in the Scope module.](/cms_trial/assets/c5e0faf2-02e3-42aa-b710-14bb63b7884b.mp4)
+Image — asset pipeline pending  
+Video of reordering columns in the Scope module.
 
 ## **Customize columns**
 
 Click the **Customize column (…)** next to a column name; an additional drop-down menu will appear. Customization options vary by column.
 
-![Screenshot of the Customize column option in the Gantt module.](/cms_trial/assets/3b2baf4d-35d5-4399-8c24-5886229ff2fa.png)
+Image — asset pipeline pending  
+Screenshot of the Customize column option in the Gantt module.
 
 **Non-customizable columns:**
 

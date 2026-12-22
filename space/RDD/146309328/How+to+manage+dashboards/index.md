@@ -10,11 +10,13 @@ To access the management options:
 
 - **Option 1** - Go to the dashboard selector in the top left section of the navigation bar, then select **Manage Dashboards**.
 
-![Dashboard Hub How to manage dashboards dashboard preview](/cms_trial/assets/e8e44fed-5cb5-48ec-b041-f97bb4fe2d4f.png)
+Image — asset pipeline pending  
+Dashboard Hub How to manage dashboards dashboard preview
 
 - **Option 2** - From a dashboard page, select **More actions** (**…**) in the top right of the navigation bar. All the available options for the current dashboard (settings, delete, clone or export), create a new dashboard, handle datasources (add or manage existing datasources) or get help (Global help, Get Started, product news, support or book a demo).
 
-![Dashboard Hub dashboard action menu](/cms_trial/assets/7b0e2a6b-015b-4830-b92b-c0593f76cf26.png)
+Image — asset pipeline pending  
+Dashboard Hub dashboard action menu
 
 ## Manage dashboards
 
@@ -24,7 +26,8 @@ For each dashboard that you have access to, you’ll see the name of the creator
 
 See [Dashboard permissions](/cms_trial/space/RDD/146309693/Dashboard+permissions/) for more on permissions.
 
-![Dashboard Hub How to manage dashboards dashboard preview](/cms_trial/assets/cef29d87-b28f-451b-a247-00e684e9f7b8.png)
+Image — asset pipeline pending  
+Dashboard Hub How to manage dashboards dashboard preview
 
 The *Actions* column contains the **More actions** menu for each dashboard with the following options:
 
@@ -41,7 +44,8 @@ Here you can edit the details of your dashboard: Name and description.
 
 ### Slideshow
 
-![Dashboard Hub How to manage dashboards Dashboard settings dialog](/cms_trial/assets/ac82a3c5-ad88-4500-adb9-b121ae1a9c60.png)
+Image — asset pipeline pending  
+Dashboard Hub How to manage dashboards Dashboard settings dialog
 
 In the slideshow settings, you can:
 
@@ -60,7 +64,8 @@ See [How to set up a slideshow](/cms_trial/space/RDD/146309888/How+to+set+up+a+s
 
 High priority gadgets are intended for those use cases where the default refresh rate of 3 minutes (15 minutes in case of Opsgenie) is not enough, like strict SLAs in premium support for example.
 
-![Dashboard Hub How to manage dashboards Dashboard settings with high priority gadget](/cms_trial/assets/e40f5c92-7901-42cd-b8cb-7d78cecdd40d.png)
+Image — asset pipeline pending  
+Dashboard Hub How to manage dashboards Dashboard settings with high priority gadget
 
 Dashboard creators can select up to two gadgets to increase the refresh rate to one minute. For those gadgets, the information will be updated every minute.
 
@@ -70,7 +75,8 @@ Opsgenie applies a [rate limit](https://docs.opsgenie.com/docs/api-rate-limiting
 
 The selected gadgets display a high-priority icon to indicate that their refresh rates are more frequent than the others.
 
-![Dashboard Hub high priority gadget preview](/cms_trial/assets/32fef309-bbe7-4f77-bbdf-0e9bfb7a5f69.png)
+Image — asset pipeline pending  
+Dashboard Hub high priority gadget preview
 
 ## Related pages
 

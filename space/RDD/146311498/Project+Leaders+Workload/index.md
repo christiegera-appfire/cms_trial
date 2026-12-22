@@ -6,7 +6,8 @@ Projectrak (in its server/DC versions) comes with an option to bulk replace a pr
 
 This gadget provides a chart to easily visualize how many projects a leader has assigned, with its corresponding % calculated from the result of the PQL query. Similar to the [Project Stakeholders Workload](/cms_trial/space/RDD/146311454/Project+Stakeholders+Workload/), but with the focus on highlighting which leaders are more active in the organization.
 
-![Dashboard Hub project leaders workload](/cms_trial/assets/ed480700-0ef6-464f-b874-3b842cb9e8ba.png)
+Image — asset pipeline pending  
+Dashboard Hub project leaders workload
 
 ## Configuration
 
@@ -18,7 +19,8 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
 ## Integrations
 
-- ![contentId-146311498](/cms_trial/assets/c502527a-5813-4920-b289-b1a5d9aa7152.png)
+- Image — asset pipeline pending  
+  contentId-146311498
 
 Projectrak
 

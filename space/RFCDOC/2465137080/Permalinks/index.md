@@ -17,7 +17,8 @@ Dashboard state permalinks are URLs that encode the current state of the *Rich F
 
 To copy a dashboard permalink, click the **Permalink** icon in the footer of the *Rich Filter Controller* gadget. The link is automatically copied to the clipboard.
 
-![permalink-for-controller](/cms_trial/assets/9fb181b9-a9aa-449b-9017-e7589a36aace.png)
+Image — asset pipeline pending  
+permalink-for-controller
 
 The generated URL can be bookmarked or sent to another user. When the URL is opened, the rich filter gadgets are restored to the same state as when the link was generated—the same quick filters are selected in the *Rich Filter Controller* gadgets.
 
@@ -28,6 +29,7 @@ Gadget permalinks let you link directly to individual gadgets in their maximized
 1. Maximize the gadget you want to link to by clicking the **Maximize** button (▢) in the top right.
 2. Click the **Permalink** (▢) button in the gadget footer to copy the permalink to the clipboard.
 
-   ![gadget-permalink](/cms_trial/assets/e3735cec-23fd-4a37-8de4-2dbdba54b3cf.png)
+   Image — asset pipeline pending  
+   gadget-permalink
 
 When the URL is opened, the rich filter gadget is restored to the same state as when the link was generated, meaning the link maintains all current filters applied to the gadget.

@@ -13,7 +13,8 @@ Sync a risk metric in Hedge with a Jira field so that both stay up to date autom
 2. In the **Metrics** section, toggle **Map metric to Jira custom field**. Enable the toggle for Probability and Consequence.
 3. Select the Jira field you want to map the metrics to.
 
-![Risk metrics in the risk register. The top of the metrics features Map metric to Jira custom field dropdowns for Likelihood and Consequences axes.](/cms_trial/assets/ea4a0d4a-52d5-444b-bca5-6457d80b0f5a.png)
+Image — asset pipeline pending  
+Risk metrics in the risk register. The top of the metrics features Map metric to Jira custom field dropdowns for Likelihood and Consequences axes.
 
 Activating synchronization overwrites the metric's current values with the values from the mapped Jira field.
 

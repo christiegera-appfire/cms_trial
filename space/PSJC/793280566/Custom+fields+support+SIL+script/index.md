@@ -26,8 +26,8 @@ This script works on any Jira Cloud instance without modifications.
 
 |  |  |
 | --- | --- |
-| **Check your** `sil.aliases` **file after running the script.** | Occasionally, line breaks can be missing at the end of the file (usually from manual editing), causing new aliases to merge with existing ones incorrectly. When aliases get combined this way, they become malformed and won't work properly. Power Scripts for Jira Cloud SIL aliases file configuration |
-| - **Review error messages** **in the console output.** | If the alias creation fails, the script displays the exact alias code to add manually and links to documentation for instructions. Power Scripts for Jira Cloud manual alias creation interface For manual alias creation instructions, see the [Managing aliases in the sil.aliases file](/cms_trial/space/PSJC/496206151/Managing+aliases+in+the+sil.aliases+file/) page. |
+| **Check your** `sil.aliases` **file after running the script.** | Occasionally, line breaks can be missing at the end of the file (usually from manual editing), causing new aliases to merge with existing ones incorrectly. When aliases get combined this way, they become malformed and won't work properly.  Image — asset pipeline pending Power Scripts for Jira Cloud SIL aliases file configuration |
+| - **Review error messages** **in the console output.** | If the alias creation fails, the script displays the exact alias code to add manually and links to documentation for instructions.  Image — asset pipeline pending Power Scripts for Jira Cloud manual alias creation interface  For manual alias creation instructions, see the [Managing aliases in the sil.aliases file](/cms_trial/space/PSJC/496206151/Managing+aliases+in+the+sil.aliases+file/) page. |
 | **Check known limitations**. | Some behaviors and restrictions are documented in the [Other known limitations](/cms_trial/space/PSJC/797638671/Other+known+limitations/) page. |
 
 ### Script code
@@ -148,12 +148,13 @@ The script follows a two-step process: first, it discovers all custom field IDs 
 
 The script uses two methods to discover fields, with progress and results displayed separately in the SIL Manager console for each method.
 
-![Power Scripts for Jira Cloud search monitoring dashboard](/cms_trial/assets/d3776039-555b-4335-b969-2d4f082269cc.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud search monitoring dashboard
 
 |  |  |  |
 | --- | --- | --- |
-| number 1a.png | **Dynamic search** | This scans all Product Discovery projects and examines every idea to find populated custom fields. It automatically picks up new fields that Atlassian adds without requiring script updates.  This method works because custom fields only appear in API responses when they contain data. By examining every idea across all Product Discovery projects, the script maximizes the chances of finding each field in at least one populated instance. |
-| number2a.png | **Static search** | Also known as heuristic, this search uses a predefined list of known Product Discovery fields as a backup method to catch fields that weren't found in the dynamic search. |
+| Image — asset pipeline pending number 1a.png | **Dynamic search** | This scans all Product Discovery projects and examines every idea to find populated custom fields. It automatically picks up new fields that Atlassian adds without requiring script updates.  This method works because custom fields only appear in API responses when they contain data. By examining every idea across all Product Discovery projects, the script maximizes the chances of finding each field in at least one populated instance. |
+| Image — asset pipeline pending number2a.png | **Static search** | Also known as heuristic, this search uses a predefined list of known Product Discovery fields as a backup method to catch fields that weren't found in the dynamic search. |
 
 ### Step 2: Alias creation
 

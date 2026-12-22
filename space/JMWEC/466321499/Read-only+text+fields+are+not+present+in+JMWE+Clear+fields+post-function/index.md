@@ -6,11 +6,13 @@ Read-only text fields are not present in [Clear fields JMWE](/cms_trial/space/JM
 
 *Custom field:*
 
-![JMWE for Jira Cloud field selection interface showing readonly field limitations](/cms_trial/assets/2e60ba0d-d155-4029-82e0-cf1b27e848a7.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud field selection interface showing readonly field limitations
 
 [Clear fields JMWE](/cms_trial/space/JMWEC/466226128/Clear+fields/) *post-function:*
 
-![JMWE for Jira Cloud clear fields post function configuration with field options](/cms_trial/assets/4529f0d1-2648-47c7-9bf8-c4dca59533a9.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud clear fields post function configuration with field options
 
 **Reason:**
 

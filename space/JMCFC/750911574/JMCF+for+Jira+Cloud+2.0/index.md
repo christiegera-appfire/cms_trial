@@ -19,7 +19,8 @@ Scripted fields currently support a limited set of data types, including:
 
 **Note**: Scripted Fields are currently in limited release. Full availability will occur in a future release.
 
-![Jira Misc Custom Fields (JMCF) Cloud scripted field editor interface](/cms_trial/assets/9f8bd947-a351-45d1-be53-ad5e180bce66.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud scripted field editor interface
 
 ## Other Improvements
 

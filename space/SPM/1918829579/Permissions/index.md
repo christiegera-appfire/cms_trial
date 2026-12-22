@@ -48,15 +48,18 @@ The App User global role grants permission to open BigPicture, but it does not p
 
 Non-App Users will see that their access to the app is denied.
 
-![App users can open BigPicture but they will have no access to it if they have no box-level role assigned.](/cms_trial/assets/36013d55-9d73-4886-9798-8ab30167d9d9.png)
+Image — asset pipeline pending  
+App users can open BigPicture but they will have no access to it if they have no box-level role assigned.
 
 It also works the other way round. If the user is permitted to view, edit, and manage any box but was not granted the App User role, they will have insufficient permissions to access the app. As a result, they will not see BigPicture under Jira’s Apps and will not be able to see and open the boxes.
 
-![Insufficient permissions in BigPicture.](/cms_trial/assets/f6eb853e-d208-47db-ab24-a2547e38c809.png)
+Image — asset pipeline pending  
+Insufficient permissions in BigPicture.
 
 When the App or Box Admin assigns a box-level role to a Jira user who is not an App User, they will see a warning message informing them that such a user was not granted access to the app.
 
-![A warning message informing about the insufficient global permissions.](/cms_trial/assets/7029a9c5-0a96-4341-9679-410ae3728967.png)
+Image — asset pipeline pending  
+A warning message informing about the insufficient global permissions.
 
 ## Access to boxes
 
@@ -73,7 +76,8 @@ In addition, the roles added in the *Sport App* hybrid project will be inherited
 
 On the other hand, both classic projects under portfolio have no children. For that reason, they inherit roles from the portfolio box and can have their own roles additionally assigned, but they will not pass on those roles until they have child boxes.
 
-![The direction of the security role inheritance.](/cms_trial/assets/f6d4b2c4-5c99-41e6-90a7-18fde227be71.png)
+Image — asset pipeline pending  
+The direction of the security role inheritance.
 
 For example, a Project Manager may need access to multiple projects. A Box Admin in the the portfolio box can grant the manager also the Box Admin role. This way, they will gain access to all boxes that belong to the portfolio box. Otherwise, the portfolio Box Admin would need to assign the Project Manager the Box Admin role in each box on the individual basis.
 
@@ -124,7 +128,8 @@ Wyen you enable the **Permissions to everyone** option, every Jira user is grant
 
 However, we do not recommend using this option if you work on large Jira instances with dozens of boxes and you need to ensure that all app settings remain as they should and the box data is not viewed by unauthorized users.
 
-![Permissions for everyone settings overrides grants App User and App Admin role to every Jira user.](/cms_trial/assets/f181729d-49a1-4a79-adaa-cc6d26000723.png)
+Image — asset pipeline pending  
+Permissions for everyone settings overrides grants App User and App Admin role to every Jira user.
 
 ## Match security roles
 

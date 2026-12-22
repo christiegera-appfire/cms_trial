@@ -78,7 +78,8 @@ A datasource needs rotation if you had to paste a secret into Dashboard Hub when
 1. In Dashboard Hub, open the **More options (…)** menu in the top navigation bar.
 2. Select **Manage datasources**. The *Manage Datasources* page displays.
 
-   ![List of datasources with a token type highlighted in yellow.](/cms_trial/assets/df15e109-fc15-4b4b-a9ab-fc6eacd7f66d.png)
+   Image — asset pipeline pending  
+   List of datasources with a token type highlighted in yellow.
 3. (Optional) Use the **Created by me** filter and the **Product** filter to narrow the list.
 4. For each row, check the following columns:
 
@@ -86,7 +87,8 @@ A datasource needs rotation if you had to paste a secret into Dashboard Hub when
    2. **Product**: Refer to the table above to identify which fields to replace.
    3. **Name**: A Warning icon displays next to the name when Dashboard Hub receives authorization errors for the datasource, for example, an expired or revoked token. Prioritize these datasources.
 
-      ![A datasource shown with an authorization error.](/cms_trial/assets/6ba50df7-0b43-4247-b75c-e2a86e967cf6.png)
+      Image — asset pipeline pending  
+      A datasource shown with an authorization error.
    4. **Owner**: The name of the person who can edit the datasource. Contact the owner if you don’t have edit access.
 5. Make a note of every datasource that stores a credential (name, product, owner). This is your rotation checklist.
 
@@ -100,7 +102,8 @@ Several gadgets and dashboards can share one datasource. When you update a datas
 
 1. Go to [Manage Atlassian API tokens](https://id.atlassian.com/manage-profile/security/api-tokens).
 
-   ![API Tokens page in an Atlassian account.](/cms_trial/assets/f389ec4c-a906-4123-89aa-e698d1e1de8a.png)
+   Image — asset pipeline pending  
+   API Tokens page in an Atlassian account.
 2. Select **Create API token**. If you are creating a token for Bitbucket, select **Create API token with scopes**.
 3. Enter a name and select **Create**.
 4. Select **Copy**. Store it in a safe place; you will need it in the next step.
@@ -115,12 +118,14 @@ Several gadgets and dashboards can share one datasource. When you update a datas
    - **Other datasources**: Complete the field(s) listed for your datasource in the table above.
    - **Bitbucket Cloud / Assets Cloud**: Dashboard Hub validates the new credential by loading your workspaces. If your credential has access to more than one workspace, choose the correct one from the workspace list.
 
-     ![The Update Datasource page in Dashboard Hub](/cms_trial/assets/06fa1f00-2968-412a-aa06-4d4d42ec2ff3.png)
+     Image — asset pipeline pending  
+     The Update Datasource page in Dashboard Hub
 4. Leave other fields (name, URL, sharing) as they are, unless you also need to change them.
 5. Select **Update** to save the changes.
 6. For BigPicture OKRs, Projectrak, and Time to SLA, also update the linked Jira Cloud datasource.
 
-   ![The update datasource page for BigPicture OKRs gadget](/cms_trial/assets/3f1fdc2e-aef8-4598-96b4-678c7ed1091a.png)
+   Image — asset pipeline pending  
+   The update datasource page for BigPicture OKRs gadget
 
 Repeat these steps for each datasource in your checklist.
 
@@ -136,11 +141,13 @@ Repeat these steps for each datasource in your checklist.
 
 1. Open a dashboard that has gadgets using the datasource. To confirm, open a gadget's configuration and check its **Datasource** field.
 
-   ![The datasource input field in the gadget configuration](/cms_trial/assets/ab5e2c5e-c290-4782-8fcd-1516128d7695.png)
+   Image — asset pipeline pending  
+   The datasource input field in the gadget configuration
 2. Reload the page.
 3. Confirm the gadgets load data and show no authentication error.
 
-   ![Example gadget loaded without errors](/cms_trial/assets/bccdbbf9-c7b5-4214-959d-517c72a6e901.png)
+   Image — asset pipeline pending  
+   Example gadget loaded without errors
 
 ## Step 5: Revoke the old credential
 

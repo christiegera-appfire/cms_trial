@@ -6,7 +6,8 @@ Knowing the real-time status of your services is vital for service desk teams. W
 
 This gadget displays the real-time status of your services. So your team can get ready to keep customers in the loop and communicate the incident situation with a consistent message. Show up to six services and clearly differentiate the status (operational in green, degraded performance in yellow, partial outage in orange, major outage in red, and under maintenance in blue).
 
-![Dashboard Hub Service Status](/cms_trial/assets/723470be-ba7d-4dcc-81e7-0866dfab14f6.png)
+Image — asset pipeline pending  
+Dashboard Hub Service Status
 
 ## Configuration
 

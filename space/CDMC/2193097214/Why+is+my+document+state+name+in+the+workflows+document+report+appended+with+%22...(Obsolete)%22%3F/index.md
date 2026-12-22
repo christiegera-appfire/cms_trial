@@ -4,7 +4,8 @@
 
 Sometimes, when accessing the Document Report, some documents might appear as shown in the report below.
 
-![Comala document report showing workflow states appended with Obsolete](/cms_trial/assets/0885a392-edeb-4597-8d9f-92d337ad3254.png)
+Image — asset pipeline pending  
+Comala document report showing workflow states appended with Obsolete
 
 In the above report, two documents are displayed with the current state as **Review (obsolete).**
 

@@ -37,7 +37,8 @@ A workflow post-function that copies the value(s) of a selected field to another
 5. Select `Copy value from field to field` from the list of post-functions.
 6. Click on `Add` to add the post-function on the transition.
 
-   ![JMWE for Jira Cloud workflow transition function for copying values between fields](/cms_trial/assets/bd2677d2-fc6e-4dc5-8b82-35306cf927ae.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud workflow transition function for copying values between fields
 7. Select the field name from the `From field` drop-down.
 8. Select the field name from the `To field` drop-down.
 9. Click on `Add` to add the post-function to the transition.

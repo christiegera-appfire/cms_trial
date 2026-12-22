@@ -12,21 +12,25 @@ Boxes of this scope type display aggregated status and time-tracking reports in 
 
 Users with a box editor security role can impact the box scope by creating new tasks using the **+Add task** button (however, they can't access the scope definition settings).
 
-See the screenshot![gantt-tasks.png](/cms_trial/assets/0c89e5ec-7332-4c72-bf90-df90c4ed2b40.png)
+See the screenshot
+
+Image — asset pipeline pending  
+gantt-tasks.png
 
 ## Scope definition elements
 
 ### Scope of the context box
 
-### If the box you're configuring has scope set to **Own**, you can modify the scope definition details at the top of the page. Screenshot of the Work items from Jira page.Scope of the sub-boxes
+### If the box you're configuring has scope set to **Own**, you can modify the scope definition details at the top of the page. Image — asset pipeline pending Screenshot of the Work items from Jira page. Scope of the sub-boxes
 
-### Scope information of boxes nested under the box you are currently configuring can be found at the bottom part of the page: work-items.png You will be informed when a child box has its **Own** scope. The link in the message will take you directly to the configuration page for the relevant box scope. work-items-own.pngSwitch between levels of child boxes
+### Scope information of boxes nested under the box you are currently configuring can be found at the bottom part of the page: Image — asset pipeline pending work-items.png You will be informed when a child box has its **Own** scope. The link in the message will take you directly to the configuration page for the relevant box scope. Image — asset pipeline pending work-items-own.png Switch between levels of child boxes
 
-### Use the arrows to switch between viewing the level of children and grandchildren of a given box. navigation-arrows.pngnavigation-arrows-2.pngBasic info and status of child boxes
+### Use the arrows to switch between viewing the level of children and grandchildren of a given box. Image — asset pipeline pending navigation-arrows.png Image — asset pipeline pending navigation-arrows-2.png Basic info and status of child boxes
 
 You can check basic information about a sub-box and change its status directly from the scope configuration page of a box.
 
-![basic-info-on-tasks.png](/cms_trial/assets/2484b63f-d157-41c9-8941-6d29c92c585d.png)
+Image — asset pipeline pending  
+basic-info-on-tasks.png
 
 [unmapped inline: placeholder]
 
@@ -42,13 +46,15 @@ If your tasks are already created in Jira, you can define the scope using the fo
 
 If you connect with Trello, you can only select Trello Boards.
 
-![Screenshot of scope filters.](/cms_trial/assets/3c37e5da-3745-4c3e-bf8d-72b7b24ee26d.png)
+Image — asset pipeline pending  
+Screenshot of scope filters.
 
 #### Refresh search list
 
 Use **Refresh search list** when you cannot find the space, board, or filters. After pressing the **Refresh search list** button, the screen is disabled for 5 seconds.
 
-![Screenshot of the Refresh search list button.](/cms_trial/assets/43079902-c646-4c78-8a3e-25f83031e8f1.png)
+Image — asset pipeline pending  
+Screenshot of the Refresh search list button.
 
 #### Include all children recurringly
 
@@ -56,7 +62,8 @@ Enable this option to include all child work items at every level of the hierarc
 
 For example, if your selected Jira filter returns only epics, enabling this option also includes all their child work items, including nested sub-items.
 
-![Screenshot of the Include all children recurringly option.](/cms_trial/assets/44c05074-955a-4664-acc4-9a35fbb5ce66.png)
+Image — asset pipeline pending  
+Screenshot of the Include all children recurringly option.
 
 ### Scope owner
 
@@ -64,7 +71,8 @@ A Box can contain only the items that the **scope owner** can access (viewing ac
 
 If you try to add items that the scope owner can’t access, you won't save the scope successfully.
 
-![Screenshot of the Scope Owner field.](/cms_trial/assets/db5d24a2-ac3e-41da-81b2-f0f3ab35e036.png)
+Image — asset pipeline pending  
+Screenshot of the Scope Owner field.
 
 A scope owner doesn't have to be an actual user added to the Box in any capacity(doesn't have to be a Box Admin, Editor, or Viewer). The permissions of the scope-owner user account in the external tool are the basis for task syncing. Tasks will be pulled into the scope of a Box only if the scope owner can access them (at least as a viewer).
 
@@ -89,7 +97,8 @@ To narrow the scope, you can:
 
 **Note**: This option applies only to Jira, as there is no JQL in Trello.
 
-![Screenshot of the Additional filters for work items section on the Work items from Jira page.](/cms_trial/assets/e8485b87-b9a8-475c-8f49-d1b7e1d36063.png)
+Image — asset pipeline pending  
+Screenshot of the Additional filters for work items section on the Work items from Jira page.
 
 ### OKR linked work
 
@@ -99,7 +108,8 @@ When you select OKRs, the linked Jira work items, with or without their child it
 
 This is especially useful when you practice goal setting across multiple teams, where Jira items are distributed across different projects.
 
-![OKR linked work on the scope definition page.](/cms_trial/assets/97b6405c-5ed9-48e6-bf96-0fb5fcd440ee.png)
+Image — asset pipeline pending  
+OKR linked work on the scope definition page.
 
 You can add only those work items to the box scope to which you were granted permission to see the OKRs.
 
@@ -112,7 +122,8 @@ Select one of the following options:
 
 #### Strategic themes & Objectives
 
-![Strategic themes and Objectives dropdown expanded.](/cms_trial/assets/54cde775-5d1c-4564-abda-6083cd8a13a4.png)
+Image — asset pipeline pending  
+Strategic themes and Objectives dropdown expanded.
 
 Select a Strategic theme or an Objective whose linked Jira work items you want to include in the scope of the box.
 
@@ -122,7 +133,8 @@ You can link Jira work items only to KRs and not directly to Objectives or Strat
 
 Select a Key Result whose linked Jira work items you want to include in the scope of the box, and select one of the Work item inclusion options.
 
-![Key Results dropdown expanded.](/cms_trial/assets/45cb7397-c463-483f-9cde-c84c30767e61.png)
+Image — asset pipeline pending  
+Key Results dropdown expanded.
 
 ## Manually added tasks
 
@@ -130,7 +142,8 @@ Tasks that do not match the automatic rules of scope definition (project/ board/
 
 This section remains hidden until needed - it is visible only when it contains at least one task.
 
-![scope-definition-manually-added-tasks.png](/cms_trial/assets/99d70ff3-5fd3-4a7f-88b0-b5b4da2be9e0.png)
+Image — asset pipeline pending  
+scope-definition-manually-added-tasks.png
 
 Manually added tasks do not fit the scope filter.
 
@@ -147,11 +160,16 @@ See the example
 
 For example, let's add risk to the 'PI Planning (Smart house project)' Box using the create task dialog, but instead of the PI Planning project, select a different one - Risk register:
 
-![project-risk-register.png](/cms_trial/assets/dad24ad7-eff0-4c61-923a-978ba11e6675.png)
+Image — asset pipeline pending  
+project-risk-register.png
 
 As a result, the risk is added to the board and appears in the Manually added tasks section:
 
-![pi-planning-to-do.png](/cms_trial/assets/851faf2a-95fe-4f99-b052-09f161ceb2ae.png)![pi-planning-risk.png](/cms_trial/assets/1ad1b523-6e4d-4fc7-ab53-ee4b4a1bf4ad.png)
+Image — asset pipeline pending  
+pi-planning-to-do.png
+
+Image — asset pipeline pending  
+pi-planning-risk.png
 
 ## Manually removed tasks
 
@@ -172,7 +190,10 @@ You can add the following **Jira** task types to the scope:
 - Project
 - Version (Start date and Release date can be synchronized)
 
-See the screenshot![tree-row.png](/cms_trial/assets/7e90a72e-8fbe-4a09-b6f4-578c233e4927.png)
+See the screenshot
+
+Image — asset pipeline pending  
+tree-row.png
 
 - Agile Backlog
 - Sprint (start date and end date of the Sprint can be synchronized)
@@ -181,7 +202,8 @@ See the screenshot![tree-row.png](/cms_trial/assets/7e90a72e-8fbe-4a09-b6f4-578c
 **Note**:  
 The 'Issues' Task Type is always automatically selected for Jira.
 
-![advanced-configuration-issues.png](/cms_trial/assets/911673f3-8b24-4a03-9231-ec2e8bd5db31.png)
+Image — asset pipeline pending  
+advanced-configuration-issues.png
 
 In the case of **Trello**, you can add the following:
 
@@ -195,6 +217,7 @@ See the example
 
 You can display the Trello Lists just like any other task:
 
-![contentId-1918765868](/cms_trial/assets/00f54cd7-feba-4702-90e5-d0154edbedb7.png)
+Image — asset pipeline pending  
+contentId-1918765868
 
 Columns (such as Icon, Key, Summary, etc.) display information based on selected field types. Make sure your column views have been configured to meet your business needs.

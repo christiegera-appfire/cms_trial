@@ -19,13 +19,16 @@ You can edit an existing custom workflow or create a new one and edit it with th
 2. Choose **Comala document management** under *Space Apps*.
 3. Click **Create New Workflow**.
 
-   ![Create New Workflow button on the Comala Document Management workflows page.](/cms_trial/assets/0924a8cb-e04b-4248-894d-38326c3f146c.png)
+   Image — asset pipeline pending  
+   Create New Workflow button on the Comala Document Management workflows page.
 4. The visual builder is displayed by default. Click the `{}` icon to open the JSON code editor.
 
-   ![Visual workflow builder with the JSON code editor button indicated.](/cms_trial/assets/2ebadae6-3005-42bc-8c5c-745d66dc7258.png)
+   Image — asset pipeline pending  
+   Visual workflow builder with the JSON code editor button indicated.
 5. The workflow template JSON code is displayed in the workflow schema box and can be edited directly in the editor.
 
-   ![JSON Code Editor displaying the workflow template JSON schema.](/cms_trial/assets/93a8a33f-dd12-481d-8283-13edc95339aa.png)
+   Image — asset pipeline pending  
+   JSON Code Editor displaying the workflow template JSON schema.
 6. Click **Save** to save your code.
 
 The JSON code editor includes the following:

@@ -28,11 +28,13 @@ In the left sidebar in Jira, select **Apps** > **Dashboard Hub**. This is the ho
 
 1. Click **Add gadget** at the top of the dashboard, or **Browse all**.
 
-   ![The create a new dashboard page in Dashboard Hub](/cms_trial/assets/0ad2b739-5515-43a5-a554-bc82002bf4bf.png)
+   Image — asset pipeline pending  
+   The create a new dashboard page in Dashboard Hub
 2. Click **Select multiple** to add more than one gadget at a time.
 3. Select **Show only compatible datasource** to ensure only compatible gadgets are available.
 
-   ![The gadget selector in Dashboard Hub with the Select multiple and Show only compatible datasource options selected](/cms_trial/assets/c882c14a-44a9-4d27-bea0-dc56ca29c8ae.png)
+   Image — asset pipeline pending  
+   The gadget selector in Dashboard Hub with the Select multiple and Show only compatible datasource options selected
 4. Select two or three gadgets, depending on the data you want to visualize. In this example, we select Jira Custom Charts, Progress Tracker, and Rich Text.
 
 1. Click **Add gadgets**.
@@ -54,7 +56,8 @@ Most gadgets have two parts to configure: *what it shows* (the data) and *how it
 1. Most gadgets use JQL queries or saved filters to determine the work items used to build the report. If your instance has a large number of work items or spaces, add a JQL query or select a saved JQL filter to narrow the number of work items to load; query a specific work type, assignee, or space, for example, `project = Birch`.
 2. Click **Load**.
 
-   ![The Jira Custom Charts gadget configuration page in Dashboard Hub](/cms_trial/assets/e56f5cb6-6e31-46a3-8eb4-0067ffabf28f.png)
+   Image — asset pipeline pending  
+   The Jira Custom Charts gadget configuration page in Dashboard Hub
 
 **Concept · Datasource.** A datasource is where a gadget gets its data. Dashboard Hub automatically reads the Jira site it's installed on, so you don't need to set anything up to get started. Want data from somewhere else later, like another Jira site, BigPicture, Bitbucket, or somewhere else through any REST API? You can add more datasources anytime, but you don't need to right now.
 
@@ -68,7 +71,8 @@ Most gadgets have two parts to configure: *what it shows* (the data) and *how it
 4. (optional) If you want to include a statistic in the rendered gadget, select an option under **Show statistics**. In this example, we select **Total Work Items**.
 5. A preview of the rendered data displays. When you are happy with the visualization, click **Save**.
 
-   ![Preview of the Jira Custom Charts pie chart.](/cms_trial/assets/6833e922-e77d-452f-b8a3-039acfaa61b1.png)
+   Image — asset pipeline pending  
+   Preview of the Jira Custom Charts pie chart.
 
 ---
 
@@ -82,7 +86,8 @@ The Progress Tracker gadget can display progress at the Epic, Theme, and Initiat
 
 1. Follow the instructions in Step 4, using a JQL query that matches your instance.
 
-   ![The Progress Tracker gadget configuration page in Dashboard Hub](/cms_trial/assets/2dc2e535-fabb-4dfd-9868-889a45de9cdc.png)
+   Image — asset pipeline pending  
+   The Progress Tracker gadget configuration page in Dashboard Hub
 2. Select the start and end date fields, for example **Created** and **Resolved**, or use custom fields.
 3. Select the metric to use to calculate progress, for example, **Work Item Count**.
 4. Choose the view type: **List** or **Extended**.
@@ -102,7 +107,8 @@ The Rich Text gadget is a utility gadget that doesn’t require a datasource. Us
 
 When you are ready, click **Save** in the top right of the dashboard. The new dashboard displays.
 
-![The rendered dashboard as configured in the instructions](/cms_trial/assets/2c848273-95d9-4057-ae2b-868ec076b961.png)
+Image — asset pipeline pending  
+The rendered dashboard as configured in the instructions
 
 That’s it! You created a dashboard that includes the distribution of the work types in a project, the progress of the project epics, and a text panel to explain the purpose of the dashboard to viewers.  
 See the *Next steps* section to learn about other dashboard features.

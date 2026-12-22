@@ -6,7 +6,8 @@ Your team will often view dashboards, metrics, charts, and indicators. This gadg
 
 > [**Wikipedia**](https://en.wikipedia.org/wiki/Xkcd): The serial webcomic ***xkcd*** was created in 2005 by American author Randall Munroe. Sometimes styled ***XKCD***, the comic's tagline describes it as ‘a webcomic of romance, sarcasm, math, and language.’
 
-![xkcd comic example](/cms_trial/assets/efd8c009-7293-4e3f-aa20-7e3820cd3851.png)
+Image — asset pipeline pending  
+xkcd comic example
 
 ## Display the xkcd comic in your dashboard
 

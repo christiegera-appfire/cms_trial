@@ -11,7 +11,8 @@ This help document guides users through setting the default maximum work item li
 3. Under **Set work item limit**, pick the maximum number of work items.
 4. Click **Save**.
 
-![Dashboard Hub default maximum work item limit setting](/cms_trial/assets/c4f90c0c-6ac2-41fe-87a9-e2c41c344d69.png)
+Image — asset pipeline pending  
+Dashboard Hub default maximum work item limit setting
 
 | **Host** | **Gadget** | **Limit** |
 | --- | --- | --- |

@@ -72,7 +72,8 @@ Update the necessary user to have **"Edit Issue"** permission in the project.
 4. Click on **Actions > Edit Permissions**.
 5. Find **Edit Issues** and click **Edit**.
 
-   ![Jira permission dialog showing Edit Issues option with Edit button.](/cms_trial/assets/85c46353-2127-4067-9d66-db6a85435c7e.png)
+   Image — asset pipeline pending  
+   Jira permission dialog showing Edit Issues option with Edit button.
 6. Add the necessary user into the permission.
 
 For example:

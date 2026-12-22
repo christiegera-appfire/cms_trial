@@ -4,11 +4,13 @@ Each SLA has contracts regarding the agreed-upon aspects of the service to be pr
 
 You can add goals by using the **+ Add goal** button and arrange them by dragging and dropping as you please:
 
-![Time to SLA SLA goals page with goal settings table](/cms_trial/assets/488c6772-8d6d-4f2d-86c8-8a809026cdac.png)
+Image — asset pipeline pending  
+Time to SLA SLA goals page with goal settings table
 
 Each SLA goal must have all or specific goal work items, a goal calendar, and a goal target type. Here’s a breakdown of each section:
 
-![Time to SLA SLA goals duration configuration dialog](/cms_trial/assets/bb0aff6e-d929-40fb-b7bd-50c0879a118c.png)
+Image — asset pipeline pending  
+Time to SLA SLA goals duration configuration dialog
 
 ## Goal Name
 
@@ -137,7 +139,8 @@ If you select **Next business day** as the goal type, pausing the SLA **won’t 
 
 Use this option if you don’t have a target date. You can use this if you only want to see the elapsed duration in the SLA panel or see how long you worked on the work item. When you pick No target, the SLA panel will look like this:
 
-![Time to SLA SLA goals compact target duration example](/cms_trial/assets/4570ef4c-fde0-45b9-a3a8-cb8c7db5d762.png)
+Image — asset pipeline pending  
+Time to SLA SLA goals compact target duration example
 
 ## Goal Issues
 
@@ -166,7 +169,9 @@ You can filter work items by Assets schema, object type, specific objects, and a
 3. Click **Define criteria** to open the *Asset criteria* dialog.
 4. Configure the following options:
 
-   ![Screenshot 2026-11-10 at 23.17.58.png](/cms_trial/assets/a62ad0e6-8062-47a0-9f90-687e1df8eb17.png)
+   Image — asset pipeline pending  
+   Screenshot 2026-11-10 at 23.17.58.png
+
    - **Schema:** Select the Assets schema containing the objects you want to use.
    - **Object type:** Select an object type within the chosen schema.
    - **Objects (optional):** Select specific objects, or leave **All objects** selected to include all objects of the selected type.
@@ -189,7 +194,9 @@ For example, you can create a goal that applies only to work items whose due dat
 3. Click **Define comparison** to open the *Date comparison* dialog.
 4. Configure the following options:
 
-   ![Date Comparison, Condition options.](/cms_trial/assets/7cdfb500-0802-4d39-92bf-4d922d74d615.png)
+   Image — asset pipeline pending  
+   Date Comparison, Condition options.
+
    - **Date field:** Select the Jira date field you want to evaluate. You can choose from system and custom date fields.
    - **Time:** If available, specify the time to use with the selected date field.
    - **Condition:** Select how you want to evaluate the date field:
@@ -204,7 +211,8 @@ For example, you can create a goal that applies only to work items whose due dat
 5. Expand **Logic** to review the condition.
 6. Click **Apply** to apply the comparison to the goal.
 
-   ![A Date Comparison filter applied.](/cms_trial/assets/f2ef7909-c6c0-42da-97f5-20abafccd4e7.png)
+   Image — asset pipeline pending  
+   A Date Comparison filter applied.
 
 ### Organization
 

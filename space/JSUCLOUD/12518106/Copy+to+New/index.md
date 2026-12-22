@@ -12,6 +12,7 @@ Follow the walkthrough below to see how to use sub-functions in JSU.
 
 ## Configuration
 
-![Example configuration of Copy to New operation.](/cms_trial/assets/df063dde-08a0-461b-be57-9df63af0da6f.png)
+Image — asset pipeline pending  
+Example configuration of Copy to New operation.
 
 [Excerpt "copy fields" from page "Copy fields configuration" not found]

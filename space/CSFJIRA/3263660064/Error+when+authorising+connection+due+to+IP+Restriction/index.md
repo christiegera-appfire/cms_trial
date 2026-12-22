@@ -13,11 +13,13 @@ This article addresses the issue when establishing a connection between Salesfor
 
 When authorizing the connection, the following error appears: “This is probably not the page you were looking for”
 
-![Error page displaying 'This is probably not the page you were looking for' during connection authorization.](/cms_trial/assets/ccad2356-3366-494c-9b4a-b7c1a9ce4a56.png)
+Image — asset pipeline pending  
+Error page displaying 'This is probably not the page you were looking for' during connection authorization.
 
 Checking through the **Login History** of the user account used for the authorization, the **Status** shows as **Restricted IP**.
 
-![Salesforce Login History showing user account authorization attempt with Restricted IP status.](/cms_trial/assets/46906721-9052-48e5-9b44-b9766d537409.png)
+Image — asset pipeline pending  
+Salesforce Login History showing user account authorization attempt with Restricted IP status.
 
 ## Cause
 

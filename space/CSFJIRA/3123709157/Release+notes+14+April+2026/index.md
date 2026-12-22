@@ -20,7 +20,8 @@ Our team is thrilled to announce the latest release of Connector for Salesforce 
 
 - A top navigation bar in the administrator UI, providing a tab-based experience with consistent branding, has been introduced. You can now switch quickly between your **Connections**, **Bindings**, **Settings**, and **Get started** tabs.
 
-  ![Connector for Salesforce and Jira administrator UI top navigation bar with Connections, Bindings, Settings, and Get started.](/cms_trial/assets/22114420-e53a-4244-9ccd-46baf1fc3fb9.png)
+  Image — asset pipeline pending  
+  Connector for Salesforce and Jira administrator UI top navigation bar with Connections, Bindings, Settings, and Get started.
 
 ---
 

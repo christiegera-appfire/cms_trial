@@ -12,6 +12,7 @@ To allow the add-on to operate properly, you need to resolve all warnings.
 
 Once all the issues have been addressed, clear the log by clicking the **Clear log** button within the **Warning log** dialog. Even if issues have been fixed, the dialog box does not disappear until the log has been cleared.
 
-![image2021-5-24_12-57-50.png](/cms_trial/assets/f6c7fbb9-efa5-437a-9625-723044b8a15e.png)
+Image — asset pipeline pending  
+image2021-5-24\_12-57-50.png
 
 ⚠️ **To allow the add-on to operate correctly, you need to resolve all warnings!** If you have any doubts or questions, contact our Support Team using our [Service Desk](https://appfire.atlassian.net/servicedesk/customer/portal/11).

@@ -8,11 +8,13 @@ Webinar: [Software Development Capitalization - Increasing Percentage of Work t
 
 All reports are personal and cannot be shared with other team members within a project or organization at this time.
 
-![Reports_Overview.png](/cms_trial/assets/da987990-2f40-4f89-8be2-3cef904ceba9.png)
+Image — asset pipeline pending  
+Reports\_Overview.png
 
 The Reporting page of 7pace Timetracker comes with the following default reports for your convenience. Depending on the report, you may have the option to change the date range of data that displays.
 
-![Reports_Overview_Change_Date_Range.png](/cms_trial/assets/848c98d8-58e0-4d0c-94d6-990316c60203.png)
+Image — asset pipeline pending  
+Reports\_Overview\_Change\_Date\_Range.png
 
 ## Personal Overview
 
@@ -83,7 +85,8 @@ Pivot table is **not available out of the box in the 7pace UI currently**, but w
 
 1. From the Reporting page, select the default reports list dropdown and then click “New Report”.
 
-![Add_Report.png](/cms_trial/assets/dd37ce51-9897-4b7c-8d96-09c569b2982e.png)
+Image — asset pipeline pending  
+Add\_Report.png
 
 2. Type in a report “Name”, select a “Pre-filter dashboard” (“None”, “Me” or “CurrentProject”), select “Type” (“Date Period” or “No Date Period”), check relevant “Enabled Filters”, and select “Work Item Filters Type” (“Apply on whole hierarchy” or “apply only on top level work items”).
 
@@ -95,7 +98,8 @@ Click [here](https://appfire.atlassian.net/wiki/spaces/7TFA/pages/edit-v2/125353
 
 1. To edit an existing report, click **Edit**.
 
-![Edit_Report.png](/cms_trial/assets/429ccc5d-b299-4277-b053-d57429c707d0.png)
+Image — asset pipeline pending  
+Edit\_Report.png
 
 The "Edit report" window displays.
 
@@ -105,7 +109,8 @@ The "Edit report" window displays.
 
 1. To delete an existing report, click the dropdown icon by the “Edit” button.
 
-![Delete_Report.png](/cms_trial/assets/576f5488-f295-410a-8fa2-5d42ddc22670.png)
+Image — asset pipeline pending  
+Delete\_Report.png
 
 2. On the “Are you sure” popup window, select “Yes”. The report is deleted.
 
@@ -115,7 +120,8 @@ For the time being, if you delete all default reports, you must also delete any 
 
 1. Click the dropdown arrow icon next to the “Edit” button and select “Reorder Widgets”.
 
-![Reorder_Widgets.png](/cms_trial/assets/69fa23c3-128d-4cb8-a496-3bcd810cc3db.png)
+Image — asset pipeline pending  
+Reorder\_Widgets.png
 
 2. With your mouse or keypad, move the Widget or Widgets to the preferred placement on the page.
 
@@ -125,7 +131,8 @@ For the time being, if you delete all default reports, you must also delete any 
 
 1. With the report of your choice selected, hover your mouse over an individual Widget until the “Export Data” icon displays.
 
-![Export_Data_to_Excel.png](/cms_trial/assets/86215e1f-8d88-4276-b1d9-5c8dd7e0a8d0.png)
+Image — asset pipeline pending  
+Export\_Data\_to\_Excel.png
 
 2. Click **Export Data**. Data from the Widget is exported to an Excel file.
 
@@ -135,7 +142,8 @@ Only visible data will be exported. If you export data from tables, only the ite
 
 On the Widget of your choice, hover over it until dotted grid lines display on it. You can then zoom in or zoom out to the level of detail you require.
 
-![Zoom_In_Out_Widgets.png](/cms_trial/assets/6a0f0430-8210-49aa-a679-9b17175800ab.png)
+Image — asset pipeline pending  
+Zoom\_In\_Out\_Widgets.png
 
 ## How to: Add a new Widget
 
@@ -145,7 +153,8 @@ On the Widget of your choice, hover over it until dotted grid lines display on i
 
 3. Choose the Widget type you need. For this example, let's create a Drilldown Table.
 
-![Add_Widget.gif](/cms_trial/assets/18995a16-06ec-4e3c-94c1-ebfa5a7c7a0c.gif)
+Image — asset pipeline pending  
+Add\_Widget.gif
 
 4. When you click "Drilldown Table", you'll see the table configuration.
 
@@ -286,7 +295,8 @@ Each field can be formatted using formatter. The full Console input will look li
 
 11. Click **Refresh**.
 
-![Refresh.png](/cms_trial/assets/0acafedb-863f-4bfd-bd47-a940f879f440.png)
+Image — asset pipeline pending  
+Refresh.png
 
 ## How to: Export/Import Widget definitions
 
@@ -359,13 +369,15 @@ Default reports come with several line/column charts that show time displayed ov
 
  4. Change "granularity" value to "month" and click **Save**. The Widget should now display data in month granularity.
 
-![Change_Time_Granularity_Column_Chart_Widget.gif](/cms_trial/assets/a1e037f2-8602-4171-819f-61cfce00861d.gif)
+Image — asset pipeline pending  
+Change\_Time\_Granularity\_Column\_Chart\_Widget.gif
 
 ## Troubleshooting and common issues
 
 ## Service Account is not configured for your organization
 
-![Service_Acc_Not_Configured.png](/cms_trial/assets/a0f4bbd9-d9e1-48db-85a8-91a3ad84d53e.png)
+Image — asset pipeline pending  
+Service\_Acc\_Not\_Configured.png
 
 For Reporting to work, the [Service Account](https://support.7pace.com/hc/en-us/articles/15425349557778-7pace-Timetracker-Service-Account) must be [configured](https://support.7pace.com/hc/en-us/articles/15425349557778-7pace-Timetracker-Service-Account). To do this, the Service Account page should be opened by a user from the Collection Admin group.
 
@@ -373,4 +385,5 @@ For Reporting to work, the [Service Account](https://support.7pace.com/hc/en-us
 
 If you are experiencing reporting issues, our support team recommends that you restart reporting. To do this, navigate to **Settings** > **Reporting & REST API** and click **Restart Reporting**.
 
-![Restart_Reporting.png](/cms_trial/assets/0cfac874-6c0d-4ed5-97c6-94950705c542.png)
+Image — asset pipeline pending  
+Restart\_Reporting.png

@@ -6,7 +6,8 @@ This version, released on September 26, 2024, includes the following changes:
 
 ### Enhanced context settings
 
-![changelog-CustomFieldContext.png](/cms_trial/assets/b583bb9e-ee46-4de3-8a9a-f235b3bc357b.png)
+Image — asset pipeline pending  
+changelog-CustomFieldContext.png
 
 When creating and editing custom fields, context settings can now be explicitly set within the JMCF [Create Custom Field wizard](/cms_trial/space/JMCFC/465405703/Create+Custom+Field/). This includes designating specific projects and issue types for the custom field when you create them!
 

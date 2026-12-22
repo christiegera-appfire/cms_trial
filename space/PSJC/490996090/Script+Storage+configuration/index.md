@@ -15,7 +15,8 @@ Scripts can be transferred between storage methods as needed to accommodate chan
 
 Click **Power Scripts** > **Settings** > **SIL storage**.
 
-![Power Scripts for Jira Cloud SIL Help panel interface](/cms_trial/assets/a03de52f-2a62-461c-bd4c-399d3cfcbf99.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL Help panel interface
 
 Select your preferred script storage option from the **Default storage** drop-down menu, which contains the two options: **disk** and **database**.
 

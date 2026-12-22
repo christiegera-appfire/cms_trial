@@ -16,7 +16,8 @@ Before using the External page gadget, an administrator must add the required ex
 
 To add a domain, go to **App settings** > **Allowed external domains**. See [Manage allowed external domains](https://support.appfire.com/space/RDD/4041932988/Manage+allowed+external+domains) to learn more.
 
-![The Allowed external domains page in Dashboard Hub's Global Settings](/cms_trial/assets/2050bedf-218e-4923-a3c3-76badac6c34b.png)
+Image — asset pipeline pending  
+The Allowed external domains page in Dashboard Hub's Global Settings
 
 ### Automated data residency migrations
 

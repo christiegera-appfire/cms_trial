@@ -2,7 +2,8 @@
 
 This bar chartdisplays a monthly overview of total billable time.
 
-![Dashboard Hub 7pace Billable Hours report table](/cms_trial/assets/78f8c42c-48a9-4714-9af6-87c5d6be3f58.png)
+Image — asset pipeline pending  
+Dashboard Hub 7pace Billable Hours report table
 
 ## Prerequisites
 
@@ -28,7 +29,8 @@ To connect 7pace data with relevant data in your Jira instance, you need to conf
    3. **Authentication type**: Select `Bearer token`.
    4. **Token**: Paste the 7pace API token into the *Token* field. This token is a prerequisite. If you haven’t created it yet, follow the steps in the [7pace API documentation](https://appfire.atlassian.net/wiki/x/hgB3dg).
 
-      ![Dashboard Hub Custom Report datasource configuration for 7pace](/cms_trial/assets/7ab113cd-fc1a-4356-9477-124a23eb8354.png)
+      Image — asset pipeline pending  
+      Dashboard Hub Custom Report datasource configuration for 7pace
 4. Click **Add**.
 
 ## How to use the 7pace Billable Hours report
@@ -42,9 +44,11 @@ To connect 7pace data with relevant data in your Jira instance, you need to conf
 7. In the `path` parameter, update the custom field name to match the custom field name in 7pace.
 8. Close the editor, then click **Add**.
 
-![Dashboard Hub 7pace Billable Hours configuration fields](/cms_trial/assets/b79ecd27-b0af-4415-b34e-b298bc4288ad.png)
+Image — asset pipeline pending  
+Dashboard Hub 7pace Billable Hours configuration fields
 
-![Dashboard Hub 7pace Billable Hours chart preview](/cms_trial/assets/14f5686a-19b6-43a5-b0d7-90660c482fe4.png)
+Image — asset pipeline pending  
+Dashboard Hub 7pace Billable Hours chart preview
 
 **Pro tip**: To populate the chart with a different 7pace custom toggle, replace `Billable hours` with the name of your selected 7pace custom toggle in the report configuration.
 
@@ -56,4 +60,5 @@ If you receive a warning that an API call can’t be completed, compare the dept
 
 We recommend that your datasource setup uses the following URL format: `https://timehubjira.7pace.com/api/v1`, then the report configuration can be written with only the necessary endpoint.
 
-![Dashboard Hub 7pace Billable Hours dashboard preview](/cms_trial/assets/d3ac8132-aa35-4d92-9e90-4bbde1e87661.png)
+Image — asset pipeline pending  
+Dashboard Hub 7pace Billable Hours dashboard preview

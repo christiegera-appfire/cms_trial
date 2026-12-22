@@ -42,7 +42,8 @@ It can be helpful to use multiple listeners when:
 1. Navigate to the SIL Listeners configuration page (**Power Scripts** > **Configurations** > **Automations** > **Listeners**).
 2. Use the **Filter by event** dropdown to select the event for which you want to order existing listeners.
 
-![Power Scripts for Jira Cloud upload and replace configuration](/cms_trial/assets/c234f281-b9d5-4b19-853f-22e9a64711e9.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud upload and replace configuration
 
 1. Use the arrow buttons on the right side to arrange listeners in your preferred execution sequence.
 

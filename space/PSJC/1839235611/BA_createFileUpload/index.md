@@ -31,6 +31,7 @@ BA_createFileUpload("file 1", false, true, "description for file 1");
 BA_createFileUpload("file 2", true, false, "description for file 2");
 ```
 
-![Power Scripts for Jira Cloud file upload form component](/cms_trial/assets/d4075fac-5143-4a69-b1e2-aaebda7e4a33.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud file upload form component
 
 ## See also

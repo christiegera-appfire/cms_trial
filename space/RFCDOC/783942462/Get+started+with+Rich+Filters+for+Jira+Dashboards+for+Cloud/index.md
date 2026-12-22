@@ -27,30 +27,37 @@ A rich filter is a smart layer on top of a regular Jira filter that gives you ex
 
 1. From the Jira menu, select **Apps > Rich Filters**.
 
-   ![Rich Filters under Apps](/cms_trial/assets/ca4b0793-ebfd-4acb-bea5-a85d1bc61703.png)
+   Image — asset pipeline pending  
+   Rich Filters under Apps
 2. On the Rich Filter Home screen, click **Create rich filter**.
 
-   ![Rich Filter Home screen with Create rich filter button.](/cms_trial/assets/dbebb68c-1128-4417-a86c-c84255242174.png)
+   Image — asset pipeline pending  
+   Rich Filter Home screen with Create rich filter button.
 3. Enter a name, and choose an existing Jira filter to base it on (you need view access, not ownership).
 4. Click **Create**.
 
-![Details tab](/cms_trial/assets/dc334282-4d81-4318-9606-412ae3c2b8c3.png)
+Image — asset pipeline pending  
+Details tab
 
 ## 2. Create a simple dashboard
 
 1. From the Jira menu, select **Dashboards**and click**Create dashboard**.
 
-   ![Jira Dashboards menu with Create dashboard option.](/cms_trial/assets/bf4cddfe-73bf-4e0e-965b-4c30fefa2f41.png)
+   Image — asset pipeline pending  
+   Jira Dashboards menu with Create dashboard option.
 2. In the **Create dashboard** dialog box, enter a **Name** for your dashboard and save it.
 
-   ![Create dashboard dialog with Name field for entering a dashboard name.](/cms_trial/assets/d10a2b48-08ed-4b40-99ff-2ca45310a168.png)
+   Image — asset pipeline pending  
+   Create dashboard dialog with Name field for entering a dashboard name.
 3. In the **Add a Gadget** panel, search for **Rich Filter Results**, add it, select your rich filter from its dropdown, and click **Submit**.
 
-   ![Add a Gadget panel with Rich Filter Results gadget selected and configured.](/cms_trial/assets/4aff5e13-77d4-491a-9038-a4d5e698e920.png)
+   Image — asset pipeline pending  
+   Add a Gadget panel with Rich Filter Results gadget selected and configured.
 4. Add a **Rich Filter Controller** gadget the same way. Search for it, add it, select the same rich filter, and click **Submit**.
 5. Click **Done** to exit the edit mode.
 
-![example of a dashboard in edit mode with two gadgets inserted](/cms_trial/assets/80391f32-36bd-4537-9fb9-91c03c5edb88.png)
+Image — asset pipeline pending  
+example of a dashboard in edit mode with two gadgets inserted
 
 ## 3. Add some static filters to your controller
 
@@ -58,7 +65,8 @@ A rich filter is a smart layer on top of a regular Jira filter that gives you ex
 2. Select the **Static Filters** tab.
 3. Click **Create static filter**.
 
-   ![Static filters tab](/cms_trial/assets/eff2aac6-36be-43d9-9e54-16e97cb5db64.png)
+   Image — asset pipeline pending  
+   Static filters tab
 4. In the *Create a static filter* dialog box, fill in the details:
 
    - **Name:**  `Closed`
@@ -71,11 +79,13 @@ A rich filter is a smart layer on top of a regular Jira filter that gives you ex
 7. Go back to your dashboard.
 8. Refresh your dashboard with the **Optimized refresh** (▢)button.
 
-   ![Optimized refresh button to reload the Rich Filters for Jira Dashboards dashboard.](/cms_trial/assets/987a02b2-f500-417d-80e3-c7c16e6af6ef.png)
+   Image — asset pipeline pending  
+   Optimized refresh button to reload the Rich Filters for Jira Dashboards dashboard.
 
 You'll now see the static filters you created available as buttons in the **Rich Filter Controller** gadget. Try toggling them on and off and see how the issue list updates in real-time.
 
-![Closed static filter](/cms_trial/assets/cbfdde17-a4f9-4329-955a-97e4c4c831b5.png)
+Image — asset pipeline pending  
+Closed static filter
 
 ## Next steps
 

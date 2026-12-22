@@ -81,18 +81,21 @@ That's Global Workflows — one dashboard, full control, applied consistently ac
 - Log in to your Confluence instance and navigate to **Apps** > **Comala Document Management**.
 - Click the **Global Workflows** tab to view the list of available Global workflow templates.
 
-  ![image-20261021-122219.png](/cms_trial/assets/5d189c2b-69d6-4197-9b49-f32cf17d9051.png)
+  Image — asset pipeline pending  
+  image-20261021-122219.png
 
 To navigate to Global Workflows from the *Space Workflows* page, click **Global Workflows** in the workflows list.
 
-![image-20261021-122645.png](/cms_trial/assets/70f9b904-0a35-4fa0-83d2-4cefe105635a.png)
+Image — asset pipeline pending  
+image-20261021-122645.png
 
 ### Global workflows dashboard
 
 - The **Global Workflows** dashboard displays the list of built-in global workflows and their details.
 - To create a new workflow, refer to the [create and edit workflows](/cms_trial/space/CDMC/2193162391/Create+and+edit+workflows/) page.
 
-  ![image-20261021-122733.png](/cms_trial/assets/bfa1c4cb-25ca-42e5-aa09-024ae219f847.png)
+  Image — asset pipeline pending  
+  image-20261021-122733.png
 - The dashboard displays the following details for each workflow:
 
   - **Visibility**: Toggle to enable or disable the workflow globally. Only the enabled workflows can be applied to a space.
@@ -100,7 +103,8 @@ To navigate to Global Workflows from the *Space Workflows* page, click **Global 
   - **Labels**: Shows the page label, if any, required to trigger the workflow. For example, the *Basic Approval Workflow* is configured to run only with the `SIMPLE` label.
   - **Linked**: Indicates how many Confluence spaces currently have this specific workflow applied. To view the space details, click **space count**. The dialog shows the linked spaces.
 
-    ![Under Linked, click space count to view linked spaces](/cms_trial/assets/42780df5-e730-4d26-b641-bb52f80a9bfb.png)
+    Image — asset pipeline pending  
+    Under Linked, click space count to view linked spaces
   - **Actions** - Under *Actions*, you can view workflow details, duplicate the workflow, edit it using the visual builder or code editor, delete it, and view the version history.
 
     - **Version history**
@@ -111,17 +115,20 @@ To navigate to Global Workflows from the *Space Workflows* page, click **Global 
 
       - In the **Actions** column, click the **three-dot menu** (⋯) and select **View History**.
 
-        ![image-20261021-122850.png](/cms_trial/assets/6f8b0582-f980-4643-8ce3-3ce0ea62160e.png)
+        Image — asset pipeline pending  
+        image-20261021-122850.png
       - The version history dialog displays all saved versions.
 
         - Click **View JSON** to view any previous version’s definition.
         - Click **Revert to this version** to restore a previous version.
       - Reverting creates a new version entry, and it doesn't lose history. The reverted workflow applies globally to all pages and spaces using it.
 
-        ![To revert to any previous version, click Revert to this version](/cms_trial/assets/caa6d20f-2d54-4254-890a-1b99eebbcfc8.png)
+        Image — asset pipeline pending  
+        To revert to any previous version, click Revert to this version
       - When the revert completes, a success message is displayed.
 
-        ![Revert version_success message](/cms_trial/assets/c7dd571b-9eee-4576-b2bf-afd7e9b01dfb.png)
+        Image — asset pipeline pending  
+        Revert version\_success message
 
 Deleting a workflow cannot be undone. Before you delete, consider the impact on any spaces using the workflow.
 
@@ -135,19 +142,24 @@ To link or copy a global workflow:
 2. This opens the **Comala Document Management** configuration page for your space.
 3. In the **Space Workflows** dashboard, click **Link/Copy Workflow**.
 
-   ![In the Space Workflows dashboard, click Link or Copy Workflow](/cms_trial/assets/b76fc4c3-b533-4b1e-ad35-20b6445af791.png)
+   Image — asset pipeline pending  
+   In the Space Workflows dashboard, click Link or Copy Workflow
 4. The *Global workflows* dialog opens and displays a list of available workflows to link or copy.
 
-   ![Global workflows dialog opens and displays a list of available workflows to link or copy](/cms_trial/assets/9a653296-0b4b-4fa2-a27d-52d43375293c.png)
+   Image — asset pipeline pending  
+   Global workflows dialog opens and displays a list of available workflows to link or copy
+
    - **Link**: You can link a global workflow in space workflows.
 
      - A linked global workflow cannot be edited at the space level and automatically syncs future updates.
      - You can link a global workflow to multiple spaces. Updates made to a global workflow are automatically applied to all linked spaces.
 
-       ![Link a global workflow in space workflow](/cms_trial/assets/5aca8212-88ef-4e92-b3f0-f313994ec667.png)
+       Image — asset pipeline pending  
+       Link a global workflow in space workflow
    - **Copy**: Copy creates an independent version of the workflow in your space that you can edit without affecting the original global workflow.
 
-     ![Workflow copied to space workflow ](/cms_trial/assets/ec39e5f7-efa0-429e-93ec-842705a68a2a.png)
+     Image — asset pipeline pending  
+     Workflow copied to space workflow
 
 **Related topics**
 

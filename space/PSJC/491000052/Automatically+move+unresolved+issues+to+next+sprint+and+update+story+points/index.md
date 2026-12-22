@@ -68,8 +68,8 @@ return message;
 
 |  |  |
 | --- | --- |
-| **Step 1: Create the SIL script file:** | 1. Log in as a Jira administrator. 2. Navigate to **Administration** > **Apps** > **Power Scripts** > **SIL Manager**. Power Scripts for Jira Cloud sprint migration script configuration dialog 3. Right-click the **silprograms** folder in the left panel and select **New** > **File**.  Power Scripts for Jira Cloud story points update configuration form  1. Type your script filename (remember to add the `.sil` extension). 2. In the right panel of the SIL Manager, add the script code provided above. 3. Customize the script by replacing:     - `'Closed'` with your actual closed/resolved status name;    - `Story Points` with your exact story points field name. 4. Click **Check** to validate the syntax and save your file.  Power Scripts for Jira Cloud automated sprint migration results panel |
-| **Step 2: Configure the SIL Runner gadget** | 1. Add the Power Scripts for Jira gadget to your dashboard. 2. Configure it to run your new script file.  Power Scripts for Jira Cloud issue migration status display  1. Set up any required parameters and save the gadget.   For detailed configuration steps, see [SIL Runner Gadget configuration](/cms_trial/space/PSJC/490996338/SIL+Runner+Gadget+configuration/). |
+| **Step 1: Create the SIL script file:** | 1. Log in as a Jira administrator. 2. Navigate to **Administration** > **Apps** > **Power Scripts** > **SIL Manager**.  Image — asset pipeline pending Power Scripts for Jira Cloud sprint migration script configuration dialog 3. Right-click the **silprograms** folder in the left panel and select **New** > **File**.   Image — asset pipeline pending Power Scripts for Jira Cloud story points update configuration form   1. Type your script filename (remember to add the `.sil` extension). 2. In the right panel of the SIL Manager, add the script code provided above. 3. Customize the script by replacing:     - `'Closed'` with your actual closed/resolved status name;    - `Story Points` with your exact story points field name. 4. Click **Check** to validate the syntax and save your file.   Image — asset pipeline pending Power Scripts for Jira Cloud automated sprint migration results panel |
+| **Step 2: Configure the SIL Runner gadget** | 1. Add the Power Scripts for Jira gadget to your dashboard. 2. Configure it to run your new script file.   Image — asset pipeline pending Power Scripts for Jira Cloud issue migration status display   1. Set up any required parameters and save the gadget.   For detailed configuration steps, see [SIL Runner Gadget configuration](/cms_trial/space/PSJC/490996338/SIL+Runner+Gadget+configuration/). |
 
 ## Example usage
 
@@ -79,7 +79,8 @@ To run this script:
 2. Select your script from the programs dropdown.
 3. Enter the board name as a parameter (for example, `SCRUM Board`).
 
-   ![Power Scripts for Jira Cloud sprint completion workflow settings](/cms_trial/assets/6a9fb4c5-1eb7-47c2-9e0c-8e0f26b5ae68.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud sprint completion workflow settings
 4. Click **Run**.
 
 The script automatically moves unclosed issues from the last closed sprint to the current active sprint (if available) or the next planned sprint, while recalculating story points based on remaining estimates.

@@ -30,7 +30,8 @@ For details about supported workflow elements and migration limitations, see [Wo
 
 All the linked global scope workflows in a space are migrated and automatically set as enabled space workflows in the migrated space. When the migrated space includes both global scope and space workflows, space scope workflow names are appended with a "~" prefix in the cloud. This means that the workflow order in the app space settings is maintained from the hosted instance (v7.12.1+).
 
-![contentId-2192870471](/cms_trial/assets/d527a2f5-5443-4521-973f-a916553839b9.png)
+Image — asset pipeline pending  
+contentId-2192870471
 
 **Page workflows** in each space are not included in the migration. However, a space administrator can [consolidate page workflows](/cms_trial/space/CDMC/2192902721/Moving+your+workflows+to+the+cloud/) in each space as a space workflow before migration using the Page Workflows dashboard in the data center app.
 
@@ -48,7 +49,8 @@ The migration includes the data for the current workflow state on a page.
 
 The migrated workflow state data includes the following elements (if present):
 
-![contentId-2192870471](/cms_trial/assets/3e714b88-87d6-4b06-8531-f951a72fdeb3.png)
+Image — asset pipeline pending  
+contentId-2192870471
 
 - state due date
 - assignees of any approvals in the state
@@ -87,6 +89,7 @@ In the hosted Confluence app, a global administrator can run an [audit and valid
 
 In the cloud app, the **Document Activity report** on a migrated page includes the last workflow state and the related workflow state information. The document activity also includes a **View Historical Activity** option (from Comala Document Management Data Center 7.10.1) that lets you view the **migrated full workflow history data**. This means any historical activity information that was moved from the server during migration, such as who edited or approved a page, is now easily accessible directly from the report with a single click.
 
-![contentId-2192870471](/cms_trial/assets/5b41d73e-256b-40f8-8137-7ecaf6fe4c06.png)
+Image — asset pipeline pending  
+contentId-2192870471
 
 Migrated workflow history does not merge with the existing Cloud document activity.

@@ -24,14 +24,15 @@ This macro can be added to a page using any of the following methods:
 
 |  |  |
 | --- | --- |
-| **Select from the macro browser (Insert elements)** | *CSV* click Insert elements and select CSV macro |
-| **Markup shortcut (New editor - case insensitive)** | */CSV* Insert CSV macro using macro shortcut |
+| **Select from the macro browser (Insert elements)** | *CSV*  Image — asset pipeline pending click Insert elements and select CSV macro |
+| **Markup shortcut (New editor - case insensitive)** | */CSV*  Image — asset pipeline pending Insert CSV macro using macro shortcut |
 
 ## Parameters
 
 The macro parameters are categorized into various tabs, such as **Content**, **Source**, **Structure and Data**, **Sort** **and Filter**, **Style**, and **Export**.
 
-![CSV macro configuration dialog](/cms_trial/assets/1946d1a5-613e-49a3-b879-ea543ed73e90.jpg)
+Image — asset pipeline pending  
+CSV macro configuration dialog
 
 **Parameters removed**
 

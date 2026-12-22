@@ -18,7 +18,8 @@ Our team is thrilled to announce the latest release of the Dashboard Hub family 
 - Better messages for invalid tokens.
 - The default private datasources *This Jira instance* and *This Confluence instance* now display the original owner’s name, so it’s easier to understand when configuring a gadget with different datasources, for example, *This Jira instance* - `https://jira.atlassian.net (as Maria McFlurry):`
 
-  ![Dashboard Hub datasource shown in a gadget configuration dialog](/cms_trial/assets/105f897c-606e-43e8-8c3e-9eadd4fc594b.png)
+  Image — asset pipeline pending  
+  Dashboard Hub datasource shown in a gadget configuration dialog
 
 ---
 

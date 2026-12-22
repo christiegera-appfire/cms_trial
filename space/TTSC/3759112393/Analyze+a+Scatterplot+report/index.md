@@ -14,11 +14,13 @@ Each point on the scatterplot represents a work item or completed SLA cycle. Wha
 
 In **Workflow-based reports**, points higher on the chart represent longer cycle times. For example, if most work items take two to three days to complete but a few take more than ten days, those points may indicate delays worth investigating.
 
-![Example of a workflow-based report. ](/cms_trial/assets/6893e023-f35b-4339-87d0-7e2c991c5030.png)
+Image — asset pipeline pending  
+Example of a workflow-based report.
 
 In **SLA-based reports**, cycle time is expressed as a percentage of the SLA target. The horizontal line at **100%** represents the SLA target. Values above 100% indicate a breach.
 
-![Example of an SLA-based report.](/cms_trial/assets/8676a13b-f5b9-4e69-9662-4bf3d82996bf.png)
+Image — asset pipeline pending  
+Example of an SLA-based report.
 
 For example, if an SLA has a five-day target and is completed in three days, its SLA cycle time is 60%. If it takes six days, its SLA cycle time is 120%, meaning the SLA was breached.
 
@@ -28,7 +30,11 @@ A work item can appear more than once if it has multiple completed SLA cycles.
 
 The **Performance overview** at the top of the report summarizes performance using the following metrics:
 
-![Workflow-based report, Performance overview.](/cms_trial/assets/161c084d-8208-4389-8a5a-2c38bf4977fd.png)![SLA-based report, Performance overview.](/cms_trial/assets/45fe75b9-d813-4a6a-a9a3-dbaba882e56d.png)
+Image — asset pipeline pending  
+Workflow-based report, Performance overview.
+
+Image — asset pipeline pending  
+SLA-based report, Performance overview.
 
 | **Metric** | **Description** |
 | --- | --- |
@@ -61,7 +67,8 @@ Click a point or cluster to view its corresponding records in the tables below t
 
 Click **Display** to adjust how the chart presents your data.
 
-![Display options for Scatterplot reports.](/cms_trial/assets/fe2a9135-7e93-4a0b-b89b-b9702f4e07c5.png)
+Image — asset pipeline pending  
+Display options for Scatterplot reports.
 
 You can:
 
@@ -77,7 +84,8 @@ Changing the chart display doesn't alter the underlying report data.
 
 Use **Filter** above the chart to focus on specific work items or SLA cycles.
 
-![Filter options in Scatterplot reports.](/cms_trial/assets/72089b92-30bc-4311-899a-bffec78cd290.png)
+Image — asset pipeline pending  
+Filter options in Scatterplot reports.
 
 1. Click **Filter**.
 2. Select a category, such as **Spaces**, **Work item fields**, or **SLAs**.
@@ -95,7 +103,11 @@ Below the chart, you can examine the data in two ways:
 
 Compare performance across different groups of work items. You can group results by up to three fields. For example, grouping by **Space**, **Priority**, and **Assignee** lets you compare performance across different teams and work item categories.
 
-![Workflow-based report, Breakdown section.](/cms_trial/assets/38138e30-86aa-40c5-a7ed-a756bd5c5827.png)![SLA-based report, Breakdown section.](/cms_trial/assets/c88f0033-3300-48f7-be3b-8cf029973061.png)
+Image — asset pipeline pending  
+Workflow-based report, Breakdown section.
+
+Image — asset pipeline pending  
+SLA-based report, Breakdown section.
 
 The table displays metrics such as minimum, median, percentile values, and maximum. SLA-based reports also include **Compliance (%)**, which shows the percentage of SLA cycles that met their targets.
 
@@ -105,7 +117,11 @@ Expand or collapse groups to explore the results in more detail.
 
 The **Work items** table provides a closer look at individual records, including their cycle times or SLA target values. You can use it to identify work items that took unusually long or SLA cycles that exceeded their targets.
 
-![Workflow-based report, Work items section.](/cms_trial/assets/0b34587b-6eae-4233-bcdd-553a05014202.png)![SLA-based report, Work items section.](/cms_trial/assets/f6176cde-2d9e-443a-b6c7-aa47ee196a3e.png)
+Image — asset pipeline pending  
+Workflow-based report, Work items section.
+
+Image — asset pipeline pending  
+SLA-based report, Work items section.
 
 When you select a point or cluster on the chart, the tables show the corresponding data. Clear the selection to return to the full results.
 
@@ -115,11 +131,13 @@ You can export report data as CSV files for further analysis or sharing outside 
 
 - To export grouped results, open **Breakdown**, configure the grouping fields, and click **Export breakdown**.
 
-  ![Export button in Breakdown section.](/cms_trial/assets/991ddbe2-2066-40ea-9878-b6641d4e0fc8.png)
+  Image — asset pipeline pending  
+  Export button in Breakdown section.
 - To export individual records, open **Work items** and click **Export work items**.
 
 To share a report, click **Share** and grant access to users, groups, or spaces. You can assign **Viewer** access to people who only need to review the results or **Editor** access to those who need to modify the report.
 
-![Share button.](/cms_trial/assets/90412542-4e59-49b7-9864-db4861c46f59.png)
+Image — asset pipeline pending  
+Share button.
 
 Report permissions override Jira permissions. Users with access to a report can see all work items included in it, even if they don't have permission to view those work items individually in Jira. Make sure you share reports only with the appropriate users.

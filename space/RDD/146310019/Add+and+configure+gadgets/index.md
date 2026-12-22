@@ -18,7 +18,8 @@ To enter Edit mode, click **Edit** in the top right navigation bar: new controls
 2. Access the set of gadgets available for each of the provided integrations (see [Product and data connections](/cms_trial/space/RDD/146310010/Product+and+data+connections/) for a complete list of available integrations), select the one you want to add to the current dashboard.
 3. Fill in the configuration settings and click **Add**.
 
-![Dashboard Hub gadget catalog](/cms_trial/assets/a714b6c8-c57c-4a6e-8df7-38feb9529b9e.png)
+Image — asset pipeline pending  
+Dashboard Hub gadget catalog
 
 ## How to configure gadgets
 
@@ -30,7 +31,8 @@ To enter Edit mode, click **Edit** in the top right navigation bar
 2. Name your gadget.
 3. Select a datasource, **default** for the current instance, or any other (see [Add and manage datasources](/cms_trial/space/RDD/146309293/Add+and+manage+datasources/). Depending on the gadget datasource, you see different configuration options. Some of them require you to indicate a project, a board, a sprint, a queue, a time period.
 
-![Dashboard Hub gadget configuration screen](/cms_trial/assets/a0f225db-e057-479d-a83d-07e8ed1f6914.png)
+Image — asset pipeline pending  
+Dashboard Hub gadget configuration screen
 
 The last option before clicking **Save** is common to all gadgets: “Use this setting to configure empty compatible gadgets”. If you enable this toggle, all the gadgets with a compatible configuration will be configured equally, saving you time.
 
@@ -45,4 +47,5 @@ To enter Edit mode, click **Edit** in the top right navigation bar
 - **Drag gadgets to a new location** within the dashboard panel.
 - **Resize gadgets to increase or decrease** to fit best in the dashboard layout.
 
-![Dashboard Hub resized gadget layout](/cms_trial/assets/ff7a38e6-5727-4cf8-a685-a4933f89073e.png)
+Image — asset pipeline pending  
+Dashboard Hub resized gadget layout

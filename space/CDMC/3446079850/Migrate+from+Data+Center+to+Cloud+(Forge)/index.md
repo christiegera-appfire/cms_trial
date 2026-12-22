@@ -79,7 +79,8 @@ Go to **Confluence Global Administration** > **Comala Document Management** > **
 - **Space Workflows Report**: lists global and space workflows across your instance.
 - **Page Workflows Report**: lists page workflows that need consolidation before migration.
 
-![Migration CDM Usage page showing the available migration reports, including Space Workflows and Page Workflows.](/cms_trial/assets/cb35b292-0b2d-4211-bd31-7e0aeced98e9.png)
+Image — asset pipeline pending  
+Migration CDM Usage page showing the available migration reports, including Space Workflows and Page Workflows.
 
 Some workflow features work differently in cloud. Use the [Workflow Translator for Cloud](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649924970/Workflow+translator+for+cloud?utm_source=chatgpt.com) tool in your Data Center app to preview how each workflow translates to cloud-compatible JSON. The preview helps you identify supported workflow elements, elements that are adapted during migration, and elements that are omitted.
 
@@ -99,16 +100,20 @@ To generate the page workflows report:
 
 1. Go to **Space tools** at the bottom-left corner of the page and select **Document management.**
 
-   ![Space tools menu showing the Document management option.](/cms_trial/assets/d67aaa0b-ef8e-42e8-9b96-4be64331fee6.png)
+   Image — asset pipeline pending  
+   Space tools menu showing the Document management option.
 2. Navigate to the *Document Management* tabandchoose **Page Workflows** from thedropdown menu.
 
-   ![Document Management tab showing the Page Workflows option selected.](/cms_trial/assets/10c7c35c-5988-4614-91c0-308d043cde17.png)
+   Image — asset pipeline pending  
+   Document Management tab showing the Page Workflows option selected.
 3. For each page workflow, select **Consolidate** from the **Actions** menu.
 
-   ![Document Management Dashboard showing the Consolidate action in the Actions menu.](/cms_trial/assets/1196bc95-7aa3-426d-a9ed-fc5a73516339.png)
+   Image — asset pipeline pending  
+   Document Management Dashboard showing the Consolidate action in the Actions menu.
 4. Enter a label string; this becomes the content label filter.
 
-   ![Consolidate workflow dialog showing the label field with a label string.](/cms_trial/assets/18faf7a7-7c5a-4e53-8164-e33c679db1a9.png)
+   Image — asset pipeline pending  
+   Consolidate workflow dialog showing the label field with a label string.
 
 The page workflow is removed from individual pages and added as a space workflow with the label condition.
 
@@ -132,13 +137,16 @@ To assess your apps:
 
 1. Go to **Confluence Global Administration** > **Migration Assistant** in your Data Center instance.
 
-   ![Confluence Global Administration showing the Migration Assistant page.](/cms_trial/assets/05f9a3ad-91d4-40b3-9475-28a294382cb7.png)
+   Image — asset pipeline pending  
+   Confluence Global Administration showing the Migration Assistant page.
 2. Click **View app assessment** under *Assess your apps.*
 
-   ![Migration Assistant showing the View app assessment option.](/cms_trial/assets/56ec3b9d-48c0-4266-909d-471011e6fe38.png)
+   Image — asset pipeline pending  
+   Migration Assistant showing the View app assessment option.
 3. Set Comala Document Management as **Needed in Cloud** using the Decision menu.
 
-   ![App assessment page showing Comala Document Management marked as Needed in Cloud.](/cms_trial/assets/f0e0d980-e4a9-405b-bbf3-b86897f4707b.png)
+   Image — asset pipeline pending  
+   App assessment page showing Comala Document Management marked as Needed in Cloud.
 
 1. Review other apps for cloud availability.
 2. Click **Done.**
@@ -151,33 +159,39 @@ To prepare your apps,
 
 1. Click **Begin preparing** under *Prepare your apps* in the Migration assistant page.
 
-   ![Migration Assistant showing the Begin preparing option.](/cms_trial/assets/6531e52b-3bb6-45a4-8b43-60e50e6a802c.png)
+   Image — asset pipeline pending  
+   Migration Assistant showing the Begin preparing option.
 2. Connect to your Cloud site and click **Continue**.
 3. **Install** apps marked as Needed in Cloud.
 4. **Agree to app migration** to allow the CCMA to transfer app data. Click **Done**.
 
-   ![App preparation page showing the Agree to app migration step before continuing.](/cms_trial/assets/cee2c082-182c-4abb-9569-52f51fd279b8.png)
+   Image — asset pipeline pending  
+   App preparation page showing the Agree to app migration step before continuing.
 
 ### Review users and email domains
 
 1. Click **Review all email domains** in the *Migration Assistant Home.*
 
-   ![Migration Assistant showing the Review all email domains option.](/cms_trial/assets/9524aea4-f197-4ebd-819a-5f5964243d6b.png)
+   Image — asset pipeline pending  
+   Migration Assistant showing the Review all email domains option.
 2. Confirm all email addresses are valid and unique.
 3. Set email domains as trusted or blocked. Review and click **Done**.
 
-   ![Email domain review page showing trusted and blocked domain settings.](/cms_trial/assets/5185767a-599c-4950-826e-1694650fa62a.png)
+   Image — asset pipeline pending  
+   Email domain review page showing trusted and blocked domain settings.
 
 ### Create and configure a migration plan
 
 1. Select **Migrate your data** on the *Migration Assistant* homescreen.
 2. Click **Continue with Migration Assistant.**
 
-   ![Migration Assistant showing the Continue with Migration Assistant button.](/cms_trial/assets/7622b777-c388-47d9-9a3b-eca5cd70c2d1.png)
+   Image — asset pipeline pending  
+   Migration Assistant showing the Continue with Migration Assistant button.
 
 1. Click **Connect to Cloud.**
 
-   ![How it works page showing the migration steps and the Connect to Cloud button.](/cms_trial/assets/289bdbb3-6649-47a0-a2f2-ceb4191aeec1.png)
+   Image — asset pipeline pending  
+   How it works page showing the migration steps and the Connect to Cloud button.
 
 1. In the *Connect to your Cloud site* page:
 
@@ -187,11 +201,13 @@ To prepare your apps,
 - **Select spaces** to include in your migration.
 - **Choose what to migrate**: spaces, pages, attachments, users, groups, and vendor apps.
 
-![Connect to your Cloud site page showing migration name, stage, destination site, and space selection.](/cms_trial/assets/a662380e-f0d5-4929-9e55-ba902d766fdf.png)
+Image — asset pipeline pending  
+Connect to your Cloud site page showing migration name, stage, destination site, and space selection.
 
 1. Review and click **Check for errors**.
 
-![Migration summary page showing the Check for errors option before validation.](/cms_trial/assets/e87c58f9-8729-4378-bd68-70439dc0eec8.png)
+Image — asset pipeline pending  
+Migration summary page showing the Check for errors option before validation.
 
 ### Run pre-migration checks
 
@@ -207,15 +223,18 @@ To run pre-migration checks,
 
 1. Click **Continue** in the *App vendor checks* page.
 
-![App vendor checks page showing the Continue button.](/cms_trial/assets/4e1d4dfa-9a2d-4213-a630-4dd32ce9a7cd.png)
+Image — asset pipeline pending  
+App vendor checks page showing the Continue button.
 
 1. In the pre-migration checks page, click **Review migration** if there are no blocking errors.
 
-![Pre-migration checks results showing Review migration when no blocking errors are found.](/cms_trial/assets/a9ae6008-c5c8-4135-b8a8-15ff17971871.png)
+Image — asset pipeline pending  
+Pre-migration checks results showing Review migration when no blocking errors are found.
 
 1. With no blocking errors, choose **Run now** to start or **Save** the plan to run later.
 
-![Migration review page showing the Run now and Save options.](/cms_trial/assets/6afc434e-93eb-4c6b-bf55-b479da080686.png)
+Image — asset pipeline pending  
+Migration review page showing the Run now and Save options.
 
 Data is migrated in this order:
 
@@ -235,7 +254,8 @@ You can do the following:
 - See the status of each batch (Succeeded / Failed).
 - **Retry only failed batches**: successfully migrated data is retained.
 
-![Migration Dashboard showing batch progress and migration status for each batch.](/cms_trial/assets/32cc97f7-2313-45f2-8808-2b9222d70ef6.png)
+Image — asset pipeline pending  
+Migration Dashboard showing batch progress and migration status for each batch.
 
 There is no need to restart the entire migration or clear cloud data if a batch fails.
 
@@ -249,7 +269,8 @@ In the Migration logs dashboard, you can:
 - Review completed migrations with status badges (SUCCESS / FAILED).
 - Search by migration name, transfer name, or status.
 
-![Migration Logs page showing active and completed migrations with searchable status information.](/cms_trial/assets/29e53b34-65ab-426a-9b6b-0c2b782ef740.png)
+Image — asset pipeline pending  
+Migration Logs page showing active and completed migrations with searchable status information.
 
 ---
 
@@ -266,7 +287,8 @@ You can also edit pages to add the [Document metadata macro](https://appfire.atl
 
 Reapply workflows in each space using the app space settings.
 
-![Space Workflows tab showing where to enable or manage workflows after migration.](/cms_trial/assets/b6c50634-e46d-4b30-bfb2-9b4f341010ba.png)
+Image — asset pipeline pending  
+Space Workflows tab showing where to enable or manage workflows after migration.
 
 Refer to [Apply workflows at the space level](/cms_trial/space/CDMC/2193033075/At+space+level/) for more details
 
@@ -289,13 +311,15 @@ If any documents have mismatched workflow states:
 - **Per page**: use the Workflow State Dialog on each document.
 - **In bulk**: Use the space settings to initialize states for all documents with an active workflow.
 
-  ![Space workflow settings showing the option to initialize workflow states.](/cms_trial/assets/078035db-b75f-4a3b-8b07-c33ca9fee0c2.png)
+  Image — asset pipeline pending  
+  Space workflow settings showing the option to initialize workflow states.
 
 ### Verify metadata
 
 Metadata is migrated automatically. To display it on a page, add the **Document Metadata Get** macro and specify the metadata name.
 
-![Page showing the Document Metadata Get macro used to display migrated metadata.](/cms_trial/assets/a6e4fbb7-0972-40d4-8823-09a3235f510e.png)
+Image — asset pipeline pending  
+Page showing the Document Metadata Get macro used to display migrated metadata.
 
 The following types are preserved:
 

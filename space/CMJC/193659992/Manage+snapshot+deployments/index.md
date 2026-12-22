@@ -23,9 +23,11 @@ Each deployment you create can be in one of the following statuses:
 3. Select **Deployments** and review the list of deployments.
 4. Choose a deployment in any state and click its name under the **Deployment** column.
 
-   ![contentId-193659992](/cms_trial/assets/1648b350-c245-4dfb-9aed-d55d461570b9.png)
+   Image — asset pipeline pending  
+   contentId-193659992
 5. For deployments in CREATED, ANALYSIS, and DEPLOYING states, you will be able to return to the reached phase in the deployment wizard.  
    For COMPLETED deployments, you will be able to review the deployment result, as shown in the screenshot below.  
    For FAILED deployments, you will see an error page that suggests opening a support ticket with the deployment ID.
 
-   ![Screenshot 2025-11-07 at 10.41.52.png](/cms_trial/assets/855f8fa2-396a-44fc-a3d0-c8fb67289dc3.png)
+   Image — asset pipeline pending  
+   Screenshot 2025-11-07 at 10.41.52.png

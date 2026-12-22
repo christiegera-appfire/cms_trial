@@ -23,7 +23,8 @@ The easiest way can do status remaps is directly within the **Detailed Analysis 
 1. Open the **Issue Migrations** card by selecting it on the *Analyze* page.
 2. This opens up the **Status Mapping** section.
 
-![NEWStatusMapping.png](/cms_trial/assets/ef77e258-7134-408e-ad1f-d327fe13b77e.png)
+Image — asset pipeline pending  
+NEWStatusMapping.png
 
 1. Click the dropdown under **New Status** and select a new status to replace the one that’s going to be deleted.
 2. The change will be marked as a **Draft**, indicating that the modification has been made but not yet finalized.
@@ -41,14 +42,16 @@ Bulk transformations provide a structured approach to map statuses using a JSON 
 
    - This will allow you to download a JSON file containing the default mapping for all projects, configuration elements, and users in the deployment scope. The file will also include entries for statuses scheduled for deletion and a list of alternative statuses for mapping.
 
-![DownloadMapButton.png](/cms_trial/assets/76f86735-2fce-4241-abb9-a0d269ef881b.png)
+Image — asset pipeline pending  
+DownloadMapButton.png
 
 1. Modify the JSON file.
 
    - Enter alternative statuses for those scheduled for deletion. Follow the syntax guidelines outlined in the section [Guidelines for Mapping Statuses with a JSON File](/cms_trial/space/CMJC/759988316/Guidelines+to+customize+the+configuration+mapping/).
 2. Upload the updated JSON file via the **Bulk Transformations** button.
 
-![UploadMapButton.png](/cms_trial/assets/dc4bc2f8-7aae-422c-b863-478cefb6717b.png)
+Image — asset pipeline pending  
+UploadMapButton.png
 
 1. Confirm the mapping.
 

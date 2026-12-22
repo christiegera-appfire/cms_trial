@@ -12,7 +12,8 @@ To access the global settings for the Overview module:
 
 ## Overview configuration
 
-![Overview configuration on the app configuration page.](/cms_trial/assets/aeb88279-2a8e-4df0-9db7-36a15a792bd8.png)
+Image — asset pipeline pending  
+Overview configuration on the app configuration page.
 
 ### Box scope aggregation
 
@@ -26,6 +27,7 @@ Use this function if there are many boxes that are no longer used. Archiving box
 
 A box is only archived if the entire cluster or branch has not been used for some time. For example, if no one interacts with the "Own" scope box for some time but its sub-boxes are still used, the box and its sub-boxes will not be archived automatically.
 
-![Box auto-archiving setting.](/cms_trial/assets/122fa588-ae25-4373-831d-24b8808fd38f.png)
+Image — asset pipeline pending  
+Box auto-archiving setting.
 
 To enable box auto-archiving, toggle the switcher on and define the inactivity period required to trigger auto-archiving.

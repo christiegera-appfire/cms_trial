@@ -26,9 +26,9 @@ In JQL Search Extensions for Jira Cloud, the app provides JQL keywords that can 
 
 | **Jira Data Center** |
 | --- |
-| Jira advanced search showing a JQL Search Extensions Data Center function query in the search field. |
+| Image — asset pipeline pending Jira advanced search showing a JQL Search Extensions Data Center function query in the search field. |
 | **Jira Cloud** |
-| JQL Search Extensions Extended Search page showing a Cloud keyword query in the search field. |
+| Image — asset pipeline pending JQL Search Extensions Extended Search page showing a Cloud keyword query in the search field. |
 
 ### Execution model
 

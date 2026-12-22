@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of Time to SLA for
 
 We've introduced **Scatterplot reports** in Time to SLA, giving you a visual way to analyze SLA performance, identify bottlenecks, and spot trends over time.
 
-![image-20261210-144147.png](/cms_trial/assets/83faffbe-b479-4506-b172-8e3ec6eb4e18.png)
+Image — asset pipeline pending  
+image-20261210-144147.png
 
 With two report types, you can explore your team's performance from different perspectives:
 
@@ -21,7 +22,8 @@ With two report types, you can explore your team's performance from different pe
 
 Scatterplot reports include interactive charts, percentile and trend lines, customizable filters, and breakdown tables to help you investigate outliers and compare performance across teams, priorities, and other work item fields.
 
-![Screenshot 2026-12-10 at 15.44.10.png](/cms_trial/assets/2536ce7a-422e-4856-ac85-0febb8a7511c.png)
+Image — asset pipeline pending  
+Screenshot 2026-12-10 at 15.44.10.png
 
 You can also use historical percentiles to set data-driven delivery expectations. For example, if 85% of your work items are completed within five days, you can use this insight to establish a Service Level Expectation for similar work.
 

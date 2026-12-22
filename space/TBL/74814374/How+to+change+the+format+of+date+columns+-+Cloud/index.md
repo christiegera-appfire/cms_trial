@@ -34,7 +34,8 @@ The formatting options listed on this page can be defined through the *Column ty
 
 ### Screenshot
 
-![Advanced Tables date column type format settings](/cms_trial/assets/b51ccd24-712b-45f2-88b1-7db53592fbba.png)
+Image — asset pipeline pending  
+Advanced Tables date column type format settings
 
 ## Formatting options
 

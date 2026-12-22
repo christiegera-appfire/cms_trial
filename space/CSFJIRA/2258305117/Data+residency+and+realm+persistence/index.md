@@ -31,14 +31,17 @@ To view where your Connector for Salesforce & Jira data is hosted, you must have
 
 1. Go to **Atlassian Administration**.
 
-   ![Atlassian Administration page with Connector for Salesforce and Jira app listed.](/cms_trial/assets/e8ba7891-2129-4ad8-abc4-4463fa18ceb5.png)
+   Image — asset pipeline pending  
+   Atlassian Administration page with Connector for Salesforce and Jira app listed.
 2. Select your organization if you have more than one.
 3. Select **Data management** > **Data residency.**
 4. Click **Menu** (▢) > **View app details** for the Jira instance where you have the Connector installed.
 
-   ![Menu options to view app details for Connector for Salesforce and Jira installation.](/cms_trial/assets/e725ba8f-f89e-46ab-b9c6-cb9ab3119849.png)
+   Image — asset pipeline pending  
+   Menu options to view app details for Connector for Salesforce and Jira installation.
 5. Search for Connector for Jira & Salesforce.
 
    If the location is set, you will see the name of the location.
 
-   ![Data residency setting displaying USA location pinned in Connector for Salesforce and Jira.](/cms_trial/assets/8435ece6-3063-4cee-afda-fad38eb5a164.png)
+   Image — asset pipeline pending  
+   Data residency setting displaying USA location pinned in Connector for Salesforce and Jira.

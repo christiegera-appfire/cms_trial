@@ -22,7 +22,8 @@ You can find the *Dashboard Hub* app in the Apps menu once your Jira administrat
 4. Click **Create**.
 5. The *Welcome to your Dashboard* screen appears. Click **Add Gadget**to open the gadgets catalog menu. For more information about gadgets, refer to [Gadgets](/cms_trial/space/RDD/2116747794/Gadgets/).
 
-![Dashboard Hub adding a Dataplane report gadget](/cms_trial/assets/f8e86cd2-9d49-48e6-a00b-3f8ee0f937b0.gif)
+Image — asset pipeline pending  
+Dashboard Hub adding a Dataplane report gadget
 
 1. To configure the required Dataplane report under the Jira product, select the corresponding gadget to add to the current dashboard. To review the feature parity for both products and identify the gadget to use, refer to [Feature comparison for Dataplane Reports and Dashboard Hub](/cms_trial/space/RDD/438796304/Feature+comparison+for+Dataplane+Data+Center+vs+Dashboard+Hub+Pro+Cloud/).
 2. Configure the gadget similar to the Dataplane report you want to recreate and click **Add**.
@@ -38,11 +39,13 @@ You can find the *Dashboard Hub* app in the Apps menu once your Jira administrat
 - **JQL**: `status = Open`
 - **Chart Type**: Pie chart
 
-![Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud report preview](/cms_trial/assets/1e23488b-6fca-40a1-908a-93dfcd3fb9c3.jpg)
+Image — asset pipeline pending  
+Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud report preview
 
 **Rendered report:**
 
-![Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud report preview](/cms_trial/assets/8f71d0b6-aaaa-4d62-bac3-5edbb7c5b7ff.jpg)
+Image — asset pipeline pending  
+Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud report preview
 
 *Create a similar report type with the Jira Custom Charts gadget in Dashboard Hub Pro Cloud*
 
@@ -57,17 +60,20 @@ You can find the *Dashboard Hub* app in the Apps menu once your Jira administrat
    4. **View Type**: Pie chart
    5. Customize the chart by selecting the appropriate field values for *Chart By*, *Aggregation,* and *Field*. For more information refer to [Jira Custom Charts](https://appfire.atlassian.net/wiki/x/N4G4C).
 
-![Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud Dashboard Hub GadgetConfig1](/cms_trial/assets/1464f68d-84c0-44a4-9eff-7b44d288dc1b.jpg)
+Image — asset pipeline pending  
+Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud Dashboard Hub GadgetConfig1
 
 **Report preview:**
 
 Once you enter all the configuration details, the report is generated. To add the gadget to the Dashboard, click **Add**.
 
-![Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud dashboard preview](/cms_trial/assets/79465e07-7f71-434f-bf8f-44fbcb0c4d1a.jpg)
+Image — asset pipeline pending  
+Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud dashboard preview
 
 To save the Dashboard configurations, click **Save**.
 
-![Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud dashboard preview](/cms_trial/assets/4a48808e-f34c-4569-ad05-054e0223b822.jpg)
+Image — asset pipeline pending  
+Dashboard Hub How to manually create your Dataplane reports in Dashboard Hub Pro Cloud dashboard preview
 
 You see that a similar report is configured in Dashboard Hub Pro Cloud. Similarly, you can add more gadgets and configure the other report types in the Dashboard.
 
@@ -107,11 +113,13 @@ If you are manually recreating your reports in Dashboard Hub, the Jira Custom Ch
 
 Example Dataplane gadget configuration
 
-![Screenshot 2024-01-30 at 15.28.12.png](/cms_trial/assets/c9d22af7-7297-4583-be37-6d596a56ce5b.png)
+Image — asset pipeline pending  
+Screenshot 2024-01-30 at 15.28.12.png
 
 Example Dashboard Hub gadget configuration
 
-![DH-example-config.png](/cms_trial/assets/355e57ef-c678-45af-991b-7a8cc08d922c.png)
+Image — asset pipeline pending  
+DH-example-config.png
 
 When you migrate Dataplane Reports to Dashboard Hub, the following historical reports are mapped to the Jira Custom Charts gadget. For each report, a corresponding Jira Custom Charts report is created in Dashboard Hub. If you need help recreating Dataplane historical values reports with the Jira Custom Charts gadget, refer to the individual reports below.
 

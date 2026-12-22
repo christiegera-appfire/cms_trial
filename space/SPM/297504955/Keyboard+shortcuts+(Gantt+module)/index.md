@@ -8,7 +8,8 @@ Click to expand the guide
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-![Menu under the Get help button.](/cms_trial/assets/d85f978d-537a-4037-a7b1-b77de1534fa6.png)
+Image — asset pipeline pending  
+Menu under the Get help button.
 
 ## Gantt module shortcuts
 
@@ -16,7 +17,8 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Gantt module’s keyboard shortcuts are divided into the following categories:
 
-![A list of keyboard shortcuts in the Gantt module.](/cms_trial/assets/cf5f1f65-de4c-4fee-ad5d-77c197a4ab0c.png)
+Image — asset pipeline pending  
+A list of keyboard shortcuts in the Gantt module.
 
 ### Item actions
 
@@ -102,7 +104,8 @@ Click to expand the guide
 
 Click the **Get help** button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-![Screenshot of additional info in the Gantt module.](/cms_trial/assets/82b26bc0-a0ba-4ccf-a311-98592946f7db.png)
+Image — asset pipeline pending  
+Screenshot of additional info in the Gantt module.
 
 ## Gantt module shortcuts
 
@@ -110,7 +113,8 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Gantt module’s keyboard shortcuts are divided into the following categories:
 
-![Screenshot of the Gantt shortcuts in BigPicture.](/cms_trial/assets/6372aac0-3556-416a-9395-dcf988e3d63b.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt shortcuts in BigPicture.
 
 ### Item actions
 

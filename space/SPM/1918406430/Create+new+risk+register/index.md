@@ -16,7 +16,7 @@ The table presents risk register attributes.
 | Owner | Select a person who is an owner of a risk register. |
 | Issue types | Select what issue types will be available in a risk register. |
 | Template | Select one of the four predefined templates. |
-| Status | Once a risk register is created, the **Status** field is set to Active. You can also archive a risk register (the status changes to Archived). image-20250319-093321.png |
+| Status | Once a risk register is created, the **Status** field is set to Active. You can also archive a risk register (the status changes to Archived).  Image — asset pipeline pending image-20250319-093321.png |
 
 ### Available templates
 
@@ -26,10 +26,10 @@ The table presents all four predefined templates.
 
 | **Template** | **Description** |
 | --- | --- |
-| Basic 3x3 risk register | The simplest template to assess the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High. image-20250319-100334.png |
-| Basic 5x5 risk register | It’s a basic template to assess the following metrics:   - Likelihood - Consequence   Risk levels include Low, Moderate, High, and Extreme. image-20250319-093526.png |
-| 3x3 Initial and Residual risk framework | It’s a template to assess initial and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High. image-20250319-100901.png |
-| 5x5 Inherent & Residual risk | It’s a template to assess inherent and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Lowest, Low, Moderate, High, and Extreme. image-20250319-100535.png |
+| Basic 3x3 risk register | The simplest template to assess the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High.  Image — asset pipeline pending image-20250319-100334.png |
+| Basic 5x5 risk register | It’s a basic template to assess the following metrics:   - Likelihood - Consequence   Risk levels include Low, Moderate, High, and Extreme.  Image — asset pipeline pending image-20250319-093526.png |
+| 3x3 Initial and Residual risk framework | It’s a template to assess initial and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High.  Image — asset pipeline pending image-20250319-100901.png |
+| 5x5 Inherent & Residual risk | It’s a template to assess inherent and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Lowest, Low, Moderate, High, and Extreme.  Image — asset pipeline pending image-20250319-100535.png |
 
 ## Create new risk registers
 
@@ -70,7 +70,7 @@ The table presents risk register attributes.
 | Owner | Select a person who is an owner of a risk register. |
 | Issue types | Select what work item types will be available in a risk register. |
 | Template | Select one of the four predefined templates. |
-| Status | Once a risk register is created, the **Status** field is set to Active. You can also archive a risk register (the status changes to Archived). Screenshot of the Status column in the Risk Register panel of the Risk Management module. |
+| Status | Once a risk register is created, the **Status** field is set to Active. You can also archive a risk register (the status changes to Archived).  Image — asset pipeline pending Screenshot of the Status column in the Risk Register panel of the Risk Management module. |
 
 ### Available templates
 
@@ -80,10 +80,10 @@ The table presents all four predefined templates.
 
 | **Template** | **Description** |
 | --- | --- |
-| Basic 3x3 risk register | The simplest template to assess the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High. image-20250319-100334.png |
-| Basic 5x5 risk register | It’s a basic template to assess the following metrics:   - Likelihood - Consequence   Risk levels include Low, Moderate, High, and Extreme. image-20250319-093526.png |
-| 3x3 Initial and Residual risk framework | It’s a template to assess initial and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High. image-20250319-100901.png |
-| 5x5 Inherent & Residual risk | It’s a template to assess inherent and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Lowest, Low, Moderate, High, and Extreme. image-20250319-100535.png |
+| Basic 3x3 risk register | The simplest template to assess the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High.  Image — asset pipeline pending image-20250319-100334.png |
+| Basic 5x5 risk register | It’s a basic template to assess the following metrics:   - Likelihood - Consequence   Risk levels include Low, Moderate, High, and Extreme.  Image — asset pipeline pending image-20250319-093526.png |
+| 3x3 Initial and Residual risk framework | It’s a template to assess initial and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Low, Moderate, and High.  Image — asset pipeline pending image-20250319-100901.png |
+| 5x5 Inherent & Residual risk | It’s a template to assess inherent and residual risk scores with the following metrics:   - Probability - Impact   Risk levels include Lowest, Low, Moderate, High, and Extreme.  Image — asset pipeline pending image-20250319-100535.png |
 
 ## Create new risk registers
 

@@ -15,7 +15,8 @@ In several JSU post functions, you can specify a JQL query to retrieve the issue
 - **Post function**: Update Any Issue Field
 - **Transition**: `Resolve` in our *Testing Subtask* workflow
 
-![Screenshot of the Update Any Issue Field configuration as described on this page.](/cms_trial/assets/b831daac-a8c2-4a3c-a075-869475c70962.png)
+Image — asset pipeline pending  
+Screenshot of the Update Any Issue Field configuration as described on this page.
 
 ### Use case 2: Copy fields from a template issue
 
@@ -23,7 +24,8 @@ In several JSU post functions, you can specify a JQL query to retrieve the issue
 
 We are using issue XY-23 as a template. Only Jira admins can view this issue. It has pre-configured values for several fields.
 
-![Screenshot of an example JQL query for issue key.](/cms_trial/assets/a5165cbb-bcca-4b95-b011-e085754ae0d6.png)
+Image — asset pipeline pending  
+Screenshot of an example JQL query for issue key.
 
 ### Use Case 3: Change the status of critical issues in an Epic
 
@@ -31,4 +33,5 @@ We are using issue XY-23 as a template. Only Jira admins can view this issue. It
 
 If an epic has critical and blocker issues that are still in the open state, change it to in progress.
 
-![Screenshot of the Linked Transition post function configured with a JQL query. Returned issues will be moved to In Progress.](/cms_trial/assets/d062225a-16df-4541-bf33-5a3e870761ca.png)
+Image — asset pipeline pending  
+Screenshot of the Linked Transition post function configured with a JQL query. Returned issues will be moved to In Progress.

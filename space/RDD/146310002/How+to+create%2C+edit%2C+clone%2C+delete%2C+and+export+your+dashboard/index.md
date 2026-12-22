@@ -15,7 +15,8 @@ The first time a user opens Dashboard Hub from a space, the app automatically cr
 3. In the next screen, select whether you want to start with a blank template or select one of the provided templates.
 4. Click **Create**.
 
-   ![Dashboard Hub Create a dashboard template preview](/cms_trial/assets/ff349542-dd13-4e8c-893e-c1a40cd2f055.jpg)
+   Image — asset pipeline pending  
+   Dashboard Hub Create a dashboard template preview
 
    For a complete list of templates, see [Dashboard templates](/cms_trial/space/RDD/146310013/Dashboard+templates/).
 
@@ -23,7 +24,8 @@ The first time a user opens Dashboard Hub from a space, the app automatically cr
 
 If you chose one of the available templates (see [Dashboard templates](/cms_trial/space/RDD/146310013/Dashboard+templates/)) you’ll have several gadgets in your dashboard panel. These gadgets are selected based on the type of team the dashboard is intended for. See [Add and configure gadgets](/cms_trial/space/RDD/146310019/Add+and+configure+gadgets/) to learn more.
 
-![Dashboard Hub template selection page](/cms_trial/assets/922373cf-9822-4395-b3ca-a2c9773d9fc4.png)
+Image — asset pipeline pending  
+Dashboard Hub template selection page
 
 ## Add gadgets
 
@@ -37,13 +39,15 @@ See Dashboard Hub gadgets for the full list.
 2. Complete the configuration settings for the gadget.
 3. Click **Add**.
 
-![Dashboard Hub Add gadget screen](/cms_trial/assets/88876e43-ed6d-4226-a4ec-3a617dbd7139.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Add gadget screen
 
 ## How to configure a gadget
 
 The main components of a dashboard are the gadgets that display the information you need, in the format you want. Gadgets have to be configured with a datasource (see [Add and manage datasources](/cms_trial/space/RDD/146309293/Add+and+manage+datasources/) and [Learn about datasources](/cms_trial/space/RDD/146309943/Learn+about+datasources/)) that connects the tool or source of the data that you to display.
 
-![Dashboard Hub Create dashboard dialog](/cms_trial/assets/ac5efa71-8052-4caa-bf89-dc90ba2370ff.png)
+Image — asset pipeline pending  
+Dashboard Hub Create dashboard dialog
 
 1. Click the **Settings** cog to open the configuration menu, or click **Config**.
 2. Enter a name for your gadget.
@@ -67,7 +71,8 @@ Click Edit at the top right of the navigation bar to access edit mode. New contr
 
 Gadgets display a **Config** button and a More actions menu (**…**) to open the gadget configuration menu: *Configure*.
 
-![Dashboard Hub How to create, edit, clone, delete, and export your dashboard dashboard preview](/cms_trial/assets/05ef5152-f2a4-43fa-9629-2946625dddcf.png)
+Image — asset pipeline pending  
+Dashboard Hub How to create, edit, clone, delete, and export your dashboard dashboard preview
 
 ## Clone your dashboard
 
@@ -81,7 +86,8 @@ Use this option to permanently delete a dashboard. From the top right **…** ac
 
 new In the *Manage Dashboards* page, you can sort your dashboards by creation date, last updated date, or by owner. You can then select one or more dashboards and delete them in a single action. This helps you quickly manage multiple dashboards and keep your data up to date.
 
-![Dashboard Hub Manage Dashboards page showing Bulk Delete](/cms_trial/assets/cb4423f2-fd1d-4182-8395-832056447c56.png)
+Image — asset pipeline pending  
+Dashboard Hub Manage Dashboards page showing Bulk Delete
 
 ## Export your dashboard
 

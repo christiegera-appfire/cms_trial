@@ -60,76 +60,96 @@ The JCMA migration workflow table shows the steps that you do in your instance a
 
    1. Review all email domains and select **Trusted domain** for those that are legitimate.
 
-      ![Dashboard Hub trusted domain setup for Dataplane migration](/cms_trial/assets/e504aba1-3158-43da-a36b-8d57dcb20a46.png)
+      Image — asset pipeline pending  
+      Dashboard Hub trusted domain setup for Dataplane migration
    2. In the app assessment, select Dataplane Reports for Jira as **Needed in cloud**.
 
-      ![Dashboard Hub Cloud migration page showing required app settings](/cms_trial/assets/f22a46cf-25e2-4189-ba5c-017e5f152de8.png)
+      Image — asset pipeline pending  
+      Dashboard Hub Cloud migration page showing required app settings
    3. Accept the agreement for the app migration.
-   4. ![Dashboard Hub app migration agreement step](/cms_trial/assets/6156f4fc-3735-4174-95fb-8356e968ade6.png)![Dashboard Hub Cloud migration page showing required app settings](/cms_trial/assets/f22a46cf-25e2-4189-ba5c-017e5f152de8.png)
+   4. Image — asset pipeline pending  
+      Dashboard Hub app migration agreement step
+
+      Image — asset pipeline pending  
+      Dashboard Hub Cloud migration page showing required app settings
 
       Check your users' assessment.
 
-      ![Dashboard Hub migration user assessment step](/cms_trial/assets/06a75c80-a99e-46ca-8e9c-c2339efe64da.png)
+      Image — asset pipeline pending  
+      Dashboard Hub migration user assessment step
 6. ON JIRA DC Create a new JCMA Migration plan using the **Choose what to migrate** option for migrating your Jira users and groups.
 
    1. In the *Connect to your cloud site* step, name your migration and select the migration stage and your destination cloud site.
 
-      ![Dashboard Hub migration target cloud site selection step](/cms_trial/assets/e0527e8d-f471-4861-a53b-f5fb4523e18e.png)
+      Image — asset pipeline pending  
+      Dashboard Hub migration target cloud site selection step
    2. Click **Choose cloud site**.
    3. Click **Select all data** or **Choose what to migrate** to access all options and review possible pitfalls.  
       For this guide, we select the *Choose what to migrate* option*.*
 
 If you select *Choose what to migrate*, select as much data as possible. The more Jira data you migrate, the better the Dataplane Reports app migration will perform.
 
-![Dashboard Hub migration content selection step](/cms_trial/assets/399aa7c3-e83e-4467-b8ba-d90fc1989870.png)
+Image — asset pipeline pending  
+Dashboard Hub migration content selection step
 
 d. Select the **Users and group** to migrate first.
 
 If you skip this step or run it out of order, there will be two pending migrations. If you have previously migrated them, selecting these options will migrate only the difference between your previous migration and the current state.
 
-![Dashboard Hub migration users and groups selection step](/cms_trial/assets/2d700b97-cdf2-4ac0-99d3-adc5550cbc46.png)
+Image — asset pipeline pending  
+Dashboard Hub migration users and groups selection step
 
 1. ON JIRA DC Create a second JCMA Migration plan using **Choose what to migrate** for migrating projects, boards, and filters, and run this Migration plan to migrate the bulk of Jira data to Cloud.
 2. Click **Choose what to migrate** again.
 3. Select the projects that you want to migrate and ensure they are selected at the bottom of the page.
 
-   ![Dashboard Hub migration project selection step](/cms_trial/assets/68e8c5eb-81b2-4308-83e7-a2c6d1d981ae.png)
+   Image — asset pipeline pending  
+   Dashboard Hub migration project selection step
 4. Migrate Advanced Roadmaps plans.
 
-   ![Dashboard Hub migration step for Advanced Roadmaps data](/cms_trial/assets/4c083fe3-a2d2-4d79-84ce-8474fbc32a44.png)
+   Image — asset pipeline pending  
+   Dashboard Hub migration step for Advanced Roadmaps data
 5. Migrate Jira native dashboards, filters, and related items. We recommend that you select **All dashboards**. Atlassian considers a dashboard as linked only if it uses native Jira gadgets and names the project in its permissions. It doesn’t recognise DataPlane gadgets so a DataPlane dashboard gets skipped, and your report has nowhere to land in your Cloud site. **All dashboards** avoids this and makes sure your reports arrive intact.
 
-   ![Dashboard Hub migration dashboard selection step](/cms_trial/assets/b1b0b83f-2190-4dea-a068-d59e84ecc22f.png)
+   Image — asset pipeline pending  
+   Dashboard Hub migration dashboard selection step
 6. Migrate users and groups. Even if you have previously migrated them, selecting these options will migrate only the diff between your previous migration and the current state.
 7. Select the option **All**. Expect to see the number of apps that you marked as *Needed in cloud*.
 
-   ![Dashboard Hub migration All option selected](/cms_trial/assets/8f40eea0-b896-4939-9721-cf97c7e0748f.png)
+   Image — asset pipeline pending  
+   Dashboard Hub migration All option selected
 
    The original migration options screen will now show blue checkmarks before each option.
 
-   ![Dashboard Hub migration options step](/cms_trial/assets/3f9b1642-0f13-4075-8f73-4da4f7a409c6.png)
+   Image — asset pipeline pending  
+   Dashboard Hub migration options step
 8. ON JIRA DC Run the pre-migration checks.
 
 Groups can be marked with a warning, but projects marked as an error must be resolved. Delete those projects from the cloud site and remove them completely, including from the trash, before proceeding.
 
-![Dashboard Hub premigration checks step](/cms_trial/assets/52c09ca7-430b-4ec7-ab16-aa16b0cb5734.png)
+Image — asset pipeline pending  
+Dashboard Hub premigration checks step
 
 1. ON JIRA DC and JIRA CLOUD Correct any issues with the initial Jira data migration that were flagged by the Dataplane Reports' pre-migration checks.
 
    1. Click the **Refresh** button at the top of the projects section.
 
-      ![Dashboard Hub Dataplane migration Refresh section](/cms_trial/assets/249ba67e-e6e6-4a2f-aab9-d92d3a24a640.png)
+      Image — asset pipeline pending  
+      Dashboard Hub Dataplane migration Refresh section
    2. Click **Review migration**.
 2. ON JIRA DC Click **Run** to start the migration process. Clicking **View warnings** will return you to the previous screen.
 
-   ![Dashboard Hub run migration step](/cms_trial/assets/0015547b-c231-4227-b610-e714333dba16.png)
+   Image — asset pipeline pending  
+   Dashboard Hub run migration step
 3. ON JIRA CLOUD Navigate to **Jira** > **Apps** > **Dashboard Hub** > **App Settings** > **Post migration reports**. For the migration just performed, click **View Details** to review the post-migration report.
 
-   ![Dashboard Hub Dataplane migration Details section](/cms_trial/assets/3220b29a-df58-4f74-8f7d-ce8c30978891.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Dataplane migration Details section
 
    The report also shows the total number of reports that were available for migration in the Data Center instance.
 
-   ![Dashboard Hub Dataplane migration report configuration](/cms_trial/assets/76a0e28f-0ada-47a2-bf74-33cb7ee3c44f.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Dataplane migration report configuration
 4. ON JIRA CLOUD Navigate to **Apps** > **Dashboard Hub** to review the new Dashboard Hub dashboards and gadgets created from your Dataplane reports.
 5. ON JIRA DC and JIRA CLOUD Correct any issues with the initial Dataplane Reports data migration.
 6. ON JIRA DC Re-run the Dataplane Reports Migration plan as many times as needed until you are satisfied with the migration.
@@ -147,13 +167,15 @@ When you connect to the Cloud, provide the following information:
 - Destination - your cloud site
 - Base URL from where you want to migrate, that is, your Dataplane Reports server instance.
 
-![Dashboard Hub Dataplane migration report selector](/cms_trial/assets/b123aed0-f539-4ef2-bb41-fb63f1c44626.png)
+Image — asset pipeline pending  
+Dashboard Hub Dataplane migration report selector
 
 ### Migration options
 
 A cloud migration strategy is the high-level plan an organization adopts to move an existing server DC installation and co-located applications and their associated data into the cloud.
 
-![Dashboard Hub migration progress or completion screen](/cms_trial/assets/fdbef9e3-7cf9-4c4f-9567-7cba48dc2e4e.png)
+Image — asset pipeline pending  
+Dashboard Hub migration progress or completion screen
 
 Specific to the migration of Dataplane Reports to Cloud, you can choose from two migration options:
 
@@ -176,7 +198,8 @@ After 12 days, the option is disabled. For more information, see
 
 If you need to re-run part or all of the migration, select **Re-run** in the in the *Actions* column.
 
-![The re-run option shown in the Actions menu](/cms_trial/assets/30da4ff2-e82d-4dc0-b192-54f082d78001.png)
+Image — asset pipeline pending  
+The re-run option shown in the Actions menu
 
 - Don’tdelete Cloud-based native dashboards prior to migration.
 - Dashboard relationships between DC and Cloud systems remain linked.
@@ -209,7 +232,8 @@ Dataplane Reports performs the following app vendor checks:
   For best results after your cloud migration, we recommend fixing these problems in Dataplane Reports on your Jira Data Center instance.  
   You could move on with your cloud migration without fixing anything. But the detected inconsistencies will be the same problem in Dashboard Hub Pro Cloud.
 
-![Dashboard Hub Dataplane migration invalid references warning](/cms_trial/assets/31c8a86f-fcd8-4d9d-ad4d-676e81b9d1b1.png)
+Image — asset pipeline pending  
+Dashboard Hub Dataplane migration invalid references warning
 
 If there are errors or warnings, you can re-run all checks or select only the ones that show errors, using the Refresh icon next to each set of checks.
 
@@ -224,7 +248,11 @@ If there are errors or warnings, you can re-run all checks or select only the on
 
 Once the pre-migration checks are complete, you can review the items included in the migration, their status, logs, and reports.
 
-![Dashboard Hub Dataplane migration report details](/cms_trial/assets/51d7cb29-6983-4195-9409-0ea6cc0fa9dd.png)![Dashboard Hub Dataplane migration report output preview](/cms_trial/assets/bf3fb2cf-b64b-4e3f-8b67-c664a3749ef9.png)
+Image — asset pipeline pending  
+Dashboard Hub Dataplane migration report details
+
+Image — asset pipeline pending  
+Dashboard Hub Dataplane migration report output preview
 
 ## Run the migration
 

@@ -33,9 +33,9 @@ Task structure is created by organizing tasks within a box into a tree hierarchy
 
 | **Task structure can be viewed in:** |
 | --- |
-| Gantt module | Screenshot shows the Gantt module. Task structure is highlighted with a blue frame. |
-| Scope module | Screenshot shows the Scope module. Task structure is highlighted with a blue frame. |
-| Board module | Screenshot shows the Board module. Task structure is highlighted with a blue frame. |
+| Gantt module | Image — asset pipeline pending Screenshot shows the Gantt module. Task structure is highlighted with a blue frame. |
+| Scope module | Image — asset pipeline pending Screenshot shows the Scope module. Task structure is highlighted with a blue frame. |
+| Board module | Image — asset pipeline pending Screenshot shows the Board module. Task structure is highlighted with a blue frame. |
 
 ### Is the task structure the same for all users?
 
@@ -88,8 +88,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Task structure**. image-20250327-084049.png | For a box type (all boxes of a given type), you can configure:   - Default task structure - Advanced configuration |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Task structure**. image-20250327-084155.png | For a particular box, you can configure:   - Box task structure - Advanced configuration |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Task structure**.  Image — asset pipeline pending image-20250327-084049.png | For a box type (all boxes of a given type), you can configure:   - Default task structure - Advanced configuration |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Task structure**.  Image — asset pipeline pending image-20250327-084155.png | For a particular box, you can configure:   - Box task structure - Advanced configuration |
 
 **Who can manage structure builders:**
 
@@ -117,7 +117,8 @@ To set the default scheduling mode for the box type:
 3. On the Administration page, click a box type name to open its settings.
 4. On the box type configuration page, go to **Tasks** > **Task structure**.
 
-![Box type configuration page.](/cms_trial/assets/9e4403df-7db3-4b70-896f-aff1237baceb.png)
+Image — asset pipeline pending  
+Box type configuration page.
 
 The default task structure in Program and Classic types of boxes is set to **Project** > **Epic** > **Sub-task**; in other boxes, the default task structure is set to **Epic** > **Sub-task**.
 
@@ -137,7 +138,8 @@ Clear the changes that were manually made to the task structure.
 
 The structure that was based on the structure builders is not affected.
 
-![image-20240313-150615.png](/cms_trial/assets/1e601ce1-e042-4a68-9d1a-0ce0ebafe570.png)
+Image — asset pipeline pending  
+image-20240313-150615.png
 
 **Trello structure builders**
 
@@ -190,9 +192,9 @@ Task structure is created by organizing tasks within a box into a tree hierarchy
 
 | **Task structure can be viewed in:** |
 | --- |
-| Gantt module | Screenshot shows the Gantt module. Task structure is highlighted with a blue frame. |
-| Scope module | Screenshot shows the Scope module. Task structure is highlighted with a blue frame. |
-| Board module | Screenshot shows the Board module. Task structure is highlighted with a blue frame. |
+| Gantt module | Image — asset pipeline pending Screenshot shows the Gantt module. Task structure is highlighted with a blue frame. |
+| Scope module | Image — asset pipeline pending Screenshot shows the Scope module. Task structure is highlighted with a blue frame. |
+| Board module | Image — asset pipeline pending Screenshot shows the Board module. Task structure is highlighted with a blue frame. |
 
 ### Is the task structure the same for all users?
 
@@ -245,8 +247,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Task structure**. image-20250327-084049.png | For a box type (all boxes of a given type), you can configure:   - Default task structure - Advanced configuration |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Task structure**. image-20250327-084155.png | For a particular box, you can configure:   - Box task structure - Advanced configuration |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Task structure**.  Image — asset pipeline pending image-20250327-084049.png | For a box type (all boxes of a given type), you can configure:   - Default task structure - Advanced configuration |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Task structure**.  Image — asset pipeline pending image-20250327-084155.png | For a particular box, you can configure:   - Box task structure - Advanced configuration |
 
 **Who can manage structure builders:**
 
@@ -274,7 +276,8 @@ To set the default scheduling mode for the box type:
 3. On the Administration page, click a box type name to open its settings.
 4. On the box type configuration page, go to **Tasks** > **Task structure**.
 
-![Box type configuration page.](/cms_trial/assets/9e4403df-7db3-4b70-896f-aff1237baceb.png)
+Image — asset pipeline pending  
+Box type configuration page.
 
 The default task structure in Program and Classic types of boxes is set to **Project** > **Epic** > **Sub-task**; in other boxes, the default task structure is set to **Epic** > **Sub-task**.
 
@@ -294,7 +297,8 @@ Clear the changes that were manually made to the task structure.
 
 The structure that was based on the structure builders is not affected.
 
-![image-20240313-150615.png](/cms_trial/assets/1e601ce1-e042-4a68-9d1a-0ce0ebafe570.png)
+Image — asset pipeline pending  
+image-20240313-150615.png
 
 **Trello structure builders**
 

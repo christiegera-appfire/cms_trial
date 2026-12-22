@@ -35,12 +35,14 @@ To address the use cases above, you just need to upload a file with the desired 
 2. On the *Analyze*page, click the **Bulk transformations**button on the top right.
 3. To resolve problems with unknown users or to change the default user information, click the **Download map**button at the top right. You will get a JSON file with the default mapping of all configuration elements in the deployment, including users.
 
-   ![DownloadMapButton.png](/cms_trial/assets/f547d8af-9657-4276-8ea0-7f5602131d7a.png)
+   Image — asset pipeline pending  
+   DownloadMapButton.png
 4. Modify the JSON file to correct missing or invalid email addresses. Also, to map several server users to a single Jira Cloud account, change their email addresses to match the email address of that Jira Cloud user. [Check the guidelines about customizing mapping](/cms_trial/space/CMJC/759988316/Guidelines+to+customize+the+configuration+mapping/).
 5. Click **Bulk transformations**, upload the JSON file with the changes, and click **Confirm**.  
    The video below shows how to upload and apply transformations from a JSON file.
 
-   ![UploadingJSON.mp4](/cms_trial/assets/eeae956d-9696-4ba5-9d9b-5410e38c8577.mp4)
+   Image — asset pipeline pending  
+   UploadingJSON.mp4
 6. After you finish updating the user mapping, click **Deploy** to continue the deployment.
 
 After you click **Confirm** on the *Bulk transformations* window, the CMJ Cloud performs a new analysis of the deployed configuration and applies the transformations from the file.

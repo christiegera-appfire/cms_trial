@@ -14,7 +14,8 @@ To see a list of active and finished poker games:
 2. The **Active games** and **Finished games** sections are displayed on the page.
 3. You can also check the following information: **Poker game name**, **Issues to prioritize**, **Poker admin**, **Created at**.
 
-![Screenshot of active and finished poker games in the Priorities module.](/cms_trial/assets/281cb62c-2ff8-440a-a1b6-4959301e0c4a.png)
+Image — asset pipeline pending  
+Screenshot of active and finished poker games in the Priorities module.
 
 ### Active games
 
@@ -24,7 +25,8 @@ The following actions are available on active games:
 - **Invite** - if you want to let others in.
 - **Delete game** - if you want to permanently delete an active game with its progress.
 
-![Screenshot of available actions on active games in the Priorities module.](/cms_trial/assets/4b065492-f7f8-40da-9835-201423d5f0f9.png)
+Image — asset pipeline pending  
+Screenshot of available actions on active games in the Priorities module.
 
 ### Finished games
 
@@ -33,4 +35,5 @@ The following actions are available on finished games:
 - **See report** - if you want to display a report.
 - **Delete game** - if you want to permanently delete a finished game with its progress.
 
-![priorities-module-poker-finished-games-actions.png](/cms_trial/assets/217e679e-2a4b-4774-9805-be4798b61715.png)
+Image — asset pipeline pending  
+priorities-module-poker-finished-games-actions.png

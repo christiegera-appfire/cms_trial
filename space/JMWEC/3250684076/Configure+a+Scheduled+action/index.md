@@ -2,7 +2,8 @@
 
 ## Configure a Scheduled Action
 
-![JMWE Cloud Scheduled Action editor](/cms_trial/assets/8f54696c-bcd6-416c-83fd-07d7938ac0b3.png)
+Image — asset pipeline pending  
+JMWE Cloud Scheduled Action editor
 
 When you create or edit a Scheduled Action, the Scheduled Action Editor will open (Figure 1, right). The Scheduled Action Editor uses the [JMWE Automation Rule Builder](/cms_trial/space/JMWEC/768573574/JMWE+Automation+Rule+Builder/), consisting of two side-by-side panels; the left panel has buttons for selecting each configuration category (e.g. **When** for the Scheduled Action schedule), and the right panel includes specific configuration options for the selected category.
 
@@ -43,7 +44,8 @@ The available values for the **Schedule** will change based on the increment tha
    1. Hours are set using a 24 hour clock.
    2. Multiple hours or minute values can be selected. For example, to run an action every day at 6 AM and 3 PM every day, set the field as pictured below.
 
-      ![JMWE for Jira Cloud scheduled action settings configured to run at multiple times daily.](/cms_trial/assets/09611463-039e-4c43-b8f4-da5c7c57532d.png)
+      Image — asset pipeline pending  
+      JMWE for Jira Cloud scheduled action settings configured to run at multiple times daily.
 3. **Day of the Week** - *Available when the increment is set to* ***week****.* Set the day or days of the week (Monday through Sunday) when the action will run.
 4. **Day of the Month** - *Available when the increment is set to* ***month*** *or* ***year****.* Set the date or dates of the month when the action will run.   
    ⚠️ **Please note**, the default value for this field is ‘Every day of the month’. To set this field back to the default value, deselect all of the specific dates.
@@ -52,7 +54,8 @@ The available values for the **Schedule** will change based on the increment tha
 
 ## Target issues
 
-![Scheduled Action Target Issues configuration screen](/cms_trial/assets/b2b3e7d7-9aa4-4924-bee8-c9901eaea37c.png)
+Image — asset pipeline pending  
+Scheduled Action Target Issues configuration screen
 
 Target issues for the Scheduled Action are determined by a JQL search that returns the issue or issues on which the action should run. For more information on creating JQL queries, see [Constructing JQL Queries](https://support.atlassian.com/jira-software-cloud/docs/what-is-advanced-searching-in-jira-cloud/#Advancedsearching-ConstructingJQLqueries).
 
@@ -99,7 +102,8 @@ If you select any option other than **Run as add-on user**, so that the assignme
 
 ## Post functions
 
-![JMWE for Jira Cloud scheduled action post functions with options for setting issue creator.](/cms_trial/assets/24302b10-d94f-41f4-ad8f-8f602d629be2.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud scheduled action post functions with options for setting issue creator.
 
 For each issue returned by the JQL search (detailed above), the configured post functions will run *in the order in which they are listed*.
 

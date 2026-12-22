@@ -19,7 +19,8 @@ Before comparing snapshots:
 1. In your Jira Cloud site, go to **Apps > Configuration Manager > Snapshots**.
 2. Start a comparison by opening the snapshot summary screen and selecting the **Comparison** tab.
 
-   ![Comparison Empty View.png](/cms_trial/assets/31f1239f-e50d-433a-97bf-40d0fbaeb7b7.png)
+   Image — asset pipeline pending  
+   Comparison Empty View.png
 3. Select the source snapshot version and the destination snapshot version.
 4. Click **Compare** to start the comparison.
 
@@ -31,7 +32,8 @@ Before comparing snapshots:
    - **Different** – Configuration objects that exist in both versions but contain differences.
    - **Identical** – Configuration objects that are unchanged between versions.
 
-![Comparison Analysis View.png](/cms_trial/assets/cfa55f47-a8ce-4f97-8fdd-b21ccd5e4cb6.png)
+Image — asset pipeline pending  
+Comparison Analysis View.png
 
 1. Select a category or configuration object to view detailed information.
 
@@ -46,13 +48,15 @@ Displays information about the selected configuration object:
 - If the element exists in both snapshot versions, CMJ shows information from both the source and destination versions.
 - If the element exists in only one version, CMJ shows information only for the available version.
 
-![Comparison-Overview.png](/cms_trial/assets/e0294868-fbae-4009-847a-94c744ccaac3.png)
+Image — asset pipeline pending  
+Comparison-Overview.png
 
 #### Differences
 
 Displays the differences detected between the source and destination versions of the selected configuration object and its sub-elements.
 
-![Comparison Differences.png](/cms_trial/assets/6d4e4535-31eb-456a-808d-ea606b005338.png)
+Image — asset pipeline pending  
+Comparison Differences.png
 
 ### Manage a comparison
 
@@ -63,4 +67,5 @@ While viewing a comparison, you can:
 3. Use the **Compared to** drop-down menu to select a different destination snapshot version.
 4. Click **New Comparison** to run a comparison against the newly selected version.
 
-![Comparison-Options.png](/cms_trial/assets/69b022d0-9246-409d-bad3-64ebeac52b66.png)
+Image — asset pipeline pending  
+Comparison-Options.png

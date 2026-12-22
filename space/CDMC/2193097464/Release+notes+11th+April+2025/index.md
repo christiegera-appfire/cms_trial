@@ -12,7 +12,8 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 Labels are used to determine which workflows apply to specific pages. Previously, any user could remove these labels, potentially causing pages to lose their assigned workflows. To address this, we’ve updated the behavior so only admins can remove any workflow labels, ensuring better control and stability of workflow assignments.
 
-![Comala release notes April 2025 feature update](/cms_trial/assets/fa4c13d7-26cf-4cf2-aa57-581c0976a287.png)
+Image — asset pipeline pending  
+Comala release notes April 2025 feature update
 
 ## Bug Fixes
 

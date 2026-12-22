@@ -104,15 +104,18 @@ After migrating to Jira Cloud, scripts often require bulk changes. A common task
 
 1. In the SIL Manager, right-click the **silprograms** folder, then click **Download**.
 
-   ![This screenshot shows the expanded actions menu for the silprograms folder.](/cms_trial/assets/5afa5d2d-5368-4081-bbb2-de5e9c2645aa.png)
+   Image — asset pipeline pending  
+   This screenshot shows the expanded actions menu for the silprograms folder.
 2. Extract the downloaded zip file and open it in a tool such as [VS Code](https://code.visualstudio.com/).
 3. Use find and replace features to search and update all files in the selected folder.
 
-   ![This screenshot shows the Find and Replace menus available from the Edit drop-down in VS Code.](/cms_trial/assets/adffbfb6-a10e-41a7-9843-1b572a3cfe52.png)
+   Image — asset pipeline pending  
+   This screenshot shows the Find and Replace menus available from the Edit drop-down in VS Code.
 4. Compress (zip) the updated files.
 5. Go back to Power Scripts and navigate to the **Self Help** > **Backup/Restore** tab.
 6. Next, upload the zip file you saved.
 
-![Power Scripts for Jira Cloud gadget parameter input](/cms_trial/assets/0197bbfd-e5cf-4ddd-a883-0ff5a0cdbda6.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud gadget parameter input
 
 Uploading the zip file will replace ALL files in the **silprograms** folder.

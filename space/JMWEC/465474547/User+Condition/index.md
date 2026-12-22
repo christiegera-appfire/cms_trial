@@ -4,7 +4,8 @@ A workflow condition that lets you hide/show a particular transition from the li
 
 When you add this condition to a transition, the transition will be available only if the configured user(s) satisfy the configured criteria.
 
-![JMWE for Jira Cloud user condition configuration with user selection criteria](/cms_trial/assets/a0b07715-0739-4511-b2db-2def695bdcd2.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud user condition configuration with user selection criteria
 
 **To add a 'User Condition' to a transition:**
 

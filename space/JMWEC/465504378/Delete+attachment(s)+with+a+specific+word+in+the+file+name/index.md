@@ -20,7 +20,8 @@ This article provides the code snippet to delete attachment(s) that have a speci
 
 The above template deletes the attachment(s) that contain the word `test` in the filename (modify `test` in line #2 with your desired text)
 
-![JMWE for Jira Cloud attachment deletion configuration with filename filtering](/cms_trial/assets/3308e2de-8a3e-4fae-8657-aeef65ce9126.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud attachment deletion configuration with filename filtering
 
 If this post-function is added on the create transition, select the checkbox *“Delay the execution of this post-function”* under *“Delayed execution”* and select a delay of 3 seconds.
 

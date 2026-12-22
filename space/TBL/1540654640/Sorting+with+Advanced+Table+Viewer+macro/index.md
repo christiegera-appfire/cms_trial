@@ -16,7 +16,8 @@ You need edit permissions to access the setup mode.
 - Edit the macro to open the setup mode. Refer to [Setup the Advanced Table Viewer macro features](/cms_trial/space/TBL/1765147138/Set+up+the+Advanced+Table+Viewer+macro+features/).
 - The macro enables the sort feature by default when you insert it for the first time.
 
-  ![Sort is enabled by default](/cms_trial/assets/5cc8ae3c-a03c-4538-b5ef-5d5f70b066c3.jpg)
+  Image — asset pipeline pending  
+  Sort is enabled by default
 - To disable sorting, click the Sort icon (▢).
 - Click **Save**.
 
@@ -31,7 +32,8 @@ You need edit permissions to access the setup mode.
 - The table rows reorder based on the sorted column. For example, the **Item** column is sorted in ascending order.
 - Click **Save**. The macro saves the sort configuration set in macro setup mode as the default for every refresh of the Confluence page.
 
-  ![Advanced Tables Item column sorted in ascending order](/cms_trial/assets/d6aa2e20-72ab-4e04-b8a5-c7e3feb3fdf3.jpg)
+  Image — asset pipeline pending  
+  Advanced Tables Item column sorted in ascending order
 
 If you disable the sort feature in macro setup mode, it is unavailable in both the edit and view mode of the Confluence page.
 
@@ -40,4 +42,5 @@ If you disable the sort feature in macro setup mode, it is unavailable in both t
 - Once sort is enabled, you can sort the columns in Confluence page edit, view, and full-screen mode.
 - For example, in the page view mode, the column **Tax** is sorted in descending order.
 
-  ![sort columns in Page view mode](/cms_trial/assets/fa7f48f6-f7f4-4bd2-baab-ce3e28e56d1f.jpg)
+  Image — asset pipeline pending  
+  sort columns in Page view mode

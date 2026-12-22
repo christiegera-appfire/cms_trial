@@ -21,7 +21,11 @@ Download: ▢
 6. Repeat authorization with the Timetracker Reporting API token for all other queries that you see in the Queries & Connections window
 7. Now you will see your data has loaded
 
-![FAQ_Find_Users_Not_Track_Time.png](/cms_trial/assets/3e09eca3-1db0-4662-8291-dfb2a627c2ed.png)![FAQ_Find_Users_Not_Track_Time_1.png](/cms_trial/assets/f3c55cee-391e-4999-9458-1d401191007b.png)
+Image — asset pipeline pending  
+FAQ\_Find\_Users\_Not\_Track\_Time.png
+
+Image — asset pipeline pending  
+FAQ\_Find\_Users\_Not\_Track\_Time\_1.png
 
 ## Work items without tracked time
 
@@ -37,4 +41,8 @@ Download: ▢
 5. Authorize your Timetracker API connection by using the Timetracker Reporting API token by choosing Basic authentication, and pasting the token value into the password field. The username field should be left blank.
 6. Now you will see your data has loaded
 
-![FAQ_Find_Users_Not_Track_Time_Instructions_1.png](/cms_trial/assets/e3d132b8-8afd-4046-90d3-ce9213b6e529.png)![FAQ_Find_Users_Not_Track_Time_Instructions_2.png](/cms_trial/assets/359ca099-d31e-4b7e-8c72-f1b6eb1a6eb8.png)
+Image — asset pipeline pending  
+FAQ\_Find\_Users\_Not\_Track\_Time\_Instructions\_1.png
+
+Image — asset pipeline pending  
+FAQ\_Find\_Users\_Not\_Track\_Time\_Instructions\_2.png

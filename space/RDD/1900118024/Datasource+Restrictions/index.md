@@ -9,7 +9,8 @@ Learn how to fine-tune your instance to have the best performance, based on your
 Control where your data comes from with three levels of restriction: **Disabled** (no restrictions), **Internal Only** (block all external sources), and **Allowlist** (permit only approved domains).  
 Ideal for securing data access in environments that require strict control over external connections.
 
-![Dashboard Hub datasource allowlist setting](/cms_trial/assets/419a9a4b-b44a-445b-b203-1cd87c440dd0.png)
+Image — asset pipeline pending  
+Dashboard Hub datasource allowlist setting
 
 Read everything you need to know in the dedicated page: [Configure Datasource Allowlist Settings](/cms_trial/space/RDD/1687716085/Configure+Datasource+Allowlist+Settings/)
 
@@ -17,7 +18,8 @@ Read everything you need to know in the dedicated page: [Configure Datasource Al
 
 Control who can create datasources across your organization. Restrict creation to specific users or groups to prevent unauthorized connections. Ideal for maintaining **governance and reducing the risk of exposing sensitive data.**
 
-![Dashboard Hub restrict datasource creation setting](/cms_trial/assets/16e7d854-5167-4b30-a883-a37975eda0c5.png)
+Image — asset pipeline pending  
+Dashboard Hub restrict datasource creation setting
 
 Read everything you need to know in the dedicated page: [Manage Restrictions on Datasource Creation](/cms_trial/space/RDD/1798045983/Manage+Restrictions+on+Datasource+Creation/)
 

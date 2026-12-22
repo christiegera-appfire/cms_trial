@@ -6,7 +6,8 @@ We already displayed the workload of developers in terms of pull requests to be 
 
 This gadget displays the authors of open pull requests, in a leaderboard layout, and each avatar is clickable. When you click on one of the authors, you’ll be redirected to Bitbucket to see the summary of the open pull requests of that person.
 
-![Dashboard Hub Open Pull Requests by Author chart preview](/cms_trial/assets/72caeee4-d1ea-4fbf-9028-72358ec06edc.png)
+Image — asset pipeline pending  
+Dashboard Hub Open Pull Requests by Author chart preview
 
 ## Configuration
 

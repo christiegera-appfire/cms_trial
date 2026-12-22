@@ -4,7 +4,8 @@
 
 Ensure continuous integration and delivery, integration, automation, and deployment; track last deployments, critical incidents, or who is on-call duty when an alert or a service is down, and much more. Elevate your data game with nearly 100 metrics, pre-built templates, and 12+ integrations.
 
-![Dashboard Hub Monitor data for continuous deployment dashboard preview](/cms_trial/assets/b156a127-713c-4b86-85ae-4c6461a447ff.png)
+Image — asset pipeline pending  
+Dashboard Hub Monitor data for continuous deployment dashboard preview
 
 ## Benefits of advanced data visualization
 

@@ -10,7 +10,8 @@ Once a project is underway, the Financials module continuously tracks your spend
 
 Here, you can find the formulas used for the cost calculations in the [Financials module](https://appfire.atlassian.net/wiki/spaces/SPM/pages/2269806655).
 
-![cost-calculation.png](/cms_trial/assets/df06933c-c706-460d-b6d6-90b2af8f42d5.png)
+Image — asset pipeline pending  
+cost-calculation.png
 
 ### Total cost
 
@@ -41,20 +42,24 @@ You can view the actual cost for each individual Jira issue. This provides a gra
 1. Choose an initiative from the box switcher.
 2. You can see actual cost for each task in initiative in the Work costs breakdown table:
 
-![task-actual-cost.png](/cms_trial/assets/f3be3cd2-c12f-4268-8aaa-b97e72d5c156.png)
+Image — asset pipeline pending  
+task-actual-cost.png
 
 ### Box level
 
 All actual costs from tasks within a box are automatically rolled up to show the total actual cost for that entire box:
 
-![actual-cost-initiative.png](/cms_trial/assets/f61076a4-cb41-4989-998a-4e984c205a20.png)
+Image — asset pipeline pending  
+actual-cost-initiative.png
 
 You can also check a box actual cost in portfolio’s Initiatives costs and budgets table:
 
-![box-cost-initiatives.png](/cms_trial/assets/00d8d95e-b888-4130-aeff-413e08345748.png)
+Image — asset pipeline pending  
+box-cost-initiatives.png
 
 ### Portfolio level
 
 This aggregation continues up the hierarchy. By opening a higher-level box (like portfolio), you can see the total actual cost for all the projects contained within it, offering a top-level financial summary.
 
-![portfolio-level-actual cos.png](/cms_trial/assets/3ba6a964-3fa3-4cb9-82e0-6eb620682b9c.png)
+Image — asset pipeline pending  
+portfolio-level-actual cos.png

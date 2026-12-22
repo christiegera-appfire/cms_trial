@@ -40,11 +40,13 @@ To see markers in the Gantt and Overview modules, you need to enable them first:
 2. Click the **More actions** **…** button in the top right corner.
 3. Activate the **Markers** option.
 
-![Screenshot of the Gantt's timeline when markers are enabled.](/cms_trial/assets/a279380f-ad30-4d74-9d4e-cbf594495130.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt's timeline when markers are enabled.
 
 Click on the marker to expand it, or mouse over it to display additional information:
 
-![Screenshot of expanded information about a marker.](/cms_trial/assets/ff4c65bc-93e8-48d9-a274-dad99993de00.png)
+Image — asset pipeline pending  
+Screenshot of expanded information about a marker.
 
 ### Inherited markers
 
@@ -52,13 +54,15 @@ Sub-boxes inherit markers so that all important dates are visible to users.
 
 However, if you create a marker when working with a sub-box will not show in the upper-level box.
 
-![Screenshot of the Gantt's timeline with inherited markers.](/cms_trial/assets/3311c6e9-e3c6-414d-a3b0-6d9ae0f7eebc.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt's timeline with inherited markers.
 
 ### Current date marker
 
 The current date is indicated with a purple marker, which you cannot edit. It's graphically represented by a circle outline with a dot at the center.
 
-![Screenshot of the Gantt's timeline with a purple marker indicating the current date.](/cms_trial/assets/5fad8ef0-cf5e-4ae2-9602-63c731cafbe8.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt's timeline with a purple marker indicating the current date.
 
 ## Add custom markers
 
@@ -85,7 +89,8 @@ To add a new marker in the Gantt module:
    4. Change the color (optional).
 5. When ready, click **Create**.
 
-![Screenshot of the Gantt's timeline when creating a new marker.](/cms_trial/assets/e7fd4995-3f63-4827-8f81-c2745a097fb6.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt's timeline when creating a new marker.
 
 ### Board and Objectives modules
 
@@ -101,7 +106,8 @@ To add a new marker in the Board/Objectives module:
    4. Change the color (optional).
 4. When ready, click **Create**.
 
-![Screenshot of the Board module when creating a new marker.](/cms_trial/assets/b59f888d-429e-4cea-b398-405f53ad10b6.png)
+Image — asset pipeline pending  
+Screenshot of the Board module when creating a new marker.
 
 ### Overview module
 
@@ -117,7 +123,8 @@ To add a new marker in the Overview module:
    4. Change the color (optional).
 4. When ready, click **Create**.
 
-![Screenshot of the Overview module when creating a new marker.](/cms_trial/assets/3eeada41-21a9-4b5f-a986-35ebbac8e8c8.png)
+Image — asset pipeline pending  
+Screenshot of the Overview module when creating a new marker.
 
 ## Actions on markers
 
@@ -125,9 +132,9 @@ The table presents the actions you can perform on markers in BigPicture.
 
 | **Action** | **Description** |
 | --- | --- |
-| Mouse over a marker | Display marker details (date, name, and description): Screenshot of the marker's details. |
-| All markers for the same date | Click the number to expand a list of all markers created on the same date.  A list with own and inherited markers appears: Screenshot of the list with all markers. |
-| Move on top | Change the order of own markers displayed: Screenshot of moving a marker on top. |
-| Left-click on a marker | Unfold or collapse a marker: Recording of unfolding and collapsing a marker on the Gantt's timeline. |
-| Right-click on a marker | Expand a list with the following actions:   - Edit an existing marker - Show markers list (own markers - editable and inherited markers - uneditable) - Expand all markers - Collapse all markers - Add a new marker - Delete a marker  Screenshot of right-clicking on a marker. |
-| Double-click on a marker | Double-click to open and edit the marker: Screenshot of double-clicking on a marker. |
+| Mouse over a marker | Display marker details (date, name, and description):  Image — asset pipeline pending Screenshot of the marker's details. |
+| All markers for the same date | Click the number to expand a list of all markers created on the same date.  A list with own and inherited markers appears:  Image — asset pipeline pending Screenshot of the list with all markers. |
+| Move on top | Change the order of own markers displayed:  Image — asset pipeline pending Screenshot of moving a marker on top. |
+| Left-click on a marker | Unfold or collapse a marker:  Image — asset pipeline pending Recording of unfolding and collapsing a marker on the Gantt's timeline. |
+| Right-click on a marker | Expand a list with the following actions:   - Edit an existing marker - Show markers list (own markers - editable and inherited markers - uneditable) - Expand all markers - Collapse all markers - Add a new marker - Delete a marker   Image — asset pipeline pending Screenshot of right-clicking on a marker. |
+| Double-click on a marker | Double-click to open and edit the marker:  Image — asset pipeline pending Screenshot of double-clicking on a marker. |

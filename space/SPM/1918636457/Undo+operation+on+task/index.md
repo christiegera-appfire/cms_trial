@@ -22,7 +22,7 @@ To undo an action, you can use the keyboard shortcut: ctrl/cmd + z or click the 
 
 | **Gantt module (live mode)** | **Gantt module (scenario mode)** | **Board module** | **Resources module (scenario mode)** |
 | --- | --- | --- | --- |
-| Undo button in the live mode in the gantt module. | Undo button in the scenario mode in the gantt module. | Undo button in the board module. | Undo button in the scenario mode in the resources module. |
+| Image — asset pipeline pending Undo button in the live mode in the gantt module. | Image — asset pipeline pending Undo button in the scenario mode in the gantt module. | Image — asset pipeline pending Undo button in the board module. | Image — asset pipeline pending Undo button in the scenario mode in the resources module. |
 
 The Undo button is grayed out by default. It becomes available when the user performs an operation that can be undone. Performing an undo operation or reloading the page makes the Undo button grayed out again.
 
@@ -34,7 +34,8 @@ If the last operation cannot be undone after pressing the Undo button (because s
 
 In other cases, the confirmation screen shows the issue Key, a summary of the operation, the action owner, and the date and time of the operation. This screen doesn’t appear for actions undone in the scenario mode.
 
-![Undo action confirmation screen.](/cms_trial/assets/11ea7c7a-5483-4907-a956-63969d1d4341.png)
+Image — asset pipeline pending  
+Undo action confirmation screen.
 
 ## Undo action in the scenario mode
 

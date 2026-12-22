@@ -20,7 +20,8 @@ Foxly admins can use the Default Prioritization Values feature to customize issu
 
 When all template metrics have default values, the app automatically calculates the priority score and positions the issue within the priority table based on the score and chosen sorting method.
 
-![Default prioritization values configuration screen](/cms_trial/assets/e67480c1-452b-4fa3-acd9-c9afcb95569f.png)
+Image — asset pipeline pending  
+Default prioritization values configuration screen
 
 This feature offers several advantages:
 
@@ -32,7 +33,8 @@ This feature offers several advantages:
 
 Flagged issues in Foxly now behave consistently with Jira's backlog experience.
 
-![Flagged issues displayed in the Foxly priority table](/cms_trial/assets/494e04d7-794f-4219-907d-39061972d364.png)
+Image — asset pipeline pending  
+Flagged issues displayed in the Foxly priority table
 
 ---
 

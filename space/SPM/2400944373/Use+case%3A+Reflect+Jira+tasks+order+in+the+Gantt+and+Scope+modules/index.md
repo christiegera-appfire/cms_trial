@@ -23,7 +23,8 @@ globally This operation will affect the tasks for all users of a given box.
 
 The video presents how to restore the Jira tasks order.
 
-![Video of restoring the Jira tasks order in the Gantt module.](/cms_trial/assets/12f8bd45-6bbf-4a4e-99ba-bd9a7eb7123f.mp4)
+Image — asset pipeline pending  
+Video of restoring the Jira tasks order in the Gantt module.
 
 ## Expected outcomes
 

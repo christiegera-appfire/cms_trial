@@ -8,7 +8,8 @@ When you try to create a Jira work item from the Jira Issues (NextGen) Lightning
 - The **Create** button remains unclickable.
 - In some Salesforce instances, you might see a **Component Error** message.
 
-![Connector for Salesforce & Jira Create Issue dialog showing empty fields and unclickable Create button](/cms_trial/assets/255e9f6f-a932-42d4-b177-09d9f7d36753.png)
+Image — asset pipeline pending  
+Connector for Salesforce & Jira Create Issue dialog showing empty fields and unclickable Create button
 
 ## Reason
 
@@ -29,4 +30,5 @@ To solve the issue, you have two options to get things working again:
 
    - Restore the missing field in Salesforce
 
-![Connector for Salesforce & Jira mapping configuration showing field removal option](/cms_trial/assets/335e3b63-639f-45d8-b63e-aefa49d17fed.png)
+Image — asset pipeline pending  
+Connector for Salesforce & Jira mapping configuration showing field removal option

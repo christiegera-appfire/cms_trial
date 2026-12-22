@@ -15,17 +15,21 @@ Here's how to reauthorize the connection:
 1. Log into your Jira.
 2. In Jira > **Salesforce** > **Connections** > locate your connection > click **Revoke Access** then click **Revoke** to confirm.
 
-   ![Jira Connections page showing Revoke Access button for a connection.](/cms_trial/assets/ccdf45dd-ee23-4c29-81b7-cad29c06dbb5.png)
+   Image — asset pipeline pending  
+   Jira Connections page showing Revoke Access button for a connection.
 3. Click **Authorize**.
 
-   ![Authorize button in Connector for Salesforce and Jira (Cloud) settings.](/cms_trial/assets/c0971e61-bd0e-4662-9d8d-c93d8a86abcf.png)
+   Image — asset pipeline pending  
+   Authorize button in Connector for Salesforce and Jira (Cloud) settings.
 4. Select the environment type of your Salesforce instance, either **Production** or **Sandbox**.  
    Then click **Authorize** to authorize the connection.
 
-   ![Connector for Salesforce and Jira dialog to select Production or Sandbox environment and authorize.](/cms_trial/assets/a8379588-e4f8-4a5c-922c-3c2fb0e6f727.png)
+   Image — asset pipeline pending  
+   Connector for Salesforce and Jira dialog to select Production or Sandbox environment and authorize.
 
    If you're not logged into Salesforce, the browser will load a new page and prompt you to enter your Salesforce credentials.
 5. If the authorization was successful, the **Status** will change to **Authorized**.
 
-   ![Connector for Salesforce and Jira connection status displayed as Authorized.](/cms_trial/assets/b012d1dc-db0f-40c1-a8ea-79735d0505a0.png)
+   Image — asset pipeline pending  
+   Connector for Salesforce and Jira connection status displayed as Authorized.
 6. After the connection is successfully authorized in Jira, [follow the steps in this page](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/470754678/Setting+up+a+connection+to+Jira) to update the API Access Token in Salesforce.

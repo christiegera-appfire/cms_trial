@@ -4,7 +4,8 @@
 
 Migrating from Jira Data Center to Jira Cloud is not a single technical event. It is a structured process that starts with understanding your current environment, continues through careful preparation and validation, and extends into long-term Cloud governance.
 
-![Cloud Ready.png](/cms_trial/assets/d86c3438-978a-41c0-8630-993013347e71.png)
+Image — asset pipeline pending  
+Cloud Ready.png
 
 This guide brings together all migration-related use cases where **Configuration Manager for Jira**, **Power Admin for Jira**, and **Integrity Check for Jira** add value. It is intended to act as a single reference point for customers, partners, and support teams involved in the Cloud Ready program.
 

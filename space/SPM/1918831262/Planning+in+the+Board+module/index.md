@@ -12,7 +12,8 @@ Basic operations on tasks include:
 
 You can perform the above actions using drag and drop (except for adding tasks to the scope). Once you select the tasks and drag them, all the timebox areas where you can drop them will be highlighted. Read more about working with tasks on the Task multi-select page.
 
-![Screenshot of the Board module with the Backlog sidebar opened.](/cms_trial/assets/941f8dd6-f900-4d1a-9963-82ebf9964244.png)
+Image — asset pipeline pending  
+Screenshot of the Board module with the Backlog sidebar opened.
 
 ## Planning
 
@@ -20,7 +21,8 @@ Timeboxes define consecutive timeframes used for work planning. It helps to thin
 
 You can add tasks to timeboxes (e.g., program increment, iteration, stage, etc.) by a simple drag-and-drop action. You only need to drag a task from the backlog and drop it in the timebox you choose. You can freely move your tasks between timeboxes and the backlog:
 
-![Video of planning tasks in the Board module.](/cms_trial/assets/35a557d5-c825-4f41-9789-1713e22cdd25.mp4)
+Image — asset pipeline pending  
+Video of planning tasks in the Board module.
 
 If you synchronize your Board module with one of the task fields, you can also add your tasks to the board by simply editing the synchronized field. Just make sure all the tasks you want to plan are in the box's scope (scope definition).
 
@@ -34,11 +36,13 @@ You can also create timeboxes manually or create Timboxes from Jira boards auto
 
 When you assign a task to a box (for example, program increment), and it has children that are not assigned to any program increment, the parent task is still visible in the backlog, so the context of children is still visible:
 
-![Screenshot of moving tasks from the Backlog to the board.](/cms_trial/assets/e1945c00-5b65-4ac9-bd2f-685fc21755ed.png)
+Image — asset pipeline pending  
+Screenshot of moving tasks from the Backlog to the board.
 
 Once all the children have been assigned, the parent task is no longer visible in the backlog (unless you have selected the **Show already planned tasks** option).
 
-![Screenshot of the Show already planned tasks option in the Board module.](/cms_trial/assets/c5c86401-c790-4a9f-b936-63f3e74cc322.png)
+Image — asset pipeline pending  
+Screenshot of the Show already planned tasks option in the Board module.
 
 ## Bulk re-planning
 

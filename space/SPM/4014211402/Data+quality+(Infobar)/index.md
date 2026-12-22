@@ -13,7 +13,8 @@ The data quality scanner can also check your OKRs. To include them, enable the O
 
 To inspect all active tasks against built-in rules, go to the **Gantt module** > **Infobar** > **Data quality tab** and click the **Run data quality scan** button.
 
-![Data quality tab in the Gantt module.](/cms_trial/assets/b608f2af-fea6-4d84-9d55-91225a89595c.png)
+Image — asset pipeline pending  
+Data quality tab in the Gantt module.
 
 ## Scanning rules
 
@@ -25,25 +26,29 @@ Visit the [Data quality rules](https://appfire.atlassian.net/wiki/pages/createpa
 
 Verifies resource allocation and missing task dates.
 
-![Plan completeness scan results.](/cms_trial/assets/bc6157ae-d321-48dd-a85b-77ba7af35d32.png)
+Image — asset pipeline pending  
+Plan completeness scan results.
 
 #### Delivery risk
 
 Identifies sequence bottlenecks, expired milestones, and unmanaged scope carryover.
 
-![Delivery risk data scan results.](/cms_trial/assets/4ac32907-f0b8-404d-91b7-97262363fdf3.png)
+Image — asset pipeline pending  
+Delivery risk data scan results.
 
 #### Status/Progress consistency
 
 Ensures lifecycle states, resolution fields, and timeline dates remain logically synchronized across parent and child items.
 
-![Status and progress consustency data scan results.](/cms_trial/assets/29d4c57a-387f-4494-a5a9-9c4d4daa88e6.png)
+Image — asset pipeline pending  
+Status and progress consustency data scan results.
 
 ## Snipe to task
 
 Click the **Snipe to task** button next to the task in the Data Quality tab to highlight it on the task tree and on the Gatt timeline.
 
-![Snipe to task option.](/cms_trial/assets/6d767674-5036-49a1-98dd-d90bb93742df.png)
+Image — asset pipeline pending  
+Snipe to task option.
 
 Now, you can inspect the task causing the violation and fix the invalid data.
 
@@ -51,7 +56,8 @@ Now, you can inspect the task causing the violation and fix the invalid data.
 
 You can ignore individual warnings by marking them with the **Ignore warnings** status.
 
-![Ignore warnings icon.](/cms_trial/assets/b8977522-8cae-42c0-9ec0-8d0743452051.png)
+Image — asset pipeline pending  
+Ignore warnings icon.
 
 Hover over the cell next to the task and click the **Ignore warning** icon when it appears.
 

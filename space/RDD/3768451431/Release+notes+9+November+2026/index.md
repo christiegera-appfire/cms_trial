@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of the Dashboard H
 
 Insights is your guide to Dashboard Hub. It explains your data, suggests improvements, and answers your questions, right on your dashboard.
 
-![Example of dashboard insights in Dashboard Hub](/cms_trial/assets/c18f928e-64e4-4065-ad2d-b0ba3d723c97.png)
+Image — asset pipeline pending  
+Example of dashboard insights in Dashboard Hub
 
 - Spot trends, changes, and anything unusual, so you can act on problems early.
 - Get tips to improve your data visualizations.
@@ -21,7 +22,7 @@ Insights is your guide to Dashboard Hub. It explains your data, suggests improve
 
 This feature requires Dashboard Hub data to be hosted in the US region. See [Data residency](/cms_trial/space/RDD/146309741/Data+Residency+(Cloud)/) to learn more.
 
-See [Dashboard AI insights](/cms_trial/space/RDD/3683385641/Dashboard+AI+insights/) to learn more.
+See [Dashboard AI insights](https://appfire.atlassian.net/wiki/spaces/RDD/pages/3683385641) to learn more.
 
 ---
 

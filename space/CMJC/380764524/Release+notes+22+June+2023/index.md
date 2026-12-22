@@ -8,13 +8,15 @@ We are happy to announce the release of **Configuration Manager for Jira Cloud 2
 
 - [Bug fixes](#RESOLVED)
 
-![contentId-380764524](/cms_trial/assets/17030960-845a-4ba9-90a3-e93bfb4ab7d3.png)
+Image — asset pipeline pending  
+contentId-380764524
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-![contentId-380764524](/cms_trial/assets/ee154be3-f492-41b3-9863-1ed8d62d1004.png)
+Image — asset pipeline pending  
+contentId-380764524
 
 #### RESOLVED
 

@@ -19,7 +19,8 @@ Replace `10067` with the id of the desired field and `Item 3` with the option to
 
 With this, the option “Item 3” will be removed from the selected options (if it exists).
 
-![JMWE for Jira Cloud multiselect field configuration for option deselection](/cms_trial/assets/cf232a94-8ee1-4fd3-b213-a8225336dd69.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud multiselect field configuration for option deselection
 
 If this post-function is added on the create transition, select the checkbox *“Delay the execution of this post-function”* under *“Delayed execution”* and select a delay of 3 seconds.
 

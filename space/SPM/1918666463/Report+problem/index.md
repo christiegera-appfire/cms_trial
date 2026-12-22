@@ -92,11 +92,13 @@ This will create a separate bigpicture.log file for all logs from our app or com
 
 The log4.properties is located in "WEB-INF/classes/log4j.properties." You can find this path by going to your Jira Administration > System > Logging and profiling, and scrolling down to the "Default Loggers" section:
 
-![Logging-and-Profiling-BigPicture-demo.png](/cms_trial/assets/602cd049-5b15-4791-a3e0-ab981856403f.png)
+Image — asset pipeline pending  
+Logging-and-Profiling-BigPicture-demo.png
 
 You can further configure the granularity of the log file and choose the desired logging levels:
 
-![contentId-1918666463](/cms_trial/assets/78fc34fe-4a9b-4998-9b32-67fc2677c6aa.png)
+Image — asset pipeline pending  
+contentId-1918666463
 
 This is it. You've just set up a separate log file for BigPicture debug data.
 
@@ -112,13 +114,15 @@ If you are experiencing problems preventing our plugin from starting, please fol
 - Mark the logs with something like "Logs for BigPicture support". **This helps the team find the relevant logs easily so please do not skip this step**. Thank you 🙂
 - Find the "configure logging level for another package" link, click it, and set the "DEBUG" level for "com.softwareplant" package see the screenshot:
 
-![contentId-1918666463](/cms_trial/assets/0db7c257-3112-4a13-96f1-9d03dfb2ce2e.jpeg)
+Image — asset pipeline pending  
+contentId-1918666463
 
 - Try to reproduce the problem(depending on your specific case it can be reinstalling the plugin etc..) Our helpful Support staff will provide more detailed guidelines in that respect.
 - Download the log from: Jira Administration >> System >> Troubleshooting and support tools >> create support zip
 - Please consider limiting the log file according to the following guidelines:
 
-  ![contentId-1918666463](/cms_trial/assets/7ea36fab-7398-44aa-9f42-169adfde223b.jpeg)
+  Image — asset pipeline pending  
+  contentId-1918666463
 
 - Finally, attach the extracted file **along with the phrase you used for marking the logs and the date you created the support zip** so the team can analyse it.
 

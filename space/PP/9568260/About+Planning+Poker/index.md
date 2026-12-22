@@ -4,9 +4,10 @@
 
 Top-rated [Planning Poker](https://marketplace.atlassian.com/apps/1212495?tab=overview&utm_medium=app-overview&utm_source=hub.appfire.com&hosting=cloud) app that facilitates agile team discussion aimed at reaching accurate and consensus-based estimations. Thanks to native Jira integration, teams can easily select game backlog, invite participants, view and edit issue details and comments during the poker session, and save their estimates for the selected Jira fields.
 
-![contentId-9568260](/cms_trial/assets/5b2c842d-8196-4858-a465-122d1bb46a28.png)
+Image — asset pipeline pending  
+contentId-9568260
 
-| icon-feature-tools-blue-light.png **Improved estimation accuracy**  Agile Poker is a planning toolkit that includes four collaborative estimation methods for co-located and distributed teams. Based on the team's needs, experience, and backlog size, you can choose the best estimation method for you. | icon-feature-collaboration-blue-light.png **Distributed but together**  During the sessions, team members can voice their estimates unbiasedly and collaborate during group discussions to reach a consensus and achieve more accurate estimates. | icon-feature-planning-poker-blue-light.png **Top notch estimation tools**  The app also provides advanced features to help form a balance between the speed of the estimation process and expected accuracy, including multi-field estimation, custom estimation values, reference work items, and more. |
+| Image — asset pipeline pending icon-feature-tools-blue-light.png  **Improved estimation accuracy**  Agile Poker is a planning toolkit that includes four collaborative estimation methods for co-located and distributed teams. Based on the team's needs, experience, and backlog size, you can choose the best estimation method for you. | Image — asset pipeline pending icon-feature-collaboration-blue-light.png  **Distributed but together**  During the sessions, team members can voice their estimates unbiasedly and collaborate during group discussions to reach a consensus and achieve more accurate estimates. | Image — asset pipeline pending icon-feature-planning-poker-blue-light.png  **Top notch estimation tools**  The app also provides advanced features to help form a balance between the speed of the estimation process and expected accuracy, including multi-field estimation, custom estimation values, reference work items, and more. |
 | --- | --- | --- |
 
 ---

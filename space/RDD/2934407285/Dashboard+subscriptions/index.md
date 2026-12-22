@@ -6,7 +6,8 @@ This page explains how to subscribe to a dashboard in Dashboard Hub Pro and Dash
 
 Subscriptions are automated, secure, and shareable point-in-time reports that reduce manual effort, improve reporting reliability, and ensure that all stakeholders reference the same data. Subscriptions work by setting a schedule to capture a static snapshot of a dashboard and sending it to selected users by email, making them especially useful for recurring reporting cycles such as end-of-sprint or end-of-month reviews.
 
-![Email notification containing a dashboard snapshot link, timestamp, and subscription details.](/cms_trial/assets/86ba15cd-474c-4d12-a585-edbd2cdd3cc4.png)
+Image — asset pipeline pending  
+Email notification containing a dashboard snapshot link, timestamp, and subscription details.
 
 ## Popular use cases
 
@@ -53,7 +54,8 @@ At the scheduled time, Dashboard Hub:
 
 1. In Dashboard Hub, open your dashboard and select **Share dashboard** > **Subscribe to dashboard**. The *Create* *subscription* page opens.
 
-   ![The Create subscription form in Dashboard Hub](/cms_trial/assets/861203b2-9f43-475c-a059-8f98568c2150.png)
+   Image — asset pipeline pending  
+   The Create subscription form in Dashboard Hub
 2. Create the schedule using one of the following options:
 
 | **Option** | **When to use** | **Additional settings** |
@@ -96,14 +98,16 @@ Use the Manage subscriptions feature to amend a specific dashboard schedule, upd
 
 The *My subscriptions* pagehelps you manage multiple subscriptions from one place. To go to My subscriptions, in the top bar of a dashboard, select **More actions** (**…**) > **My subscriptions**
 
-![The My subscriptions option highlighted in the More actions menu in Dashboard Hub](/cms_trial/assets/5e9e7247-a3b7-43c1-9e58-fa669c5cdfcb.png)
+Image — asset pipeline pending  
+The My subscriptions option highlighted in the More actions menu in Dashboard Hub
 
 *My subscriptions* provides the following:
 
 - Overview of all subscription details in a list including next scheduled date, recipients, and restrictions.
 - **Actions** menu for each subscription that includes options to unsubscribe, edit, or perform a manual run.
 
-![My subscriptions page in Dashboard Hub showing the options available in the Actions menu.](/cms_trial/assets/b4595e4b-f253-4476-954e-c213caacac98.png)
+Image — asset pipeline pending  
+My subscriptions page in Dashboard Hub showing the options available in the Actions menu.
 
 - **Edit**: Click **Edit** to open the *Manage subscription* page for a specific dashboard. This option is available only to the subscription editor.
 - **Run now**: Click **Run now** to generate an adhoc snapshot email outside of the defined schedule. This option is available only to the subscription editor.
@@ -116,4 +120,5 @@ Administrators can set password requirements for subscriptions in Global Setting
 1. Go to **App settings** > **Global Access Restrictions**.
 2. Click the **Require a password for email subscriptions** toggle to turn it on. The password requirement applies only to new subscriptions.
 
-   ![Dashboard Hub Global Settings](/cms_trial/assets/646559ff-c957-41b1-adfe-85d126883a14.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Global Settings

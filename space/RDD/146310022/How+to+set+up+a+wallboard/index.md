@@ -4,7 +4,8 @@
 
 A dashboard panel is a powerful resource in your daily routine, but it is also useful to so many others because it acts as an information radiator; critical, up-to-date information for your team, located where the team can see it, often on a large screen or TV.
 
-![Dashboard Hub How to set up a wallboard dashboard preview](/cms_trial/assets/9f8cf017-e2e7-47ce-a058-b441529f7a94.png)
+Image — asset pipeline pending  
+Dashboard Hub How to set up a wallboard dashboard preview
 
 Information radiator is a term coined by Alistair Cockburn to describe an information display that ‘radiates’ out information.
 
@@ -19,7 +20,8 @@ Wallboard mode is the default view that users have when accessing a dashboard us
 - There are no options to edit the dashboard or the slide, but you can still control the slideshow to pause/play or move to the next/previous slide.
 - You can view the dashboard in full screen.
 
-![Dashboard Hub How to set up a wallboard chart preview](/cms_trial/assets/65250a88-0b3c-407e-9df0-5ed2789c617e.png)
+Image — asset pipeline pending  
+Dashboard Hub How to set up a wallboard chart preview
 
 ## How to set up a wallboard
 

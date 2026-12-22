@@ -49,11 +49,13 @@ if(project=="SMSW") {
 
 ## Example story workflow
 
-![Power Scripts for Jira Cloud SDLC workflow automation diagram](/cms_trial/assets/14cd95f1-4191-4343-b9c9-5baf8ee55617.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SDLC workflow automation diagram
 
 ## Example subtask workflow
 
-![Power Scripts for Jira Cloud automated development workflow example](/cms_trial/assets/e1b53798-7231-4284-9476-e6e06a35220f.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud automated development workflow example
 
 ## Story workflow resolution transition action
 

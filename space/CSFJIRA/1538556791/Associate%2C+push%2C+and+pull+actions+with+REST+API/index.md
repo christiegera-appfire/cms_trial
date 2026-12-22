@@ -35,10 +35,12 @@ Make sure you have:
 
 - Choose your **Connection**, then click menu▢ > **API Access Token.**
 
-  ![Connector for Salesforce and Jira Connection menu showing API Access Token option.](/cms_trial/assets/cb34094a-0d1e-4186-b89a-50d114464b41.png)
+  Image — asset pipeline pending  
+  Connector for Salesforce and Jira Connection menu showing API Access Token option.
 - Select the token lifespan and copy the **REST API token**.
 
-  ![API Access Token dialog with token lifespan selection and copy button.](/cms_trial/assets/f28c8718-8b3c-443c-a8f8-52dd240f9488.png)
+  Image — asset pipeline pending  
+  API Access Token dialog with token lifespan selection and copy button.
 
 1. For `const projectId`, replace `FILL_ME_IN` with the project ID for the issues you want to associate with.
 2. At line 73 hardcode the **Jira issue ID**, **Salesforce Object Name,** and the **Salesforce Object ID.**

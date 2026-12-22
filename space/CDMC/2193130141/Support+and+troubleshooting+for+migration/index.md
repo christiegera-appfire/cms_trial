@@ -4,7 +4,8 @@
 
 If you have a problem and the migration is unsuccessful, you should check the details and assessments in the Confluence Cloud Migration Assistant and rerun the migration.
 
-![contentId-2193130141](/cms_trial/assets/20e59220-268f-4af9-830d-f636bf4740d6.png)
+Image — asset pipeline pending  
+contentId-2193130141
 
 If you can't resolve a migration problem using the Confluence Cloud Migration Assistant, [Appfire support](http://appf.re/support) can review the data on your Comala Document Management app usage in your hosted instance.
 
@@ -16,7 +17,8 @@ For help in analyzing the use of your server instance in Comala Document Managem
 
 - Create an Appfire Comala support package for each space using the [document management support console](https://appfire.atlassian.net/wiki/spaces/CDML/pages/650250352) option in Space Tools.
 
-![contentId-2193130141](/cms_trial/assets/65e778cd-36b6-48cf-8470-c2922f265433.png)
+Image — asset pipeline pending  
+contentId-2193130141
 
 Add the **Usage data** and the **Support package** to a related [support](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649266094) request.
 

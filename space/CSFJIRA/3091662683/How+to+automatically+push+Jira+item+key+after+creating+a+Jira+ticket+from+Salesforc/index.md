@@ -10,13 +10,15 @@ Make sure that:
 
 - The Jira issue **Key** field is mapped under the expected Project and Issue Type. To learn more, see [Configure entity, field and value mappings](/cms_trial/space/CSFJIRA/1854180614/Configure+entity%2C+field%2C+and+value+mappings/).
 
-![Jira issue Key field mapping in Connector entity and field configuration.](/cms_trial/assets/f60add19-ddad-451a-93b4-ced1ff31cf41.png)
+Image — asset pipeline pending  
+Jira issue Key field mapping in Connector entity and field configuration.
 
 ## Create Jira tickets through the Jira Issues Lightning Component
 
 When creating a Jira ticket from Salesforce, ensure that the **After Creating** option is set to **Pull from Jira**.
 
-![Jira Lightning Component dialog with After Creating option set to Pull from Jira.](/cms_trial/assets/9c171ca2-51f4-4163-b328-69d7e6c4f1ed.png)
+Image — asset pipeline pending  
+Jira Lightning Component dialog with After Creating option set to Pull from Jira.
 
 A notification that a pull from Jira is happening is visible after the Jira ticket is created.
 
@@ -48,11 +50,13 @@ The Connector also provides workflow post functions, which you can use to achiev
 4. Click **Diagram**, and click the **Create** arrow.
 5. Select **Post Functions.**
 
-   ![Jira workflow Post Functions section listing available functions.](/cms_trial/assets/ead8c5b2-db39-4590-953d-d0adafad77bc.png)
+   Image — asset pipeline pending  
+   Jira workflow Post Functions section listing available functions.
 6. Click **Add post function** and select **Push to Salesforce** to add it.  
    The created post function is visible under the **Post Functions** bookmark.
 
-   ![Jira workflow showing Push to Salesforce post function added.](/cms_trial/assets/a6009078-1199-465c-9797-a2e6aba1a0a7.png)
+   Image — asset pipeline pending  
+   Jira workflow showing Push to Salesforce post function added.
 7. Publish the workflow to apply your changes.
 
 ## Test your solution

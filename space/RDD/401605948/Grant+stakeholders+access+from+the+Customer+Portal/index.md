@@ -4,4 +4,5 @@ Provide transparency to stakeholders by giving access to dashboards from the Cus
 
 Learn more about [managing user access to dashboards from the Customer Portal](/cms_trial/space/RDD/146309699/Manage+access+to+the+Jira+Service+Management+Customer+Portal/).
 
-![Dashboard Hub customer portal view showing stakeholder access to project dashboards](/cms_trial/assets/14d075c3-7070-46a8-9a1c-4c8da40c2abb.png)
+Image — asset pipeline pending  
+Dashboard Hub customer portal view showing stakeholder access to project dashboards

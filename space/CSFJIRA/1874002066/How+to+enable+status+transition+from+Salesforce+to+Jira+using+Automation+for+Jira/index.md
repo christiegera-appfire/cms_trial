@@ -26,38 +26,47 @@ For this example, we are creating a rule to specifically automate status transit
 1. Navigate to **Settings > System > Global automation.**  
    You can also press “Cmd + K” or “.” (dot) to open up the shortcut navigator and search for “Automation”.
 
-   ![Global automation settings in Jira Cloud navigation.](/cms_trial/assets/994e89dd-8110-4591-99c6-63f8b8b95f4b.png)
+   Image — asset pipeline pending  
+   Global automation settings in Jira Cloud navigation.
 2. Click **Create rule** on the top right.
 3. This is where you will need to specify the **Trigger.**
 
-   ![Automation rule trigger selection screen in Jira Cloud.](/cms_trial/assets/bde4add6-b4a6-49c5-8a94-5dd6f0ecb546.png)
+   Image — asset pipeline pending  
+   Automation rule trigger selection screen in Jira Cloud.
 4. Select **Field value changed**for this specific use-case to automate remote status transition.
 5. Have a custom field configured in Jira that acts as a middle-man between Jira and Salesforce. We recommend using the **Select List (Single Choice)**field type as it can be an additional *status*field that can be used to sync Salesforce and Jira. We created the **Remote Status Transition** field as an example - see diagram below.
 6. You can also select if you want it to be specific to a *Work item operation*: Create work item, Edit work item, Transition work item, Assign work item, or leave it blank for *All* *work item operations*.
 
-   ![Work item operation filters in Jira automation rule.](/cms_trial/assets/c638aa2d-ba18-43b9-8f77-48ac23ee40f7.png)
+   Image — asset pipeline pending  
+   Work item operation filters in Jira automation rule.
 7. After clicking **Next**, you can choose to add a **condition, branch rule, or action**.
 
-   ![Automation for Jira rule builder showing condition, branch, and action options.](/cms_trial/assets/aac66873-82f3-414e-932a-f56275ba74cd.png)
+   Image — asset pipeline pending  
+   Automation for Jira rule builder showing condition, branch, and action options.
 8. Select **Add a condition.**
 
-   ![Automation for Jira rule builder showing Add a condition option selected.](/cms_trial/assets/b9e10d95-be56-4b1c-a127-2010455fe1ac.png)
+   Image — asset pipeline pending  
+   Automation for Jira rule builder showing Add a condition option selected.
 9. From here, you can choose how to narrow down the scope. We use **User condition** and we select the **Salesforce & Jira Cloud Connector**app user (at the Criteria) as the **User condition.**
 
-   ![Automation for Jira rule condition selecting Salesforce and Jira Cloud Connector user.](/cms_trial/assets/57878320-1a70-4743-b9d9-063fa2790dcd.png)
+   Image — asset pipeline pending  
+   Automation for Jira rule condition selecting Salesforce and Jira Cloud Connector user.
 10. Step 9 will ensure that the automation will only run if the value is changed by the Salesforce and Jira Connector app.
 11. Add an additional condition by selecting the **New condition** again then select the **Work item fields condition**.
 12. Now, select the custom field that you’ve created. in this scenario, we will select **Remote status transition** and select **equals** to **Yes**. This **Work item fields condition**combined with the **User condition** (in step 9) will make sure that the automation will only run if the value of the field is changed to **Yes**, and the user who changes the value is the **Salesforce & Jira Cloud Connector**app user. ⚠️ Ensure that the field is added to the “Edit” Jira Issue screen; otherwise, the Automation would not be able to detect the field changes.
 
-    ![Automation for Jira Work item fields condition setting Remote status transition to Yes.](/cms_trial/assets/d9fb8895-6ac5-4b3e-bc58-fe2602b134c8.png)
+    Image — asset pipeline pending  
+    Automation for Jira Work item fields condition setting Remote status transition to Yes.
 13. After saving, add a **New action.**
 14. From here, you can select the various types of actions that the automation can perform. Select **Transition work item.**
 15. Select the **Destination status**to the status that you want the automation to transition to.
 
-    ![Automation for Jira rule showing Destination status field for Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/9f0353f5-cdde-4491-ba50-873387de9ab6.png)
+    Image — asset pipeline pending  
+    Automation for Jira rule showing Destination status field for Connector for Salesforce and Jira (Cloud).
 16. Lastly, click **Turn on rule** to enable the automation.
 
-    ![Automation for Jira rule with Turn on rule button to enable the automation.](/cms_trial/assets/1ccb8cf6-2386-42ea-9b40-5501b680b1f6.png)
+    Image — asset pipeline pending  
+    Automation for Jira rule with Turn on rule button to enable the automation.
 17. Now, you’ll have an automation that will transition the issue status to **Waiting for Jira Team** whenever the following scenario occurs.
 
     1. The value for the **Remote Status Transition** field is updated.
@@ -70,15 +79,19 @@ For this example, we are creating a rule to specifically automate status transit
 2. To do that, navigate to the project’s workflow (Project settings > Workflow)
 3. Click on a transition to the status, and click **Post Functions** on the right.
 
-   ![Jira workflow transition with Post Functions option selected on the right panel.](/cms_trial/assets/94714b34-82d3-481d-a154-6683995c4625.png)
+   Image — asset pipeline pending  
+   Jira workflow transition with Post Functions option selected on the right panel.
 4. From here, click on the **Add post function**button on the right.
 
-   ![Jira Post Functions panel with Add post function button to create a new function.](/cms_trial/assets/c66dc34f-d498-4f99-a533-fae2bbe03f82.png)
+   Image — asset pipeline pending  
+   Jira Post Functions panel with Add post function button to create a new function.
 5. Select **Update Issue Custom Field**and click **Add.**
 
-   ![Jira Post Functions selection dialog showing Update Issue Custom Field option.](/cms_trial/assets/e4724357-1c4c-4502-b011-2cc48760efdf.png)
+   Image — asset pipeline pending  
+   Jira Post Functions selection dialog showing Update Issue Custom Field option.
 6. Select **Remote Status Transition**field and enter **No** for the Custom Field Value.
 
-   ![Jira post function configuration with Remote Status Transition field and Custom Field Value set to No.](/cms_trial/assets/c54a211d-66c1-44c5-b329-5a3608c2b2b0.png)
+   Image — asset pipeline pending  
+   Jira post function configuration with Remote Status Transition field and Custom Field Value set to No.
 7. After adding the post function, remember to publish the draft of the workflow.
 8. With the post function added, the **Remote Status Transition** field value will change to **No** whenever the transition happens, in this case, we configured the transition to **In Progress** status.

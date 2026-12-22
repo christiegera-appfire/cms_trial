@@ -27,7 +27,8 @@ For example, if the variable is `@Metadata['Department']@` and the comparison va
 
 The condition is evaluated when the workflow trigger runs, using the values available in the workflow context.
 
-![image-20261210-061035.png](/cms_trial/assets/bbd6883c-4e05-48c9-9168-2fb5dfe1d5a5.png)
+Image — asset pipeline pending  
+image-20261210-061035.png
 
 For information about variable types and syntax, see [Variables](/cms_trial/space/CDMC/3842114162/Variables/).
 
@@ -45,7 +46,8 @@ Configure a workflow trigger to listen for the **On label added** event. Add a V
 | Operator | Equals |
 | Comparison values | `Legal` |
 
-![image-20261210-093626.png](/cms_trial/assets/864452bd-f869-406f-969c-087f239e1b34.png)
+Image — asset pipeline pending  
+image-20261210-093626.png
 
 Add a [**Set Message**](/cms_trial/space/CDMC/2193853008/set-message/) action to the trigger and configure the following parameters:
 
@@ -55,7 +57,8 @@ Add a [**Set Message**](/cms_trial/space/CDMC/2193853008/set-message/) action to
 | Body | This document is assigned to the Legal department and is ready for legal review. |
 | Title | Legal review required |
 
-![image-20261210-093759.png](/cms_trial/assets/07107f8f-4337-49f0-98d0-39493bdd6374.png)
+Image — asset pipeline pending  
+image-20261210-093759.png
 
 When a label is added to a page whose Department metadata is set to `Legal`, the condition is met and the trigger displays the informational message. For pages with a different Department value, the condition isn't met and the message isn't displayed.
 
@@ -94,7 +97,8 @@ In this example, the `on-label-added` event runs when a label is added to a page
 
 If the condition is met, the `set-message` action displays the informational message on the page. If the Department metadata has a different value, the condition isn't met and the action isn't executed.
 
-![image-20261210-093058.png](/cms_trial/assets/6d46bef0-bded-421c-b906-daf9ccd3f698.png)
+Image — asset pipeline pending  
+image-20261210-093058.png
 
 ## Comparison behavior
 

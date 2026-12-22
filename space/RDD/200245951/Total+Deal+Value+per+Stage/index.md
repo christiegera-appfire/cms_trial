@@ -8,7 +8,8 @@ This gadget works with monday.com Sales CRM but also with monday.com Work Manage
 
 This gadget displays the total value of deals in each stage and compares it to the previous period.
 
-![Dashboard Hub Total Deal Value per Stage](/cms_trial/assets/fd268735-85e5-4851-89ae-cedca818d4d5.png)
+Image — asset pipeline pending  
+Dashboard Hub Total Deal Value per Stage
 
 ## Configuration
 
@@ -18,7 +19,8 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 - The **workspace** and the **board** where the deals are located. The workspace has to be from monday.com *sales CRM*, and the board *Deals*.
 - The **filter** for the board items. You can filter the items on the Deals board using the filter feature; the selected values will be displayed in the chart.
 
-![Dashboard Hub Total Deal Value per Stage filter configuration](/cms_trial/assets/46c09eca-5861-47a5-8100-0cd03a53b7d4.png)
+Image — asset pipeline pending  
+Dashboard Hub Total Deal Value per Stage filter configuration
 
 - The **Filter by deal date**, select the period of time where the deals to be displayed occurred.
 - Finally, indicate if you want to use the current settings for all the compatible gadgets in the dashboard. This option eases the pain of configuring one by one the rest of the gadgets with the same default configuration

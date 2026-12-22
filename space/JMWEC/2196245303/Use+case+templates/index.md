@@ -21,4 +21,5 @@ A few points to keep in mind when implementing Use case templates:
 - It is **highly recommended** that you review all configurations for the template before saving it to your instance.
 - Thorough testing should be done, preferably in a test instance, before implementing templates in a Production environment.
 
-![JMWE for Jira Cloud use case templates administration with template selection](/cms_trial/assets/fa70cbc1-2c61-422b-b92d-0348556ee8ba.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud use case templates administration with template selection

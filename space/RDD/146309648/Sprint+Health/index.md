@@ -14,7 +14,8 @@ This gadget displays useful information about the progress of the sprint:
 - The flagged left: This field counts all the pending issues that have been [flagged](https://support.atlassian.com/jira-software-cloud/docs/flag-an-issue/) as impediments.
 - The % scope change in comparison to how the sprint started. When an issue is added/removed, the scope changes. If an issue without estimation is added/removed from the sprint, the scope won’t be affected.
 
-  ![Dashboard Hub Dashboard Hub Cloud sprint health](/cms_trial/assets/a22ded9b-cdc9-4383-8e7c-36ecab8a0fd9.png)
+  Image — asset pipeline pending  
+  Dashboard Hub Dashboard Hub Cloud sprint health
 
 ## Configuration
 

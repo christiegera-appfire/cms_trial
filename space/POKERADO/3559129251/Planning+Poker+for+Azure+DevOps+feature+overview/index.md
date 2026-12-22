@@ -16,7 +16,11 @@ Planning Poker for Azure DevOps helps Agile teams estimate work items directly w
 
 Create an interactive poker game with work items that you would like to estimate with your team. Invite team members using a shareable link.
 
-![Interactive poker game interface in Planning Poker for Azure DevOps with work items and team collaboration.](/cms_trial/assets/3cfa5b9d-2752-4302-82d3-e6dd8114ff89.png)![Shareable link interface for Planning Poker for Azure DevOps team invitations.](/cms_trial/assets/6f61de54-87e8-4a6f-9363-2ca5e479372a.png)
+Image — asset pipeline pending  
+Interactive poker game interface in Planning Poker for Azure DevOps with work items and team collaboration.
+
+Image — asset pipeline pending  
+Shareable link interface for Planning Poker for Azure DevOps team invitations.
 
 ---
 
@@ -26,7 +30,8 @@ During game creation, enable the Async game flow to allow participants to estima
 
 During the async estimation, you can provide comments to explain your vote.
 
-![Async estimation voting screen in Planning Poker for Azure DevOps with comment field visible.](/cms_trial/assets/e5fd0ac0-2b03-46c0-afd0-03899ac6d747.png)
+Image — asset pipeline pending  
+Async estimation voting screen in Planning Poker for Azure DevOps with comment field visible.
 
 ---
 
@@ -34,7 +39,8 @@ During the async estimation, you can provide comments to explain your vote.
 
 Estimate your work items on the go from the work item details view directly using the embedded interactive section.
 
-![Embedded estimation section in Azure DevOps work item details using Planning Poker for Azure DevOps.](/cms_trial/assets/4f4c00a2-4a33-449c-8c1d-0bde556d838a.png)
+Image — asset pipeline pending  
+Embedded estimation section in Azure DevOps work item details using Planning Poker for Azure DevOps.
 
 ---
 
@@ -42,7 +48,11 @@ Estimate your work items on the go from the work item details view directly usin
 
 Different work items can be estimated in different ways. For each work item type, you can pick which field the final estimate writes back to (for example Effort, Remaining Work, Story Points, or any other field on that type), separately from which card deck estimators vote with (Fibonacci, Modified Fibonacci, T-Shirt, S/M/L, or a fully custom deck). See [Configure game settings and card decks](/cms_trial/space/POKERADO/3562700831/Configure+game+settings+and+card+decks/) for the full reference.
 
-![Card deck configuration options in Planning Poker for Azure DevOps settings by work item type.](/cms_trial/assets/c56dc804-62b8-4773-bab7-6816e5e8d49f.png)![Estimation field mapping settings in Planning Poker for Azure DevOps for different work item types.](/cms_trial/assets/8277e287-9646-482a-9caa-0b0827f8139d.png)
+Image — asset pipeline pending  
+Card deck configuration options in Planning Poker for Azure DevOps settings by work item type.
+
+Image — asset pipeline pending  
+Estimation field mapping settings in Planning Poker for Azure DevOps for different work item types.
 
 ---
 
@@ -60,4 +70,5 @@ Keep track of team members who are online and can contribute to the estimation p
 
 Select multiple items on any work item list in Azure DevOps. Once items are selected, you can kickstart the estimation game from a context menu.
 
-![Context menu in Azure DevOps showing Estimate in Planning Poker for Azure DevOps option.](/cms_trial/assets/906a3737-f5a4-43f5-a744-475a7f1bd6c1.png)
+Image — asset pipeline pending  
+Context menu in Azure DevOps showing Estimate in Planning Poker for Azure DevOps option.

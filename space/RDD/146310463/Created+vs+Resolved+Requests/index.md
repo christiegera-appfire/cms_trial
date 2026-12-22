@@ -12,7 +12,8 @@ This gadget displays the number of requests created and resolved from specific q
 - A graph with the timeline of requests created and resolved. When the red line exceeds the green, it indicates that customers are generating more requests than the team is resolving.
 - A pie chart comparing the percentages of created vs resolved.
 
-![Dashboard Hub created vs resolved](/cms_trial/assets/be57a87d-2507-4998-8753-0acb13217a6d.png)
+Image — asset pipeline pending  
+Dashboard Hub created vs resolved
 
 ## Configuration
 

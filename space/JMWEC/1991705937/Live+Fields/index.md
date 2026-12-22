@@ -1,6 +1,7 @@
 # Live Fields
 
-![Live Fields logo for JMWE for Jira Cloud forms and templates integration](/cms_trial/assets/f4e71607-b962-4cc9-948e-e93b7721a70f.png)
+Image — asset pipeline pending  
+Live Fields logo for JMWE for Jira Cloud forms and templates integration
 
 ## Take control of your Jira fields like never before
 

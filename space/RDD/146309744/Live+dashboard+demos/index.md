@@ -2,7 +2,8 @@
 
 ### Agile Software
 
-![Dashboard Hub Live dashboard demos dashboard preview](/cms_trial/assets/93fb7368-ff5f-43ff-a13b-b159a54e7d63.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Live dashboard demos dashboard preview
 
 - Live dashboard: [Agile Team dashboard](https://apps.appf.re/dh/doc/demo/agile)
 - Template: [Scrum software team template](/cms_trial/space/RDD/146310016/Scrum+software+team+template/)
@@ -10,7 +11,8 @@
 
 ### IT Service Management
 
-![Dashboard Hub Live dashboard demos dashboard preview](/cms_trial/assets/7aa437c7-3b67-4d05-ab9c-cf928c6293f0.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Live dashboard demos dashboard preview
 
 - Live dashboard: [ITSM dashboard](https://apps.appf.re/dh/doc/demo/itsm)
 - Template: [IT Service Management team template](/cms_trial/space/RDD/146309962/IT+Service+Management+team+template/)
@@ -18,7 +20,8 @@
 
 ### DevOps Software
 
-![Dashboard Hub Live dashboard demos dashboard preview](/cms_trial/assets/55f750a3-9d6f-45cb-9ab1-ae8ab49232e2.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Live dashboard demos dashboard preview
 
 - Live dashboard: [DevOps dashboard](https://apps.appf.re/dh/doc/demo/devops)
 - Template: [DevOps software team template](/cms_trial/space/RDD/146309250/DevOps+software+team+template/)

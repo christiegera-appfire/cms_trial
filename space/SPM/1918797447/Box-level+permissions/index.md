@@ -39,21 +39,25 @@ To find out what users and in what roles were inherited, check all the box’s 
 
 Cassandra is a Box Editor in "SAFe ART (Smart house App)" box. She is also automatically a Box Editor for "PI 1" and "Iteration 1" boxes. In the example below, "Iteration 1" inherits security roles from "PI 1", "SAFe ART (Smart house App)" and "Home" boxes.
 
-![Home box. The Iteration 1 box is highlighted.](/cms_trial/assets/647bbddf-f99a-4781-9472-3f8923b7fd51.png)
+Image — asset pipeline pending  
+Home box. The Iteration 1 box is highlighted.
 
 #### Example 2
 
 Angela Hambleton is a Box Editor in the "Project Portfolio" box.
 
-![Security page in box configuration.](/cms_trial/assets/a442a940-e1d6-4447-8b67-4af232908239.png)
+Image — asset pipeline pending  
+Security page in box configuration.
 
 The "Hybrid project (Sport App)" box is nested under the "Project Portfolio" box.
 
-![Box switcher. The Hybrid project sport app is highlighted.](/cms_trial/assets/df31050e-5215-4a05-8671-ae22797090a9.png)
+Image — asset pipeline pending  
+Box switcher. The Hybrid project sport app is highlighted.
 
 In the "Hybrid project (Sport App)" box, Angela is not visible on the user list on the **box configuration** > **Security** page. That’s because she inherited the Box Editor role in that box.
 
-![Box security page of the hybrid project sport app box.](/cms_trial/assets/df407d78-ceae-425d-87a3-f1e394d44e67.png)
+Image — asset pipeline pending  
+Box security page of the hybrid project sport app box.
 
 ## Default security roles assignment
 

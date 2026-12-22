@@ -8,7 +8,8 @@ Under **Settings** > **General** > **Time and Format Settings**, you can configu
 
 This is what a 7pace Timetrackeradministrator can see when they expand the *Time and Format Settings* section:
 
-![7pace-azure-general-settings.png](/cms_trial/assets/e78d4910-cf09-456e-98b3-34a97f13a9aa.png)
+Image — asset pipeline pending  
+7pace-azure-general-settings.png
 
 A user can only see the the **Locale (Personal Settings)** section.
 
@@ -81,7 +82,8 @@ Under **Settings** > **General** > **Rules,** if you want to disallow tracking, 
 
 **Prevent Time Tracking Beyond Present Day** lets you enable or disable time tracking for days in the future.
 
-![rules-prevent-time-tracking.png](/cms_trial/assets/f3dd4ef5-c58d-4e1c-b76c-b6149a92393f.png)
+Image — asset pipeline pending  
+rules-prevent-time-tracking.png
 
 Here, you can manually type in the day(s) in the future that you want to allow users of 7pace Timetracker to be able to track time. If you set the interval to zero days, users cannot track time beyond the present day. The default interval of one day indicates that you can track time today and tomorrow only.
 
@@ -89,7 +91,8 @@ Here, you can manually type in the day(s) in the future that you want to allow u
 
 A 7pace Timetracker administrator can **Prevent Time Entry Against Closed Items** by enabling the checkbox, highlighted below:
 
-![rules-prevent-time-entry.png](/cms_trial/assets/577fdef7-3d4a-4e03-b025-4747871e5b3c.png)
+Image — asset pipeline pending  
+rules-prevent-time-entry.png
 
 This checkbox is not enabled by default. A 7pace Timetracker administrator must manually enable it if they wish to restrict time entry for their team on closed items. This prevents users from tracking time, adding, editing, or deleting time on work items closed on the *Monthly*, *Timesheet*, and *Times Explorer* pages, the Azure DevOps work item form, the integrated web app found at the top of each 7pace Timetracker page, and the 7pace desktop app for Mac and Windows. You can set a grace period or amount of time (in hours) after an item is closed so that your team can no longer add, edit, or delete worklogs on that item.
 
@@ -117,7 +120,8 @@ The logic is that a user must not just use the default or their favorite activit
 
 As a 7pace Timetracker administrator, you can set default filters for your organization, implementing company-wide tracking rules.
 
-![rules-global-filter.png](/cms_trial/assets/7835ab0f-9278-495a-ae5e-d60a051c3944.png)
+Image — asset pipeline pending  
+rules-global-filter.png
 
 You can set up filters according to **Project**, **Status**, and (work item) **Type** that renders specific outcomes in the search results within the *Add Time* dialog.
 
@@ -142,7 +146,8 @@ When you select/configure **Timeframe Mode**, the *Add Time* dialog opens. It al
 
 Note that on the *Times Explorer* page, the name field can be a dropdown containing other team members' names, depending on your user role and configured settings.
 
-![add-timeframe-mode.png](/cms_trial/assets/3d6b324a-5b43-41ae-8d7f-f9b2a4468343.png)
+Image — asset pipeline pending  
+add-timeframe-mode.png
 
 **Duration Mode**
 
@@ -150,13 +155,15 @@ When you select/configure **Duration Mode**, the *Add Time* dialog opens with ju
 
 In this mode, the **From** and **To** fields are not available. This mode is useful when the length of time worked is more important than the timeframe in which you work.
 
-![duration-mode.png](/cms_trial/assets/ad98754e-c8d2-4f84-a856-4229400fe61c.png)
+Image — asset pipeline pending  
+duration-mode.png
 
 **Allow Both Modes**
 
 When you select/configure **Allow Both Modes**, the *Add Time* dialog opens, displaying a **Timeframe** toggle switch. Enabling the toggle switch option displays both **From** and **To** fields on the **Add Time** popup dialog (see screenshots below), in addition to the **Duration** field. Disabling the toggle switch only displays the **Duration** field.
 
-![add-time-both-modes.png](/cms_trial/assets/bd7782c9-4f66-4133-a14f-d87614c3edeb.png)
+Image — asset pipeline pending  
+add-time-both-modes.png
 
 ### Select number of months that load on Times Explorer page
 
@@ -193,19 +200,22 @@ In addition to enabling the settings below, in order to make automatic completed
 
 This is what you can see when an administrator opens the **Work Item Automation** menu option:
 
-![work-item-automation.png](/cms_trial/assets/96a3c64a-bd0b-4d7b-b12c-dd61adb36153.png)
+Image — asset pipeline pending  
+work-item-automation.png
 
 ### Pace calculation
 
 **Select the field used for "estimated effort"**
 
-![work-automation-field.png](/cms_trial/assets/39a33305-3349-4000-a80b-3ec911341f88.png)
+Image — asset pipeline pending  
+work-automation-field.png
 
 The value in this field is used to calculate pace. Use the **Select the "estimated effort"** field in the drop-down list to view the effort and pace calculations on the [Iterations](https://appfire.atlassian.net/wiki/x/bYO3Sg) page and in 7pace Timetracker reports.
 
 The Pace in 7pace Timetracker for Azure DevOps measures the correlation between time spent and estimated effort. It is calculated by dividing the hours spent on the task by the effort.
 
-![Pace_Formula.png](/cms_trial/assets/57b9b55b-5b80-40f5-ba7c-519668a90c53.png)
+Image — asset pipeline pending  
+Pace\_Formula.png
 
 Pace refers to the capacity of work that a team or individual completes. It is a measure of productivity that helps teams understand the complexity of work they can accomplish within a given timeframe. By tracking pace, teams or individuals can predict future performance, make informed planning decisions, and adjust their workload to ensure consistent delivery. This metric is crucial in Agile environments, where it helps to balance workload, avoid burnout, and maintain a sustainable work rhythm.
 
@@ -216,7 +226,8 @@ Pace refers to the capacity of work that a team or individual completes. It is a
 - **Total Story Points Completed**: 20 Story Points  
   In this case:
 
-![Pace_Formula_Example.png](/cms_trial/assets/b37111a6-93ed-4736-a8b0-4346efd0333d.png)
+Image — asset pipeline pending  
+Pace\_Formula\_Example.png
 
 This means that, on average, your team takes four hours to complete one story point.
 
@@ -231,7 +242,8 @@ For additional questions on Work Item Automation, please check the Frequently As
 
 **Enable automatic reduction of remaining time for a work item field**
 
-![estimated-remaining-time.png](/cms_trial/assets/f6d41cd2-aded-4471-b20e-67af981f4de7.png)
+Image — asset pipeline pending  
+estimated-remaining-time.png
 
 If **Enable automatic reduction of remaining time for a work item field** is selected, the time tracked in 7pace Timetracker automatically reduces the chosen value in the **Remaining Time** field on your work item form. You can choose from a drop-down list that includes all fields as specified in the Work Item Template (WIT) that can be used with this feature. The field on the work item form remains fully writable by users, so it can be manually adjusted at any time.
 
@@ -243,7 +255,8 @@ Note that when the **Remaining time** field reaches zero (0), it will not reduce
 
 **Enable filling in total tracked time for a work item field**
 
-![complete-work.png](/cms_trial/assets/27d3d20a-8b9b-4dd8-a2f0-1502a6815367.png)
+Image — asset pipeline pending  
+complete-work.png
 
 If **Enable filling in total tracked time for a work item field is selected**, the time tracked in 7pace Timetracker automatically updates in the **Completed Work** field on the work item form. This field is also fully writable by users, and the value in this field will always be overwritten by 7pace Timetracker with the sum of workloads from the database. You can choose from a drop-down list, which lists all fields as specified in the Work Item Template that can be used with this feature. If you track time on a work item, then the **Completed Work** field is automatically updated with the total time that is tracked or added for that work item by all team members.
 
@@ -251,7 +264,8 @@ For example, if a team member has five hours remaining on a work item, as we men
 
 7pace Timetracker uses the **Completed Work** field from the DevOps server/services to display the completed hours for a work item.
 
-![Completed_Work_Hours.png](/cms_trial/assets/37d2aa71-e9a4-420b-aedb-0d761ee5428e.png)
+Image — asset pipeline pending  
+Completed\_Work\_Hours.png
 
 **Overwriting Completed Work:** Before you configure **Completed Work** in 7pace Timetracker's **Settings**, if the corresponding DevOps server/services field already contains a value, then 7pace Timetracker will overwrite that value and keep updating the field based on your tracking and manual time adjustment. There is no option to prevent overwriting the original value in this field.
 
@@ -261,7 +275,8 @@ For example, if a team member has five hours remaining on a work item, as we men
 
 **Completed Work** and **Remaining Work** can be configured on a project basis. To apply these settings to multiple projects all at once, click the **Apply to Other Projects** button.
 
-![apply-to-other-projects.png](/cms_trial/assets/dc3b1e19-34cf-4bdb-add0-5a8bdfc08208.png)
+Image — asset pipeline pending  
+apply-to-other-projects.png
 
 This opens the *Apply and Copy to Other Projects* dialog window. Here, you can select which projects you want to exhibit the same work item settings as the current one:
 
@@ -271,13 +286,15 @@ Under **Settings** > **Time Tracking**, you can configure options for 7pace Time
 
 This is what a 7pace Timetracker administrator can see when they expand the *Time Tracking* section:
 
-![Time_Track_System_Settings.png](/cms_trial/assets/4e694e97-1ac6-4a24-9f30-b3f1d9cee5ae.png)
+Image — asset pipeline pending  
+Time\_Track\_System\_Settings.png
 
 This screenshot is from 7pace Timetracker (cloud); 7pace Timetracker (on-prem) looks the same, with the exception of **Enable email notifications** (see below for further information).
 
 A user of 7pace Timetracker can see this screen:
 
-![Time_Track_Personal_Settings.png](/cms_trial/assets/cf0b2da4-c0dd-4212-b944-1afcf1824652.png)
+Image — asset pipeline pending  
+Time\_Track\_Personal\_Settings.png
 
 ### How to set tracking limits
 
@@ -285,7 +302,8 @@ A user of 7pace Timetracker can see this screen:
 
 Only a 7pace Timetracker administrator can set the **Max single track length**; this section will be grayed out for users.
 
-![system-settings-time-tracking.png](/cms_trial/assets/ca296f01-14f6-428f-bb03-017319c3f8da.png)
+Image — asset pipeline pending  
+system-settings-time-tracking.png
 
 Here, you can set a number, in hours, at which your apps will stop tracking once this number has been exceeded. For example, if you set the maximum track length to `1` hour and you are tracking time on a work item, tracking automatically stops once the one-hour mark has been exceeded.
 
@@ -293,7 +311,8 @@ Here, you can set a number, in hours, at which your apps will stop tracking once
 
 **Time Tracking Personal Settings** > **Enable activity check on time tracking**
 
-![enable-activity-check.png](/cms_trial/assets/2faa3873-120b-4999-87d7-f22e59348beb.png)
+Image — asset pipeline pending  
+enable-activity-check.png
 
 With this option enabled, the system checks with you during time tracking to see if you are still tracking.
 
@@ -301,7 +320,8 @@ With this option enabled, the system checks with you during time tracking to see
 
 You can set the amount of time, in minutes, that passes before the 7pace Timetracker system checks if you are still working on a current work item.
 
-![standard-interval.png](/cms_trial/assets/645b46f5-5347-4546-b38a-5d8a0daa0b46.png)
+Image — asset pipeline pending  
+standard-interval.png
 
 **Standard Interval**: Enter the number of minutes that you want to pass before the Timetracker apps display a user prompt to check if you are still tracking time on the current item.
 
@@ -309,7 +329,8 @@ You can set the amount of time, in minutes, that passes before the 7pace Timetra
 
 You can also set the amount of time, in seconds, to display the resulting time-tracking prompt from whatever app(s) you are using.
 
-![waiting-time.png](/cms_trial/assets/2cacbadf-8be0-4eb1-aab7-c1a910dc8cb4.png)
+Image — asset pipeline pending  
+waiting-time.png
 
 **Waiting Time**: Enter the number of seconds you want to keep the Timetracker apps' user prompt message displayed, waiting for action from you. If you do not confirm that you are still tracking time within the defined time (by either continuing or stopping time tracking), tracking will stop due to a N*o response from user during activity check* status.
 
@@ -321,7 +342,8 @@ Only a 7pace Timetracker administrator can be able to see the **Approval** secti
 
 1. Navigate to the *Settings* page of 7pace Timetracker, then under the *General* section, select **Approval**.
 
-![approval-start-date.png](/cms_trial/assets/6c46786f-3c31-4258-8769-b1a2c5f48fc5.png)
+Image — asset pipeline pending  
+approval-start-date.png
 
 2. Click the **Approval Start Date** field and select the date on the popup calendar from which you want to start using the approval functionality.
 
@@ -333,7 +355,8 @@ Once you save the start date, you cannot change the first day of the week unless
 
 Select the **Lock Weeks Automatically** check box to automatically lock the week for further editing after the timesheet for that week is approved or closed by a manager.
 
-![Lock_Weeks_Automatic.png](/cms_trial/assets/c3ba880c-b1cf-4578-aed9-c5aea2d7be05.png)
+Image — asset pipeline pending  
+Lock\_Weeks\_Automatic.png
 
 The page refreshes and the changes save automatically and all the weeks prior to your selected date will be locked for editing for all 7pace Timetracker users.
 
@@ -345,7 +368,8 @@ If this option is not selected, the *Lock* confirmation dialog box appears after
 
 To allow your team to submit timesheets beyond the present week, enable the **Submit timesheet in advance** button.
 
-![Submit_Timesheet_Advance.png](/cms_trial/assets/42336321-5ecd-44f0-83d2-63a11106817f.png)
+Image — asset pipeline pending  
+Submit\_Timesheet\_Advance.png
 
 Now, your team members will be able to submit their timesheets for weeks in the future on the Monthly and Timesheet pages.
 
@@ -361,11 +385,13 @@ The *Unsubmitted* section of the *Approval* page is available/visible to any app
 
 1. Navigate to the *Settings* page of 7pace Timetracker, then expand *General Settings*, and finally, **Approval**.
 
-![add-manager.png](/cms_trial/assets/d9102a99-fa24-4642-bdc9-fcf1b21adbba.png)
+Image — asset pipeline pending  
+add-manager.png
 
 2. Click the **Add Manager** button.
 
-![add-manager-2.png](/cms_trial/assets/8077961b-502c-4313-be8d-0bf02959467a.png)
+Image — asset pipeline pending  
+add-manager-2.png
 
 A list of team members is displayed.
 
@@ -373,7 +399,8 @@ This list shows only users that already exist in 7pace Timetracker (user needs t
 
 3. Click the name of a team member.
 
-![chosen-name.png](/cms_trial/assets/20b8c1dc-d672-4aa1-94b6-09437e623f49.png)
+Image — asset pipeline pending  
+chosen-name.png
 
 The team member's name displays in the **Add Manager** field.
 
@@ -389,7 +416,8 @@ This Global Approval Manager now has the ability to see all the submitted timesh
 
 1. Navigate to the *Settings* page of 7pace Timetracker, then expand *General* *Settings*, and finally, **Approval**.
 
-![reset-all-approved.png](/cms_trial/assets/f41bc893-2d78-45ca-b022-84e9f4424107.png)
+Image — asset pipeline pending  
+reset-all-approved.png
 
 2. Click the **Reset All Approval Data** button to reset/clear approval data that is in either a submitted or approved state, which allows you to change the first day of the week for future time entry.
 
@@ -413,7 +441,8 @@ Finally, you can enable email reminders that will remind you to submit your time
 
 Under **Settings** > **General** > **Reminders & Notifications** on the *Notifications* tab, a 7pace Timetracker administrator can enable email notifications for time tracking and approval under **Notifications - System Settings**. This section will be grayed out/disabled for users of 7pace Timetracker.
 
-![reminders-notifications.png](/cms_trial/assets/67dbb73d-2601-45fc-b50f-f046b50b7b4c.png)
+Image — asset pipeline pending  
+reminders-notifications.png
 
 ### Enable email notifications
 
@@ -441,11 +470,13 @@ Under **Settings** > **General** > **Activity Types**, you can enable or disable
 
 This is what you can see when you expand the **Activity Types** section before **Enable “Activity Type" feature** is enabled:
 
-![activity-types.png](/cms_trial/assets/0b7953df-412b-440c-9dda-553d4e3ae7cf.png)
+Image — asset pipeline pending  
+activity-types.png
 
 When you click the **Enable “Activity Type” feature** button, any previously added activity types are populated, along with the **All users can change “Activity Type” for everyone in the Times Explorer** checkbox, the ability to add, edit, delete activity types, as well as set the default activity type.
 
-![Activity_Types_Enable.png](/cms_trial/assets/2b1a0fd2-d6a7-4014-add3-fc1c47cc8a76.png)
+Image — asset pipeline pending  
+Activity\_Types\_Enable.png
 
 ### How to set the system default activity type
 
@@ -463,7 +494,8 @@ The logic is that a user must not just use their favorite activity type if activ
 
 By default, you can edit all worklogs added by you, but you cannot edit time that was added by other users, unless under **Settings** > **Rules**, you select a user role that can edit time for others. With **All users can change “Activity Type” for everyone in Times Explorer** enabled, the system allows all users to change the activity type for worklogs they normally cannot (only on the *Times Explorer* page!).
 
-![Change_Activity_Type_Allow_Users.png](/cms_trial/assets/93c6f0b6-4847-420f-9f2c-b7d67b571f81.png)
+Image — asset pipeline pending  
+Change\_Activity\_Type\_Allow\_Users.png
 
 ### How to add a new activity type
 
@@ -471,11 +503,13 @@ Clicking the **Add Activity Type** button displays the *Adding/Changing Activity
 
 Here, you can enter an activity type name in the corresponding field:
 
-![add-activity.png](/cms_trial/assets/471c7829-5c38-44ce-ae19-af934a39e900.png)
+Image — asset pipeline pending  
+add-activity.png
 
 Clicking in the **Color** field allows you to add a color to your new activity type from the resulting spectrum:
 
-![choose-color.png](/cms_trial/assets/ff9d7558-043e-4838-9c89-847d26c175d5.png)
+Image — asset pipeline pending  
+choose-color.png
 
 Click **Save**.
 
@@ -483,11 +517,13 @@ Click **Save**.
 
 Hovering over an activity type row with your mouse displays the **Edit** or **Delete** icon options:
 
-![edit-delete.png](/cms_trial/assets/90d1fffd-c7b6-48a5-92ec-6d00b8880dd7.png)
+Image — asset pipeline pending  
+edit-delete.png
 
 Clicking the Edit icon (pencil) displays the *Adding/Changing Activity Type* dialog box, with the existing fields already populated:
 
-![edit-activity-2.png](/cms_trial/assets/c2aa747a-35f8-40a4-b0b5-47be7686a68f.png)
+Image — asset pipeline pending  
+edit-activity-2.png
 
 You can edit the existing activity type by changing its name and/or color. Clicking in the **Color** field allows you to edit the current color to a different one in the spectrum. Or, you can make this the default activity type by clicking the **System Default** checkbox.
 
@@ -495,7 +531,8 @@ Click **Save** to maintain your changes or **Cancel** to disregard.
 
 In the **Edit** column, when you click the **Trash can** icon, the following dialog box is displayed:
 
-![delete-activity.png](/cms_trial/assets/c536a08c-206d-4a1b-9b1a-f3189f6cd98b.png)
+Image — asset pipeline pending  
+delete-activity.png
 
 If there are worklogs assigned to this activity type, you can choose to assign a new activity type to them before deletion or select **[Not Set]**. You can then continue to delete the activity type or select the **Cancel** button to stop the deletion process.
 
@@ -503,30 +540,37 @@ If there are worklogs assigned to this activity type, you can choose to assign a
 
 With **Activity Type** enabled in *Settings*, the **Activity Type** dropdown selection list displays on the *Add Time* dialog box when you add time on the *Monthly*, *Timesheet*, and *Times Explorer* pages, and in the work item *7pace Timetracker* tab's Add Time feature.
 
-![list-of-activities.png](/cms_trial/assets/6fbc2067-ea6e-4538-b17a-ef6c6bb95ebf.png)
+Image — asset pipeline pending  
+list-of-activities.png
 
 Activity type is also displayed as a selection on the *Timesheet* page's *Add Time* list editor dialog box:
 
-![Activity_Type_Add_Time_Window.png](/cms_trial/assets/32bcd7cf-991e-4bdb-aa84-362777e47f08.png)
+Image — asset pipeline pending  
+Activity\_Type\_Add\_Time\_Window.png
 
 With this feature enabled, the *Monthly* page displays the corresponding activity type colors on each calendar day/square, and an **Activity Type** column is added in the time details panel when you click a day/square:
 
-![Activity_Type_Color_Display.png](/cms_trial/assets/6cd81ed0-45c6-4323-beac-70d2671aa905.png)
+Image — asset pipeline pending  
+Activity\_Type\_Color\_Display.png
 
 On the *Times Explorer* page, you can select single or multiple worklogs and assign an activity type to them by clicking the **Change Activity Type** button. The **Activity Type** column will display the various activity types added to each worklog if the user chooses to select this option:
 
 You can also click a worklog within the **Activity Type** column and change the activity type there as well.
 
-![Change_Activity_Type.png](/cms_trial/assets/a5e45576-3660-472b-ba03-29c568287254.png)
+Image — asset pipeline pending  
+Change\_Activity\_Type.png
 
 With **Activity Types** enabled, the work item form's *7pace Timetracker* tab now reflects the activity types categorized for each work item:
 
-![Activity_Type_Enable_Activities.png](/cms_trial/assets/029ca1ca-4cda-4312-b9af-5c9357ca2157.png)
+Image — asset pipeline pending  
+Activity\_Type\_Enable\_Activities.png
 
 The 7pace Timetracker web app also features an **Activity Type** dropdown:
 
-![Activity_Type_Dropdown.png](/cms_trial/assets/dd8a3d26-348e-4697-828c-f05e9e3c6e17.png)
+Image — asset pipeline pending  
+Activity\_Type\_Dropdown.png
 
 The 7pace Timetracker Windows and Mac app has an **Activity Types** dropdown as well.
 
-![Activity_Type_Windows_&_Mac_App.png](/cms_trial/assets/de45a907-3f06-43a6-9c97-6c82f52506f8.png)
+Image — asset pipeline pending  
+Activity\_Type\_Windows\_&\_Mac\_App.png

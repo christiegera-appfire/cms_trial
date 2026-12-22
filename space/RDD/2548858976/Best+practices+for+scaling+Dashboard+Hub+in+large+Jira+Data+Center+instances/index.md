@@ -66,7 +66,8 @@ Dashboard Hub for Data Center is designed to run entirely within your Jira infra
 
 Performance mainly depends on concurrent dashboard usage and the complexity of the data queries executed by gadgets. To ensure optimal performance in large environments, administrators can configure specific parameters under **Global Settings** → **Performance Options**, as described in [Manage Performance Options](/cms_trial/space/RDD/811106832/Performance+Options/).
 
-![Dashboard Hub scaling recommendations for large Jira Data Center instances](/cms_trial/assets/dc9d876d-c295-4423-818f-0606ef40517c.png)
+Image — asset pipeline pending  
+Dashboard Hub scaling recommendations for large Jira Data Center instances
 
 ### Performance Options
 

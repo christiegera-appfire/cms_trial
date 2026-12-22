@@ -8,7 +8,8 @@ All the tasks you select are highlighted so that you know which tasks you have s
 
 Tasks can be multi-selected in the scenario mode and in the live mode.
 
-![Eight tasks selected on the tree structure in the Gantt module.](/cms_trial/assets/953966c4-1878-4c5e-ae69-6496d9f735ad.png)
+Image — asset pipeline pending  
+Eight tasks selected on the tree structure in the Gantt module.
 
 ## How to select multiple tasks
 

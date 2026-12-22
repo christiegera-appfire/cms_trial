@@ -20,7 +20,8 @@ Aload balancer redirects requests to BigPicture—changing node configuration re
 
 After the change, BigPicture will **run only on the primary node.** Other nodes (secondary nodes) will seamlessly redirect users' requests to the first node. As a result, only the primary node will be impacted by BigPicture’s load (processor usage, memory usage, etc.). Other nodes remain unaffected and handle Jira users' requests as usual.
 
-![Screenshot 2024-04-22 at 10.54.22.png](/cms_trial/assets/3cbef4d3-905e-4cd6-8287-f6d86deb907f.png)
+Image — asset pipeline pending  
+Screenshot 2024-04-22 at 10.54.22.png
 
 ### BigPicture availability after the change
 

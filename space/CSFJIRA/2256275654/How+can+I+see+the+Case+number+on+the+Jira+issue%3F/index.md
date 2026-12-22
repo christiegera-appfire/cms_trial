@@ -4,7 +4,8 @@
 
 Sometimes, after configuring the Connector and an association has been made between a Jira issue and a Salesforce Case, we do not see the Case number on the Salesforce section of a Jira issue:
 
-![Jira issue summary field without Salesforce Case number visible in connector section.](/cms_trial/assets/47ba2637-59e2-465a-a083-38ecce75688d.png)
+Image — asset pipeline pending  
+Jira issue summary field without Salesforce Case number visible in connector section.
 
 In the above screenshot, we can see the **subject** of the Case being displayed. However, we need the case number to be displayed instead.
 
@@ -21,7 +22,8 @@ Not applicable.
 
 The Salesforce field to be displayed on the Jira issue is directly related to Connection configuration where we select available fields for a particular Salesforce object:
 
-![Connector for Salesforce and Jira connection configuration showing available fields selection.](/cms_trial/assets/2d01c4b1-df5f-45b4-a228-b42fb28ffdb6.png)
+Image — asset pipeline pending  
+Connector for Salesforce and Jira connection configuration showing available fields selection.
 
 Related documentation: [Configuring Field Displays and accessing the Details Display screen](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/470754317/Configuring+Field+Displays+and+accessing+the+Details+Display+screen)
 
@@ -34,11 +36,14 @@ Not applicable.
 1. Go to **Salesforce section** in Jira > **Connections** > click **Configure** on the chosen Connection.
 2. Click **Fields** next to Case.
 
-   ![Fields dialog with Case field selected in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/8b828a15-9b07-4c5c-a0d6-f6c50be3a040.png)
+   Image — asset pipeline pending  
+   Fields dialog with Case field selected in Connector for Salesforce and Jira (Cloud).
 3. Move the **Case Number** field to the top to make it the primary field:
 
-   ![Dragging Case Number field to top position in field configuration.](/cms_trial/assets/49b19c76-732c-4ed8-98aa-0381ce0dfc5b.png)
+   Image — asset pipeline pending  
+   Dragging Case Number field to top position in field configuration.
 4. Click **Next** and then **Apply changes**.
 5. Now that the **Case Number** field has been chosen as the primary field, we will see it in the Jira issue as expected:
 
-   ![Jira issue displaying Case Number as the primary field.](/cms_trial/assets/f3058ccc-1d9a-412b-91f5-f5b39b36bfe1.png)
+   Image — asset pipeline pending  
+   Jira issue displaying Case Number as the primary field.

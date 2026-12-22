@@ -26,7 +26,8 @@ You are viewing the documentation for **Jira Cloud**.
 8. Configure the field (Figure 1, right) by setting **Field to watch** to `Flagged`.
 9. Click **Save**.
 
-![Jira Misc Custom Fields (JMCF) Cloud last flagged field configuration](/cms_trial/assets/90ed909e-bd9e-4e66-a5a0-117de8f9a277.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud last flagged field configuration
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -46,4 +47,5 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog](/cms_trial/assets/38bd22a4-d746-44f8-947a-85887611c80c.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog

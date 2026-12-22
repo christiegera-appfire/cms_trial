@@ -14,7 +14,7 @@ Cloud
 
 | Jira top menu **Apps** > **Planning Poker** | **Project sidebar** |
 | --- | --- |
-| contentId-9568480 | contentId-9568480 |
+| Image — asset pipeline pending contentId-9568480 | Image — asset pipeline pending contentId-9568480 |
 
 ### 1. Start/join a game
 
@@ -38,7 +38,7 @@ In summary, the Backlog phase marks the beginning of the game, initiated by the 
 
 | **For admins:** | **For estimators:** |
 | --- | --- |
-| - Once everyone's in, start the session by clicking the **Start game** button. - As needed, tweak the backlog and game settings to suit your team's needs. image-20240728-214949.png | - As the admin selects an issue for estimation, estimators wait for instructions. |
+| - Once everyone's in, start the session by clicking the **Start game** button. - As needed, tweak the backlog and game settings to suit your team's needs.  Image — asset pipeline pending image-20240728-214949.png | - As the admin selects an issue for estimation, estimators wait for instructions. |
 
 #### b. Discussion phase
 
@@ -50,7 +50,7 @@ In summary, the Backlog phase marks the beginning of the game, initiated by the 
 
 | **For admins:** | **For estimators:** |
 | --- | --- |
-| - Vote, reveal cards, and manage the estimation process. | - Choose a card that represents your estimation for the specific issue. image-20240728-215124.png |
+| - Vote, reveal cards, and manage the estimation process. | - Choose a card that represents your estimation for the specific issue.  Image — asset pipeline pending image-20240728-215124.png |
 
 #### d. Final estimate submission
 

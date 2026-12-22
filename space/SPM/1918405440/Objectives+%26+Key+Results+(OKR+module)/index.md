@@ -32,7 +32,8 @@ The [progress of OKRs](/cms_trial/space/SPM/2325021322/OKR+progress/) (Strategic
 
 The OKR status reflects an OKR's success at a given point in time. There are four statuses you can assign when updating an OKR:
 
-![OKR statues you can assign when updating an OKR.](/cms_trial/assets/d4d7c126-477b-4abc-a902-633e5020b8bd.png)
+Image — asset pipeline pending  
+OKR statues you can assign when updating an OKR.
 
 - Not started
 - On track
@@ -53,7 +54,8 @@ When you close an OKR, you can assign it a status to better reflect the reason f
 - Rescheduled
 - Cancelled
 
-![Statuses you can assign when closing an OKR.](/cms_trial/assets/b737b331-af10-4df3-b0cc-e5d094599da9.png)
+Image — asset pipeline pending  
+Statuses you can assign when closing an OKR.
 
 [**Read more**](/cms_trial/space/SPM/1918800058/Close+OKR/)
 

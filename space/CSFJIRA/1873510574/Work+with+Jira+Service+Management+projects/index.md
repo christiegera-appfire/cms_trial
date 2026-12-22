@@ -10,7 +10,8 @@ If your instance is affected, see [Configuring Project Permissions for Project R
 
 With the latest release of Connector for Salesforce & Jira (Cloud), users can now control the visibility of JSM comments through Salesforce package settings.
 
-![JSM comment visibility settings in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/2d1f4376-1b0e-4c91-afc4-2d2dc0d06435.png)
+Image — asset pipeline pending  
+JSM comment visibility settings in Connector for Salesforce and Jira (Cloud).
 
 ## Limitations
 

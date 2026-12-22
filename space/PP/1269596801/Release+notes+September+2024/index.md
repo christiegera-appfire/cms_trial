@@ -14,9 +14,11 @@ Appfire is excited to introduce the following updates to Planning Poker for Jira
 
 You can now expand attachments within the description field and comments to full-screen size without leaving the planning poker session screen. This provides a more immersive and detailed view of important visual content, allowing users to discuss and collaborate on project details more effectively.
 
-![2024-09-10_22-37-32 copy (2)-20240910-194123.gif](/cms_trial/assets/a898a6f4-60cd-4b73-8d2d-4d2cd07f8339.gif)
+Image — asset pipeline pending  
+2024-09-10\_22-37-32 copy (2)-20240910-194123.gif
 
-![2024-09-10_22-37-32 (1)-20240910-194002.gif](/cms_trial/assets/19a213d5-e50c-4ce6-b2f5-bc3cd75659be.gif)
+Image — asset pipeline pending  
+2024-09-10\_22-37-32 (1)-20240910-194002.gif
 
 ---
 

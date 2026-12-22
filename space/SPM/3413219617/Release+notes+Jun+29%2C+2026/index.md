@@ -24,14 +24,16 @@ Based on this setup, you can:
 - Restrict only **Key Result1** and/or **Key Result2** (if the Strategic theme or Objective is not restricted).
 - Restrict only the **Objective** (if the Strategic theme is not restricted). This action will also cause Key Result1 and Key Result2 to be restricted.
 
-  ![A hierarchy of restricted OKRs.](/cms_trial/assets/c9c22367-8adb-4a23-9e72-cdb403818895.png)
+  Image — asset pipeline pending  
+  A hierarchy of restricted OKRs.
 - Restrict the **Strategic theme**. This action will also cause Objective, Key Result1, and Key Result2 to be restricted.
 
 All OKRs inherit the restriction from their parent.
 
 The OKR module’s **Settings** are **global**—any changes you make also apply to the organization's settings.
 
-![General settings in the OKR module.](/cms_trial/assets/2df3c971-134c-4c95-ada4-01b50b0cf7ee.png)
+Image — asset pipeline pending  
+General settings in the OKR module.
 
 [Unmapped macro: refined-button — no content to fall back on]
 
@@ -52,13 +54,18 @@ In the Security tab of the app Administration, you can manage the following role
 - App Resources Admin
 - App User
 
-![image-20260629-121156.png](/cms_trial/assets/9a43594f-d3b5-459e-9c97-2b8a181e79df.png)
+Image — asset pipeline pending  
+image-20260629-121156.png
 
 ## Multi-team planning postponed to next release
 
 ### Multi-team planning is available in the Resources module
 
-![image-20260629-131630.png](/cms_trial/assets/bc1c4903-4568-4323-b7ac-c090809f3705.png)![image-20260629-131336.png](/cms_trial/assets/46088928-d979-47b9-b176-5da231105851.png)
+Image — asset pipeline pending  
+image-20260629-131630.png
+
+Image — asset pipeline pending  
+image-20260629-131336.png
 
 ## Workload distribution
 
@@ -75,7 +82,8 @@ Now, the time spent is displayed exactly on the day when it is logged in Jira.
 
   - Example: task dates are May 1, 2026 - May 5, 2026, user logged 1 hour on May 6 and 1 hour on May 7 → it is displayed as 2 hours on May 5th.
 
-![image-20260629-125907.png](/cms_trial/assets/ba43cbab-6278-412e-b802-e30cd9b2e37e.png)
+Image — asset pipeline pending  
+image-20260629-125907.png
 
 ## Public API
 

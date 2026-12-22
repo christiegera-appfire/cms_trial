@@ -24,7 +24,8 @@ This page shows how you can use augments to add a column of row numbers in a CS
 
 ### Screenshot
 
-![Advanced Tables CSV data used to add row numbers](/cms_trial/assets/9ca2374c-c8c3-4844-b13b-ca2499a40f88.jpg)
+Image — asset pipeline pending  
+Advanced Tables CSV data used to add row numbers
 
 ## Wiki markup input (Old editor)
 
@@ -38,7 +39,8 @@ XYZ, 2000
 
 ## Example result
 
-![Advanced Tables row number augment output in a table](/cms_trial/assets/9fc13172-a62d-4a8d-a524-f9e0b961162d.png)
+Image — asset pipeline pending  
+Advanced Tables row number augment output in a table
 
 ### Persistent row number
 

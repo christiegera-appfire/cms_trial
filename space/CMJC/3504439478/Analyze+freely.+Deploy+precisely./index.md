@@ -43,7 +43,8 @@ The comparison categorizes configuration elements using the following filters:
 - **Different** – Configuration elements that have changed.
 - **Identical** – Configuration elements that are the same in both snapshots.
 
-![image (7).png](/cms_trial/assets/f9cb57d6-fd7c-4db2-b093-cd9f5dc7666e.png)
+Image — asset pipeline pending  
+image (7).png
 
 From there, you can inspect individual configuration elements to understand exactly what changed before deciding whether those changes belong in your next deployment.
 
@@ -62,7 +63,8 @@ Instead of exporting your entire system, you can decide exactly what goes into y
 - **Specific elements** to build a targeted custom snapshot by selecting only the projects and configuration elements you need.
 - **Everything supported** to create a system snapshot containing all currently supported projects and configuration elements.
 
-![Screenshot 2026-07-01 at 14.33.44.png](/cms_trial/assets/51c98e9b-c5ef-48ff-a192-c875a9e3cf3f.png)
+Image — asset pipeline pending  
+Screenshot 2026-07-01 at 14.33.44.png
 
 CMJ automatically analyzes your selection and includes any required dependencies, so you don't need to manually identify or recreate related configuration objects. The resulting snapshot contains everything needed for the selected configuration elements to function correctly after deployment.
 

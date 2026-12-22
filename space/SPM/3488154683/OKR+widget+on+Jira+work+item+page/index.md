@@ -21,8 +21,10 @@ The OKR widget is enabled by default for all Jira projects. The widget respects 
 
 The OKR widget is located on the right-hand side panel of the Jira work item details issue screen. At the top of the widget, the total number of KRs linked to the work item is displayed.
 
-![OKR widget on the Jira work item details screen.](/cms_trial/assets/22f1732a-3d88-4484-a9f7-467c77029c21.png)
+Image — asset pipeline pending  
+OKR widget on the Jira work item details screen.
 
 If the work item is not linked to any KR, the widget displays a **Not linked to any Key Result** splash screen.
 
-![Empty OKR widget.](/cms_trial/assets/4d5ac6bb-893f-4264-8a2e-47c936a05ed8.png)
+Image — asset pipeline pending  
+Empty OKR widget.

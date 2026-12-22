@@ -36,7 +36,8 @@ The **Native Table Enhancer** macro transforms your first native Confluence tabl
 
 Insert the Native Table Enhancer macro in a Confluence page, add the Confluence table, and configure the features in setup mode. For more information, refer to [Set up the Native Table Enhancer macro features](/cms_trial/space/TBL/3568173057/Set+up+the+Native+Table+Enhancer+%5BBeta%5D+macro+features/).
 
-![The Native Table Enhancer macro in setup mode, showing configuration options for enhancing a Confluence table.](/cms_trial/assets/9c52fb55-c2a3-4525-81b7-040796264810.png)
+Image — asset pipeline pending  
+The Native Table Enhancer macro in setup mode, showing configuration options for enhancing a Confluence table.
 
 ---
 
@@ -48,11 +49,13 @@ The Advanced Table Viewer macro now supports **Jira work items** as a data sourc
 
 - Insert the macro, enter the JQL query, and select Jira fields to import Jira work items from the Jira instance linked to the current Confluence site.
 
-  ![The Advanced Table Viewer macro configured to import Jira work items using a JQL query and selected Jira fields.](/cms_trial/assets/7807baec-decd-42c5-996f-26016b870004.png)
+  Image — asset pipeline pending  
+  The Advanced Table Viewer macro configured to import Jira work items using a JQL query and selected Jira fields.
 
 - In the macro setup mode, configure various available features, such as column filtering, grouping, row styling, search, row numbering, sorting, download, and column and group calculations. Refer to [Set up the Advanced Table Viewer macro features](/cms_trial/space/TBL/1765147138/Set+up+the+Advanced+Table+Viewer+macro+features/).
 
-  ![The Advanced Table Viewer macro setup showing options to configure filtering, grouping, sorting, styling, and calculations.](/cms_trial/assets/da53b73c-6150-4d7d-b2ce-16b6f9892411.png)
+  Image — asset pipeline pending  
+  The Advanced Table Viewer macro setup showing options to configure filtering, grouping, sorting, styling, and calculations.
 
 ---
 
@@ -64,7 +67,8 @@ Quickly get started with configuration guidance for the Native Table Enhancer (B
 
 - To open the page, navigate to **Apps** > **Advanced Tables for Confluence**.
 
-  ![The Advanced Tables for Confluence Get started page with links to setup guidance for Native Table Enhancer and Advanced Table Viewer.](/cms_trial/assets/47f9684d-5183-4a16-b246-2cd4ddaf0c3b.png)
+  Image — asset pipeline pending  
+  The Advanced Tables for Confluence Get started page with links to setup guidance for Native Table Enhancer and Advanced Table Viewer.
 
 ---
 

@@ -22,23 +22,29 @@ Run one page through a full review to see how the app works. You apply a workflo
 1. Open a page in a space where Comala Document Management is enabled, or create a test page. When the app is on, a **Document Management** indicator appears in the page byline.
 2. In the page byline, select the **Document Management** status indicator to open the *Workflow State* dialog.
 
-   ![Workflow State Dialog with the Apply to Content and Apply to Space options.](/cms_trial/assets/e3d98f61-c53c-427e-a74d-0d2d34a87a32.png)
+   Image — asset pipeline pending  
+   Workflow State Dialog with the Apply to Content and Apply to Space options.
 3. Select **Apply to Content**, then pick a workflow. Comala includes ready-made example workflows, so choose one that includes a review and an approval, then select **Apply Workflow**.
 
-   ![image-20260914-201044.png](/cms_trial/assets/528277fc-dc07-4963-83e5-1ae772fe4635.png)
+   Image — asset pipeline pending  
+   image-20260914-201044.png
 4. Confirm the first state (for example, **In Review**) in the page byline.
 
-   ![image-20260914-201208.png](/cms_trial/assets/ef511159-52ff-4983-93ef-cd76c57f2923.png)
+   Image — asset pipeline pending  
+   image-20260914-201208.png
 5. In the dialog, assign a reviewer. To test the full flow yourself, assign your own account. Reviewers are notified by email and an on-screen alert.
 6. As a reviewer, open the dialog and select **Approve**.
 
-   ![image-20260914-201431.png](/cms_trial/assets/f9d9d801-4e3c-4763-8582-c8dc4762b7c0.png)
+   Image — asset pipeline pending  
+   image-20260914-201431.png
 7. The status badge changes to **Approved** in the byline.
 
-   ![image-20260915-041038.png](/cms_trial/assets/4e5f3289-eec4-4318-b409-e7cf0dbdcd64.png)
+   Image — asset pipeline pending  
+   image-20260915-041038.png
 8. Go to **Space Apps > Comala Document Management > Document Report** to review the audit trail. The report lists each page’s title, applied workflow, scope, workflow state, and reviewers (click a reviewer to see who approved and when). If your workflow uses due dates, an **Expiration** column also appears.
 
-![image-20260629-053807.png](/cms_trial/assets/72ad5258-cf42-4716-ac29-54eea86fd8ab.png)
+Image — asset pipeline pending  
+image-20260629-053807.png
 
 Your page now shows a live status and records every decision. No spreadsheets, no email chase.
 
@@ -48,7 +54,8 @@ Your page now shows a live status and records every decision. No spreadsheets, n
 
 Each page with an active workflow shows its current state in the byline. Anyone who opens the page knows whether it is in review or approved.
 
-![image-20260616-132413.png](/cms_trial/assets/e41b4c15-c90c-4872-a591-7ad0297ec46a.png)
+Image — asset pipeline pending  
+image-20260616-132413.png
 
 [Learn more about workflow states](/cms_trial/space/CDMC/2193066115/States/)
 
@@ -57,7 +64,8 @@ Each page with an active workflow shows its current state in the byline. Anyone 
 Assign reviewers, set deadlines, and record decisions from the *Workflow State* dialog. Reviewers act without leaving the page.   
 You can also require reviewers to authenticate their decisions using [e-signature capabilities](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) to ensure secure and verifiable approvals.
 
-![Add Approval dialog displaying configuration options for approval settings, outcome criteria, and reviewers.](/cms_trial/assets/0c399d7d-cde1-4f8f-9dc0-cfb4332a3719.png)
+Image — asset pipeline pending  
+Add Approval dialog displaying configuration options for approval settings, outcome criteria, and reviewers.
 
 [Learn more about approvals](/cms_trial/space/CDMC/2193195490/Approvals/)
 
@@ -65,7 +73,8 @@ You can also require reviewers to authenticate their decisions using [e-signatur
 
 Triggers run actions on workflow events, such as emailing a reviewer, locking a page during approval, or setting an expiry date on approved content.
 
-![image-20260629-053111.png](/cms_trial/assets/2be0e3f9-c6b6-4d56-be03-5c52ddf71c66.png)
+Image — asset pipeline pending  
+image-20260629-053111.png
 
 [Learn more about triggers](/cms_trial/space/CDMC/2192967825/Triggers/)
 
@@ -78,7 +87,8 @@ For example,
 - Assignees are notified when assigned to review a page or blog
 - Notifications are sent when the expiry date is reached for content with the *Content Expiry workflow*.
 
-![CDM workflow notifications.](/cms_trial/assets/52580e76-0ab9-4955-9b2f-710e65aebbc0.png)
+Image — asset pipeline pending  
+CDM workflow notifications.
 
 [Learn more about notifications](/cms_trial/space/CDMC/2193001238/Notifications/)
 

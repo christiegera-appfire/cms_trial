@@ -16,7 +16,8 @@ The Advanced Tables for Confluence configuration page has been moved from the na
 
 Now, to view the Advanced Tables Configuration page, navigate to **Settings** > **Configuration** > **Advanced Tables Configuration**.
 
-![Settings_Configuration_ Advanced Tables Configuration](/cms_trial/assets/074b44c7-7c25-4b17-9d35-3b888343f7b3.png)
+Image — asset pipeline pending  
+Settings\_Configuration\_ Advanced Tables Configuration
 
 ---
 

@@ -4,7 +4,8 @@ This post function allows you to run an Nunjucks template (script) when a transi
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![Scripted post function configuration screen](/cms_trial/assets/9ae373e6-b333-4590-aa2b-0adecbf1674f.png)
+Image — asset pipeline pending  
+Scripted post function configuration screen
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post-function. *This message is displayed only if the current user is a Jira administrator.*
 

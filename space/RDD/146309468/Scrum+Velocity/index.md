@@ -4,13 +4,15 @@
 
 The **Scrum Velocity** chart gadget shows your Scrum team's velocity, calculated as the average of completed estimates across a set of sprints. Velocity in Agile teams using Scrum is a key metric to forecast delivery dates and set the number of product backlog tasks to plan in upcoming sprints.
 
-![Dashboard Hub Scrum Velocity chart preview](/cms_trial/assets/0c1e1121-2a58-47c4-bdcd-c753a7b67f12.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Scrum Velocity chart preview
 
 ## Sprints
 
 The sprints are located in either a software project or a Jira board:
 
-![Dashboard Hub Scrum Velocity sprint boards setting](/cms_trial/assets/e716ed01-33ef-4fc0-ab33-2ffcc88e8f53.png)
+Image — asset pipeline pending  
+Dashboard Hub Scrum Velocity sprint boards setting
 
 By default, the last five sprints are displayed, but you can select 3, 5, 10, 25, or 50 sprints based on the previously selected projects or boards.
 
@@ -18,7 +20,8 @@ By default, the last five sprints are displayed, but you can select 3, 5, 10, 25
 
 If you want to display sprints in a specific state (active, future and/or closed), select the state(s) to be filtered.
 
-![Dashboard Hub Scrum Velocity chart by sprint](/cms_trial/assets/e50f8a44-820b-44fd-94f8-38ae33e41726.png)
+Image — asset pipeline pending  
+Dashboard Hub Scrum Velocity chart by sprint
 
 This gadget is multi-project/multi-board, so you can report across your entire portfolio of Scrum projects.
 
@@ -36,7 +39,8 @@ The y-axis displays the statistic selected to assess the velocity of your team(s
 
 You can select from three different visual metaphors to represent your chart: Grouped bar chart, Stacked bar chart, and Multi line chart.
 
-![Dashboard Hub Scrum Velocity view type setting](/cms_trial/assets/b73041b7-4ea2-4c5a-a07b-b65878d72e31.png)
+Image — asset pipeline pending  
+Dashboard Hub Scrum Velocity view type setting
 
 ### Metrics to display
 
@@ -51,11 +55,13 @@ By default, two metrics are always displayed:
   - **Estimate Change**: The amount of work due to changes in the estimation of **story points** changes.
   - **Pending**: Represents the total amount of work left in the sprint, according to your team's estimates in either story points, story points estimate, original time estimate, or issue count.
 
-    ![Dashboard Hub Scrum Velocity metrics setting](/cms_trial/assets/8038e2bf-95c1-483d-806c-0a56a2a4ac00.png)
+    Image — asset pipeline pending  
+    Dashboard Hub Scrum Velocity metrics setting
 
     To change the color of a metric, click the corresponding colored circle.
 
-    ![Dashboard Hub Scrum Velocity color picker](/cms_trial/assets/bf0bf356-5fe6-4fda-a928-2c309acf9549.png)
+    Image — asset pipeline pending  
+    Dashboard Hub Scrum Velocity color picker
 
 ## Velocity
 

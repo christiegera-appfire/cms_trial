@@ -65,14 +65,15 @@ You can add the macro to a Confluence page using one of the following methods:
 
 |  |  |
 | --- | --- |
-| **Select from the macro browser** | Advanced Table Viewer Advanced Tables macro browser with Advanced Table Viewer selected |
-| **Macro shortcut (New editor)** | /Advanced Table Viewer Insert Advanced Table Viewer using macro shortcut |
+| **Select from the macro browser** | Advanced Table Viewer  Image — asset pipeline pending Advanced Tables macro browser with Advanced Table Viewer selected |
+| **Macro shortcut (New editor)** | /Advanced Table Viewer  Image — asset pipeline pending Insert Advanced Table Viewer using macro shortcut |
 
 [Unmapped macro: refined-tab — no content to fall back on]
 
 - You can import data from **CSV**, **Excel, JSON, Jira work items,** and **Page properties** data sources.
 
-  ![ATV_select data connector.png](/cms_trial/assets/d3a02cb7-18d9-4668-b10c-2f3a52b304d1.png)
+  Image — asset pipeline pending  
+  ATV\_select data connector.png
 - To configure the CSV data source, refer to [Configure CSV data source in Advanced Table Viewer macro](/cms_trial/space/TBL/1782972884/Configure+CSV+data+source+in+Advanced+Table+Viewer+macro/).
 - To configure an Excel data source, refer to [Configure Excel data source in Advanced Table Viewer macro](/cms_trial/space/TBL/3122888898/Configure+Excel+data+source+in+Advanced+Table+Viewer+macro/).
 - To configure a JSON data source, refer to [Configure JSON data source in Advanced Table Viewer macro](/cms_trial/space/TBL/3297017872/Configure+JSON+data+source+in+Advanced+Table+Viewer+macro/).

@@ -6,7 +6,8 @@ The most common issue faced with Reporting is with the Service Account losing au
 
 I’m getting a message that says "*Reporting restart has been initiated"* and that "*this can take some time depending on the number of work items in DevOps and worklogs in 7pace Timetracker.*" Why is my reporting page being restarted?
 
-![FAQ_TimeTracker_Reporting.png](/cms_trial/assets/1c709eff-e0eb-4f27-b510-981bebe451b9.png)
+Image — asset pipeline pending  
+FAQ\_TimeTracker\_Reporting.png
 
 ### Answer
 
@@ -33,7 +34,8 @@ The Reporting page may be restarting or processing due to the following reasons:
 The time necessary for Reporting to process all data depends on the amount of data you have both in 7pace Timetracker and in Azure DevOps. It can take from 30 minutes to several hours in some cases (up to 4 hours).  
 If the reporting restart is taking longer, you will need to check the reporting health state error message by navigating to 7pace Timetracker *Settings -> Reporting & API* and click on the Details button:
 
-![FAQ_TimeTracker_Reporting_Settings_Details.png](/cms_trial/assets/e8e2da99-6bf7-40c9-b6eb-0f2f8ddf178c.png)
+Image — asset pipeline pending  
+FAQ\_TimeTracker\_Reporting\_Settings\_Details.png
 
 COMMON REPORTING AND API ERRORS FOUND UNDER CURRENT REPORT STATE / API ERROR MESSAGES
 
@@ -171,10 +173,12 @@ Here is a [related topic in Power BI.](http://community.powerbi.com/t5/Issues/A
   
 If you receive “Error 406” when connecting Excel to 7pace Timetracker’s reporting API, please check the query details through the Advanced Editor:
 
-![FAQ_TimeTracker_Response_406.png](/cms_trial/assets/69afa3aa-bdd2-48e8-844f-7f8f000284c6.png)
+Image — asset pipeline pending  
+FAQ\_TimeTracker\_Response\_406.png
 
 If you find the Implementation=”2.0” setting, please remove it from the query and check if the issue persists:
 
-![FAQ_Work_Items.png](/cms_trial/assets/5bdad1a1-7272-499a-976e-985765bb2172.png)
+Image — asset pipeline pending  
+FAQ\_Work\_Items.png
 
 If you were not able to resolve your issues by following the steps described, please contact 7pace Timetracker Support at support@7pace.com.

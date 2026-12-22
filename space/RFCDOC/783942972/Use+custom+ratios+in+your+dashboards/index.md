@@ -23,7 +23,8 @@ The dashboard will contain:
   - Rich Filter Time Series Chart gadget
 - A Rich Filter Controller gadget containing quick filters to refine your dashboard view dynamically.
 
-![Dashboard with Rich Filter Controller gadget containing quick filters for dynamic refinement.](/cms_trial/assets/694ebe5a-e721-4412-afb3-d1206f130234.png)
+Image — asset pipeline pending  
+Dashboard with Rich Filter Controller gadget containing quick filters for dynamic refinement.
 
 ## Rich filter and dashboard basic setup
 
@@ -33,7 +34,8 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the **left sidebar l**ayout. You can set this using the Change layout menu at the top of the dashboard.
 
-   ![Dashboard layout menu showing left sidebar option for Rich Filter gadget arrangement.](/cms_trial/assets/ae42ebc4-afad-49bc-8fb0-cff8c22f65ab.png)
+   Image — asset pipeline pending  
+   Dashboard layout menu showing left sidebar option for Rich Filter gadget arrangement.
 4. Based on your rich filter, add a Rich Filter Controller gadget to your dashboard (See also: [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/)).
 5. After saving your gadgets' configuration, ensure the controller is in the left column; you can drag and drop it if necessary.
 
@@ -41,7 +43,8 @@ In this section, you'll set up a basic rich filter and dashboard.
 
 We’ve already discussed the ratios in the “[Use rich filter counters and gauges in your dashboards](/cms_trial/space/RFCDOC/783942638/Use+rich+filter+counters+and+gauges+in+your+dashboards/)” page. We define ratios "on the fly" in Rich Filter Simple Gauges and Rich Filter Smart Gauges by selecting a filter for the gauge level and an aggregate value.
 
-![Rich Filter Smart Gauges gadget displaying resolved issues ratio metric.](/cms_trial/assets/70f0a5df-b7c3-4d92-9b75-9f1a6d147fba.png)
+Image — asset pipeline pending  
+Rich Filter Smart Gauges gadget displaying resolved issues ratio metric.
 
 Custom ratios are similar in concept to the ratios created on the fly in gauge gadgets, but they provide a lot more power and flexibility:
 
@@ -58,7 +61,8 @@ Let's create a custom ratio so you can see how they work.
 1. Open your rich filter config (described in [Easier configuration with the](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)).
 2. Go to the *Custom Ratios* tab and click **Create custom ratio.**
 
-   ![Custom Ratios tab with Create custom ratio button in Rich Filter configuration.](/cms_trial/assets/7f524c47-4583-4854-986e-b6d5e516966e.png)
+   Image — asset pipeline pending  
+   Custom Ratios tab with Create custom ratio button in Rich Filter configuration.
 3. You'll create a custom ratio of completed story points versus total story points in the resulting dialog box. Enter the following values:
 
    1. **Name**: This label for your custom ratio will denote it when you use it inside gadgets. For this example, enter `Completion rate`.
@@ -77,7 +81,8 @@ Let's create a custom ratio so you can see how they work.
       2. Leave the denominator's JQL filter blank. In this case, we don't want to add additional filtering for the denominator — we want it to include all the story points.
    5. **Display format**: This allows you to choose the display format of your ratio. The options are *Percentage* or *Ratio*; if you choose *Ratio,* you'll be shown an additional *Decimals* field, which allows you to choose several decimal places to show in your ratio with choices ranging from 0 to 3. Leave **Percentage** selected.
 
-      ![Display format options for custom ratios in Rich Filter, showing percentage and ratio choices.](/cms_trial/assets/59cd58f1-1ad5-45eb-a8b7-65383e98c0d3.png)
+      Image — asset pipeline pending  
+      Display format options for custom ratios in Rich Filter, showing percentage and ratio choices.
 4. Click **Create**.
 
 At this point, your *Custom Ratios* tab should display a summary of the custom ratio you just created. You can edit or delete it using the pen and trash can buttons at the right-hand end of the row.
@@ -111,7 +116,8 @@ Now, we'd like you to create more custom ratios to get more practice and demonst
 
 Your *Custom Ratios* tab should now look like this:
 
-![Custom Ratios tab displaying configured custom ratios in Rich Filter settings.](/cms_trial/assets/78be3e10-7ac7-4130-bf0b-a891f161a152.png)
+Image — asset pipeline pending  
+Custom Ratios tab displaying configured custom ratios in Rich Filter settings.
 
 ## Using custom ratios in a Rich Filter Simple Gauges gadget
 
@@ -126,10 +132,12 @@ First, you'll use a Rich Filter Simple Gauges gadget to display your Completion 
    1. **Rich filter**: Set this to the same rich filter as your controller.
    2. **Gauge filters and values**: From the Pick a filter dropdown, choose your **Completion rate** and **Work ratio** custom ratios.
 
-      ![Rich Filter Simple Gauges gadget config showing two gauge filters selected, Completion rate and Work ratio](/cms_trial/assets/02dcccdc-39f1-444e-82ea-55ceb8001727.png)
+      Image — asset pipeline pending  
+      Rich Filter Simple Gauges gadget config showing two gauge filters selected, Completion rate and Work ratio
    3. Click **Submit**. Your Rich Filter Simple Gauges gadget should look like this:
 
-      ![Rich Filter Simple Gauges gadget displaying a custom ratio metric.](/cms_trial/assets/e25cd3f6-d947-4b87-a7d1-d4f89b2451a2.png)
+      Image — asset pipeline pending  
+      Rich Filter Simple Gauges gadget displaying a custom ratio metric.
 
 ## Using custom ratios in a Rich Filter Smart Gauges gadget
 
@@ -146,10 +154,12 @@ Now, you'll create a Rich Filter Smart Gauges gadget that shows how close your t
    - **Computation mode**: Select the **Use smart clauses as gauge totals** radio button.
    - **Gauge filter and value**: Choose your **Target completion** custom ratio.
 
-     ![Rich Filter Simple Gauges gadget config showing the Show None checkbox uncheccked, Use smart clauses and gauge totals computation mode selected, and Target completion gauge filter selected](/cms_trial/assets/1d8be118-ba62-43d4-b514-5609c718de2a.png)
+     Image — asset pipeline pending  
+     Rich Filter Simple Gauges gadget config showing the Show None checkbox uncheccked, Use smart clauses and gauge totals computation mode selected, and Target completion gauge filter selected
    - Click **Submit**. Your Rich Filter Smart Gauges gadget should look like this:
 
-     ![Rich Filter Smart Gauges gadget displaying target completion custom ratio.](/cms_trial/assets/28e66c64-de5d-446b-aeb6-025f5f1290a0.png)
+     Image — asset pipeline pending  
+     Rich Filter Smart Gauges gadget displaying target completion custom ratio.
 
 ## Using custom ratios in flexi charts
 
@@ -185,10 +195,12 @@ Now for the flexi chart:
      - **Sort by**: **Total**
    - **Value**: **Top priority ratio** custom ratio
 
-     ![Rich Filter Flexi Charts configuration showing top priority ratio custom ratio value selection.](/cms_trial/assets/9b43c593-0bb8-457e-8250-aff0c371995d.png)
+     Image — asset pipeline pending  
+     Rich Filter Flexi Charts configuration showing top priority ratio custom ratio value selection.
 4. Click **Submit**. Your Rich Filter Flexi Charts gadget should look like this:
 
-   ![Rich Filter Flexi Charts gadget displaying custom ratio data in chart format.](/cms_trial/assets/1bcae2e1-7406-4b15-a5f6-ecdbe1b552f9.png)
+   Image — asset pipeline pending  
+   Rich Filter Flexi Charts gadget displaying custom ratio data in chart format.
 
 ## Displaying custom ratios in statistics
 
@@ -204,10 +216,12 @@ First, you'll create a one-dimensional breakdown of your Completion rate, Work r
    - **Breakdown by** > **Statistic type**: **Choose Priority**
    - **Values**: Select your **Completion rate**, **Work ratio**, and **Target completion** custom ratios.
 
-     ![Rich Filter Statistics gadget configuration showing custom ratios selection for display.](/cms_trial/assets/fc64575e-a8e5-41ec-abcf-8d54ef6d78ff.png)
+     Image — asset pipeline pending  
+     Rich Filter Statistics gadget configuration showing custom ratios selection for display.
 4. Click **Submit**. Your Rich Filter Statistics gadget should look like this:
 
-   ![Rich Filter Statistics gadget displaying custom ratios as metric values.](/cms_trial/assets/ed67ea7a-36a6-42b5-bfbd-8b16917ff97c.png)
+   Image — asset pipeline pending  
+   Rich Filter Statistics gadget displaying custom ratios as metric values.
 
 Now, let's look at a two-dimensional breakdown example. Here, you'll create a statistics table that breaks down the *Work ratio* by both *Project* and *Priority*.
 
@@ -221,10 +235,12 @@ Now, let's look at a two-dimensional breakdown example. Here, you'll create a st
    - **Vertical breakdown** > **Statistic type**: **Priority**
    - **Value**: **Work ratio** custom ratio
 
-     ![Rich Filter Two-Dimensional Statistics gadget configuration showing work ratio custom ratio value.](/cms_trial/assets/bbaadc88-ae54-44d3-9715-20c02b321157.png)
+     Image — asset pipeline pending  
+     Rich Filter Two-Dimensional Statistics gadget configuration showing work ratio custom ratio value.
 4. Click **Submit**.Your Rich Filter Two-Dimensional Statistics gadget should look like this:
 
-   ![Rich Filter Two-Dimensional Statistics gadget displaying custom ratios in matrix layout.](/cms_trial/assets/2c956d79-9325-403b-83b6-d8c4b043c0e3.png)
+   Image — asset pipeline pending  
+   Rich Filter Two-Dimensional Statistics gadget displaying custom ratios in matrix layout.
 
 ## Custom ratios in time series
 
@@ -262,7 +278,8 @@ Let's begin by creating the required time series:
 
 Your *Time series* tab should look like the following. Check that it is correct before moving on.
 
-![Time series tab configuration in Rich Filters for Jira Dashboards showing data fields and settings.](/cms_trial/assets/b3c7e580-d0b1-4c5c-9724-1c5df85a4f8d.png)
+Image — asset pipeline pending  
+Time series tab configuration in Rich Filters for Jira Dashboards showing data fields and settings.
 
 Now, let's display them in a time series chart:
 
@@ -278,10 +295,12 @@ Now, let's display them in a time series chart:
    - **Aggregation type**: **Cumulative total**; this ensures that the ratio shown for each aggregation period is the average and all that came before it, not only the individual period.
    - **Time series**: Add your **Work ratio**, **Due completion rate**, and **Top priority ratio** time series to the list using the **Pick a time series...** dropdown.
 
-     ![Rich filter time series gadget config showing the following sections - 12 weeks in the past for aggregation periods, Cumulative total aggregation type, and Work ratio, Due completion rate, and Top priority ratio Time series](/cms_trial/assets/5d97ce3c-35fc-4541-81dc-74256e82e4ee.png)
+     Image — asset pipeline pending  
+     Rich filter time series gadget config showing the following sections - 12 weeks in the past for aggregation periods, Cumulative total aggregation type, and Work ratio, Due completion rate, and Top priority ratio Time series
 4. Click **Submit**. Your Rich Filter Time Series Chart gadget should look like this:
 
-   ![Rich Filter Time Series Chart gadget displaying time-based data visualization on a dashboard.](/cms_trial/assets/40c665fd-2d1f-4b81-a093-dacd2665f3e7.png)
+   Image — asset pipeline pending  
+   Rich Filter Time Series Chart gadget displaying time-based data visualization on a dashboard.
 
 In general, these trends look healthy, except for the due completion rate, which is starting to trend downward, indicating that some issues were not completed on time and are overdue.
 
@@ -294,4 +313,5 @@ To complete this tutorial, we'd like you to create some quick filters to provide
 
 Remember that applying a quick filter in your controller will filter *all* gadgets based on the same rich filter as the controller. For example, the image below shows part of a Jira dashboard with three rich filter gadgets, all being filtered by active quick filters in the controller. The dashboard is being filtered by *Assignee* and *Priority*.
 
-![Dashboard with three Rich Filters for Jira Dashboards gadgets demonstrating interactive filtering.](/cms_trial/assets/605168b0-5301-45ac-bd16-49c65406814f.png)
+Image — asset pipeline pending  
+Dashboard with three Rich Filters for Jira Dashboards gadgets demonstrating interactive filtering.

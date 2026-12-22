@@ -6,7 +6,8 @@ Only the App admin can access and change the box type configuration.
 
 1. Go to **Administration** > **Box types** > **click on a box type name** > **Objectives** > **Colors**.
 
-![Screenshot of color-coding objectives in the Box type Administration settings.](/cms_trial/assets/07ed2c22-dac7-417f-b3c7-97d3a5f3677f.png)
+Image — asset pipeline pending  
+Screenshot of color-coding objectives in the Box type Administration settings.
 
 ## Add and remove colors
 
@@ -26,7 +27,8 @@ To remove a color:
 1. Click the **x** button next to a color.
 2. The selected color is removed.
 
-![Screenshot of adding and removing colors for objectives in the Box type Administration settings.](/cms_trial/assets/5cfba86c-cba8-4005-9e0a-916091d243a0.png)
+Image — asset pipeline pending  
+Screenshot of adding and removing colors for objectives in the Box type Administration settings.
 
 The Objective health status can be presented following the traffic light convention:
 
@@ -36,4 +38,5 @@ The Objective health status can be presented following the traffic light convent
 
 Each health status can have a description defining its meaning, e.g., green – on track, yellow – at risk, red – off track. The defined colors appear in the objective edit dialog of the Objectives module.
 
-![Screenshot of color-voding an objective in the Objectives module.](/cms_trial/assets/f65d3566-7e94-4ede-b181-40456dd0b742.png)
+Image — asset pipeline pending  
+Screenshot of color-voding an objective in the Objectives module.

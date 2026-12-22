@@ -4,7 +4,8 @@
 
 The **Custom Reports** gadget in Dashboard Hub that lets you integrate data from any product with a REST API into your dashboards. Unlike traditional gadgets tied to predefined [datasources](/cms_trial/space/RDD/146309943/Learn+about+datasources/), Custom Reports lets you create highly tailored reports by fetching data from virtually any external API and presenting it in a unified, interactive dashboard
 
-![An example the Custom Reports gadget configuration and descriptor file.](/cms_trial/assets/2abccc8c-2a25-414e-8d79-6e4bacbd3ffe.png)
+Image — asset pipeline pending  
+An example the Custom Reports gadget configuration and descriptor file.
 
 ## What is a REST API-based report?
 

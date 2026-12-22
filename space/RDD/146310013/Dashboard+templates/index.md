@@ -6,7 +6,8 @@ Start sharing information quickly using one of our ready-to-go dashboard templat
 
 ### Scrum Software Team
 
-![Dashboard Hub Scrum software team template gadget thumbnail](/cms_trial/assets/e3af6dec-da03-44d5-a92e-051319097102.png)
+Image — asset pipeline pending  
+Dashboard Hub Scrum software team template gadget thumbnail
 
 [SCRUM SOFTWARE TEAM](/cms_trial/space/RDD/146310016/Scrum+software+team+template/)
 
@@ -14,7 +15,8 @@ Start sharing information quickly using one of our ready-to-go dashboard templat
 
 ### IT Service Management Team
 
-![Dashboard Hub IT Service Management team template gadget thumbnail](/cms_trial/assets/961ad400-b18a-436a-b430-5d132d34dc87.png)
+Image — asset pipeline pending  
+Dashboard Hub IT Service Management team template gadget thumbnail
 
 [IT SERVICE MANAGEMENT TEAM](/cms_trial/space/RDD/146309962/IT+Service+Management+team+template/)
 
@@ -22,7 +24,8 @@ Start sharing information quickly using one of our ready-to-go dashboard templat
 
 ### DevOps Software Team
 
-![Dashboard Hub DevOps software team template gadget thumbnail](/cms_trial/assets/9b71f758-c8aa-4be5-8689-07c7283b5c29.png)
+Image — asset pipeline pending  
+Dashboard Hub DevOps software team template gadget thumbnail
 
 [DEVOPS SOFTWARE TEAM](/cms_trial/space/RDD/146309250/DevOps+software+team+template/)
 
@@ -30,25 +33,29 @@ Start sharing information quickly using one of our ready-to-go dashboard templat
 
 ### BigPicture PPM Insights
 
-![Dashboard Hub bigpicture](/cms_trial/assets/df8fa65b-6449-4f17-ab4f-b5c18babd58f.png)
+Image — asset pipeline pending  
+Dashboard Hub bigpicture
 
 [BIGPICTURE PPM INSIGHTS](/cms_trial/space/RDD/1942979108/BigPicture+PPM+Insights+template/)
 
 [Visualize data from multiple BigPicture boxes and tasks alongside Jira data for a comprehensive, cross-project view of project management](/cms_trial/space/RDD/1942979108/BigPicture+PPM+Insights+template/)
 
-![Dashboard Hub Sales CRM for monday.com template gadget thumbnail](/cms_trial/assets/09f09a1d-f8c1-4f2c-b684-66420180e58e.png)
+Image — asset pipeline pending  
+Dashboard Hub Sales CRM for monday.com template gadget thumbnail
 
 [SALES CRM FOR MONDAY](/cms_trial/space/RDD/201031772/Sales+CRM+for+monday.com+template/)
 
 [Get useful insights into your Sales CRM for monday.com: Activities, leaderboards, sales representatives and business goals at a glance](/cms_trial/space/RDD/201031772/Sales+CRM+for+monday.com+template/)
 
-![Dashboard Hub Agile Dev for monday.com template template preview](/cms_trial/assets/952de669-aa3b-4ad7-b0a4-fa01ec0098de.png)
+Image — asset pipeline pending  
+Dashboard Hub Agile Dev for monday.com template template preview
 
 [AGILE DEV FOR MONDAY.COM](/cms_trial/space/RDD/200278357/Agile+Dev+for+monday.com+template/)
 
 [Keep all the relevant information available to your Agile dev team: Sprint goals, completed and remaining work, velocity, etc.](/cms_trial/space/RDD/200278357/Agile+Dev+for+monday.com+template/)
 
-![Dashboard Hub Project Tracking Insights template gadget thumbnail](/cms_trial/assets/645dc78d-f7a8-4923-a4f1-2abfa846a1f8.png)
+Image — asset pipeline pending  
+Dashboard Hub Project Tracking Insights template gadget thumbnail
 
 [PROJECT TRACKING INSIGHTS](/cms_trial/space/RDD/146310779/Project+Tracking+Insights+template/)
 

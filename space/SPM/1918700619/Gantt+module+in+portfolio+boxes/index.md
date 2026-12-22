@@ -15,7 +15,8 @@ Discover the power of the Gantt module in portfolio boxes and unlock a new level
 
 To learn how to create portfolio boxes, see the [Create a new portfolio box](/cms_trial/space/SPM/1918634872/Create+portfolio+box/) page.
 
-![Screenshot of the Gantt module in a portfolio box.](/cms_trial/assets/1fbef39e-48f7-4957-99b2-b4ab1aca985b.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt module in a portfolio box.
 
 ## Common use cases
 
@@ -55,7 +56,8 @@ The integractive tutorial presents how to group tasks by milestones within the p
 
 Display, edit, and delete baselines for tasks from multiple boxes within one portfolio box.
 
-![Screenshot of baselines in a portfolio box in the Gantt module.](/cms_trial/assets/d955e06b-2285-42bc-a31a-762fa67ecfb2.png)
+Image — asset pipeline pending  
+Screenshot of baselines in a portfolio box in the Gantt module.
 
 ### [Apply quick filters](/cms_trial/space/SPM/1918635901/Quick+filters/)
 
@@ -69,13 +71,15 @@ Use quick filters to narrow down the data displayed within one portfolio box. By
 - In progress tasks
 - Resolved
 
-![Screenshot of the quick filters for a portfolio box in the Gantt module.](/cms_trial/assets/cf79f747-6210-4bbf-be4e-5f4b45fa7951.png)
+Image — asset pipeline pending  
+Screenshot of the quick filters for a portfolio box in the Gantt module.
 
 ### Workload and capacity
 
 Enable the [Resources panel](/cms_trial/space/SPM/1918798033/Resources+panel+in+Gantt+module/) in the Gantt module to preview the work assigned to team members within one portfolio box.
 
-![Screenshot of the Resources panel enabled for portfolio boxes in the Gantt module.](/cms_trial/assets/2cde633a-082d-49c3-8d29-de96fe75131f.png)
+Image — asset pipeline pending  
+Screenshot of the Resources panel enabled for portfolio boxes in the Gantt module.
 
 ## Default portfolio box type settings
 
@@ -93,7 +97,8 @@ The following modules are available for portfolio boxes by default:
 - Risks
 - Reports
 
-![portfolio-box-available-modules.png](/cms_trial/assets/3fd15299-a407-4096-9891-cb4fb801006a.png)
+Image — asset pipeline pending  
+portfolio-box-available-modules.png
 
 ### [Column views](/cms_trial/space/SPM/1918404907/Column+views/)
 
@@ -105,7 +110,8 @@ The following column views are available for portfolio boxes by default:
 
 To manage the default column views, go to **Administration** > **Box type** >select **Portfolio box type** > **Gantt** > **Column views**.
 
-![Screenshot of the default column views available for portfolio boxes in the Gantt module.](/cms_trial/assets/a282cda1-66de-4420-920c-968ce913d267.png)
+Image — asset pipeline pending  
+Screenshot of the default column views available for portfolio boxes in the Gantt module.
 
 ## Constraints
 
@@ -131,7 +137,8 @@ To move or reorder tasks:
 
 The Organize tasks feature is not available for portfolio boxes (none scope boxes).
 
-![Screenshot od the Data menu in the Gantt module.](/cms_trial/assets/b6ac35b3-7ba6-48da-8691-8859e3de35cd.png)
+Image — asset pipeline pending  
+Screenshot od the Data menu in the Gantt module.
 
 ### [Resynchronization](/cms_trial/space/SPM/1918404058/Data+synchronization+with+connected+tools/)
 
@@ -149,7 +156,8 @@ To add new tasks:
 2. Add tasks at the sub-box level.
 3. Return to the portfolio box to see the updated view.
 
-![Screenshot of the Add task menu unavailable for portfolio boxes in the Gantt module.](/cms_trial/assets/e8086a56-0161-4be3-ab8c-70641cda2ce1.png)
+Image — asset pipeline pending  
+Screenshot of the Add task menu unavailable for portfolio boxes in the Gantt module.
 
 ## Gantt module in portfolio boxes (new navigation)
 
@@ -166,7 +174,8 @@ Discover the power of the Gantt module in portfolio boxes and unlock a new level
 
 To learn how to create portfolio boxes, see the [Create a new portfolio box](/cms_trial/space/SPM/1918634872/Create+portfolio+box/) page.
 
-![Screenshot of the Gantt module in a portfolio box.](/cms_trial/assets/f5303ad4-319b-4281-973d-26371b455528.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt module in a portfolio box.
 
 ## Common use cases
 
@@ -200,7 +209,8 @@ To group tasks by milestones:
 
 Display, edit, and delete [baselines for tasks](/cms_trial/space/SPM/1918404564/Baselines/) from multiple boxes within a single portfolio box.
 
-![Screenshot of baselines in a portfolio box in the Gantt module.](/cms_trial/assets/8eeb9778-444d-41ac-b3a8-276d130871ac.png)
+Image — asset pipeline pending  
+Screenshot of baselines in a portfolio box in the Gantt module.
 
 ### Apply quick filters
 
@@ -212,13 +222,15 @@ Use [quick filters](/cms_trial/space/SPM/1918635901/Quick+filters/) to narrow th
 - In progress tasks
 - Resolved
 
-![Quick filters in the Gantt module.](/cms_trial/assets/e06ad8e3-cf28-4a6f-9df9-f39ce068d7f4.png)
+Image — asset pipeline pending  
+Quick filters in the Gantt module.
 
 ### Workload and capacity
 
 Enable the [Resource panel](/cms_trial/space/SPM/1918798033/Resources+panel+in+Gantt+module/) in the Gantt module to preview the work assigned to team members in a single portfolio box.
 
-![Screenshot of the Resources panel in the Gantt module.](/cms_trial/assets/4de700db-6d02-4c74-a93c-c937a175d953.png)
+Image — asset pipeline pending  
+Screenshot of the Resources panel in the Gantt module.
 
 ## Default portfolio box type settings
 
@@ -240,7 +252,8 @@ The following [modules](/cms_trial/space/SPM/1918503298/Define+available+modules
 - Priorities
 - Financials
 
-![Modules available by default in a portfolio box.](/cms_trial/assets/47dd37ba-f5b0-4317-a3d0-a5b0e925669d.png)
+Image — asset pipeline pending  
+Modules available by default in a portfolio box.
 
 ### Column views
 
@@ -252,7 +265,8 @@ The following [column views](/cms_trial/space/SPM/1918404907/Column+views/) are 
 
 To manage the default column views, go to **Administration** > **Box types** >select **Portfolio box type** > **Gantt** > **Column views**.
 
-![Screenshot of the default column views available for portfolio boxes in the Gantt module.](/cms_trial/assets/1df00e50-31e7-4b33-a7ed-e293806f52ec.png)
+Image — asset pipeline pending  
+Screenshot of the default column views available for portfolio boxes in the Gantt module.
 
 ## Constraints
 
@@ -286,7 +300,8 @@ The [**Resynchronize**](/cms_trial/space/SPM/1918404058/Data+synchronization+wit
 
 You cannot add tasks to portfolio boxes (none scope boxes). The task creation (including the inline method) features are disabled.
 
-![The Task button is grayed out in the portfolio box.](/cms_trial/assets/71310aab-e531-473d-9322-176e51164fad.png)
+Image — asset pipeline pending  
+The Task button is grayed out in the portfolio box.
 
 To add new tasks, go to the sub-box of the portfolio box.
 

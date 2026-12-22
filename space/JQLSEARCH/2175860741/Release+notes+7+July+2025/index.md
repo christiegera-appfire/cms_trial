@@ -12,7 +12,8 @@ Our team is pleased to announce the latest release of JQL Search Extensions for 
 
 You can now access JSE from the Apps menu in the left sidebar of Jira, providing faster navigation to all app features.
 
-![Screenshot of the JSE app menu in the left sidebar in Jira.](/cms_trial/assets/27f1cba3-9356-49b5-ab03-7def9e54de69.png)
+Image — asset pipeline pending  
+Screenshot of the JSE app menu in the left sidebar in Jira.
 
 ## Bug fixes
 

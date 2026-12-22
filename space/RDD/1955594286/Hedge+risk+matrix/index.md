@@ -28,4 +28,5 @@ Implemented two versions of a risk matrix:
 
 See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) for a video walkthrough of how to customize your report.
 
-![Dashboard Hub Hedge risk matrix report example](/cms_trial/assets/5b354418-3b82-45d4-bc8a-69fe227df92d.png)
+Image — asset pipeline pending  
+Dashboard Hub Hedge risk matrix report example

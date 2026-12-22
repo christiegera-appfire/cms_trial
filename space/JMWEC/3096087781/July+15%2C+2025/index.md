@@ -12,7 +12,8 @@ This release of **JMWE for Jira Cloud** includes Use Case Templates! JMWE now in
 
 ## Extensions
 
-![JMWE for Jira Cloud use case templates selection interface for workflow setup](/cms_trial/assets/30183f9d-59ea-42e6-89e7-62a2133662c7.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud use case templates selection interface for workflow setup
 
 ### Use Case Templates
 
@@ -26,7 +27,8 @@ The Increase value of field post function has been updated to include the ‘Run
 
 ## Administration
 
-![JMWE for Jira Cloud obsolete functions filter for managing deprecated features](/cms_trial/assets/8796244d-1081-4e73-bd98-49fbe6464a47.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud obsolete functions filter for managing deprecated features
 
 ### New options for locating Deprecated Post Functions
 

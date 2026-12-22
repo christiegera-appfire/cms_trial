@@ -10,7 +10,8 @@ You want the project lead to reschedule issues in one simple step which includes
 
 Begin by creating the **Reschedule** action.
 
-![Power Scripts for Jira Cloud REST webhooks interface](/cms_trial/assets/747079fb-5f25-4e23-85ba-370417049ecb.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud REST webhooks interface
 
 ## Condition script
 
@@ -61,7 +62,8 @@ return fields; 
 
 This code renders the following screen.
 
-![Power Scripts for Jira Cloud right side panel interface](/cms_trial/assets/867b0f62-b79d-410d-8407-a8ea254b720a.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud right side panel interface
 
 Assigning a string value that contains pipes to a string array splits the original string at the position of each pipe. Thus, you can use **1.0|2.0** as a value for **Fix Versions** to set multiple values.
 

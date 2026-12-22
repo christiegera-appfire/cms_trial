@@ -8,7 +8,8 @@ We also have a [Formula Cards gadget for monday.com](/cms_trial/space/RDD/199755
 
 The Formula Cards gadget can load up to 2,500 work items for each variable.
 
-![Dashboard Hub formula cards gadget](/cms_trial/assets/a4b2dd08-ccc7-4046-a8b9-9e6679353708.png)
+Image — asset pipeline pending  
+Dashboard Hub formula cards gadget
 
 ---
 
@@ -18,7 +19,8 @@ Variables store values that can be referenced later in the formula. They are use
 
 You can create up to five variables, use existing filters or new JQL queries, and aggregate the results with different functions in your fields.
 
-![Dashboard Hub formula variables](/cms_trial/assets/37792c45-a426-4972-ae13-fe7fc41d971e.png)
+Image — asset pipeline pending  
+Dashboard Hub formula variables
 
 ### Aggregations
 
@@ -40,14 +42,16 @@ Formula Cards use **decimal places**, not significant digits, for rounding. Frac
 
 To construct the relationship of these elements, formulas accept **mathematical operators** like **+** (plus), **-** (minus), **\*** (multiplication), **/** (division), and **( )** (parenthesis).
 
-![Dashboard Hub formula expression](/cms_trial/assets/75bd3c79-d9f9-4b3a-92a1-426b06212b16.png)
+Image — asset pipeline pending  
+Dashboard Hub formula expression
 
 To present the result, you can choose between two views:
 
 - **Icon Cards**, where an icon displays any result of the formula.
 - **Donut Cards**, using percentages to represent the result in a donut chart.
 
-![Dashboard Hub formula card types](/cms_trial/assets/535ad28f-d82b-4669-8a46-0378e57d23b1.png)
+Image — asset pipeline pending  
+Dashboard Hub formula card types
 
 ### View type: Icon Card
 
@@ -57,7 +61,8 @@ The Icon Card requires:
 - A **prefix** and/or **suffix** (*optional*) to add units or extra information to the number.
 - An **icon** (*mandatory*) to give a visual clue of the provided number.
 
-![Dashboard Hub formula icon card](/cms_trial/assets/ebf2f503-854d-4702-a852-7f06b6c844f7.png)
+Image — asset pipeline pending  
+Dashboard Hub formula icon card
 
 ### View type: Donut Card
 
@@ -68,7 +73,8 @@ The Donut Card requires:
 - A **max value** (*mandatory*) to indicate the maximum value of the percentage and paint the donut chart accordingly. If the max value is 100 and the result of the formula is 50, then, half of the donut will be painted in the selected color.
 - A **color** (*mandatory*) to paint the donut chart.
 
-![Dashboard Hub pending budget](/cms_trial/assets/561bb32e-18ad-4287-be1b-40273c2b9b99.png)
+Image — asset pipeline pending  
+Dashboard Hub pending budget
 
 ---
 

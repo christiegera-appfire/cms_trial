@@ -12,7 +12,8 @@ The Monthly page's calendar interface allows team members to enter time, track, 
 
 ### Calendar view
 
-![Calendar_View.png](/cms_trial/assets/61990acb-e308-4a38-954b-70e78070fae1.png)
+Image — asset pipeline pending  
+Calendar\_View.png
 
 | **ID** | **Description** |
 | --- | --- |
@@ -38,7 +39,8 @@ Here you can:
 - Open the work item form of the worklog by clicking on the work item ID
 - See which worklogs are locked for editing because the work items to which they belong are closed
 
-![Time_Details_Overview.png](/cms_trial/assets/64caf0a0-51fb-43cf-9093-b84e4296ec77.png)
+Image — asset pipeline pending  
+Time\_Details\_Overview.png
 
 ## Add a new worklog
 
@@ -51,19 +53,22 @@ If you try to add time on a closed item and Prevent Time Entry Against Closed It
 
 1. On the time entry calendar, hover your mouse over the day/block on which you want to add a new time entry.
 
-![Add_New_Worklog.png](/cms_trial/assets/ec705629-0d5b-46da-911c-9e25cf344d9e.png)
+Image — asset pipeline pending  
+Add\_New\_Worklog.png
 
 The system displays the plus + icon on the selected day.
 
 2. You can also click directly on the day/block on the calendar on which you want to add a new worklog.
 
-![Add_Time.png](/cms_trial/assets/041f7537-ca25-44c6-9e01-eb05564b1ff7.png)
+Image — asset pipeline pending  
+Add\_Time.png
 
 1. The time details panel populates below the day on which you click, displaying details of the time logged/tracked on that day, if any.
 
 4. Click the plus + icon on the calendar day/block or click the Add Time link in the time details panel.
 
-![Add_Appropraite_Values.png](/cms_trial/assets/6228e350-6b2f-4efb-8a27-19c7e9cfa1ad.png)
+Image — asset pipeline pending  
+Add\_Appropraite\_Values.png
 
 The Add Time dialog box displays.
 
@@ -77,11 +82,13 @@ The Add Time dialog box displays.
 
 The time details panel populates below the day in which you click, displaying details of the time logged/tracked on that day.
 
-![Edit_Worklog_Step_1.png](/cms_trial/assets/78d4c52a-2f1c-41ba-bf4f-cda3c53f74d9.png)
+Image — asset pipeline pending  
+Edit\_Worklog\_Step\_1.png
 
 If a 7pace Timetracker administrator has enabled Prevent Time Entry Against Closed Items in **Settings** > **Rules**, when you hover over the work log, you’ll see a lock icon next to the work log that belongs to the closed item.
 
-![Edit_Worklog_Step_2.png](/cms_trial/assets/ced3e3db-20cd-495e-8d50-9b0c38ac37e4.png)
+Image — asset pipeline pending  
+Edit\_Worklog\_Step\_2.png
 
 2. With your mouse, hover over the editable worklog you want to edit.
 
@@ -97,7 +104,8 @@ The (
 
 .
 
-![Edit_Worklog_Save.png](/cms_trial/assets/4e3cd5c6-b597-436f-98ec-e82b005d38a5.png)
+Image — asset pipeline pending  
+Edit\_Worklog\_Save.png
 
 The system displays the Edit Time dialog box.
 
@@ -111,13 +119,15 @@ The system displays the Edit Time dialog box.
 
 The time details panel populates below the day in which you click, displaying details of the time logged/tracked on that day.
 
-![Delete_Worklog_Step_1.png](/cms_trial/assets/9570f276-c53d-4795-8917-11d131ee48f2.png)
+Image — asset pipeline pending  
+Delete\_Worklog\_Step\_1.png
 
 If a 7pace Timetracker administrator has enabled Prevent Time Entry Against Closed Items in **Settings** > **Rules**, you’ll see the a lock icon next to the worklog that belongs to the closed item:, so you won't be able to delete the worklog:
 
 2. With your mouse, hover over the worklog you want to delete.
 
-![Delete_Worklog_Step_2.png](/cms_trial/assets/937cfcac-4970-4c96-938d-68beffa14f83.png)
+Image — asset pipeline pending  
+Delete\_Worklog\_Step\_2.png
 
 The  (
 
@@ -151,13 +161,15 @@ One of the ways you can submit your timesheet to your project manager for approv
 
 ).
 
-![Submit_Timesheet_Step_1.png](/cms_trial/assets/6cfa640e-f1c9-446a-a6eb-4b43d68c45b6.png)
+Image — asset pipeline pending  
+Submit\_Timesheet\_Step\_1.png
 
 The Submit for Approval option displays.
 
 3. Click **Submit for Approval**.
 
-![Submit_Timesheet_Step_2.png](/cms_trial/assets/8aed10bf-96d8-428e-a3a6-19cb99448489.png)
+Image — asset pipeline pending  
+Submit\_Timesheet\_Step\_2.png
 
 The Time Approval popup box displays.
 
@@ -179,21 +191,25 @@ The icon in the week total column changes to Submitted for approval (
 
 ) icon.
 
-![Revoke_Your_Timesheet_Step_1.png](/cms_trial/assets/a7087289-04fa-43e8-9bd4-46719b532de8.png)
+Image — asset pipeline pending  
+Revoke\_Your\_Timesheet\_Step\_1.png
 
 The Revoke submission popup displays.
 
-![Revoke_Your_Timesheet_Step_2.png](/cms_trial/assets/e545cbd8-2756-47cb-82be-b60e322ad5a8.png)
+Image — asset pipeline pending  
+Revoke\_Your\_Timesheet\_Step\_2.png
 
 2. On the Revoke Submission Confirmation dialog box, click **Revoke submission**.
 
-![Revoke_Your_Timesheet_Step_3.png](/cms_trial/assets/fec4a9ae-2006-49f1-98fc-f42a3aab78ac.png)
+Image — asset pipeline pending  
+Revoke\_Your\_Timesheet\_Step\_3.png
 
 The Revoke submission confirmation dialog box displays.
 
 3. Click **Revoke submission**.
 
-![Revoke_Your_Timesheet_Step_4.png](/cms_trial/assets/f07a01aa-82f3-49dc-bb92-f946175f7669.png)
+Image — asset pipeline pending  
+Revoke\_Your\_Timesheet\_Step\_4.png
 
 The page refreshes, and the week is reopened.
 

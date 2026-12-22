@@ -2,7 +2,8 @@
 
 Perform As User is a configuration option in JSU post functions. It lets you choose the user who acts on the post function when it runs. When choosing a user account to run a post function, the specified user account **must** **have** the appropriate permissions to perform the actions, such as creating an issue or adding a comment.
 
-![The Perform as User options for JSU post functions.](/cms_trial/assets/c05cec1b-93f4-4c92-9248-e9e7df71ba36.png)
+Image — asset pipeline pending  
+The Perform as User options for JSU post functions.
 
 If JSU can’t impersonate the specified user, it executes the rule using the JSU Add-on user. This is displayed in the Execution Log as a success and includes a warning.
 
@@ -16,7 +17,8 @@ If you don't specify a different option, the transition on the related issue is 
 
 When the JSU Add-On User makes changes to issues, you can see the changes in the *Activity* section of the issue:
 
-![Jira issue history showing an automation was run as the JSU add-on user.](/cms_trial/assets/fd0be499-77d3-40b7-b614-4e9400e1db4e.png)
+Image — asset pipeline pending  
+Jira issue history showing an automation was run as the JSU add-on user.
 
 ### **Initiating User**
 

@@ -24,25 +24,29 @@ To open the code editor for the workflow in the test space document management d
 
 1. Use the **Actions** menu option to edit with the code editor
 
-![Comala custom workflow with code editor icon selected for transfer](/cms_trial/assets/32b9bd84-49d0-48d0-a1dd-26ecf5e934e5.png)
+Image — asset pipeline pending  
+Comala custom workflow with code editor icon selected for transfer
 
 1. Highlight the workflow template JSON code in the code editor and copy the JSON code to the clipboard.
 
-![Comala code editor with custom workflow JSON definition](/cms_trial/assets/4a749671-0ede-401e-b0e4-f3e7e55ec7c0.png)
+Image — asset pipeline pending  
+Comala code editor with custom workflow JSON definition
 
 To create a new workflow in the production space
 
 1. Choose the **Create new workflow** option in the production space document management dashboard.
 2. Click the **Code Editor** icon in the visual editor.
 
-![Comala workflow builder create workflow with code editor toggle](/cms_trial/assets/910c8c5d-3776-4ad8-9d94-afd7ca4eb113.png)
+Image — asset pipeline pending  
+Comala workflow builder create workflow with code editor toggle
 
 In the code editor,
 
 1. Paste the copied JSON code to replace the existing workflow code.
 2. Click **Save** and then **Exit.**
 
-![Comala code editor create new workflow with paste area highlighted](/cms_trial/assets/6094be7b-4fee-4a55-80e2-0f1f1a1e25e5.png)
+Image — asset pipeline pending  
+Comala code editor create new workflow with paste area highlighted
 
 The workflow is now added as a custom workflow in the production space document management dashboard.
 

@@ -27,4 +27,5 @@ Our developers are currently aware of this issue and are working on a more perma
 
 If you need more help, contact our [Support Team](https://apps.appf.re/support). We've got your back.
 
-![Support contact information or help resource for Connector for Salesforce and Jira.](/cms_trial/assets/55604c77-2e4b-4f18-9d0e-103c9dd51715.png)
+Image — asset pipeline pending  
+Support contact information or help resource for Connector for Salesforce and Jira.

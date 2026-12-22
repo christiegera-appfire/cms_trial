@@ -22,17 +22,22 @@ To upgrade the app to the Forge Remote version, you need administrative privileg
 1. Log in to <https://admin.atlassian.com/> and select your **organization**.
 2. In the left navigation pane, go to **Apps** and under **Sites**, click the **Site** name to open **Site settings**.
 
-   ![Navigate to Sites under Apps.png](/cms_trial/assets/7455aa6d-7c12-4864-a582-91a4257d89b7.png)
+   Image — asset pipeline pending  
+   Navigate to Sites under Apps.png
 3. Under **Site settings**, click **Connected apps**. On the **Connected apps** page, you can view, update, configure, and uninstall installed apps.
 4. The Advanced Tables for Confluence app displays an **Update** label. Click **View app details**.
 
-   ![Advanced Tables_connected apps.png](/cms_trial/assets/2deffb4e-5031-44d1-b79b-e4c3a84210c4.png)
+   Image — asset pipeline pending  
+   Advanced Tables\_connected apps.png
+
    1. To upgrade the app, click **Update**.
 
-      ![Advanced Tables app update screen in Confluence administration](/cms_trial/assets/0dee3e88-f0a2-40d7-89d7-81894fc3b256.png)
+      Image — asset pipeline pending  
+      Advanced Tables app update screen in Confluence administration
    2. The *Confirm app update* dialog opens. You can review the permissions and click **Update**.
 
-      ![Advanced Tables confirm app update dialog](/cms_trial/assets/7384444e-4d8a-4d22-a2d2-25e357faedf2.png)
+      Image — asset pipeline pending  
+      Advanced Tables confirm app update dialog
 
 **Do not access the app** in the cloud **until the upgrade is complete and a few minutes have passed** to allow the cloud processing to finish.
 

@@ -17,7 +17,8 @@ To apply a workflow at the space level:
 
 The workflow is applied to all pages and blog posts in the space.
 
-![Space Workflows tab showing an enabled workflow toggle.](/cms_trial/assets/3b4ba707-c3d9-47e9-ac78-a1a1b0cd6989.png)
+Image — asset pipeline pending  
+Space Workflows tab showing an enabled workflow toggle.
 
 Workflows can’t be added to a space homepage. Confluence Cloud restricts the use of certain properties, like the workflow content byline, on the homepage.
 
@@ -39,7 +40,11 @@ For example, if two workflows are active in this order:
 
 A page with the `legal` label gets the Legal Review workflow. A page without any labels gets the General Approval workflow.
 
-![Space Workflows tab showing Content Expiry Workflow.](/cms_trial/assets/55b776e1-1f3d-4b68-a469-db75b4f186bf.png)![Drag-and-drop workflow ordering controls in the Space Workflows tab.](/cms_trial/assets/31a68a09-099a-4ac9-8b62-9dad78c0d064.png)
+Image — asset pipeline pending  
+Space Workflows tab showing Content Expiry Workflow.
+
+Image — asset pipeline pending  
+Drag-and-drop workflow ordering controls in the Space Workflows tab.
 
 If a document doesn’t meet the conditions for any active workflow, no workflow is applied, and a **No Applicable Workflow** byline is displayed on the page.
 
@@ -55,7 +60,8 @@ To add labels to your workflow,
 2. Add one or more labels to a workflow using the visual editor under the **Labels** option.   
    The added labels are displayed in the *Space Workflows* tab.
 
-![Edit Workflow dialog and Space Workflows screen showing how to apply a workflow with labels.](/cms_trial/assets/16e5c09c-fba7-4733-9c38-b6d893fb8c7c.png)
+Image — asset pipeline pending  
+Edit Workflow dialog and Space Workflows screen showing how to apply a workflow with labels.
 
 When a workflow has labels configured:
 
@@ -76,7 +82,8 @@ To exclude labels,
 1. Open the required custom workflow from space settings and click **Edit Workflow**.
 2. In the *Labels* option, select the **Exclude labels** checkbox. This applies the workflow only to documents that don’t have any of the specified labels. When the **Exclude labels** option is selected, the labels are displayed as **Excluding** in the *Space Workflows* tab.
 
-![Workflow editor with the Exclude labels option enabled.](/cms_trial/assets/b513ff3b-f522-49ef-adf7-b032fb77219e.png)
+Image — asset pipeline pending  
+Workflow editor with the Exclude labels option enabled.
 
 ### Sticky labels
 
@@ -89,7 +96,8 @@ To add sticky labels:
 1. Open the required custom workflow from space settings and click **Edit Workflow**.
 2. Under *Advanced* options, add the required sticky labels.
 
-![Advanced settings showing sticky label configuration.](/cms_trial/assets/da7e47e5-5d13-4bd6-9eb5-ceca0fae45aa.png)
+Image — asset pipeline pending  
+Advanced settings showing sticky label configuration.
 
 ## Bulk apply workflows
 

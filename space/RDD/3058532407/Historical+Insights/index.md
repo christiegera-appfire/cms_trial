@@ -38,7 +38,8 @@ This section explains how to add and configure the gadget.
     2. (*optional*) Depending on the view type you select, choose one or more segments to group the data.
 11. Click **Add** to save the configuration and add the gadget to your dashboard. The gadget displays the configured data. In the example below, the gadget uses a stacked bar chart to display story points for work items grouped by day.
 
-    ![Dashboard Hub Historical Insights gadget with a stacked bar chart visualization of story points grouped by day.](/cms_trial/assets/8eca38ed-9e6f-492e-9621-4ade093bbe1b.png)
+    Image — asset pipeline pending  
+    Dashboard Hub Historical Insights gadget with a stacked bar chart visualization of story points grouped by day.
 
 You can resize or reposition any gadget in a dashboard to prioritize specific data and enhance the dashboard layout.
 

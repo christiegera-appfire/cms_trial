@@ -13,7 +13,8 @@ There are two types of timeboxes:
 
 App admins can configure timebox schedules to define a reusable timebox hierarchy (e.g., Year → Quarter → PI → Iteration) and apply it across multiple boxes. See more on the [Timebox schedules](/cms_trial/space/SPM/1989214530/Timebox+schedules/) page.
 
-![Timeboxes configuration on the box scope definition page.](/cms_trial/assets/036bef13-2aab-4df5-b7c5-de0b8ea94b0d.png)
+Image — asset pipeline pending  
+Timeboxes configuration on the box scope definition page.
 
 ## Set box type sequentiality
 
@@ -35,7 +36,8 @@ When Jira sprints do not have dates, timeboxes **cannot** be created. In this ca
 
 You can fix it by adding the dates for the first Jira sprint and running the synchronization again.
 
-![BigPicture warning that pop up when the Jira sprint dates are missing.](/cms_trial/assets/73030ac4-8dcc-415b-8e2e-fe9ef6467ee2.png)
+Image — asset pipeline pending  
+BigPicture warning that pop up when the Jira sprint dates are missing.
 
 ### Use Jira boards to create automatic timeboxes
 
@@ -49,7 +51,8 @@ If you set synchronization of timeboxes based on Jira sprints, timeboxes are cre
 
 You **cannot** create the next timeboxes manually unless you change the settings (Box configuration > Tasks > Scope definition > Timeboxes).
 
-![image-20240214-112947.png](/cms_trial/assets/99dc7b7e-27e2-42a9-99fc-7cce3f2f4b64.png)
+Image — asset pipeline pending  
+image-20240214-112947.png
 
 To switch from automatically to manually added timeboxes:
 
@@ -62,7 +65,8 @@ You can adjust synchronization settings based on the field mapping, including sp
 
 After switching from automatically to manually added timeboxes, you can create timeboxes manually from the **Scope definition** page or directly in the **Board module**. Learn more in the Manually added timeboxes section.
 
-![image-20240214-113825.png](/cms_trial/assets/3c49cc22-4c89-4f07-86bd-0983a5949ccd.png)
+Image — asset pipeline pending  
+image-20240214-113825.png
 
 ## Manually added timeboxes
 
@@ -99,7 +103,8 @@ If you want a new subsequent timebox to have its scope definition set based on t
    1. **Values of this timebox** - sprint names will be generated based on the setup of this timebox
    2. **New box name** - sprint names will be generated based on the newly created box
 
-![image-20240214-131017.png](/cms_trial/assets/782e4e7d-ead6-4e56-bd52-1fd802df0bb0.png)
+Image — asset pipeline pending  
+image-20240214-131017.png
 
 ## Project teams with separate sprints
 
@@ -110,7 +115,8 @@ If project teams have separate sprints:
 3. Enter the sprint name and data for each team.
 4. Click **Save.**
 
-![image-20240214-142428.png](/cms_trial/assets/99a0d461-3c56-43a7-8b6e-89db4668c56e.png)
+Image — asset pipeline pending  
+image-20240214-142428.png
 
 ## Actions on timeboxes
 
@@ -118,10 +124,10 @@ You can perform the following actions on timeboxes (available on the **Scope def
 
 | **Action** | **Screenshot** |
 | --- | --- |
-| Navigate the timeline | Use the arrows to navigate the timeline: image-20240216-083754.png |
-| Zoom in/out | image-20240216-084011.png |
-| Go to today’s date | image-20240216-084138.png |
-| More actions   - Edit - Create timeboxes inside - Delete - Change status | Click on the **More actions** menu to:   - Edit - Create timeboxes inside (divide a selected timebox into smaller chunks, for example, if a timebox works as a program increment, you may add iterations) - Delete - Change status (Not started, In progress, Closed)  image-20240216-084257.png |
+| Navigate the timeline | Use the arrows to navigate the timeline:  Image — asset pipeline pending image-20240216-083754.png |
+| Zoom in/out | Image — asset pipeline pending image-20240216-084011.png |
+| Go to today’s date | Image — asset pipeline pending image-20240216-084138.png |
+| More actions   - Edit - Create timeboxes inside - Delete - Change status | Click on the **More actions** menu to:   - Edit - Create timeboxes inside (divide a selected timebox into smaller chunks, for example, if a timebox works as a program increment, you may add iterations) - Delete - Change status (Not started, In progress, Closed)   Image — asset pipeline pending image-20240216-084257.png |
 
 ## Timeboxes (new navigation)
 
@@ -136,7 +142,8 @@ There are two types of timeboxes:
 
 App admins can configure timebox schedules to define a reusable timebox hierarchy (e.g., Year → Quarter → PI → Iteration) and apply it across multiple boxes. See more on the [Timebox schedules](/cms_trial/space/SPM/1989214530/Timebox+schedules/) page.
 
-![timeboxes-new-navigation.png](/cms_trial/assets/091ab20d-5e56-4817-a512-cf25a5b0817a.png)
+Image — asset pipeline pending  
+timeboxes-new-navigation.png
 
 ## Set box type sequentiality
 
@@ -158,7 +165,8 @@ When Jira sprints do not have dates, timeboxes **cannot** be created. In this ca
 
 You can fix it by adding the dates for the first Jira sprint and running the synchronization again.
 
-![BigPicture warning that pop up when the Jira sprint dates are missing.](/cms_trial/assets/73030ac4-8dcc-415b-8e2e-fe9ef6467ee2.png)
+Image — asset pipeline pending  
+BigPicture warning that pop up when the Jira sprint dates are missing.
 
 ### Use Jira boards to create automatic timeboxes
 
@@ -172,7 +180,8 @@ If you set synchronization of timeboxes based on Jira sprints, timeboxes are cre
 
 You **cannot** create the next timeboxes manually unless you change the settings (Box configuration > Tasks > Work items from Jira > Timeboxes).
 
-![image-20240214-112947.png](/cms_trial/assets/99dc7b7e-27e2-42a9-99fc-7cce3f2f4b64.png)
+Image — asset pipeline pending  
+image-20240214-112947.png
 
 To switch from automatically to manually added timeboxes:
 
@@ -220,7 +229,8 @@ If you want a new subsequent timebox to have its scope definition set based on t
    1. **Values of this timebox** - sprint names will be generated based on the setup of this timebox
    2. **New box name** - sprint names will be generated based on the newly created box
 
-![image-20240214-131017.png](/cms_trial/assets/782e4e7d-ead6-4e56-bd52-1fd802df0bb0.png)
+Image — asset pipeline pending  
+image-20240214-131017.png
 
 ## Project teams with separate sprints
 
@@ -231,7 +241,8 @@ If project teams have separate sprints:
 3. Enter the sprint name and data for each team.
 4. Click **Save.**
 
-![image-20240214-142428.png](/cms_trial/assets/99a0d461-3c56-43a7-8b6e-89db4668c56e.png)
+Image — asset pipeline pending  
+image-20240214-142428.png
 
 ## Actions on timeboxes
 
@@ -239,7 +250,7 @@ You can perform the following actions on timeboxes (available on the **Work item
 
 | **Action** | **Screenshot** |
 | --- | --- |
-| Navigate the timeline | Use the arrows to navigate the timeline: image-20240216-083754.png |
-| Zoom in/out | image-20240216-084011.png |
-| Go to today’s date | image-20240216-084138.png |
-| More actions   - Edit - Create timeboxes inside - Delete - Change status | Click on the **More actions** menu to:   - Edit - Create timeboxes inside (divide a selected timebox into smaller chunks, for example, if a timebox works as a program increment, you may add iterations) - Delete - Change status (Not started, In progress, Closed)  image-20240216-084257.png |
+| Navigate the timeline | Use the arrows to navigate the timeline:  Image — asset pipeline pending image-20240216-083754.png |
+| Zoom in/out | Image — asset pipeline pending image-20240216-084011.png |
+| Go to today’s date | Image — asset pipeline pending image-20240216-084138.png |
+| More actions   - Edit - Create timeboxes inside - Delete - Change status | Click on the **More actions** menu to:   - Edit - Create timeboxes inside (divide a selected timebox into smaller chunks, for example, if a timebox works as a program increment, you may add iterations) - Delete - Change status (Not started, In progress, Closed)   Image — asset pipeline pending image-20240216-084257.png |

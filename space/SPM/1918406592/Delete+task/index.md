@@ -19,7 +19,8 @@ You can delete a task in the Scope module in the following ways:
 1. Click the **Delete** button located in the upper menu.
 2. Click **Delete** on the modal to confirm the action.
 
-![A confirmation dialog that appears after a user clicks the delete button.](/cms_trial/assets/8504df93-3abc-477b-93f3-83447cbdd1b9.png)
+Image — asset pipeline pending  
+A confirmation dialog that appears after a user clicks the delete button.
 
 ### Context menu
 
@@ -27,7 +28,8 @@ You can delete a task in the Scope module in the following ways:
 2. Select **Delete** from the context menu.
 3. Click **Delete** on the modal to confirm the action.
 
-![A confirmation dialog that appears after a user clicks the delete button on the context menu..](/cms_trial/assets/2ae21e10-357a-4af1-a4c9-e775279c2519.png)
+Image — asset pipeline pending  
+A confirmation dialog that appears after a user clicks the delete button on the context menu..
 
 ## Gantt module
 
@@ -48,7 +50,8 @@ You can delete a task in the following ways:
 2. Select **Delete** from the context menu.
 3. Click **Delete** on the modal to confirm the action.
 
-![Right-click on a task to prompt context menu. Then, click Delete.](/cms_trial/assets/03fb9f1c-52c9-4104-98d1-3380caaa1706.png)
+Image — asset pipeline pending  
+Right-click on a task to prompt context menu. Then, click Delete.
 
 ### Editor slider
 
@@ -56,7 +59,8 @@ You can delete a task in the following ways:
 2. Select **Delete** on the editor slider.
 3. Click **Delete** on the modal to confirm the action.
 
-![Delete a task using the editor slider.](/cms_trial/assets/96d2fb3d-7903-4518-88cd-f0fc28d3d8bd.png)
+Image — asset pipeline pending  
+Delete a task using the editor slider.
 
 It is possible to delete tasks in bulk using the context menu and editor slider.
 
@@ -67,7 +71,8 @@ To remove a task:
 1. **Right-click** the task on the calendar or in the **Upcoming Tasks** section (anywhere but the Jira key).
 2. Select **Delete** from the context menu.
 
-![A context menu with the delete option.](/cms_trial/assets/6cd89efa-5e15-4206-aaf4-bd4222540c81.png)
+Image — asset pipeline pending  
+A context menu with the delete option.
 
 1. Click **Delete** on the modal to confirm the action.
 
@@ -94,7 +99,8 @@ You can delete a task in the Scope module in the following ways:
 1. Click the **Delete** button located in the upper menu.
 2. Click **Delete** on the modal to confirm the action.
 
-![A confirmation dialog that appears after a user clicks the delete button.](/cms_trial/assets/8504df93-3abc-477b-93f3-83447cbdd1b9.png)
+Image — asset pipeline pending  
+A confirmation dialog that appears after a user clicks the delete button.
 
 ### Context menu
 
@@ -102,7 +108,8 @@ You can delete a task in the Scope module in the following ways:
 2. Select **Delete** from the context menu.
 3. Click **Delete** on the modal to confirm the action.
 
-![A confirmation dialog that appears after a user clicks the delete button on the context menu..](/cms_trial/assets/2ae21e10-357a-4af1-a4c9-e775279c2519.png)
+Image — asset pipeline pending  
+A confirmation dialog that appears after a user clicks the delete button on the context menu..
 
 ## Gantt module
 
@@ -123,7 +130,8 @@ You can delete a task in the following ways:
 2. Select **Delete** from the context menu.
 3. Click **Delete** on the modal to confirm the action.
 
-![Right-click on a task to prompt context menu. Then, click Delete.](/cms_trial/assets/03fb9f1c-52c9-4104-98d1-3380caaa1706.png)
+Image — asset pipeline pending  
+Right-click on a task to prompt context menu. Then, click Delete.
 
 ### Editor slider
 
@@ -131,7 +139,8 @@ You can delete a task in the following ways:
 2. Select **Delete** on the editor slider.
 3. Click **Delete** on the modal to confirm the action.
 
-![Delete a task using the editor slider.](/cms_trial/assets/96d2fb3d-7903-4518-88cd-f0fc28d3d8bd.png)
+Image — asset pipeline pending  
+Delete a task using the editor slider.
 
 It is possible to delete tasks in bulk using the context menu and editor slider.
 
@@ -142,7 +151,8 @@ To remove a task:
 1. **Right-click** the task on the calendar or in the **Upcoming Tasks** section (anywhere but the Jira key).
 2. Select **Delete** from the context menu.
 
-![A context menu with the delete option.](/cms_trial/assets/6cd89efa-5e15-4206-aaf4-bd4222540c81.png)
+Image — asset pipeline pending  
+A context menu with the delete option.
 
 1. Click **Delete** on the modal to confirm the action.
 

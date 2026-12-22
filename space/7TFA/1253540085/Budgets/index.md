@@ -22,7 +22,8 @@ You can also assign a specific work item to a budget directly from the work item
 
 ### The Budgets page components
 
-![Budgets_Page_Components.png](/cms_trial/assets/c450c8a4-1b8f-4e40-aa10-abfb16d92211.png)
+Image — asset pipeline pending  
+Budgets\_Page\_Components.png
 
 | **No.** | **Description** |
 | --- | --- |
@@ -46,11 +47,13 @@ You can also assign a specific work item to a budget directly from the work item
 
 2. In the left panel, click the **New Budget** button.
 
-![Add_New_Budget.png](/cms_trial/assets/63c2c7d7-46c5-423c-9aa3-33df78b7e59c.png)
+Image — asset pipeline pending  
+Add\_New\_Budget.png
 
 The *Budget* dialog box is displayed.
 
-![Add_New_Budget_Window.png](/cms_trial/assets/d94160b9-1517-4d8c-819f-ceaf915d1999.png)
+Image — asset pipeline pending  
+Add\_New\_Budget\_Window.png
 
 3. In the **Budget Name** field, enter the name of the budget.
 
@@ -66,17 +69,20 @@ Once a budget has been created, you can directly add objects like iterations or 
 
 1. In the far left pane, click the budget name to which you want to include specific iterations or work items.
 
-![Include_Iterations_in_Budget.png](/cms_trial/assets/d75204ca-6000-4711-8f7a-d4016ba8e4de.png)
+Image — asset pipeline pending  
+Include\_Iterations\_in\_Budget.png
 
 The budget details are displayed in the right pane.
 
 2. In the middle-right *Included* section of the page, click the **Add** button for **Iterations** or **Work Items** that you want to *include* in the budget.
 
-![Add_Iterations_in_Budget.png](/cms_trial/assets/c615dc0f-5943-4284-aa21-64b701775ee1.png)
+Image — asset pipeline pending  
+Add\_Iterations\_in\_Budget.png
 
 #### INCLUDE ITERATION IN BUDGET dialog
 
-![Include_Iterations_in_Budget_Window.png](/cms_trial/assets/3f2fd7f0-4184-4bfb-a1be-7e2dc8ab0bb7.png)
+Image — asset pipeline pending  
+Include\_Iterations\_in\_Budget\_Window.png
 
 In the *INCLUDE ITERATION IN BUDGET* dialog box, click the **Select Project** drop-down list and select a project.
 
@@ -84,7 +90,8 @@ Click the **Select Iteration** drop-down list and select the iteration/sprint t
 
 #### INCLUDE WORK ITEM IN BUDGET dialog
 
-![Include_Work_Item_in_Budget.png](/cms_trial/assets/e13cb41e-4e0c-4e88-9208-f1bac73a2838.png)
+Image — asset pipeline pending  
+Include\_Work\_Item\_in\_Budget.png
 
 In the *INCLUDE WORK ITEM IN BUDGET* dialog box, enter the work item ID or title in the **Search for Work Items** text field/search box.
 
@@ -104,11 +111,13 @@ You must add an iteration to a budget in the **Included** section *first*, befor
 
 2. In the far-right **Excluded** section of the page, click the **Exclude** button for iterations or work items that you want to exclude from this budget.
 
-![Exclude_Iterations_from_Budget.png](/cms_trial/assets/d8feebc6-d5a1-4404-846a-1760f831f57a.png)
+Image — asset pipeline pending  
+Exclude\_Iterations\_from\_Budget.png
 
 #### EXCLUDE ITERATION FROM BUDGET dialog
 
-![Exclude_Iterations_from_Budget_Window.png](/cms_trial/assets/40653d7a-2227-4fec-bae2-7a99992f22fb.png)
+Image — asset pipeline pending  
+Exclude\_Iterations\_from\_Budget\_Window.png
 
 In the *EXCLUDE ITERATION FROM BUDGET* dialog box, click the **Select Project** drop-down list and select a project.
 
@@ -118,7 +127,8 @@ Click the **Select Another Budget** drop-down list and select another budget to
 
 #### EXCLUDE WORK ITEM FROM BUDGET dialog
 
-![Exclude_Iterations.png](/cms_trial/assets/ace0d7d1-dc85-4f64-8a3e-f6492e05234a.png)
+Image — asset pipeline pending  
+Exclude\_Iterations.png
 
 1. In the *EXCLUDE WORK ITEM FROM BUDGET* dialog box, enter the work item ID or title in the **Search for Work Items** dropdown.
 
@@ -134,7 +144,8 @@ You can assign budgets to one or many worklogs to override the inherited budget.
 
 1. On the *Times Explorer* page, check/select every worklog that you want to assign to a specific budget or to a budget that is different from the inherited budget.
 
-![Add_Individual_Worklog_to_Budget.png](/cms_trial/assets/05bd6521-605f-48f0-8b56-edb32d31697b.png)
+Image — asset pipeline pending  
+Add\_Individual\_Worklog\_to\_Budget.png
 
 Note that additional menu options display/are enabled, including **Assign Budget**, **Billable**, **Change Activity Type**, and **Delete**.
 
@@ -142,41 +153,49 @@ Note that additional menu options display/are enabled, including **Assign Budget
 
 3. On the resulting pop-up dialog, select the budget to which you want to assign these worklogs, and then click the **Assign to Selected** button.
 
-![Add_Individual_Worklog_to_Budget_Assign_Selected.png](/cms_trial/assets/352a61d5-0f73-47c4-a57d-0b6a92b7b053.png)
+Image — asset pipeline pending  
+Add\_Individual\_Worklog\_to\_Budget\_Assign\_Selected.png
 
 Now, when you go to the *Budgets* page, these worklogs are displayed under the *Included* - **Time Tracks** section.
 
-![Budget_Page_Time_Tracks.png](/cms_trial/assets/eed2ba63-3346-4e2e-ac94-b6b31fb86e16.png)
+Image — asset pipeline pending  
+Budget\_Page\_Time\_Tracks.png
 
 Similarly, you can also exclude worklogs that have been automatically assigned via an iteration or work item, by moving those specific worklogs on the *Times Explorer* page to a different budget. These worklogs are displayed in the *Excluded* - **Time Tracks** section of the *Budget* page.
 
 ### Adding a budget from the work item form
 
-![Add_Budget_from_Work_Item_Form.gif](/cms_trial/assets/4ce3b76b-8ed3-4b63-97cc-436f84935ba4.gif)
+Image — asset pipeline pending  
+Add\_Budget\_from\_Work\_Item\_Form.gif
 
 1. Open the work item form and click the *7pace Timetracker* tab.
 
-![7pace_Timetracker_Tab.png](/cms_trial/assets/96e513f1-e061-446c-a176-6b849eec7974.png)
+Image — asset pipeline pending  
+7pace\_Timetracker\_Tab.png
 
 In the upper-right corner, you can see **Budget** information. In this example, this work item task has inherited the budget from its parent user story.
 
-![7pace_Timetracker_Tab_Budget.png](/cms_trial/assets/2bd6509d-504c-453d-838f-5baecfc2e12d.png)
+Image — asset pipeline pending  
+7pace\_Timetracker\_Tab\_Budget.png
 
 2. Click the **Budget** dropdown.
 
-![7pace_Timetracker_Tab_Budget_Dropdown.png](/cms_trial/assets/30c956e0-47de-4af2-a4ea-1177c045532b.png)
+Image — asset pipeline pending  
+7pace\_Timetracker\_Tab\_Budget\_Dropdown.png
 
 All budgets that have been created from the *Budgets* page are displayed as options.
 
 3. Click a different budget.
 
-![7pace_Timetracker_Tab_Budget_Dropdown_2.png](/cms_trial/assets/7bbfb362-d80c-4c80-a46a-a58f134b7961.png)
+Image — asset pipeline pending  
+7pace\_Timetracker\_Tab\_Budget\_Dropdown\_2.png
 
 Page refreshes, confirmation message displays, and newly-assigned budget displays.
 
 4. Navigate to Timetracker’s *Budgets* page and click the budget name to which you just assigned the work item.
 
-![Budget_Page_Name.png](/cms_trial/assets/bcc7f70b-d06b-4e5a-99ad-66669379552e.png)
+Image — asset pipeline pending  
+Budget\_Page\_Name.png
 
 The work item now displays within the budget's *Included* section.
 
@@ -186,11 +205,13 @@ The work item now displays within the budget's *Included* section.
 
 2. On the toolbar on the right panel of the page, click the **Edit** button.
 
-![Edit_Budget.png](/cms_trial/assets/21fe837c-8ef0-4f4c-ab4e-1b48c3e87aad.png)
+Image — asset pipeline pending  
+Edit\_Budget.png
 
 The budget *CREATE/EDIT* dialog box is displayed.
 
-![Edit_Budget_Window.png](/cms_trial/assets/0b4e68ef-498e-4cd5-91ac-061cb1d72cd0.png)
+Image — asset pipeline pending  
+Edit\_Budget\_Window.png
 
 5. Change the values in the required fields.
 
@@ -212,11 +233,13 @@ After clicking the **Show Closed** icon, closed budgets are displayed in the ex
 
 - Click the **Open** button to open a closed budget.
 
-![Open_Budget.png](/cms_trial/assets/a1e5bb83-d146-432a-b660-8b6aa60f4806.png)
+Image — asset pipeline pending  
+Open\_Budget.png
 
 - Click the **Close** button to close an open budget.
 
-![Close_Budget.png](/cms_trial/assets/38cc0a41-551e-4456-b637-37dbafb22b99.png)
+Image — asset pipeline pending  
+Close\_Budget.png
 
 The icon and the color of the budget name changes according to the action that you perform.
 
@@ -228,11 +251,13 @@ You cannot delete a budget that contains tracked worklogs. If this is the case, 
 
 2. Click the **Delete** button.
 
-![Delete_Budget.png](/cms_trial/assets/c7753851-d047-482d-ad25-8b49e5e24128.png)
+Image — asset pipeline pending  
+Delete\_Budget.png
 
 A confirmation dialog box is displayed:
 
-![Delete_Budget_Confirm.png](/cms_trial/assets/73536f57-4e40-4373-a379-46f576072658.png)
+Image — asset pipeline pending  
+Delete\_Budget\_Confirm.png
 
 3. Select the **Delete** button again.
 
@@ -250,7 +275,8 @@ You can export worklog details from the *Budgets* page. By default, 7pace Timet
 
 .
 
-![Export_Time_Report.png](/cms_trial/assets/fea32477-8d03-4e16-a316-dca3abb91cf1.png)
+Image — asset pipeline pending  
+Export\_Time\_Report.png
 
 The *EXPORT TIME REPORT* dialog box displays.
 
@@ -286,13 +312,15 @@ Selecting this option might take additional time to populate results, as 7pace 
 
 The exported Excel file only contains the **Parent Work Item Story Point** column and not the**Top Work Item Story Point** column. The **Parent Work Item Story Point** column displays the efforts/story points of all work items.
 
-![Export_Excel_Without_Option.png](/cms_trial/assets/e8bd9d22-eb8c-4655-af89-7b841f8c9052.png)
+Image — asset pipeline pending  
+Export\_Excel\_Without\_Option.png
 
 **Exported Excel file with this option**
 
 The exported Excel file contains the additional **Top Work Item Story Point** column. This column displays the total of the efforts/story points of the parent work item and all corresponding child work items.
 
-![Export_Excel_With_Option.png](/cms_trial/assets/1199134e-b53f-4732-8795-2e29b6536dbd.png)
+Image — asset pipeline pending  
+Export\_Excel\_With\_Option.png
 
 ### Group totals of all worklogs with the same work item ID together per calendar day
 
@@ -306,19 +334,22 @@ When you export your worklogs without selecting this option, the Excel file sep
 
 The exported Excel file contains separate entries for the same work item. The **Start**, **End**, and **Tracked** columns display the work log details separately for each work item.
 
-![Exported_File_without_Option.png](/cms_trial/assets/729c1d3b-6dd8-4869-9bfc-8c6b4a7befce.png)
+Image — asset pipeline pending  
+Exported\_File\_without\_Option.png
 
 **Exported file with this option**
 
 When you select this option, the exported Excel file contains the **Record Date** column instead of the **Start** and **End** columns.
 
-![Exported_File_with_Option.png](/cms_trial/assets/0cf79135-b7c7-41fc-b3a8-edefbc007049.png)
+Image — asset pipeline pending  
+Exported\_File\_with\_Option.png
 
 ### Include Billable and Billable Hours Columns in Export
 
 Checking this option before you export worklog data populates your resulting Excel file with the **Is Billable** (**TRUE** or **FALSE**) and **Billable Period Length** columns included. On the *Times Explorer* page, you can select certain worklogs and mark them as **Billable**. Then, when exporting on the *Budgets* page and choosing this option, those marked as **Billable** are now shown as **TRUE** in the corresponding column with the time included.
 
-![Include_Billable_Hours.png](/cms_trial/assets/d1857c19-d469-4fd4-95f0-ad9db14b50ae.png)
+Image — asset pipeline pending  
+Include\_Billable\_Hours.png
 
 ## Related articles
 

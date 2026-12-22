@@ -12,7 +12,8 @@ In many situations, the information that we provide in a dashboard requires cont
 
 This gadget allows users to provide contextual information to your dashboards. The rich content supports formatted text, links, emojis, lists, images, videos, and more.
 
-![Dashboard Hub rich text dashboard](/cms_trial/assets/a7712d25-31b6-4c92-80d9-92608979ea75.png)
+Image — asset pipeline pending  
+Dashboard Hub rich text dashboard
 
 ## Configuration
 

@@ -32,6 +32,7 @@ BA_createUserPicker("up 1", "admin", true, false, "description for up 1");
 BA_createUserPicker("up 2", "", false, true, "description for up 2");
 ```
 
-![Power Scripts for Jira Cloud user picker form element](/cms_trial/assets/6dee439f-a74c-4a50-aa08-abc81a2edfbf.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud user picker form element
 
 ## See also

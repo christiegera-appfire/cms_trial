@@ -18,6 +18,7 @@ To overcome the date discrepancy, you can:
    1. In Jira, go to **Profile and Settings**.
    2. Select **Manage Account**.
 
-![Dashboard Hub Jira profile menu showing Manage Account option for timezone settings](/cms_trial/assets/1906d623-5459-475b-80a6-809356cd9b24.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira profile menu showing Manage Account option for timezone settings
 
 c. Set the Local time parameter to **Anyone**.

@@ -31,10 +31,12 @@ To add a JSU post function to a workflow:
 2. Select your transition, then select the *Post functions* tab. Existing post functions for the transition are listed.
 3. Select **Add post function**.
 
-   ![Screenshot of the Post functions tab highlighted in the Close transition of the Approvals workflow.](/cms_trial/assets/ce3d454c-d200-461a-9b01-509a896e6500.png)
+   Image — asset pipeline pending  
+   Screenshot of the Post functions tab highlighted in the Close transition of the Approvals workflow.
 4. Select the required post function, then select **Add** at the bottom of the page.
 
-   ![Screenshot of a list of available post functions in Jira.](/cms_trial/assets/ec2bd5bf-6073-4c03-9d68-63119b9863af.png)
+   Image — asset pipeline pending  
+   Screenshot of a list of available post functions in Jira.
 5. Customize the post function as required, and then select **Add**." You can find details on post function parameters on our dedicated pages for each post function.
 
 ### Interactive walkthrough

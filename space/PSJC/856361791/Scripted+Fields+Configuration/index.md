@@ -4,7 +4,8 @@
 
 Go to **Administration > Manage Apps > Power Apps Config > Advanced > Scripted Fields** to manage Scripted Custom Fields.
 
-![Power Scripts for Jira Cloud scripted field settings](/cms_trial/assets/148c4a61-4175-4b4d-82a0-df64e716220a.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud scripted field settings
 
 ### **Field Descriptions**
 
@@ -38,13 +39,15 @@ If you have a large number of issues (100,000+), it is strongly recommended to s
 - **SIL Script** - The existing SIL script that will be used to calculate the value for the custom field.
 - **Synchronize issues after save** - The value of the script will be applied on the issues returned by the filters for the existing / just created custom field.
 
-![Power Scripts for Jira Cloud script performance monitoring interface](/cms_trial/assets/80d16fe8-6556-4339-a11d-030d0078c3a3.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud script performance monitoring interface
 
 ## Synchronize values of a Scripted Field
 
 To synchronize the values, click the Synchronize icon in the **Operations** column on the **Scripted Custom Fields** page. The sync will start and all the other operation will be blocked. The status of the synchronization will be showed in a tool tip when the mouse is over the sync in progress.
 
-![Power Scripts for Jira Cloud security configuration interface](/cms_trial/assets/b05529a8-d9d2-4d2f-a180-682c9826fe3b.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud security configuration interface
 
 ## Update a Scripted Field
 

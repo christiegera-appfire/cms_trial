@@ -4,7 +4,8 @@
 
 To restrict users from seeing other people's time, please assign the **Team** role to the users who should only be able to see their own time:
 
-![FAQ_Limit_Users.png](/cms_trial/assets/d48550f1-dcb2-44e9-99cb-90e9e372f5ab.png)
+Image — asset pipeline pending  
+FAQ\_Limit\_Users.png
 
 With the Team role, they will have access to only their data.
 

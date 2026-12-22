@@ -24,7 +24,8 @@ This solution uses the [Email issue(s)](/cms_trial/space/JMWEC/466322658/Email+i
    2. When viewing the Workflow in **Text** view, click the name of the Transition then select the **Post Functions** tab. Click **Add post function** at the top of the list of existing post functions.
    3. Select ***Email issue(s) (JMWE app)*** from the list of post-functions and click **Add**.
 
-![Edit Transition](/cms_trial/assets/acd17c17-e70e-4051-aa3e-d69c8232d65d.png)
+Image — asset pipeline pending  
+Edit Transition
 
 ### 2. Configure the post-function
 
@@ -50,7 +51,8 @@ The configuration of several options above, will depend on your organizational s
 
 - **Does the Support Team open issues?** The configuration of the **Recipient** field will vary depending on who opens an issue. If the Support Team member is the Reporter of the issue, you will need to set the **Recipient** field to *Reporter*.
 
-![JMWE for Jira Cloud post function configuration for reporter notification workflows](/cms_trial/assets/3b385e05-70f9-4612-971b-42756288003a.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud post function configuration for reporter notification workflows
 
 ### 3. Publish and Verify
 
@@ -67,7 +69,8 @@ To publish your updated workflow:
 
 With the workflow published, you should test it to verify that the new extensions execute successfully and that the outcome is expected.
 
-![Publish Workflow](/cms_trial/assets/beb49aae-9164-4001-8da4-2c313b85d258.png)
+Image — asset pipeline pending  
+Publish Workflow
 
 ### You’re done!
 

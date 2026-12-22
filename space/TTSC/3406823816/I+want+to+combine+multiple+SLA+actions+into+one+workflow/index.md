@@ -8,7 +8,8 @@
 
 Time to SLA allows you to combine multiple action types in the same SLA action setup. You can configure one action that sends an email, posts a Slack message, triggers Jira automation, changes the assignee, adds a comment, changes the status, updates a Jira field, or changes the priority.
 
-![image-20260629-113331.png](/cms_trial/assets/78963a26-f30f-4376-b318-5248bdeafb10.png)
+Image — asset pipeline pending  
+image-20260629-113331.png
 
 For example, when a Time to resolution SLA breaches, one combined action can notify the incident manager by email, send a Slack message to the support channel, change the priority to Highest, assign the work item to a senior team member, and add an internal comment explaining the escalation. This helps teams create a complete SLA response without building and maintaining separate configurations for each step.
 

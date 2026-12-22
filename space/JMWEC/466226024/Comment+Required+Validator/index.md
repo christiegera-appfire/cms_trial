@@ -12,7 +12,8 @@ Please reach out to Appfire support if you have any questions or experience any 
 
 A workflow validator that forces users to enter a comment during a transition. If the user does not enter a comment, a custom error message will be displayed.
 
-![Comment Required Validator configuration screen](/cms_trial/assets/be6694cc-75ce-4f7c-ba91-2aff7c847e66.png)
+Image — asset pipeline pending  
+Comment Required Validator configuration screen
 
 The comment should be entered on the transition screen (in the Comment section) of the transition.
 

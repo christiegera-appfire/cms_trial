@@ -16,7 +16,11 @@ To access presets, click the presets icon (▢) in the controller footer.
 
 To learn more, see [Create presets in Rich Filter Controller](/cms_trial/space/RFCDOC/2241069104/Create+presets+in+Rich+Filter+Controller/).
 
-![Preset controls in Rich Filter Controller interface.](/cms_trial/assets/a7861f59-e95e-4a0e-8a97-1fc4c86afd66.png)![Rich Filter Controller displaying preset toggle buttons and options.](/cms_trial/assets/3e5b2193-b782-4eef-b1cd-cb3f91b016d3.png)
+Image — asset pipeline pending  
+Preset controls in Rich Filter Controller interface.
+
+Image — asset pipeline pending  
+Rich Filter Controller displaying preset toggle buttons and options.
 
 ## Enhancements
 
@@ -24,13 +28,18 @@ To learn more, see [Create presets in Rich Filter Controller](/cms_trial/space/R
 
 You can now move back and forth between previous filter states in the dashboard—just like navigating through your browser history. Simply click the arrow icons (▢) at the bottom-right of the controller to step through your filter history.
 
-![Back and forward arrow icons in Rich Filter Controller for navigating filter states.](/cms_trial/assets/e80400f2-8606-460f-bf86-5cac7b16d5b1.png)![Click to go forward](/cms_trial/assets/653c1205-09a8-41f8-a507-745687dedb50.png)
+Image — asset pipeline pending  
+Back and forward arrow icons in Rich Filter Controller for navigating filter states.
+
+Image — asset pipeline pending  
+Click to go forward
 
 ## Freeze columns in the Rich Filter Results table
 
 You can now freeze selected columns in a view so they remain visible during horizontal scrolling in the Rich Filter Results gadget. For example, you might freeze the *Issue Type*, *Key* and *Summary* columns to keep key information visible as you scroll through the rest of the data.
 
-![Rich Filter Results table with frozen columns remaining visible during horizontal scroll.](/cms_trial/assets/1448378c-60d6-4fec-af59-761ad7e860b8.png)
+Image — asset pipeline pending  
+Rich Filter Results table with frozen columns remaining visible during horizontal scroll.
 
 ---
 

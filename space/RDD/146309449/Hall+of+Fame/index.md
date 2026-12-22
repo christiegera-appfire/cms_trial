@@ -6,7 +6,8 @@ Use the Hall of Fame gadget to showcase a team’s success. The gadget displays 
 
 Alternatively, if you want to highlight issues with pipeline events or encourage team accountability, you could use the [Hall of Shame](/cms_trial/space/RDD/146309596/Hall+of+Shame/) gadget.
 
-![Dashboard Hub Hall of Fame](/cms_trial/assets/1c3ba0e1-1a05-4d10-8306-6bc4ccc6631c.png)
+Image — asset pipeline pending  
+Dashboard Hub Hall of Fame
 
 ## Configuration
 

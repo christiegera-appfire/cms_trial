@@ -36,7 +36,8 @@ Add the following gadgets to the dashboard that you created in Step 1:
 - **Issue Statistics** gadget: use the saved filter: `Issues blocking search project` and set statistic type to **Project.**
 - **Created vs Resolved** gadget, use saved filter: `Issues blocking search project`.
 
-![contentId-604209881](/cms_trial/assets/e5e74cf0-487a-4e61-8830-05edfcdfdc9d.png)
+Image — asset pipeline pending  
+contentId-604209881
 
 Configured gadgets give you a live insight into how your project depends on other projects, the exact issues that your project depends on, the status of these issues, and whether the dependencies are closed before new ones are created.
 

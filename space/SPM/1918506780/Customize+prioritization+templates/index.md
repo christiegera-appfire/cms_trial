@@ -22,10 +22,12 @@ To customize a prioritization template:
 
 1. In the **Priorities module**, click **Configure** from the drop-down menu.
 
-   ![Screenshot of the Configure button in the Priorities module.](/cms_trial/assets/f0a03a65-3cd8-455c-8add-7d00593103c8.png)
+   Image — asset pipeline pending  
+   Screenshot of the Configure button in the Priorities module.
 2. Choose one of the predefined [prioritization templates](/cms_trial/space/SPM/1918766042/Prioritization+templates/).
 
-   ![Screenshot of the predefined prioritization templates.](/cms_trial/assets/f0d7804e-4c7c-4e31-b11a-8381d08bd13d.png)
+   Image — asset pipeline pending  
+   Screenshot of the predefined prioritization templates.
 3. Customize the predefined template if needed.
 4. Alternatively, select the **Create a new template** option to [create a new template](/cms_trial/space/SPM/1918506690/Create+new+prioritization+templates/) from scratch.
 
@@ -57,7 +59,8 @@ To duplicate a prioritization template:
       1. A box-level template, available only in the box where it was created.
       2. An app-level template, available globally in all boxes.
 
-![Screenshot of duplicating a template in the Priorities module. ](/cms_trial/assets/8cca484b-1ce4-4b3b-a210-db8195df921e.png)
+Image — asset pipeline pending  
+Screenshot of duplicating a template in the Priorities module.
 
 ## Customize prioritization templates (new navigation)
 
@@ -77,10 +80,12 @@ To customize a prioritization template:
 
 1. In the **Priorities module**, click **Configure** from the drop-down menu.
 
-   ![Screenshot of the Configure button in the Priorities module.](/cms_trial/assets/f0a03a65-3cd8-455c-8add-7d00593103c8.png)
+   Image — asset pipeline pending  
+   Screenshot of the Configure button in the Priorities module.
 2. Choose one of the predefined [prioritization templates](/cms_trial/space/SPM/1918766042/Prioritization+templates/).
 
-   ![Screenshot of the predefined prioritization templates.](/cms_trial/assets/f0d7804e-4c7c-4e31-b11a-8381d08bd13d.png)
+   Image — asset pipeline pending  
+   Screenshot of the predefined prioritization templates.
 3. Customize the predefined template if needed.
 4. Alternatively, select the **Create a new template** option to [create a new template](/cms_trial/space/SPM/1918506690/Create+new+prioritization+templates/) from scratch.
 
@@ -112,4 +117,5 @@ To duplicate a prioritization template:
       1. A box-level template, available only in the box where it was created.
       2. An app-level template, available globally in all boxes.
 
-![Screenshot of duplicating a template in the Priorities module. ](/cms_trial/assets/8cca484b-1ce4-4b3b-a210-db8195df921e.png)
+Image — asset pipeline pending  
+Screenshot of duplicating a template in the Priorities module.

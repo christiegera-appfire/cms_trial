@@ -31,6 +31,7 @@ When an infinite loop is detected and the execution is paused, you can override 
 
 If more than one post function is configured for a transition and more than one is executed, selecting **Continue** will apply to all the triggered post functions. Similarly, selecting **Stop** will stop all the triggered post functions.
 
-![contentId-256770940](/cms_trial/assets/45b902c1-8093-4085-a01e-ae113ce9e41b.png)
+Image — asset pipeline pending  
+contentId-256770940
 
 The override messages are displayed only to Jira administrators who have triggered the original post function.

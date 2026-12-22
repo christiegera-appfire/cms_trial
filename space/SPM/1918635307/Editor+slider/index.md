@@ -10,7 +10,8 @@ The **editor slider** provides similar options to the right-click contextual men
 
 To enable the editor slider, go to the **View** options and check **Editor slider**.
 
-![Where to enable the editor slider in the Gantt module.](/cms_trial/assets/deb337c8-422d-4f58-8174-789786872a99.png)
+Image — asset pipeline pending  
+Where to enable the editor slider in the Gantt module.
 
 The editor slider appears when you:
 
@@ -33,7 +34,8 @@ With the editor slider, you can carry out several different bulk operations on t
 - Manually select the [task color](/cms_trial/space/SPM/1918636160/Task+color/).
 - [Delete](/cms_trial/space/SPM/1918406592/Delete+task/) it.
 
-![Editor slider options for bulk operations on tasks in the Gantt module.](/cms_trial/assets/1858776c-1daf-4b71-a51e-cf80839f263a.png)
+Image — asset pipeline pending  
+Editor slider options for bulk operations on tasks in the Gantt module.
 
 If you select a single task that has no tasks nested under it, the editor slider additionally displays:
 
@@ -41,7 +43,8 @@ If you select a single task that has no tasks nested under it, the editor slider
 - Create dependency.
 - Convert to Jira issue (applies to [basic tasks](/cms_trial/space/SPM/1918405930/Basic+tasks+%2F+BigPicture+tasks/) only).
 
-![Editor slider options for a single task in the Gantt module.](/cms_trial/assets/829fb95d-2698-4514-b35a-60b19135fbfc.png)
+Image — asset pipeline pending  
+Editor slider options for a single task in the Gantt module.
 
 For parent tasks, you can additionally:
 
@@ -59,7 +62,8 @@ The **editor slider** provides similar options to the right-click contextual men
 
 To enable the editor slider, go to the **View** options and check **Editor slider**.
 
-![Screenshot of the Editor slider in the Gantt module.](/cms_trial/assets/039a2323-09f6-4c80-aff2-755ea3e95011.png)
+Image — asset pipeline pending  
+Screenshot of the Editor slider in the Gantt module.
 
 The editor slider appears when you:
 
@@ -94,4 +98,5 @@ For parent tasks, you can additionally:
 - Create and delete a baseline for a parent task or both parent and children tasks.
 - Change the scheduling mode for a parent task or both parent and children tasks.
 
-![Screenshot of the More actions menu enabled in the Editor slider in the Gantt module.](/cms_trial/assets/034adb06-b601-4425-ba72-039ad0f982ef.png)
+Image — asset pipeline pending  
+Screenshot of the More actions menu enabled in the Editor slider in the Gantt module.

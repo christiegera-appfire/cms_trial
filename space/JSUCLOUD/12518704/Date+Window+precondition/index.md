@@ -8,7 +8,8 @@ The Date Window precondition checks whether the value of one date field falls wi
 
 You must select the two date fields and the window period when configuring the transition. For example:
 
-![Example of the Date Window precondition as described on this page.](/cms_trial/assets/3e3c1c84-8c16-42fd-b4e2-deae13b480b6.png)
+Image — asset pipeline pending  
+Example of the Date Window precondition as described on this page.
 
 ## Example
 

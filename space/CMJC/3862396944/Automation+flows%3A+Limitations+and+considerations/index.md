@@ -33,7 +33,8 @@ Some automation flow components require additional configuration or manual inter
 | **Jira Service Management forms** | Form references in *Form submitted* triggers cannot be migrated because of a Jira API limitation. | Review the trigger and select the appropriate forms on the destination site. |
 | **Unsupported automation components** | CMJ Cloud may transfer components it cannot fully process or validate. | Review and, if necessary, reconfigure the affected components. |
 
-![CMJ Cloud analysis details showing a warning for an automation flow with an unsupported configuration.](/cms_trial/assets/371845e9-ad06-45c7-a5f9-350c0419c18d.png)
+Image — asset pipeline pending  
+CMJ Cloud analysis details showing a warning for an automation flow with an unsupported configuration.
 
 ## Why are some automation flows deployed as disabled?
 

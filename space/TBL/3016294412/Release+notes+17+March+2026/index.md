@@ -16,13 +16,15 @@ The *Advanced Tables Get started* page is now available from the **Apps** menu f
 
 To open the page, navigate to **Apps** > **Advanced Tables for Confluence**.
 
-![Advanced Tables Get started page with Advanced Tables for Confluence option selected in the left sidebar.](/cms_trial/assets/a8ce455b-0ebd-4912-979e-31f37a30743f.jpg)
+Image — asset pipeline pending  
+Advanced Tables Get started page with Advanced Tables for Confluence option selected in the left sidebar.
 
 ### In-app banner to update to the Forge remote version
 
 An in-app banner now guides you to [update](/cms_trial/space/TBL/2766798931/Release+notes+February+2026/) the app to the latest **Forge remote** version.
 
-![Table macro displaying warning banner about updating to the Forge remote version.](/cms_trial/assets/235d4f79-19c9-4395-8854-3a00460a30c5.png)
+Image — asset pipeline pending  
+Table macro displaying warning banner about updating to the Forge remote version.
 
 ### Improved macro parameter descriptions
 

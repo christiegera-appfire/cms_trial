@@ -2,7 +2,8 @@
 
 The App widget provides direct access to the app from a Jira space screen.
 
-![Screenshot of the BigPicture widget from the Jira space context.](/cms_trial/assets/4398625c-034a-4def-b5ec-af3487d65809.png)
+Image — asset pipeline pending  
+Screenshot of the BigPicture widget from the Jira space context.
 
 ## Preconditions
 
@@ -29,19 +30,22 @@ A Jira space, or even part of the space, can be in more than one box. Only the s
 
 A simple match will be shown. When no simple direct matches are found, you are presented with a screen to create a box.
 
-![Acessing app widget in Jira.](/cms_trial/assets/7900a01c-e820-4288-9f3c-7b4e23ad1675.png)
+Image — asset pipeline pending  
+Acessing app widget in Jira.
 
 ### Context
 
 The Box switcher is at the top. It lets you navigate the box structure, including sub-boxes.
 
-![Box switcher in thr app widget.](/cms_trial/assets/f108d970-de4e-4910-95ae-ad537a152916.png)
+Image — asset pipeline pending  
+Box switcher in thr app widget.
 
 ### Modules and operations
 
 You can access the full module directly from a Jira space page. Use the module dropdown to switch between modules.
 
-![Modules menu in the App widget in Jira.](/cms_trial/assets/bf48bd60-3e43-4f91-8ced-9b4e73d789a3.png)
+Image — asset pipeline pending  
+Modules menu in the App widget in Jira.
 
 ## Create a box
 
@@ -54,7 +58,8 @@ If no perfect match box has been detected for a project, you are given the possi
 - New box name = project name.
 - Nested directly under the home (root) box in the App (you can later move it if needed).
 
-![App widget displays a screen where a user can create a matching box.](/cms_trial/assets/e65dbbcc-ae25-43bc-a39e-b2e88a2ac9c0.png)
+Image — asset pipeline pending  
+App widget displays a screen where a user can create a matching box.
 
 Select a box type - available options depend on your box type setup. Only own scope boxes can be selected.
 
@@ -78,7 +83,8 @@ To go to BigPicture:
 
 1. Click the BigPicture icon at the top left to be taken to the app. You will be taken to the Home box.
 
-   ![BigPicture logo in the app widget.](/cms_trial/assets/7d03516a-3188-45d8-9316-e53cf17048e6.png)
+   Image — asset pipeline pending  
+   BigPicture logo in the app widget.
 2. Use the box switcher to go directly to a selected box; right-click a box name link and open it in a new browser tab.
 
 ## Troubleshooting

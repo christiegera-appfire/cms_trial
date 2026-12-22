@@ -56,7 +56,11 @@ Follow the steps above to add a custom field to your Jira instance, then follow 
 3. From the pulldown, select the status value or values that should be included in the table of values; select **ALL STATUSES** will configure the field to include every status value that exists in your instance, even those that may not be included in the Workflow for the selected Project and Work Item type.
 4. Click **Save**.
 
-![Screenshot of the Create Custom Field page with the Time in Status table type highlighted.](/cms_trial/assets/94f7cf8b-a7e6-4c70-af92-aadc2c641901.png)![Screenshot of the Custom Field Associate screen.](/cms_trial/assets/e3492968-0fe9-4e9f-9c0f-322d426df501.png)
+Image — asset pipeline pending  
+Screenshot of the Create Custom Field page with the Time in Status table type highlighted.
+
+Image — asset pipeline pending  
+Screenshot of the Custom Field Associate screen.
 
 ## Edit a custom field
 

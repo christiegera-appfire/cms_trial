@@ -16,7 +16,8 @@ This page outlines the updates included in the latest release of BigPicture.
 
 When adding a partial absence, users can input an exact number of hours. This allows for more precise tracking of resource capacity. Use the toggle switch to select a partial absence option.
 
-![image-20261027-070601.png](/cms_trial/assets/c5e5e49f-5530-405a-b904-7530c0d3a55d.png)
+Image — asset pipeline pending  
+image-20261027-070601.png
 
 ## Priorities module BigPicture Advanced
 
@@ -28,7 +29,8 @@ Any box admin can create and edit local (box-level) templates, which are not ava
 
 During template creation, App Admin and Priorities Admin can choose whether to create an app-level or box-level template.
 
-![Screenshot of the App-level and Box-level templates in the Priorities module.](/cms_trial/assets/11a9a524-0456-48a4-8d40-9e75fc0b1de7.png)
+Image — asset pipeline pending  
+Screenshot of the App-level and Box-level templates in the Priorities module.
 
 [Read more](https://appfire.atlassian.net/wiki/x/hQDDYw)
 
@@ -38,7 +40,8 @@ During template creation, App Admin and Priorities Admin can choose whether to c
 
 Use **Individual hourly rates** to define person-specific rates. Choose Individual rates in Calculation Settings for a specific portfolio or initiative (box). The app uses that value to calculate the person’s work costs instead of the team rate, helping you reflect differences in roles, seniority, or contract terms while keeping the team rate as the baseline for everyone else.
 
-![administration-individual-hourly-rates.png](/cms_trial/assets/0a0d6239-12b3-44e8-91c9-740b97ae9c41.png)
+Image — asset pipeline pending  
+administration-individual-hourly-rates.png
 
 [Read more](/cms_trial/space/SPM/1918830158/Financials+(Administration)/)
 
@@ -52,7 +55,8 @@ Designed to support both Portfolio Leaders and PMO Managers, this capability mak
 
 By clarifying how individual efforts contribute to broader company goals, leaders can proactively manage risks, coordinate cross-team planning, and keep strategic execution aligned.
 
-![Dependencies page in the OKR module.](/cms_trial/assets/28ea9b5e-4e1e-4dcf-80cf-5decfd96c30a.png)
+Image — asset pipeline pending  
+Dependencies page in the OKR module.
 
 [Read more](/cms_trial/space/SPM/3850666100/OKR+Dependencies/)
 
@@ -66,7 +70,8 @@ By clarifying how individual efforts contribute to broader company goals, leader
 
 You can select a range of tasks by checking the first task's checkbox, and then holding the **Shift** key and clicking the last task's checkbox. You can continue to select more tasks or more task ranges before initiating the bulk change.
 
-![Multi-select for bulk edit.mp4](/cms_trial/assets/6fb05c4e-4907-4479-8611-078076f2c4ac.mp4)
+Image — asset pipeline pending  
+Multi-select for bulk edit.mp4
 
 ## Milestones
 
@@ -82,13 +87,15 @@ The Milestones section in the Gantt Infobar shows all milestones in the box, reg
 
 **Note**: Visibility of milestones is dependent on active filters.
 
-![image-20261027-102752.png](/cms_trial/assets/1df9a5ca-2ad5-49cb-ad4f-ffc8b3f623ea.png)
+Image — asset pipeline pending  
+image-20261027-102752.png
 
 ### Week number is visible for milestones
 
 When you activate week numbering on the Gantt timeline, a week number appears inside a milestone. The change applies only to the Gantt module.
 
-![image-20261027-103528.png](/cms_trial/assets/58df69c5-4c1c-434a-bf08-33b79803a60d.png)
+Image — asset pipeline pending  
+image-20261027-103528.png
 
 ## Groupping
 
@@ -113,11 +120,13 @@ The order:
 
 The warnings were already available in the Board module. They are now also available in the Gantt module.
 
-![image-20261116-131532.png](/cms_trial/assets/3b659835-de53-4f04-a755-2a68db7d89c1.png)
+Image — asset pipeline pending  
+image-20261116-131532.png
 
 Adjust the module view settings to ensure you see the warnings.
 
-![image-20261116-131647.png](/cms_trial/assets/dd13a79f-5680-4589-bf64-3f17325aef3a.png)
+Image — asset pipeline pending  
+image-20261116-131647.png
 
 ## Permissions BigPicture Advanced
 
@@ -125,7 +134,8 @@ Adjust the module view settings to ensure you see the warnings.
 
 User access to the Priorities module is based on global roles defined in the BigPicture Security tab (App Admin, Priorities Admin) and Box permissions.
 
-![image-20261116-132243.png](/cms_trial/assets/d2f41317-3192-4a4c-9181-6060b437f98f.png)
+Image — asset pipeline pending  
+image-20261116-132243.png
 
 ## Financials module BigPicture Advanced
 
@@ -146,11 +156,13 @@ You are able to:
 
 The root box is the highest-level box in your hierarchy (in the image below, it is the “Main” box).
 
-![image-20261116-140801.png](/cms_trial/assets/47c820fe-6e84-403e-a35c-39c09094ee75.png)
+Image — asset pipeline pending  
+image-20261116-140801.png
 
 The data for the boxes placed under the root box is agregated in the Financials module.
 
-![image-20261116-141152.png](/cms_trial/assets/65503152-8694-4583-aaf0-3d185fc9ba24.png)
+Image — asset pipeline pending  
+image-20261116-141152.png
 
 **Note**: You can see only data for the boxes you have access to.
 

@@ -30,7 +30,7 @@ If you have a project with issues to estimate, you can start your game.
 
 | **If you haven’t created any games yet:** | **From the Planning Poker app dashboard**: |
 | --- | --- |
-| Your dashboard will look like this: contentId-511967561 Simply click **New game** to start configuring your game. | Open the app dashboard by clicking **Planning Poker** from the Jira navigation bar, click **New Game**. contentId-511967561 |
+| Your dashboard will look like this:  Image — asset pipeline pending contentId-511967561  Simply click **New game** to start configuring your game. | Open the app dashboard by clicking **Planning Poker** from the Jira navigation bar, click **New Game**.  Image — asset pipeline pending contentId-511967561 |
 
 ### Step 2: Configure the Planning Poker game
 
@@ -40,7 +40,8 @@ After selecting to create a game, Planning Poker will navigate you to the game c
 
 Here you need to enter the most essential parameters of your game. This includes:
 
-![contentId-511967561](/cms_trial/assets/a5b4b467-b3fb-4b9b-9e69-9dc573676b35.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 1. **Game name –** Name your session. Be creative to avoid confusion when viewing the game list in the Planning Poker Dashboard.
 2. **Export estimates to –** Select a field from the issue object where the estimated points value will be stored once the issue is estimated. We show you both the field name and its ID, making it easy to distinguish between default fields and fields you've created yourself. You can use the following fields:
@@ -69,17 +70,21 @@ To use text or abstract values for estimating numeric custom fields, employ valu
 
 1. **Add "?" and "coffee" cards to the deck –** If enabled, this adds two extra cards to your deck:
 
-   ![contentId-511967561](/cms_trial/assets/fe3fd2bd-0d42-4aa1-8f8a-6a29bb71634d.png)
+   Image — asset pipeline pending  
+   contentId-511967561
+
    - **"?" –** Allows a player to express uncertainty when estimating the current issue.
    - **"coffee" –** Allows a player to inform other game participants that they need a break.
 2. **Round autostart –** If enabled, the game's next round will start automatically once the current issue's estimation is successfully saved or if the issue is skipped. The next issue to estimate will be automatically selected from the top of the game backlog.
 3. **Notify participants –** Here you select the participants of the game and you can send invites from the **Edit game** screen after the game is created.
 
-![contentId-511967561](/cms_trial/assets/87f25cd4-9d0f-48f8-98dc-435a21146c12.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 To include a user in the notification list, simply click the "Select User" dropdown and search for the desired participant by typing their username. Notification email(s), which contain a URL for seamless access to the game, will be sent in bulk to all the users in the list:
 
-![contentId-511967561](/cms_trial/assets/a04c6425-6213-40f2-9da0-154396caf0b2.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 1. **Show advanced configuration –** Once you've covered the basics, you can click ***Next: Edit backlog*** to start editing the game backlog. Or you can click this option to continue configuring with further advanced settings.
 
@@ -87,11 +92,13 @@ To include a user in the notification list, simply click the "Select User" dropd
 
 #### **Game administration:**
 
-![contentId-511967561](/cms_trial/assets/c6a8e03f-eaa2-48c4-aefd-e864538301ac.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 1. **Game description –** Describe your game to make its purpose clear to all estimation participants.
 
-   ![contentId-511967561](/cms_trial/assets/e4e66fc3-6c3b-47ff-915c-22f98a958bc0.png)
+   Image — asset pipeline pending  
+   contentId-511967561
 2. **Private game –** If checked, your game will be hidden on the Planning Poker Dashboard for all project participants, except the game administrator. You will be able to add users to a private game only by sending them an email notification with the game’s URL, as described in the #6 “Notify participants” section.
 3. **Multiple admins –** By default, the game creator has full administrative control. Here you can also add multiple game admins by simply selecting their names from the dropdown. This list will also display users who currently have administrative privileges regarding the game. To take away their admin privileges, simply click the cross icon next to the user's name.
 
@@ -101,14 +108,17 @@ To include a user in the notification list, simply click the "Select User" dropd
 2. **Permission by group –** Here you can restrict the game for any user group.
 3. **Custom fields above –** Add extra custom fields to appear above the issue description during the game for quick reference.
 
-   ![contentId-511967561](/cms_trial/assets/50a7438a-7612-40a4-b094-55b09c8ab122.png)
+   Image — asset pipeline pending  
+   contentId-511967561
 4. **Custom fields above –** Add more custom fields to appear below the issue description.
 
-   ![contentId-511967561](/cms_trial/assets/8863362e-130a-41fa-9cb1-58e492d1e0b7.png)
+   Image — asset pipeline pending  
+   contentId-511967561
 
 #### **Game flow:**
 
-![contentId-511967561](/cms_trial/assets/0d8b516a-812b-4a7d-9a57-18afa6f80b36.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 1. **Timer autostart –** When enabled, this feature initiates the countdown for the round timer at the start of the voting phase. If the timer reaches its limit, the voting phase concludes, regardless of whether all users have submitted their cards. The default timer duration is 45 seconds.
 
@@ -126,7 +136,8 @@ Timer autostart **won't** trigger on the very first round of the game. Planning 
 
 1. **Estimation context –** This powerful feature in Planning Poker helps you make better estimations in a Scrum approach. When the voting phase starts and you hover over a card with a value (e.g., 3), Planning Poker will search for all previous issues in the project that were estimated as 3. This helps you see how similar issues were estimated in the past:
 
-   ![contentId-511967561](/cms_trial/assets/edc1c9bb-bafb-42bf-abd1-0b862fc10ce0.png)
+   Image — asset pipeline pending  
+   contentId-511967561
 
 Here you can control the context to fit your needs. For example, you could set the Estimation context to only display issues with specific labels, like “design” and “UX”, by entering the following JQL query into the Estimation context settings input: "labels IN (design, UX)".
 
@@ -148,7 +159,8 @@ Click **Next: Edit Backlog** to move to the next step.
 
 Here the admin searches for specific issues within Jira projects, add them to the game's backlog, and arrange them in the desired order. The filter options are:
 
-![contentId-511967561](/cms_trial/assets/364e0417-88b1-4624-94d9-e1ad013aceb2.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 1. **Project –** Choose specific Jira projects from which the issues will be sourced for estimation. Once you click on a project, all the issues in it will be added to the game.
 2. **Type –** Filter issues based on their type, such as Change, Incident, Bug, Epic, Problem, Service request, and more.
@@ -159,13 +171,15 @@ Here the admin searches for specific issues within Jira projects, add them to th
 7. **Search board and then sprint… –** Here you can select a board and also a sprint. Keep in mind that this section and the JQL are not synchronized, so we recommend using either these filters or the ones that come before them on their own.
 8. **JQL –** This section displays the Jira Query Language (JQL) translation of your selected filters and offers a way to create more complex and customized queries. If you're a seasoned Jira user, you can write your own JQL query into input to find issues you want to add to your Planning Poker game. Building a custom JQL query is a flexible approach to commence search in your Jira projects, but to master it you have to know how to deal with operators, expressions, and other features of JQL. Feel free to surf [Jira tutorials](https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-14) to learn more about JQL.
 
-   ![contentId-511967561](/cms_trial/assets/90cd038b-cbbf-462d-a0f1-64f64835e558.png)
+   Image — asset pipeline pending  
+   contentId-511967561
 
 The JQL query you use to add issues to the game **is saved** **as one of the game parameters**. If any issues are deleted or added during the game, the admin can quickly restore the backlog by using the **Re-importing backlog for current JQL** feature. This will add issues from the JQL query that are missing and remove issues that are no longer in the query.
 
 1. **Columns –** Use this dropdown to add extra columns to your backlog.
 
-   ![contentId-511967561](/cms_trial/assets/22212fe5-14c5-4516-bf03-a489eae99deb.gif)
+   Image — asset pipeline pending  
+   contentId-511967561
 2. **Checkbox column –** To further filter the issues, use this column. To remove any issues that you don’t want to have in the game, check the boxes next to them and remove the selected ones, or simply click the trash icon next to the issue.
 
 #### **Ordering the Backlog:**
@@ -183,7 +197,8 @@ Once you have tailored your backlog to best suit your needs, click **Next: Start
 
 You can always modify the session configuration even after it's begun. To do this, simply click **Edit game** or **Edit backlog** on the session page.
 
-![contentId-511967561](/cms_trial/assets/998ca679-5a20-41e0-87b7-e525b3a8a8bf.png)
+Image — asset pipeline pending  
+contentId-511967561
 
 Planning Poker remembers the settings you've saved before! When you begin a new game, it will use the last saved settings as the default configuration. For example, if you previously selected **Story Points** in the *Export estimates to* dropdown and saved your configuration, the next time you start a new game, **Story Points** will automatically appear as the default choice in the *Export estimates to* dropdown.
 

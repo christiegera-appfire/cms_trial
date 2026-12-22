@@ -12,7 +12,8 @@ This gadget is **multi-project**, so you can report across your whole portfolio 
 
 If you hold the pointer over the graph series line, it indicates the average time to resolution for all work items for each day.
 
-![Dashboard Hub Time to resolution gadget](/cms_trial/assets/be7457ed-a69d-4d93-bb62-d586ed35af72.png)
+Image — asset pipeline pending  
+Dashboard Hub Time to resolution gadget
 
 ## How work items are selected
 

@@ -16,17 +16,20 @@ Video transcript:
 
 7pace Timetracker has a *Timesheet* View for entering and tracking time. To access this view, click **Apps** > **Timetracker**. Then, in the left-hand pane, select **Timesheet**.
 
-![user-MenuTimesheets.png](/cms_trial/assets/157e8512-6cc7-4112-92cf-30c061d7b7ad.png)
+Image — asset pipeline pending  
+user-MenuTimesheets.png
 
 ### Displayed information
 
 Until you enter time for a week, the Timesheet view will be blank and display a button in the upper right corner, **Add Time**. Click the button to log work; after a single log has been added, the Timesheet view will display a grid for all work logged in that week. Each row on the grid represents an issue to which you have logged work, with the time for that issue displayed under each day.
 
-![user-TimesheetView.png](/cms_trial/assets/beaf9eeb-10a1-4ff6-90d2-bffc6be9822b.png)
+Image — asset pipeline pending  
+user-TimesheetView.png
 
 If you enable the [BigPicture integration](/cms_trial/space/7TFJ/2106556524/BigPicture+integration/), capacity appears in the header:
 
-![timesheet-capacity.png](/cms_trial/assets/d2584683-ff48-4b5d-8c19-fdb6b3a73e1d.png)
+Image — asset pipeline pending  
+timesheet-capacity.png
 
 ## Timesheet tools
 
@@ -41,7 +44,8 @@ Timesheet view includes several tools for sorting, filtering, and reporting on w
 
 Additionally, you can also check time summed up from many cells by highlighting them by dragging a cursor through the cells:
 
-![time-sheet-highlightinh.png](/cms_trial/assets/8d36a00d-21c3-45ba-8ec9-6c9d1207efc8.png)
+Image — asset pipeline pending  
+time-sheet-highlightinh.png
 
 ## Show items
 
@@ -79,7 +83,8 @@ There are several keyboard shortcuts that enable you to enter time quickly on th
 
 ### Add time in Timesheet view - New issue
 
-![monthly-view-add-time.png](/cms_trial/assets/60721f6f-7d24-42fe-a487-e2f1e61287ed.png)
+Image — asset pipeline pending  
+monthly-view-add-time.png
 
 Adding time to an existing issue is as straightforward as selecting the cell for the worklog you want to create. To create a worklog for a new issue:
 
@@ -100,7 +105,8 @@ Use the following steps to edit or delete worklogs:
 2. Edit the worklog as needed, or click **Add worklog** to create a new entry for that issue on that day.
 3. To delete a worklog, click the **Delete** button ( ▢ ).
 
-   ![user-TimesheetsWorklogDialog.png](/cms_trial/assets/7a10dae4-71f1-4308-9944-a414c5841d81.png)
+   Image — asset pipeline pending  
+   user-TimesheetsWorklogDialog.png
 
 Changes to existing entries will be saved as you move from field to field.
 

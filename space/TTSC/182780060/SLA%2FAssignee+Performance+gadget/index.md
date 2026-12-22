@@ -20,7 +20,9 @@ Follow these steps to add the gadget to a custom dashboard:
 4. Click **Add**. The gadget configuration screen appears.
 5. Configure the gadget:
 
-   ![Time to SLA SLA Assignee Performance gadget configuration](/cms_trial/assets/e585d651-8910-44ec-a470-308bae1c01f5.png)
+   Image — asset pipeline pending  
+   Time to SLA SLA Assignee Performance gadget configuration
+
    - **Title:** Enter a title for the gadget.
    - **Group by:** Choose the grouping option based on SLA or assignee. The *Filter* and *Assignees*/*SLA* dropdowns appear.
 
@@ -39,9 +41,11 @@ The gadget will now appear on the dashboard.
 
 Below are examples of the configuration results mentioned above. You can view the gadget’s output in two formats: **Panel View** and **Table View**.
 
-![Time to SLA SLA Assignee Performance gadget preview](/cms_trial/assets/de9a0e95-a219-4f2b-86ce-5293d2512a4f.png)
+Image — asset pipeline pending  
+Time to SLA SLA Assignee Performance gadget preview
 
-![Time to SLA SLA Assignee Performance gadget settings panel](/cms_trial/assets/19f8a8db-90be-44c0-9eef-9557bb4301c1.png)
+Image — asset pipeline pending  
+Time to SLA SLA Assignee Performance gadget settings panel
 
 ## Get reports from gadgets
 

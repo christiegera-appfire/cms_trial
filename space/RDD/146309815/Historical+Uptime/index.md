@@ -6,7 +6,8 @@ Whether you use it in an internal dashboard, or externally with customers (see [
 
 This gadget displays the days on which your components had no downtime or incidents in a calendar view. The color code is straightforward: green indicates no incidents, and red indicates an incident occurred that day. There’s no distinction between a little downtime or a total outage.
 
-![Dashboard Hub Historical uptime](/cms_trial/assets/0ff4093d-6c7b-46de-ad12-3962fe6bc00f.png)
+Image — asset pipeline pending  
+Dashboard Hub Historical uptime
 
 ## Configuration
 

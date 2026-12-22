@@ -30,23 +30,28 @@ Once you import the data, the **Ask Rovo** button appears embedded in the macro.
 
 If the **Enable Ask Rovo** toggle is disabled in Global configuration, the **Ask Rovo** button is disabled in the macro. Hovering over the button displays a tooltip prompting you to contact your Confluence Administrator.
 
-![Ask Rovo button disabled in Advanced Table Viewer macro](/cms_trial/assets/089bd831-327c-479f-a568-4509270e57ae.png)
+Image — asset pipeline pending  
+Ask Rovo button disabled in Advanced Table Viewer macro
 
 You can access **Ask Rovo** in the Confluence page view and edit modes to analyze your Advanced Table Viewer data.
 
 1. To open the **ATV Data Analyst** agent chatwindow for the required macro, click the **Ask Rovo** ( ▢ ) button embedded in the macro interface. This shares the current table dataset context with Rovo for analysis.
 
-   ![ATV_Ask Rovo icon enabled](/cms_trial/assets/0a91b96c-c4c1-4d4a-81dc-630bede35d2a.png)
+   Image — asset pipeline pending  
+   ATV\_Ask Rovo icon enabled
 
 If the shared dataset exceeds 1.5 MB, the **Ask Rovo** button is disabled and displays a tooltip prompting you to reduce or filter the dataset.
 
-![Ask Rovo button disabled because the dataset exceeds 1.5 MB](/cms_trial/assets/2a2965c9-462d-466c-8ae1-0f4f24cacd45.png)
+Image — asset pipeline pending  
+Ask Rovo button disabled because the dataset exceeds 1.5 MB
 
 ### Analyze the data
 
 - The **ATV Data Analyst** chat window opens on the right panel, preloaded with the table data context and prompts, and ready to process your requests.
 
-  ![ATV_Data Analyst chat](/cms_trial/assets/27afa5ec-0f71-4972-b4be-1c06371cc668.png)
+  Image — asset pipeline pending  
+  ATV\_Data Analyst chat
 - Type your custom prompts into the chat to quickly analyze the shared data.
 
-  ![ATV_Rovo chat with prompts](/cms_trial/assets/ad135119-a539-468d-bfa4-d7d584950a26.png)
+  Image — asset pipeline pending  
+  ATV\_Rovo chat with prompts

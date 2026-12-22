@@ -24,7 +24,8 @@ With boxes, you can manage the following areas:
 
 The brand new concept of boxes within boxes lets you easily, with a single click, narrow down the scope of your work to the desired granularity level without losing any features offered by different modules.
 
-![Screenshot of the box hierarchy.](/cms_trial/assets/21b55675-3632-4fb4-a06d-2cd16b699b59.png)
+Image — asset pipeline pending  
+Screenshot of the box hierarchy.
 
 ## Manage boxes and box types
 

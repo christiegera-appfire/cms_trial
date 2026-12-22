@@ -29,7 +29,9 @@ To use this feature, you must grant the `WebhookRestResource` Apex class access 
 1. Go to **Setup** ▢and enter `Apex Classes` in the **Quick Find** field.
 2. Select **WebhookRestResource** > **Security**.
 
-   ![Security settings for WebhookRestResource in Connector for Salesforce and Jira (Cloud)](/cms_trial/assets/34a16a0a-c69e-4a21-b993-81af46d43b24.png)
+   Image — asset pipeline pending  
+   Security settings for WebhookRestResource in Connector for Salesforce and Jira (Cloud)
 3. Add the integration user profile to the *Enabled Profiles*.
 
-   ![Salesforce user profile settings with Enabled Profiles section for Connector for Salesforce and Jira.](/cms_trial/assets/c0eaad3f-38af-456f-92bf-d46cc7b4ff27.png)
+   Image — asset pipeline pending  
+   Salesforce user profile settings with Enabled Profiles section for Connector for Salesforce and Jira.

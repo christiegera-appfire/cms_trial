@@ -34,7 +34,8 @@ With basic tasks, you can simulate extra levels in the structure of your Jira ta
 
 The video presents how to create and move a basic task in the structure.
 
-![Video presenting how to create and move a basic task in the structure.](/cms_trial/assets/f253cde9-d361-4510-a0f6-c097dff6adf3.mp4)
+Image — asset pipeline pending  
+Video presenting how to create and move a basic task in the structure.
 
 ### Convert basic tasks to Jira work items
 
@@ -48,11 +49,13 @@ You can convert a basic task into a real Jira work item at any time.
 
 The video presents how to convert a basic task into a Jira work item.
 
-![convert-to-jira-work-item.mp4](/cms_trial/assets/43a17d07-769c-4f31-b4e1-8c68143d64fb.mp4)
+Image — asset pipeline pending  
+convert-to-jira-work-item.mp4
 
 **Tip:** You can use a basic task as a parent for other tasks and aggregate data from nested tasks.
 
-![image-20250509-095325.png](/cms_trial/assets/296d0051-017b-4ffe-a72d-246caec32bac.png)
+Image — asset pipeline pending  
+image-20250509-095325.png
 
 ## Expected outcomes
 
@@ -95,7 +98,8 @@ With BigPicture tasks, you can simulate extra levels in the structure of your Ji
 
 The video presents how to create and move a BigPicture task in the structure.
 
-![Video presenting how to create a BigPicture task and move it in the task structure.](/cms_trial/assets/36801fa6-fc12-489e-9b4a-0e4a6beb51a4.mp4)
+Image — asset pipeline pending  
+Video presenting how to create a BigPicture task and move it in the task structure.
 
 ### Convert BigPicture tasks to Jira work items
 
@@ -109,11 +113,13 @@ You can convert a BigPicture task into a real Jira work item at any time.
 
 The video presents how to convert a BigPicture task into a Jira work item.
 
-![Video presenting hot to convert a BigPicture task to a Jira epic.](/cms_trial/assets/a5f61915-d17e-4265-b135-ac5df765dc34.mp4)
+Image — asset pipeline pending  
+Video presenting hot to convert a BigPicture task to a Jira epic.
 
 **Tip:** You can use a BigPicture task as a parent for other tasks and aggregate data from nested tasks.
 
-![Screenshot of the BigPicture task used for aggregating data for nested Jira work items.](/cms_trial/assets/5291874d-be28-433a-91be-934ed6d491a6.png)
+Image — asset pipeline pending  
+Screenshot of the BigPicture task used for aggregating data for nested Jira work items.
 
 ## Expected outcomes
 

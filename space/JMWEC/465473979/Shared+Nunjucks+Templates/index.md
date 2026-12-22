@@ -1,12 +1,14 @@
 # Shared Nunjucks Templates
 
-![JMWE Administration page listing Shared Nunjucks Templates](/cms_trial/assets/92ef0321-0e94-44e4-a07b-c79308383a1e.png)
+Image — asset pipeline pending  
+JMWE Administration page listing Shared Nunjucks Templates
 
 **JMWE for Jira Cloud** provides support for shared Nunjucks templates. A shared template can be used across many post-functions, and updating a shared template through the administration page will update the template everywhere it is used, increasing maintainability and efficiency.
 
 A shared Nunjucks template can also be used to implement lengthy templates - longer than those normally possible inside post-functions.
 
-![JMWE for Jira Cloud shared Nunjucks templates editor with template management](/cms_trial/assets/834b9810-ceee-46d9-9af7-90b39a8f9222.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud shared Nunjucks templates editor with template management
 
 The sections below explain how to create shared Nunjucks templates and reuse them from JMWE post functions or the [Nunjucks tester](/cms_trial/space/JMWEC/465503776/JMWE+Administration/).
 

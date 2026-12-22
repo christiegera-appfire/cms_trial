@@ -25,7 +25,8 @@ With automatic task structure, the app can [automatically generate the task stru
 
 With the bi-directional sync, you can add new Jira work items and sub-items directly in BigPicture, and they’ll be automatically added to a proper project in Jira. When you add new elements in Jira, they will also show up in BigPicture.
 
-![Screenshot of the Gantt module with the task structure on the left.](/cms_trial/assets/30f6619c-15f7-40cf-a078-09c9af95a844.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt module with the task structure on the left.
 
 ## Change task structure step-by-step
 

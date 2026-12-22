@@ -9,7 +9,8 @@ A burndown chart shows the amount of work remaining in a sprint and the work com
 
 Learn about [Configure estimation and tracking](https://support.atlassian.com/jira-software-cloud/docs/configure-estimation-and-tracking/) in classic boards.
 
-![Dashboard Hub Sprint burndown chart](/cms_trial/assets/5815c6c7-b610-4b09-a813-e3bb98b027ed.png)
+Image — asset pipeline pending  
+Dashboard Hub Sprint burndown chart
 
 ### **Remaining work**
 

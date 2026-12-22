@@ -4,7 +4,8 @@ JQL Search Extensions (JSE) integrates directly with Jira's native advanced sear
 
 The app automatically translates these custom functions into a format Jira understands, allowing you to use JSE's extended search power without leaving the standard Jira search context.
 
-![custom-functions-adv-search.png](/cms_trial/assets/072a749e-03d6-429e-97b6-25bbc092a11d.png)
+Image — asset pipeline pending  
+custom-functions-adv-search.png
 
 ### Syncing and filters
 

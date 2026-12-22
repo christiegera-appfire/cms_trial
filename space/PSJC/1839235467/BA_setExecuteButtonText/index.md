@@ -27,6 +27,7 @@ The returned value has no meaning.
 BA_createHtmlContent("Lorem ipsum");BA_setExecuteButtonText("Don't click!");
 ```
 
-![Power Scripts for Jira Cloud execute button text configuration](/cms_trial/assets/be467c88-e6ea-493a-aa76-684d8fd30bb1.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud execute button text configuration
 
 ## See also

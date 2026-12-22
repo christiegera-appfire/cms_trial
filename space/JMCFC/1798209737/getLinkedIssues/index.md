@@ -99,7 +99,8 @@ function blocksUs(link) {
 }
 ```
 
-![customFields-ScriptedFieldExampleIssue.png](/cms_trial/assets/8a16a9f8-0af9-4cd2-8c00-6276767de355.png)
+Image — asset pipeline pending  
+customFields-ScriptedFieldExampleIssue.png
 
 When testing the custom field script against the issue with the three links, we get the full shape of all links. The full shape of the link of interest - a link for issues that are blocked by our test issue - is detailed on the right. (When running the above script, all links that exist on the issue will be returned.)
 

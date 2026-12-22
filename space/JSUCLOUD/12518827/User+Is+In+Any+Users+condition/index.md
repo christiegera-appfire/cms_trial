@@ -12,7 +12,8 @@ The *User Is In Any Users* condition verifies that the current user acting on th
 
 You must specify one or more allowed users to set up the condition. If you add this condition without specifying a user, no one will be able to perform the transition. See [Workflow conditions](/cms_trial/space/JSUCLOUD/12518591/Workflow+conditions/) to learn how to add a condition to a workflow transition.
 
-![User Is In Any Users condition Allowed Users selection dropdown with a sample name selected](/cms_trial/assets/61baee4f-8af0-4c0b-aaef-dd4a88f72cdb.png)
+Image — asset pipeline pending  
+User Is In Any Users condition Allowed Users selection dropdown with a sample name selected
 
 ## Use cases
 

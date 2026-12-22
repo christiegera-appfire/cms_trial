@@ -17,7 +17,8 @@ The **one-way sync end date field** is visible only when:
 - end date field is synchronized with the **Original Estimate** field.
 - or, the end date field is synchronized with the  **Time Spent + Remaining Estimate** fields.
 
-![Field mapping settings in BigPicture for one-way sync.](/cms_trial/assets/ae4878e3-d1dd-4198-9d2d-7ee9db5f8bde.png)
+Image — asset pipeline pending  
+Field mapping settings in BigPicture for one-way sync.
 
 ## Configure the Start/End date one-way sync
 
@@ -30,7 +31,8 @@ Then, map the BigPicture one-way sync end date field with another Jira field, su
 - The one-way sync mapping follows the same rules as the standard (bi-directional) field mapping, meaning you **cannot select the same field** for both the End Date and the one-way sync End Date.
 - Only simple date and time fields can be selected for the one-way sync mapping. Fields such as Time Spent and Remaining Estimate are not available.
 
-![Once way sync example.](/cms_trial/assets/033b7489-ef2e-437e-9144-013ea985eea2.png)
+Image — asset pipeline pending  
+Once way sync example.
 
 This will result in the following:
 

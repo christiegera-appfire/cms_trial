@@ -6,6 +6,7 @@ By enhancing visibility across workflows, teams can make data-driven decisions m
 
 To use the Document Workflow Custom Charts gadget, you need to be using Comala Document Management (CDM), a Data Center app. If you want to integrate data from Comala Document Management Cloud, you will need to use our [Custom Reports](/cms_trial/space/RDD/1529219266/Custom+Reports+-+REST+API+integration/).
 
-![Dashboard Hub Comala Document Management dashboard preview](/cms_trial/assets/02ea4471-d0dc-4a64-b122-6728887e1b43.jpeg)
+Image — asset pipeline pending  
+Dashboard Hub Comala Document Management dashboard preview
 
 For more information, visit the *Appfire Dashboard Hub app* page in our [Comala Document Management documentation](https://appfire.atlassian.net/wiki/spaces/CDML/pages/953155637).

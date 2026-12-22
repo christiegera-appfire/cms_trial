@@ -4,7 +4,8 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-![Menu under the Get help button.](/cms_trial/assets/99ca362c-0dc6-4346-936e-a3f1025460c0.png)
+Image — asset pipeline pending  
+Menu under the Get help button.
 
 ## Risks module shortcuts
 
@@ -12,7 +13,8 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Risks module’s keyboard shortcuts are divided into the following categories:
 
-![A list of keyboard shortcuts in the Risks module.](/cms_trial/assets/9de95677-e571-43d4-9df4-8efc7c3e1fc1.png)
+Image — asset pipeline pending  
+A list of keyboard shortcuts in the Risks module.
 
 ### View
 

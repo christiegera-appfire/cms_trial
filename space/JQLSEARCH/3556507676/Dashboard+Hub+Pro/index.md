@@ -4,7 +4,8 @@ The use cases on this page provide examples of using JQL Search Extensions with 
 
 Dashboard Hub is an all-in-one Jira dashboard app for building reports that keep teams informed. Nearly every gadget can be driven by a JQL query, so any filter, keyword, or function you use from JQL Search Extensions (JSE) works inside a Dashboard Hub gadget with no extra setup. Combining Dashboard Hub with JQL Search Extensions means you can report on relationships, comments, and content that standard Jira can’t surface.
 
-![JSE-Dashboard_Hub.png](/cms_trial/assets/8fb68a72-f1d1-414b-9147-5b6548220080.png)
+Image — asset pipeline pending  
+JSE-Dashboard\_Hub.png
 
 ## Why use JQL Search Extensions and Dashboard Hub together
 

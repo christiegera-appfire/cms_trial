@@ -16,7 +16,8 @@ To use JQL search to find linked work items (Jira work items) to specific OKRs:
 2. Select **View all work items** at the bottom of the dropdown.
 3. On the **All work** page, select **JQL** (next to the search bar).
 
-![Jira All Work page. The JQL button is highlighted.](/cms_trial/assets/a97b456a-91dc-4fec-aee8-eb2f0d3cdb6a.png)
+Image — asset pipeline pending  
+Jira All Work page. The JQL button is highlighted.
 
 1. Enter your JQL query and press **Enter** to run it. Your search results will be displayed based on the criteria in your JQL query.
 

@@ -20,7 +20,8 @@ To learn how to create a token, [click here](/cms_trial/space/TTSC/36209134/REST
 4. Enter the token.
 5. Click **Validate & Save**.
 
-   ![Time to SLA token configuration in Power BI Connector Tokens tab](/cms_trial/assets/16c6a470-ed37-45be-8894-266280c15c1b.png)
+   Image — asset pipeline pending  
+   Time to SLA token configuration in Power BI Connector Tokens tab
 
 From now on, all users who were granted permission to work with the Connector can select Time to SLA fields for export.
 
@@ -33,7 +34,8 @@ From now on, all users who were granted permission to work with the Connector ca
 5. Select all work items, or use filters or JQL to narrow down the work items.
 6. Select the fields you want to see.
 
-   ![Time to SLA data source configuration in Power BI Connector with field selection](/cms_trial/assets/f0736cf8-4e0c-4043-967e-8e4c4c7b5372.png)
+   Image — asset pipeline pending  
+   Time to SLA data source configuration in Power BI Connector with field selection
 7. Click **Save**.
 
 After saving the data source, you can create various reports to fit all of your needs.

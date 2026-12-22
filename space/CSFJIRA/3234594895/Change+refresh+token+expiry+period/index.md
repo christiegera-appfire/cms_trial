@@ -21,11 +21,13 @@ Make sure you have:
 1. In Salesforce, click the gear icon (▢) in the upper right corner and select **Setup**.
 2. In the **Quick Find** box, type `Connected Apps`.
 
-   ![Salesforce Setup page showing the Quick Find field and the Edit field highlighted.](/cms_trial/assets/5f244f99-87c9-4884-8bc6-73038df066e5.png)
+   Image — asset pipeline pending  
+   Salesforce Setup page showing the Quick Find field and the Edit field highlighted.
 3. From the results, click **Manage Connected Apps.**
 4. Click **Edit** next to *Salesforce & JIRA Cloud Connector*.
 
-   ![Salesforce Connected Apps page with the Expire refresh token option highlighted.](/cms_trial/assets/6c00f745-ea3d-4e3a-bf5d-220bb6f2e3a8.png)
+   Image — asset pipeline pending  
+   Salesforce Connected Apps page with the Expire refresh token option highlighted.
 5. Under the *OAuth Policies* section, find the **Refresh Token Policy** field.
 6. Set the idle expiration to **30 days** or fewer based on your security requirements.
 7. Click **Save.**

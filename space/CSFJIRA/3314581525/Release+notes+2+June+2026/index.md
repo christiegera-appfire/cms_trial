@@ -16,10 +16,12 @@ The support chat is now available across all admin and user pages.
 
 - For admin pages, click the **Appfire** (▢) button and select **Chat with support**.
 
-  ![Chat with support for admins](/cms_trial/assets/7823a773-2067-4ba8-9111-9f620b5353a9.png)
+  Image — asset pipeline pending  
+  Chat with support for admins
 - For user pages, click the **Help** (**?**) button and select **Chat with support**.
 
-  ![Chat with support](/cms_trial/assets/ee2faee4-7a6c-48fc-b789-0d7a3c370c69.png)
+  Image — asset pipeline pending  
+  Chat with support
 
 This upgrade provides a more reliable and consistent support experience directly within the app.
 

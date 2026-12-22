@@ -20,8 +20,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **General** > **Modules**. Screenshot of the Modules section in the box type configuration. | For a box type (all boxes of a given type), you can configure:   - Available modules |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **General** > **Modules**. image-20250313-100426.png | For a particular box, you can configure:   - Available modules |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **General** > **Modules**.  Image — asset pipeline pending Screenshot of the Modules section in the box type configuration. | For a box type (all boxes of a given type), you can configure:   - Available modules |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **General** > **Modules**.  Image — asset pipeline pending image-20250313-100426.png | For a particular box, you can configure:   - Available modules |
 
 ## Activate or deactivate modules
 
@@ -31,7 +31,8 @@ Changes made to the default active modules apply only to boxes of a given type 
 
 To activate or deactivate, click the **Active** toggle switch.
 
-![box-types-general-modules-activate.png](/cms_trial/assets/c90d7511-0160-4091-ba38-44f7157a5b1d.png)
+Image — asset pipeline pending  
+box-types-general-modules-activate.png
 
 ## Default module
 
@@ -39,11 +40,13 @@ You can set a default module. When you go to a box, you are taken directly to th
 
 Click **Set as the default**to change settings.
 
-![box-types-general-modules-default.png](/cms_trial/assets/64180911-dfcd-4b1b-857f-b6ee3c7f88bf.png)
+Image — asset pipeline pending  
+box-types-general-modules-default.png
 
 The order of the module list is fixed. The default module is not indicated in the module switcher.
 
-![Screenshot of the module switcher in the Gantt module.](/cms_trial/assets/d6575a59-8ade-44c3-983a-da5705d97788.png)
+Image — asset pipeline pending  
+Screenshot of the module switcher in the Gantt module.
 
 ## Default module names
 

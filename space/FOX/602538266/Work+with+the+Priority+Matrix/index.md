@@ -6,7 +6,8 @@ The **Priority Matrix** is a tool that helps you visualize and split issues into
 
 From the project menu, click **Priority matrix**.
 
-![Foxly Priority matrix page with issue bubbles in quadrants](/cms_trial/assets/5b4d57ec-f39b-4d81-8424-0dfbb41e80c3.png)
+Image — asset pipeline pending  
+Foxly Priority matrix page with issue bubbles in quadrants
 
 ### Customize matrix view
 
@@ -20,33 +21,39 @@ Click **Customize matrix view** to see the options.
 | Color | - Status category - Issue type - Parent - Assignee | You change what field sets the color groups. Click **Legend** in the bottom-right to see what’s what. |
 | Label | - No labels - Issue key | This turns the issue key label on or off. |
 
-![Foxly Customize matrix view panel with axis, color, and label options](/cms_trial/assets/c62a833f-a3f3-45f4-9123-bee71b396e64.png)
+Image — asset pipeline pending  
+Foxly Customize matrix view panel with axis, color, and label options
 
 ### Edit quadrant name
 
 To edit the quadrant name, click the name and enter the new quadrant name.
 
-![Foxly Priority matrix quadrant name editing](/cms_trial/assets/6a0447b7-982f-4355-8f55-0a9f38393276.png)
+Image — asset pipeline pending  
+Foxly Priority matrix quadrant name editing
 
 ### Open issue
 
 Click any issue in the priority matrix to open that issue. If there is more than one issue on a bubble, clicking it will open all tickets for that bubble.
 
-![Foxly Priority matrix opens related Jira issue details](/cms_trial/assets/b568622b-b58a-46a6-ac77-26783d5b0621.png)
+Image — asset pipeline pending  
+Foxly Priority matrix opens related Jira issue details
 
 ### Flip the x- and y-axis
 
 To flip the x- and y-axis values, click the axis label.
 
-![Foxly Priority matrix with switched x and y axis values](/cms_trial/assets/4dfb6230-ab32-47cc-8acb-f7ddffc8619b.gif)
+Image — asset pipeline pending  
+Foxly Priority matrix with switched x and y axis values
 
 There is also a list view of priority quadrants available below the Priority chart.
 
-![Foxly Priority matrix list view with priority quadrant issues](/cms_trial/assets/a7543d19-265e-466e-89e0-4ad72cd31088.png)
+Image — asset pipeline pending  
+Foxly Priority matrix list view with priority quadrant issues
 
 The meaning of quadrants changes depending on the metrics you use. Here is an example of a priority matrix using Value and Effort metrics.
 
-![Foxly Value and Effort priority matrix with four quadrants](/cms_trial/assets/86c713c0-c4a2-4da9-848d-13b2736a83c5.png)
+Image — asset pipeline pending  
+Foxly Value and Effort priority matrix with four quadrants
 
 For example, by using **Value** related metrics on X-axes and **Effort** related metrics on Y-axes, you can define these four Priority quadrants:
 

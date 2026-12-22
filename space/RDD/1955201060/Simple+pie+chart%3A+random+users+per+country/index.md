@@ -29,7 +29,8 @@ Display a pie chart with the count of users per country from the api results.
 
 <https://app.arcade.software/share/nzq8YxhHoWmfznUjZoP5>
 
-![Pie chart of users per country](/cms_trial/assets/a70dd78b-0a6d-44a1-b7cf-2bc47c306aa6.png)
+Image — asset pipeline pending  
+Pie chart of users per country
 
 ### Configure
 

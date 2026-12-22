@@ -10,7 +10,8 @@ The Post Migration has four tabs - **JMWE extensions**, **Shared actions**, **Sc
 
 **Note**: Only migrated Workflows that contain Extension errors and/or warnings are displayed in the Workflow dropdown menu.
 
-![JMWE for Jira Cloud postmigration interface showing migration results and status](/cms_trial/assets/3acb31e3-38ad-435b-adb2-a96ec52dc60a.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud postmigration interface showing migration results and status
 
 The JMWE Extensions tab (Figure 1, right) lists all Conditions, Validators, or Post-functions that have been migrated to your Jira Cloud instance within Workflows. Select a **Workflow** to view the errors and warnings that must be addressed.
 
@@ -29,7 +30,8 @@ The other three tabs of the Post Migration page detail any Shared Actions, Sched
 
 ## Addressing errors and warnings
 
-![JMWE for Jira Cloud detailed postmigration information with configuration status](/cms_trial/assets/b7877785-9cd7-4160-9944-5b42abb2177b.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud detailed postmigration information with configuration status
 
 To manually address each error:
 

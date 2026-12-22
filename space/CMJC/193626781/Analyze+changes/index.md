@@ -4,7 +4,8 @@
 
 After Configuration Manager for Jira (CMJ) Cloud finishes analyzing the project configurations and all elements associated with them, it presents you with the *Analyze* screen. There, you’ll find a detailed and structured view of all configuration elements included in your deployment.
 
-![image.png](/cms_trial/assets/8c515b2b-df86-4061-a51d-ed333766a1e4.png)
+Image — asset pipeline pending  
+image.png
 
 ### Bulk transformations
 
@@ -12,13 +13,15 @@ The **Bulk transformations** button in the top-right corner lets you efficiently
 
 Refer to the [Bulk transformations](/cms_trial/space/CMJC/1851621940/Bulk+transformations/) page to learn more about them and how to better utilize JSON files.
 
-![image (1).png](/cms_trial/assets/f51c41e1-4285-489b-bc74-74c35e309623.png)
+Image — asset pipeline pending  
+image (1).png
 
 ### Configuration type cards
 
 CMJ Cloud displays your configuration elements in the form of “configuration type cards”. All of these configuration type cards, along with the filter cards above them, allow for efficient navigation and review of deployment changes.
 
-![IssueTypeObjectCard.png](/cms_trial/assets/91c0c16d-16e6-47c9-8bbc-55c900b23640.png)
+Image — asset pipeline pending  
+IssueTypeObjectCard.png
 
 Each card has four icons that serve as shortcut filters:
 
@@ -31,11 +34,13 @@ The [Filter cards and icons](#Filter-cards-and-icons) section provides informati
 
 Clicking on any card automatically applies a filter to the overall analysis and navigates you to [*the detailed analysis info screen*](#Detailed-analysis-info-screen) for that configuration object. Alternatively, you can view the full list of configuration objects by clicking **View all X elements sorted by type** button at the bottom and manually navigating the detailed analysis info screen.
 
-![image (7).png](/cms_trial/assets/66d83426-e851-4b00-8f79-433bd8319fd1.png)
+Image — asset pipeline pending  
+image (7).png
 
 ### Filter cards and icons
 
-![FilterCards.png](/cms_trial/assets/a33d4f89-f0db-48bb-97e5-70d06f7a2b1f.png)
+Image — asset pipeline pending  
+FilterCards.png
 
 At the top of the Analyze page, you will find the filter cards. They contain headings and icons to indicate the type of filter they’ll each apply. Also, they’re broken up into three sections - *Change*, *Problem*, and *Transformation*. You can use these filter cards to quickly apply the corresponding filter and move to the detailed analysis info screen to inspect the results.
 
@@ -69,7 +74,8 @@ The detailed analysis info screen provides an in-depth look at each configuratio
 
 Before explaining the main two panels, let’s first cover the filter system and search bar. They can be found at the top of the detailed analysis info screen and are there to help you efficiently locate and review specific configuration elements. The filters themselves match the Analyze screen filter cards, so you’ll see them grouped into four buttons - **Type**, **Change**, **Problem**, and **Transformation**.
 
-![FiltersEventsExample.png](/cms_trial/assets/baa36773-ebd3-4cf2-8d4a-efbf81a41b49.png)
+Image — asset pipeline pending  
+FiltersEventsExample.png
 
 The [Filter cards and icons](#Filter-cards-and-icons) section provides information about each filter group and what it consists of.
 
@@ -87,16 +93,19 @@ The right panel offers a deeper analysis of a selected object. It contains three
 
 **Overview Tab**: This read-only section displays current details about the selected object. This is also where you can find any warnings or errors related to the selected object. No modifications can be made within this tab — it serves purely for reference.
 
-![image (4).png](/cms_trial/assets/aa2552d9-3d5f-4a12-94f7-c03f88b931b0.png)
+Image — asset pipeline pending  
+image (4).png
 
 **Edit Tab**: This section allows you to remap the selected object or modify its primary attributes. Changing a primary attribute can cause the object to be treated as new or match with an already existing object on the destination Jira site. After making any modifications, you must click the **Analyze changes** button to save the updates and ensure they’re reflected in the deployment analysis.
 
 Refer to the [Inline transformations](/cms_trial/space/CMJC/759529597/Inline+transformations/) page to learn more about remapping and inline modifying.
 
-![image (6).png](/cms_trial/assets/b100d2ca-45db-489d-81ea-74c065b9d173.png)
+Image — asset pipeline pending  
+image (6).png
 
 **Changes Tab**: This tab outlines all modifications that will be applied to the destination Jira site. This section simply displays the current state of all planned deployment changes for the selected object.
 
-![image (5).png](/cms_trial/assets/7b590eda-52b9-4f05-ba27-0af72be1cb96.png)
+Image — asset pipeline pending  
+image (5).png
 
 You can exit out of the detailed analysis info screen by clicking the **X** button in the top-right corner.

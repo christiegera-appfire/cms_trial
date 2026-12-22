@@ -11,7 +11,8 @@ On the screen, you see the list of fields that can be added to an **Overview** c
 - Predefined BigPicture fields → Are always available and can't be removed
 - Manually added fields → Additional fields manually added by a user
 
-![Screenshot of the Box columns page.](/cms_trial/assets/800baec9-1fbe-414e-a302-f025a2d36284.png)
+Image — asset pipeline pending  
+Screenshot of the Box columns page.
 
 ## Custom fields - use examples
 
@@ -63,10 +64,12 @@ To add a new custom field to the list of available fields:
 2. Then, add the **Field name**, select the **Field type**.
 3. To save, click the **tick** icon.
 
-   ![Screenshot of adding a new field on the Box columns page.](/cms_trial/assets/30ea4dfc-7ef7-4ead-8957-e19850c9115a.png)
+   Image — asset pipeline pending  
+   Screenshot of adding a new field on the Box columns page.
 4. A newly created custom field appears in the list of all fields.
 
-   ![Screenshot of a newly-added field on the Box columns page.](/cms_trial/assets/808e0423-3696-48c4-9d03-08061df1fb8b.png)
+   Image — asset pipeline pending  
+   Screenshot of a newly-added field on the Box columns page.
 
 ## Select data type
 
@@ -78,15 +81,18 @@ To add a new custom field to the list of available fields:
 
 1. Click the **+** icon.
 
-   ![Screenshot of the plus icon on the Box columns page.](/cms_trial/assets/8d30a078-46c7-4945-b183-418d1ebdde61.png)
+   Image — asset pipeline pending  
+   Screenshot of the plus icon on the Box columns page.
 2. Add the **Field name** and set the field type to **Select**.
 3. Next, enter **Field options** and define colors.
 4. To save, click the **tick** icon.
 
-   ![Screenshot of adding a Priority select data type field on the Box columns page.](/cms_trial/assets/481944d4-d80f-4881-9e11-4307be226dcc.png)
+   Image — asset pipeline pending  
+   Screenshot of adding a Priority select data type field on the Box columns page.
 5. A newly created custom field appears in the list of all fields.
 
-   ![Screenshot of a newly-added Priority data type field on the Box columns page.](/cms_trial/assets/11546ed9-65ac-44d3-a556-fc27e48724d4.png)
+   Image — asset pipeline pending  
+   Screenshot of a newly-added Priority data type field on the Box columns page.
 
 ## Delete custom fields
 
@@ -97,4 +103,5 @@ To delete a field:
 1. Click the **Delete** icon on the right.
 2. To confirm, click **Delete**.
 
-   ![Screenshot of deleting a field on the Box columns page.](/cms_trial/assets/b888faff-8728-4f9b-8c18-d1340028116b.png)
+   Image — asset pipeline pending  
+   Screenshot of deleting a field on the Box columns page.

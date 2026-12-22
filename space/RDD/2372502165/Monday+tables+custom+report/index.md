@@ -29,15 +29,18 @@ To connect monday.com data with relevant data in your Jira instance, you need to
 2. Click **Add Gadget**.
 3. Select **Custom Reports** in the left sidebar, then select the **Monday tables** report gadget from the available reports.
 
-   ![Dashboard Hub Monday tables custom report report preview](/cms_trial/assets/546855fd-6c97-4f1e-b715-5fc9bf9063f5.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Monday tables custom report report preview
 4. On the gadget configuration page, the name is added by default.
 5. Under *Datasources*, select the monday.com API datasource you created earlier. A preview of the report will appear similar to the following:
 
-   ![Sample Monday tables report in Dashboard Hub.](/cms_trial/assets/38ca64ae-879c-41f3-a061-179ff8ea1437.png)
+   Image — asset pipeline pending  
+   Sample Monday tables report in Dashboard Hub.
 6. (optional)To customize the report, click **Open Editor**.
 
    1. In the *Report Descriptor Editor*, make the required changes to the JSON file. You can preview the changes in the editor. You can change the table layout and define the data to display in the columns. See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) to learn more about modifying report JSON files.
 
-      ![Dashboard Hub monday.com tables custom report example](/cms_trial/assets/5b5fee6d-12bf-4d75-a696-4a0006ce970e.png)
+      Image — asset pipeline pending  
+      Dashboard Hub monday.com tables custom report example
 7. (optional) To save the customized report as a template to reuse at any time, click **Save as Template**. Provide a title for the template, then click **Save Template**.
 8. When the report is ready to use, click **Add**.

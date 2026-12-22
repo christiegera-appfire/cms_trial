@@ -6,7 +6,8 @@ Under the **General > Advanced** tab, you can configure the following settings f
 - Sequentiality
 - “Read more” URL
 
-![image-20250313-092710.png](/cms_trial/assets/972d52c4-8703-4492-94a6-c795f02429fe.png)
+Image — asset pipeline pending  
+image-20250313-092710.png
 
 ## Possible settings combinations
 
@@ -25,7 +26,8 @@ Changes apply to both existing boxes and newly created Boxes of a given type.
 
 When you change period mode of a box type to "auto bottom-up" or "auto scope-based", you automatically trigger a recalculation of box period. Duration of existing boxes is adjusted accordingly.
 
-![contentId-1918669073](/cms_trial/assets/6b874320-9229-4cb9-adc0-ec08181df59a.png)
+Image — asset pipeline pending  
+contentId-1918669073
 
 ### Manual
 
@@ -50,7 +52,8 @@ In case of a scheduling conflict, the "auto top-down" rule has lower priority th
 
 An "auto top-down" Box won't limit the periods of "auto bottom-up" and "auto scope-based" Boxes.
 
-![contentId-1918669073](/cms_trial/assets/7ca8fd4c-3b6b-4e4b-8af8-f1b17b2a22ee.png)
+Image — asset pipeline pending  
+contentId-1918669073
 
 ### Auto Bottom-Up
 
@@ -74,7 +77,8 @@ Box sequentiality is automatically set to "Overlapping allowed" and can't be cha
 
 Sometimes it would not be possible to enforce both scheduling rules simultaneously. This is why "Overlapping allowed" is automatically selected and can't be changed.
 
-![image-20240110-095223.png](/cms_trial/assets/8e394b85-8b10-4fe4-9299-65920df5e1c3.png)
+Image — asset pipeline pending  
+image-20240110-095223.png
 
 ### Auto Scope-Based
 
@@ -87,7 +91,8 @@ A Box in this period mode adjusts its period to encompass all tasks within its s
 
 All elements (tasks) listed in WBS are taken into account when calculating the box period (including tasks based on projects, versions, sprints, and components)
 
-![image-20240110-095320.png](/cms_trial/assets/8e715899-301d-4f27-868b-19d9dc6d7365.png)
+Image — asset pipeline pending  
+image-20240110-095320.png
 
 #### **Recalculation frequency**
 
@@ -146,4 +151,5 @@ When you select this option, overlapping of same-type Box periods is blocked. Th
 
 The link will be displayed when creating new Boxes of a given type. For example, the link can lead to internal documentation or other related information.
 
-![image-20250313-092710.png](/cms_trial/assets/972d52c4-8703-4492-94a6-c795f02429fe.png)
+Image — asset pipeline pending  
+image-20250313-092710.png

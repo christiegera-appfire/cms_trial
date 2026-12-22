@@ -14,7 +14,8 @@ We have now added support for a new trigger *event*, **'on page updated'**, in t
 
 This event detects when a page with an active workflow is updated and lets you configure actions that run automatically after the update.
 
-![Comala release notes October 2025 feature update](/cms_trial/assets/845fd033-eb03-4a13-b132-4327c3bbf0d3.png)
+Image — asset pipeline pending  
+Comala release notes October 2025 feature update
 
 ---
 

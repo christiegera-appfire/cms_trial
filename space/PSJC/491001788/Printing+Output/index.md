@@ -14,11 +14,13 @@ There are several functions which print output. Each one prints to a different p
 
 Example output from the SIL Manager:
 
-![Power Scripts for Jira Cloud queued tasks interface](/cms_trial/assets/472a28dd-04e5-4e60-8ffd-0600d3096e6e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud queued tasks interface
 
 Example output from the SIL Runner Gadget:
 
-![Power Scripts for Jira Cloud scheduled job templates panel](/cms_trial/assets/5a4d7163-8b8d-4c07-b835-9d5ed6b6a0fd.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud scheduled job templates panel
 
 The SIL Engine ignores the runnerLog() function when script are run from other methods other than the SIL Manager.
 

@@ -27,11 +27,19 @@ Watch this video to see how the CSV macro imports and displays the comma-separat
 
 For this example, the data from the [Monthly temperatures](https://appfire.atlassian.net/wiki/spaces/TBL/pages/74812593) page was entered as a comma separated value list in the macro body itself.
 
-![Advanced Tables monthly CSV macro body sample](/cms_trial/assets/7ff368ff-9bb0-404f-a09a-f9373a0b555f.jpg)![Advanced Tables CSV macro format data settings](/cms_trial/assets/facb647b-0a8a-4e64-a1a1-402c69c5ae96.png)![Advanced Tables CSV macro formatted data output settings](/cms_trial/assets/bea4bc5c-47f0-49e8-ac41-7ecb15b5fb5c.png)
+Image — asset pipeline pending  
+Advanced Tables monthly CSV macro body sample
+
+Image — asset pipeline pending  
+Advanced Tables CSV macro format data settings
+
+Image — asset pipeline pending  
+Advanced Tables CSV macro formatted data output settings
 
 ## Example output
 
-![Advanced Tables formatted CSV data example output](/cms_trial/assets/10239e7c-1c6d-42ee-98cb-237d8eb8e9eb.jpg)
+Image — asset pipeline pending  
+Advanced Tables formatted CSV data example output
 
 ## Other examples
 

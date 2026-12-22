@@ -21,7 +21,8 @@ When all template metrics have default values, the app automatically calculates 
 
 Nowthe preset values will automatically apply when a new issue is created.
 
-![Foxly app template form showing pre-filled ICE template with additional options](/cms_trial/assets/9680c6b8-68a2-4c9e-a113-d21386495a0a.png)
+Image — asset pipeline pending  
+Foxly app template form showing pre-filled ICE template with additional options
 
 ### Example use case
 

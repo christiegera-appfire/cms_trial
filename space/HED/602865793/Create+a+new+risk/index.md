@@ -11,6 +11,7 @@ In Hedge, you can assess any type of Jira issue as a risk, or you can use the de
 
 Risk will then appear in the Risk Register.
 
-![create new risk button and fields](/cms_trial/assets/b935f186-9eda-4016-be78-5552ad7e49ec.png)
+Image — asset pipeline pending  
+create new risk button and fields
 
 If you select an issue type with required fields, such as Epics, Jira automatically opens the issue creation panel, and you can create the risk from there.

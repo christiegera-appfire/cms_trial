@@ -12,7 +12,8 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 To enhance usability and reduce navigation steps, the **Comala** **Document Management** is now linked under the **Space** **Apps** section. This takes the users directly to the *Space Settings* page, improving discoverability and streamlining access to configuration options.
 
-![Comala release notes July 2025 feature update](/cms_trial/assets/a6a4481b-4c7f-4886-98f5-f3524beb9bf7.png)
+Image — asset pipeline pending  
+Comala release notes July 2025 feature update
 
 ## Bug Fixes
 

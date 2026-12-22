@@ -4,7 +4,8 @@ Writers' work is often spread across multiple development teams and tracked in s
 
 This article walks you through building a Technical Writing dashboard using Rich Filters for Jira Dashboards. The result is a single, filterable dashboard that gives your team a real-time overview of all their work across every project, along with an easy way to report progress.
 
-![Tech writer dashboard](/cms_trial/assets/1a12e29e-1f68-4304-8808-99135586907f.webp)
+Image — asset pipeline pending  
+Tech writer dashboard
 
 ## Before you start
 
@@ -20,25 +21,32 @@ The *Technical Writing* dashboard consists of the following gadgets:
 
 - **Rich Filter Controller** -the main control panel, letting writers slice the data using static, dynamic, and smart filters (details in the *Configure filters* section below).
 
-  ![Rich Filter Controller ](/cms_trial/assets/de0b4638-c17f-433f-8355-ca8ab8cdffb4.png)
+  Image — asset pipeline pending  
+  Rich Filter Controller
 - **Writers tasks** (Rich Filter Results gadget) - a comprehensive list of work, showing the Assignee, Pod, Status, Summary, Project, and Last comment.
 
-  ![Writer tasks (Rich Filter Results gadget) ](/cms_trial/assets/ae1096bc-f386-44b1-b98c-a3f7ac47a528.png)
+  Image — asset pipeline pending  
+  Writer tasks (Rich Filter Results gadget)
 - **Rich Filter Flexi Charts** - a bar chart showing issue count by status (for example, Backlog, To Do, In Progress, In Review) so the team can quickly spot bottlenecks in the publishing pipeline.
 
-  ![Rich Filter Flexi Charts ](/cms_trial/assets/7f884fe9-8f6a-482a-bfb1-65cb21a73807.png)
+  Image — asset pipeline pending  
+  Rich Filter Flexi Charts
 - **Pods** (Rich Filter Smart Gauges gadget)- a gauge chart that shows the percentage and exact number of issues assigned to each pod, so you can monitor workload distribution.
 
-  ![Pods (Rich Filter Smart Gauges gadget)](/cms_trial/assets/25e31e36-850b-46b0-a2a7-ce2196d0b518.png)
+  Image — asset pipeline pending  
+  Pods (Rich Filter Smart Gauges gadget)
 - **Assignees** (Rich Filter Flexi Chart) - a breakdown of all issues by assignee, showing how many each team member is handling.
 
-  ![Assignees (Rich Filter Flexi Chart)](/cms_trial/assets/c59d6163-ae6f-4e72-aee4-7f8c1ffdaefe.png)
+  Image — asset pipeline pending  
+  Assignees (Rich Filter Flexi Chart)
 - **Content by type** (Rich Filter Simple Counter) - a dedicated counter for video tutorials, microcopy work, and release notes.
 
-  ![Content by type (Rich Filter Simple Counter) ](/cms_trial/assets/e2544147-6c93-4b59-b6ef-9e5eca2776a4.png)
+  Image — asset pipeline pending  
+  Content by type (Rich Filter Simple Counter)
 - **Videos by Team Member** (Rich Filter Pie Chart) - a breakdown of video tutorial issues by assignee.
 
-  ![Videos by team member (Rich Filter Pie Chart) ](/cms_trial/assets/4a2b3ab6-46f6-4d0a-926e-caece88ad35e.png)
+  Image — asset pipeline pending  
+  Videos by team member (Rich Filter Pie Chart)
 
 ---
 
@@ -48,7 +56,8 @@ The rich filter is the foundation of the dashboard. It defines the pool of Jira 
 
 1. Create a new rich filter based on a Jira filter that returns all the documentation and technical writing work items you want to manage.
 
-   ![Create new rich filter ](/cms_trial/assets/b09ad997-5734-4b2e-a3df-85ef1e366f0e.png)
+   Image — asset pipeline pending  
+   Create new rich filter
 
    If you need guidance on creating rich filters and dashboard basics, see [Rich Filters for Jira Dashboards](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=rfcdoc&title=Get%20started%20with%20Rich%20Filters%20for%20Jira%20Dashboards&linkCreation=true&fromPageId=783942749).
 2. Create a new dashboard and name it *Technical writing.*
@@ -94,7 +103,8 @@ To configure them, open your rich filter configuration.
 b. Go back to your dashboard and refresh it.   
 Your controller should display all static, dynamic, and smart filters. Additionally, you can customize the shown filters, adding colors and custom sections.
 
-![customize the shown filters](/cms_trial/assets/de0b4638-c17f-433f-8355-ca8ab8cdffb4.png)
+Image — asset pipeline pending  
+customize the shown filters
 
 ### Set up your views
 
@@ -103,12 +113,14 @@ Views define which columns appear in each Rich Filter Results gadget.
 1. Go to the *Views* tab of your rich filter config.
 2. Create your view: *All work* with the columns: *Assignee, Pods, Status, Summary, Project, Last comment*.
 
-   ![Rich Filter Results view showing Assignee, Pod, Status, Summary, Project, and Last comment columns.](/cms_trial/assets/0173c4cb-5a56-4a9d-a84f-a1ef0ae52b95.png)
+   Image — asset pipeline pending  
+   Rich Filter Results view showing Assignee, Pod, Status, Summary, Project, and Last comment columns.
 
 3. Go back to your dashboard and refresh it.   
 The Writers Tasks gadget now displays all the columns defined in the view.
 
-![Writer Tasks Rich Filter Results gadget displaying the configured view with task columns.](/cms_trial/assets/4cbdbc74-6a70-48c2-8f7a-1c3d5ef4a8e6.png)
+Image — asset pipeline pending  
+Writer Tasks Rich Filter Results gadget displaying the configured view with task columns.
 
 ### Set up custom values
 

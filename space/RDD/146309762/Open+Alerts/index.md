@@ -10,7 +10,8 @@ Make your dashboard a notification channel to monitor the lifecycle of your aler
 
 This gadget displays the last three open alerts, together with their priority to quickly identify the severity of an alert and the date it was created.
 
-![Dashboard Hub Critical alerts](/cms_trial/assets/fa83f92c-475c-4232-8cce-830765ac8306.png)
+Image — asset pipeline pending  
+Dashboard Hub Critical alerts
 
 ## Configuration
 

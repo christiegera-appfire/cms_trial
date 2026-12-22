@@ -4,7 +4,8 @@ If a Foxly metric has a custom field linked to it and is configured as **require
 
 If there is a discrepancy between a Foxly metric and Jira custom field, you will receive the following warning message when saving the prioritization template:
 
-![Error message in Foxly](/cms_trial/assets/e2f9f55d-19f9-4899-8c8e-325c6b27b0b0.png)
+Image — asset pipeline pending  
+Error message in Foxly
 
 Use the following steps to correct the discrepancy:
 
@@ -16,6 +17,7 @@ Use the following steps to correct the discrepancy:
 6. Add the field back to Jira.
 7. Make the field **required** again in Jira field configuration.
 
-![How to enable Jira custom field in Foxly](/cms_trial/assets/c8f6a176-4ace-412b-b9df-a883c79f4f16.png)
+Image — asset pipeline pending  
+How to enable Jira custom field in Foxly
 
 Read more about [storing metric in a custom field](/cms_trial/space/FOX/602538203/Store+metric+in+a+custom+field/).

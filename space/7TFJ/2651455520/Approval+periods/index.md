@@ -15,7 +15,8 @@ When a user’s worklogs are approved by a Manager, all worklogs for that approv
 
 Locking a time period does not automatically approve worklogs within that period. If a user’s worklogs are not approved they will remain unapproved.
 
-![admin-ApprovalPeriods.png](/cms_trial/assets/23d65575-9e1e-407f-b927-2033e26c532a.png)
+Image — asset pipeline pending  
+admin-ApprovalPeriods.png
 
 ## Create an approval schedule
 
@@ -55,4 +56,5 @@ Only users with the 7pace Timetracker **Admin**, **Global Approval Manager** or 
 
 Review [Managing roles and permissions](/cms_trial/space/7TFJ/1875247419/Manage+roles+and+permissions/) for more information about managing permissions in 7pace Timetracker for Jira.
 
-![manage-roles.png](/cms_trial/assets/e4206235-ba8e-40cc-86a8-bb20674da349.png)
+Image — asset pipeline pending  
+manage-roles.png

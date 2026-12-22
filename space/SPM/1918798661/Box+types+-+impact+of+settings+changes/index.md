@@ -12,7 +12,8 @@ When you change the **default** [**scope type**](/cms_trial/space/SPM/1918766536
 
 The scope of the current boxes will remain as it was set up during the [box creation process](/cms_trial/space/SPM/1918406376/Create+box/).
 
-![Scope definition page of the Program box type.](/cms_trial/assets/bd6b0157-0a9d-44f5-a82c-9eb622203034.png)
+Image — asset pipeline pending  
+Scope definition page of the Program box type.
 
 ### Change of the inheritance mode of the quick filters
 
@@ -23,15 +24,18 @@ Let's consider the case of the *theta* Iteration box. It has two parents:
 - Home box (or Main; Portfolio type)
 - *Program of Programs* (Iteration box)
 
-![Theta box is highlighted and the arrows point the Program and Portfolio boxes as the parent of theta box.](/cms_trial/assets/1ac2fcbc-f69b-427a-88e7-a1d8654189ba.png)
+Image — asset pipeline pending  
+Theta box is highlighted and the arrows point the Program and Portfolio boxes as the parent of theta box.
 
 The inheritance mode of the quick filters in the Iteration box type settings is set to **Own with inherited**.
 
-![Quick filters settings of the iteration box type.](/cms_trial/assets/9f5f82ef-0586-473e-bcc7-cee01ee5ebb3.png)
+Image — asset pipeline pending  
+Quick filters settings of the iteration box type.
 
 It means that all the current and future Iteration boxes will **inherit** the quick filters from all the parent boxes (marked with an arrow).
 
-![All the quick filters of the theta box.](/cms_trial/assets/9da2c4b4-4441-4ca2-83a4-1677e57cf983.png)
+Image — asset pipeline pending  
+All the quick filters of the theta box.
 
 In addition, users can create custom quick filters in their Iteration boxes. The High priority tasks to do at the bottom of the list is theta’s **own** filter that you will not find in its parent boxes.
 
@@ -39,7 +43,7 @@ In such a case, these custom filters will be present only in the boxes where the
 
 When you change the inheritance mode of the Iteration box type to **Inherited only**, the custom filter will disappear from theta and all other Iteration boxes, and you will no longer be able to add any new quick filters.
 
-| Iteration box type quick filters settings. | arrow.jpg | Quick Filters page no longer shown on the box configuration page. |
+| Image — asset pipeline pending Iteration box type quick filters settings. | Image — asset pipeline pending arrow.jpg | Image — asset pipeline pending Quick Filters page no longer shown on the box configuration page. |
 | --- | --- | --- |
 
 The same changes will affect all existing and future boxes when you change the inheritance mode to **Own**. In such a case, the Iteration boxes will only keep their custom filters and lose the inherited ones.
@@ -50,7 +54,8 @@ To create more advanced [box hierarchies](/cms_trial/space/SPM/1918535907/Box+hi
 
 For example, let’s say you add the Program box type as a parent to the Classic project box type. As a result, you can nest the existing and create new Classic boxes under Home, Portfolio, and Program boxes.
 
-![Parent types of the classic project box type.](/cms_trial/assets/10d17c3b-3c3f-4835-8448-16fe21436ff2.png)
+Image — asset pipeline pending  
+Parent types of the classic project box type.
 
 When you nest a Classic box under a Program box, and then remove Program from the Parent type list, the existing nesting will remain unaffected. But once you move a Classic box out of the Program box, you will not be able to nest it back.
 
@@ -115,7 +120,8 @@ When you change the **default** [**scope type**](/cms_trial/space/SPM/1918766536
 
 The scope of the current boxes will remain as it was set up during the [box creation process](/cms_trial/space/SPM/1918406376/Create+box/).
 
-![box-types-work-items-from-jira.png](/cms_trial/assets/8a0bba33-6284-44b2-a410-3955376c2094.png)
+Image — asset pipeline pending  
+box-types-work-items-from-jira.png
 
 ### Change of the inheritance mode of the quick filters
 
@@ -126,15 +132,18 @@ Let's consider the case of the *theta* Iteration box. It has two parents:
 - Home box (or Main; Portfolio type)
 - *Program of Programs* (Iteration box)
 
-![Theta box is highlighted and the arrows point the Program and Portfolio boxes as the parent of theta box.](/cms_trial/assets/1ac2fcbc-f69b-427a-88e7-a1d8654189ba.png)
+Image — asset pipeline pending  
+Theta box is highlighted and the arrows point the Program and Portfolio boxes as the parent of theta box.
 
 The inheritance mode of the quick filters in the Iteration box type settings is set to **Own with inherited**.
 
-![quick-filters.png](/cms_trial/assets/3a760786-1772-4d83-91bb-a0a4daaaeca2.png)
+Image — asset pipeline pending  
+quick-filters.png
 
 It means that all the current and future Iteration boxes will **inherit** the quick filters from all the parent boxes (marked with an arrow).
 
-![All the quick filters of the theta box.](/cms_trial/assets/9da2c4b4-4441-4ca2-83a4-1677e57cf983.png)
+Image — asset pipeline pending  
+All the quick filters of the theta box.
 
 In addition, users can create custom quick filters in their Iteration boxes. The High priority tasks to do at the bottom of the list is theta’s **own** filter that you will not find in its parent boxes.
 
@@ -142,7 +151,7 @@ In such a case, these custom filters will be present only in the boxes where the
 
 When you change the inheritance mode of the Iteration box type to **Inherited only**, the custom filter will disappear from theta and all other Iteration boxes, and you will no longer be able to add any new quick filters.
 
-| Iteration box type quick filters settings. | arrow.jpg | Quick Filters page no longer shown on the box configuration page. |
+| Image — asset pipeline pending Iteration box type quick filters settings. | Image — asset pipeline pending arrow.jpg | Image — asset pipeline pending Quick Filters page no longer shown on the box configuration page. |
 | --- | --- | --- |
 
 The same changes will affect all existing and future boxes when you change the inheritance mode to **Own**. In such a case, the Iteration boxes will only keep their custom filters and lose the inherited ones.
@@ -153,7 +162,8 @@ To create more advanced [box hierarchies](/cms_trial/space/SPM/1918535907/Box+hi
 
 For example, let’s say you add the Program box type as a parent to the Classic project box type. As a result, you can nest the existing and create new Classic boxes under Home, Portfolio, and Program boxes.
 
-![Parent types of the classic project box type.](/cms_trial/assets/10d17c3b-3c3f-4835-8448-16fe21436ff2.png)
+Image — asset pipeline pending  
+Parent types of the classic project box type.
 
 When you nest a Classic box under a Program box, and then remove Program from the Parent type list, the existing nesting will remain unaffected. But once you move a Classic box out of the Program box, you will not be able to nest it back.
 

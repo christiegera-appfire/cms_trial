@@ -20,7 +20,8 @@ You can now duplicate a dashboard slide from the *Slides* menu to create a copy 
 
 To duplicate a dashboard slide, in Edit view, click **Slides** at the top of the dashboard, then click **Duplicate Slide**.
 
-![Duplicate Slide feature shown in the Slides menu.](/cms_trial/assets/d0e867cf-b795-4275-957e-445b576e956c.png)
+Image — asset pipeline pending  
+Duplicate Slide feature shown in the Slides menu.
 
 ---
 

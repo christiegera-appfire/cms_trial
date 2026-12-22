@@ -7,7 +7,8 @@ It shows:
 - App tier product license
 - License status
 
-![License page on the app configuration page.](/cms_trial/assets/35705b1a-a24c-4eaf-b2f3-798516fa32b2.png)
+Image — asset pipeline pending  
+License page on the app configuration page.
 
 ## Security and access
 

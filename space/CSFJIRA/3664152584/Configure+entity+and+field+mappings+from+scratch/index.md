@@ -15,21 +15,25 @@ Make sure you have:
 
 1. In the *Entity mapping* step, click **Create** underthe **Create from scratch** option.
 
-   ![Create from scratch option](/cms_trial/assets/c612c1b4-26f5-43ca-8634-0bde18fe16d3.png)
+   Image — asset pipeline pending  
+   Create from scratch option
 2. Select the **Jira work item type** and the corresponding **Salesforce object type**.  
    For example, select a custom *Technical debt* Jira work item type and a case as the Salesforce object type to associate Jira tasks with Salesforce *case* records.
 
-   ![entity mapping](/cms_trial/assets/e5610a38-2999-47a3-bfac-dc34987e0388.png)
+   Image — asset pipeline pending  
+   entity mapping
 3. Click **Add entity mapping**.
 
-   ![Add entity mapping](/cms_trial/assets/98d60123-b26f-4ade-a56c-fff6ece22105.png)
+   Image — asset pipeline pending  
+   Add entity mapping
 4. Repeat the steps until you have mapped all required entities.
 
 ### 2. Configure field mappings
 
 1. Click the entity mapping you have created, for example, **Technical debt****-> Case** mapping.
 
-   ![field mappings](/cms_trial/assets/951bfddf-5c80-478a-8539-682592a8b53e.png)
+   Image — asset pipeline pending  
+   field mappings
 2. Select the **Jira fields** that match the corresponding **Salesforce fields**.   
    The example below matches:
 
@@ -37,13 +41,15 @@ Make sure you have:
    - **Description** to **Description**
    - **Priority** to **Priority**
 
-     ![Jira and Salesforce field mappings for Summary, Description, and Priority.](/cms_trial/assets/b6657d7f-297f-424a-b030-3afa91cd410f.png)
+     Image — asset pipeline pending  
+     Jira and Salesforce field mappings for Summary, Description, and Priority.
 3. Click **Add field mapping**.
 4. Customize the **Sync direction** by clicking the arrow buttons if needed.  
    For example, configure the sync direction for *Priority* to synchronize fields only from Salesforce to Jira because the Salesforce support team decides the task priority. For the **Description** and **Summary** fields, keep the default bidirectional synchronization.   
    For details, check [Create inbound-only or outbound-only mappings](/cms_trial/space/CSFJIRA/3664152584/Configure+entity+and+field+mappings+from+scratch/).
 
-   ![Sync direction](/cms_trial/assets/638b9022-db0b-44c8-a8dd-98dea667e5dd.png)
+   Image — asset pipeline pending  
+   Sync direction
 
 ### 3. Set default value
 
@@ -64,7 +70,8 @@ To define default values:
 
 1. Click the **Menu** (▢) icon next to the selected Jira and Salesforce field mapping and select **Configure**.
 
-   ![Field mapping menu showing the Configure option.](/cms_trial/assets/c23489b5-1610-48ab-831f-7f3353e09295.png)
+   Image — asset pipeline pending  
+   Field mapping menu showing the Configure option.
 2. Select a **Jira** **default** and **Salesforce default** value:
 
    - **Copy value**
@@ -72,7 +79,8 @@ To define default values:
    - **Set empty**
    - **Raise error**
 
-     ![Configuration options for Jira and Salesforce default field values.](/cms_trial/assets/e6e29166-5449-41f9-93e8-b332917f80e1.png)
+     Image — asset pipeline pending  
+     Configuration options for Jira and Salesforce default field values.
 3. Click **Configure**.
 
 ### 4. Configure value mappings
@@ -88,7 +96,8 @@ To map field values:
 
 1. Click the **Menu** (▢) icon next to the selected Jira and Salesforce Field mapping and select **Configure**.
 
-   ![Field mapping menu with the Configure option.](/cms_trial/assets/a63f854b-5ae1-4686-bd1d-1f143b2d0c02.png)
+   Image — asset pipeline pending  
+   Field mapping menu with the Configure option.
 2. Enter Jira and Salesforce values accordingly.  
    For example:
 
@@ -97,10 +106,12 @@ To map field values:
    - *Medium* to *Medium*
    - *Low* to *Low*
 
-     ![Value mappings between Jira and Salesforce priority values.](/cms_trial/assets/686f844a-acfe-478d-b3a4-f9a8ca7e0191.png)
+     Image — asset pipeline pending  
+     Value mappings between Jira and Salesforce priority values.
 3. If the Jira field value is of user type, select available Jira users from the dropdown list.
 
-   ![Jira user selection for a user-type field mapping.](/cms_trial/assets/c573dd58-35b6-4042-86d1-9e5d1c891686.png)
+   Image — asset pipeline pending  
+   Jira user selection for a user-type field mapping.
 4. Click **Add**.
 5. Click **Configure**.
 
@@ -112,13 +123,22 @@ For example:
 
 1. Map the **Components** Jira field to the **Case Reason** Salesforce field separately for each direction (inbound or outbound).
 
-   ![Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
+   Image — asset pipeline pending  
+   Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.
 2. For inbound-only mapping, map, for example, **UI** Jira task value with the **User Interface** Case Reason Salesforce value.
 
-   ![Inbound mapping between the Jira UI component and Salesforce User Interface case reason.](/cms_trial/assets/57485172-9edb-480c-8f5d-63f3a6d9741e.png)![Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
+   Image — asset pipeline pending  
+   Inbound mapping between the Jira UI component and Salesforce User Interface case reason.
+
+   Image — asset pipeline pending  
+   Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.
 3. For outbound-only mapping, map, for example, **Installation** Jira task value with the **Packaging** Case Reason Salesforce value.
 
-   ![Outbound mapping between the Jira Installation component and Salesforce Packaging case reason.](/cms_trial/assets/365e8261-152e-4e00-b083-5a6e33f5b89b.png)![Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.](/cms_trial/assets/27f65909-fc91-413a-b81e-87e2f2dec89b.png)
+   Image — asset pipeline pending  
+   Outbound mapping between the Jira Installation component and Salesforce Packaging case reason.
+
+   Image — asset pipeline pending  
+   Entity and field mapping configuration in Connector for Salesforce and Jira with outbound-only mapping example.
 
 ## Next steps
 

@@ -10,25 +10,29 @@ Use it to set goals for your sales representatives in both, number of deals and 
 
 This dashboard template comes with a set of gadgets that you can organize as you see fit: Configure, remove or **add more gadgets** (see [Add and configure gadgets](/cms_trial/space/RDD/146310019/Add+and+configure+gadgets/)).
 
-![Dashboard Hub Total Deal Value per Stage gadget thumbnail](/cms_trial/assets/3c810e47-04b9-4f36-951f-2b8389b9270f.png)
+Image — asset pipeline pending  
+Dashboard Hub Total Deal Value per Stage gadget thumbnail
 
 [TOTAL DEAL VALUE PER STAGE](/cms_trial/space/RDD/200245951/Total+Deal+Value+per+Stage/)
 
 [Display the total value of deals per stage and its comparison with the previous period of time](/cms_trial/space/RDD/200245951/Total+Deal+Value+per+Stage/)
 
-![Dashboard Hub Average Days in Stage gadget thumbnail](/cms_trial/assets/4eb36b0d-21c9-40a9-bae6-374fe45c2039.png)
+Image — asset pipeline pending  
+Dashboard Hub Average Days in Stage gadget thumbnail
 
 [AVERAGE DAYS IN STAGE](/cms_trial/space/RDD/200867962/Average+Days+in+Stage/)
 
 [Display the average days deals stay in each stage and its comparison with the previous period of time](/cms_trial/space/RDD/200867962/Average+Days+in+Stage/)
 
-![Dashboard Hub Activities per Time Period gadget thumbnail](/cms_trial/assets/6d6d155a-9eb0-4185-9fd1-2029f57aa462.png)
+Image — asset pipeline pending  
+Dashboard Hub Activities per Time Period gadget thumbnail
 
 [ACTIVITIES PER TIME PERIOD](/cms_trial/space/RDD/201130033/Activities+per+Time+Period/)
 
 [Display the number of activities grouped by activity type in a given time period](/cms_trial/space/RDD/201130033/Activities+per+Time+Period/)
 
-![Dashboard Hub Sales Leaderboard gadget thumbnail](/cms_trial/assets/a932d477-695d-4933-a3aa-5affacd070d4.png)
+Image — asset pipeline pending  
+Dashboard Hub Sales Leaderboard gadget thumbnail
 
 [SALES LEADERBOARD](/cms_trial/space/RDD/199721928/Sales+Leaderboard/)
 

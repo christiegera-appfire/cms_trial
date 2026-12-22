@@ -8,11 +8,13 @@ The templates will create the action by adding a new action script to an existin
 
 Because the action script needs to live in an existing workflow transition the first two steps to creating a action script template will be selecting the workflow and transition for where the action should be place.
 
-![Power Scripts for Jira Cloud action postfunction template configuration interface](/cms_trial/assets/b713516e-7cf3-4903-861d-fdfda92772ed.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud action postfunction template configuration interface
 
 If you are unsure which workflow to use an easy way to check is through the “view workflow” link that will present on any issue in Jira. Make sure you use an issue for the project and issue type you wish to add the action to.
 
-![Power Scripts for Jira Cloud postfunction template selection dialog](/cms_trial/assets/afa5171a-677c-4fcd-9311-fac48fc33f02.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud postfunction template selection dialog
 
 This “view workflow” link may not always be present due to permission settings. You may need to look in the project settings in order to determine which workflow you should select.
 

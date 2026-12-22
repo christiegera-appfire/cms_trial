@@ -185,9 +185,11 @@ To test and troubleshoot scripts, you can run them as if they were triggered by 
 1. In SIL Manager, open the script you want to test.
 2. From the **Run** menu, select **Default Script Context**.
 
-   ![This screenshot shows the Default Script Context option in the Run drop-down menu in SIL Manager.](/cms_trial/assets/87f95cf2-532d-4fe5-907a-2f29a7d5b040.png)
+   Image — asset pipeline pending  
+   This screenshot shows the Default Script Context option in the Run drop-down menu in SIL Manager.
 3. In the **Script context configuration** dialog window that opens, select a specific issue.
 
-   ![Power Scripts for Jira Cloud script context configuration panel](/cms_trial/assets/2c1aa6aa-cca7-4d13-928a-2f8b9f45bc32.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud script context configuration panel
 4. Click **Run** to test your script.
 5. Use the script debugger for troubleshooting.

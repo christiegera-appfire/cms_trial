@@ -30,7 +30,8 @@
 
 The Set issue fields post function will set the field **End date** using a basic calculation; this calculation uses 1 work day for each Story point. You should adapt this calculation as needed for your team!
 
-![JMWE for Jira Cloud eventbased action setup for calculating end dates from story points](/cms_trial/assets/8e8974c9-bbb6-416b-a31f-50380b3f85cc.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud eventbased action setup for calculating end dates from story points
 
 ## 2. Add the *Set issue fields* post function
 
@@ -55,7 +56,8 @@ The Nunjucks script below references two Jira fields - **Start date** and **Stor
 9. Click **Save**.
 10. In the main Event-based Action editor, click **Save** to complete the configuration.
 
-![JMWE for Jira Cloud post function configuration for end date calculation based on story points](/cms_trial/assets/d6e70343-c3b2-40dd-8dab-44f31d2eea77.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud post function configuration for end date calculation based on story points
 
 ## 3. Verify BigPicture configurations
 

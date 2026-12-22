@@ -18,13 +18,15 @@ Add a Portfolio as a parent type to the Portfolio box type
 2. On the **Box types** page, open **Portfolio**.
 3. On the **General** > **Basics** page, you can see the **Parent types** settings. By default, the only parent type box to a Portfolio box can be the **Main** type (Home/root box). Click the empty space and add **Portfolio** from the list.
 
-![Change parent type to a portfolio box type on the box type configuration page.](/cms_trial/assets/1c3f997c-c615-4387-ad12-35f8cf959ff8.png)
+Image — asset pipeline pending  
+Change parent type to a portfolio box type on the box type configuration page.
 
 1. Click **Save** to finish the process.
 
 See the video below to review the complete process.
 
-![How to add a portfolio to another portfolio box.](/cms_trial/assets/3811fdc6-a23d-4dbf-9357-7e441d4210e4.mp4)
+Image — asset pipeline pending  
+How to add a portfolio to another portfolio box.
 
 ## Create a portfolio of portfolios step-by-step
 
@@ -48,13 +50,15 @@ Your new portfolio box was successfully created under another portfolio box. You
 
 The portfolio box you moved is now part of the composite portfolio, including all of its children.
 
-![The process of moving (drag and dropping) one portfolio under another on the home box level in the overview module.](/cms_trial/assets/9f084fda-3377-4a04-83f2-895d03e1bc16.mp4)
+Image — asset pipeline pending  
+The process of moving (drag and dropping) one portfolio under another on the home box level in the overview module.
 
 ## Expected outcomes
 
 You can create new portfolios and nest the existing ones to build as robust a portfolio hierarchy as you see fit.
 
-![The Legal portfolio box is nested under the Project Portfolio box.](/cms_trial/assets/4f15bbd5-488e-447d-9de1-0e104715098f.png)
+Image — asset pipeline pending  
+The Legal portfolio box is nested under the Project Portfolio box.
 
 ## Additional resources
 

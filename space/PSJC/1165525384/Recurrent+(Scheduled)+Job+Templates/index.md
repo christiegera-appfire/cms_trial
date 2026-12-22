@@ -17,7 +17,8 @@ Because recurrent jobs require a schedule to operate the first step will always 
 - **Every month on the 1st at 00:00 AM**
 - **Every year on January 1st** - A great option for creating those annual tasks that always seem to get lost.
 
-![Power Scripts for Jira Cloud request traces interface](/cms_trial/assets/2e724f2d-4600-4701-8101-866e8ffab648.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud request traces interface
 
 The other setting indicates which user the script should impersonate while running.
 

@@ -22,7 +22,8 @@ KRs in the auto mode require minimal user intervention to maintain accurate trac
 
 Note the “sync” icon for the auto-KR:
 
-![Auto-KR.](/cms_trial/assets/f04bbbe7-a444-424b-9aec-4fc26cff69f6.png)
+Image — asset pipeline pending  
+Auto-KR.
 
 ## Set the auto-KR mode
 
@@ -30,7 +31,8 @@ If you want your KR to be tracked automatically:
 
 1. Select the **Linked items** under the **Progress** on the KR creation screen.
 
-   ![Screenshot of setting the auto-KR mode.](/cms_trial/assets/ba82cb55-95a1-4242-b4a3-db0c3a6675b9.png)
+   Image — asset pipeline pending  
+   Screenshot of setting the auto-KR mode.
 
 1. You [can link work items](/cms_trial/space/SPM/1918507296/Link+work+items+to+Key+Results/) or [link boxes](/cms_trial/space/SPM/2229665803/Link+boxes+to+Key+Results/) when [creating a KR](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918538655) or later.
 
@@ -42,13 +44,15 @@ If you go to the [auto-KR update screen](/cms_trial/space/SPM/1918637972/Update+
 
 The auto-KR mode does not impact the [OKR status](/cms_trial/space/SPM/1918702011/OKR+status+and+progress/), meaning you must update it manually.
 
-![Progress fields on the auto-kr update modal.](/cms_trial/assets/de9f3103-a542-4c6b-994f-849aba6522d6.png)
+Image — asset pipeline pending  
+Progress fields on the auto-kr update modal.
 
 ### KR auto update based on linked work items: Example
 
 Say you have linked five Jira work items to an auto-KR. Three items are **In Progress**, and the other three are still in **To Do**. In such a case, the progress of the auto-KR is 0%.
 
-![An auto-KR with five issues linked to it. KR has not progressed.](/cms_trial/assets/b17dce4a-2a3b-4f43-8796-bdc1dbe8d6c9.png)
+Image — asset pipeline pending  
+An auto-KR with five issues linked to it. KR has not progressed.
 
 At some point, as your team works on their tasks, two team members mark the task as **Done** in the Gantt module.
 
@@ -62,7 +66,8 @@ In our example:
 
 The progress of the auto-KR based on the linked work items is now 40%.
 
-![An auto-KR with five issues linked to it. KR has progressed.](/cms_trial/assets/95c07340-706e-4bc0-aa63-cec12345bdc2.png)
+Image — asset pipeline pending  
+An auto-KR with five issues linked to it. KR has progressed.
 
 ### KR auto update based on linked boxes: Example
 
@@ -70,21 +75,25 @@ Similar to the previous example, the progress of the auto-KR also depends on the
 
 Let’s assume you linked an Iteration box with twelve tasks. The KR's progress is 0%.
 
-![An iteration box linked to an auto-KR. The box has not progressed.](/cms_trial/assets/e2699681-0a27-452f-8d1f-ae9f82f5c911.png)
+Image — asset pipeline pending  
+An iteration box linked to an auto-KR. The box has not progressed.
 
 When you inspect the box in the Scope module, you can see that all tasks are in **To Do**.
 
-![Iteration box in the scope module. All tasks are in to do.](/cms_trial/assets/d28a84a4-919c-4e2a-a728-34b239d0825c.png)
+Image — asset pipeline pending  
+Iteration box in the scope module. All tasks are in to do.
 
 A few of your team members marked seven of the tasks in the Iteration box as **Done**.
 
-![iteration box in the scope module. Seven tasks are marked as done, two are in progress, three are in to do.](/cms_trial/assets/96b9cf95-981e-4fcd-b60a-b4980f7ce19b.png)
+Image — asset pipeline pending  
+iteration box in the scope module. Seven tasks are marked as done, two are in progress, three are in to do.
 
 `KR-14 progress = (7/12) x 100% ≈0.5833 x 100% ≈ 58.33% ≈ 58%`
 
 The progress of the auto-KR based on the linked box is now 58%.
 
-![An iteration box linked to an auto-KR. The box has progressed.](/cms_trial/assets/861732ea-1329-42ad-97e7-ffc8e6fbd11b.png)
+Image — asset pipeline pending  
+An iteration box linked to an auto-KR. The box has progressed.
 
 ## Auto-KR (new navigation)
 
@@ -104,7 +113,7 @@ KRs in auto mode require minimal user intervention to keep tracking accurate. Au
 
 Note the **KR icon** difference between an auto and manual KR.
 
-| Auto KR icon. | Manual KR icon. |
+| Image — asset pipeline pending Auto KR icon. | Image — asset pipeline pending Manual KR icon. |
 | --- | --- |
 
 ## Set the auto-KR mode
@@ -113,7 +122,8 @@ If you want your KR to be tracked automatically:
 
 1. Select the **Linked items** under **Progress** on the KR creation screen.
 
-   ![Screenshot of setting the auto-KR mode.](/cms_trial/assets/ba82cb55-95a1-4242-b4a3-db0c3a6675b9.png)
+   Image — asset pipeline pending  
+   Screenshot of setting the auto-KR mode.
 
 1. You [can link work items](/cms_trial/space/SPM/1918507296/Link+work+items+to+Key+Results/) or [link boxes](/cms_trial/space/SPM/2229665803/Link+boxes+to+Key+Results/) when [creating a KR](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918538655) or later.
 
@@ -125,13 +135,15 @@ If you go to the [auto-KR update screen](/cms_trial/space/SPM/1918637972/Update+
 
 Auto-KR mode does not affect [OKR status](/cms_trial/space/SPM/1918702011/OKR+status+and+progress/), so you must update it manually.
 
-![Progress fields on the auto-kr update modal.](/cms_trial/assets/de9f3103-a542-4c6b-994f-849aba6522d6.png)
+Image — asset pipeline pending  
+Progress fields on the auto-kr update modal.
 
 ### KR auto-update based on linked work items: Example
 
 Say you have linked five Jira work items to an auto-KR. Three items are **In Progress**, and the other three are still in **To Do**. In that case, the auto-KR progress is 0%.
 
-![An auto-KR with five issues linked to it. KR has not progressed.](/cms_trial/assets/b17dce4a-2a3b-4f43-8796-bdc1dbe8d6c9.png)
+Image — asset pipeline pending  
+An auto-KR with five issues linked to it. KR has not progressed.
 
 At some point, as your team works on their tasks, two team members mark the task as **Done** in the Gantt module.
 
@@ -145,7 +157,8 @@ In our example:
 
 The auto-KR progress based on the linked work items is now 40%.
 
-![An auto-KR with five issues linked to it. KR has progressed.](/cms_trial/assets/95c07340-706e-4bc0-aa63-cec12345bdc2.png)
+Image — asset pipeline pending  
+An auto-KR with five issues linked to it. KR has progressed.
 
 ### KR auto-update based on linked boxes: Example
 
@@ -153,18 +166,22 @@ As to the previous example, the auto-KR progress also depends on the linked work
 
 Let’s assume you linked an Iteration box with twelve tasks. The KR's progress is 0%.
 
-![An iteration box linked to an auto-KR. The box has not progressed.](/cms_trial/assets/e2699681-0a27-452f-8d1f-ae9f82f5c911.png)
+Image — asset pipeline pending  
+An iteration box linked to an auto-KR. The box has not progressed.
 
 When you inspect the box in the Scope module, you can see that all tasks are in **To Do**.
 
-![Screenshot of the Scope module with the tasks in the To Do status.](/cms_trial/assets/4001f13a-be00-4b09-8f62-166cb5dbf15a.png)
+Image — asset pipeline pending  
+Screenshot of the Scope module with the tasks in the To Do status.
 
 A few of your team members marked seven of the tasks in the Iteration box as **Done**.
 
-![image-20260415-120101.png](/cms_trial/assets/6bf1ca55-ef83-46e4-aefc-b62ba0d7647d.png)
+Image — asset pipeline pending  
+image-20260415-120101.png
 
 `KR-14 progress = (7/12) x 100% ≈0.5833 x 100% ≈ 58.33% ≈ 58%`
 
 The progress of the auto-KR based on the linked box is now 58%.
 
-![An iteration box linked to an auto-KR. The box has progressed.](/cms_trial/assets/861732ea-1329-42ad-97e7-ffc8e6fbd11b.png)
+Image — asset pipeline pending  
+An iteration box linked to an auto-KR. The box has progressed.

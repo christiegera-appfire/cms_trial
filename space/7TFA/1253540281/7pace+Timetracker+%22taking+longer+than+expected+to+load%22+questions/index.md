@@ -6,7 +6,8 @@ I'm using DevOps Server over HTTPS  and am experiencing loading issues.
 
 Timetracker pages show red notifications with text "TimetrackerOnPremises by 7pace failed to load":
 
-![FAQ_Loading_Issues.png](/cms_trial/assets/1639dbd2-20fd-48ea-a717-72c7342c23a5.png)
+Image — asset pipeline pending  
+FAQ\_Loading\_Issues.png
 
 In the browser console (F12), I receive the following error when I try to try to open the Timetracker address directly in my browser: "7pace.TimetrackerOnPremises.TimeMonthly:1 Mixed Content: The page at <\_\_\_\_\_> was loaded over HTTPS, but requested an insecure resource 'http://timetracker\_url\_'. This request has been blocked; the content must be served over HTTPS."
 
@@ -16,7 +17,8 @@ You are using DevOps Server over HTTPS, therefore, 7pace Timetracker needs to be
   
 Please go to the Timetracker Configuration Tool and change it so that the DevOps URL is the same for your end-users (it looks like this: **https**://TFS\_URL/tfs/). After that, you should be asked to configure HTTPS binding for Timetracker and to select the SSL certificate.
 
-![FAQ_Loading_Issues_Change_URL.png](/cms_trial/assets/ef3aaa16-336e-443d-b966-6132745a3b56.png)
+Image — asset pipeline pending  
+FAQ\_Loading\_Issues\_Change\_URL.png
 
 ## Question (on-premise only) - Timetracker by 7pace failed to load
 
@@ -26,7 +28,8 @@ After installing Timetracker, I received the message "Timetracker by 7pace faile
 
 This kind of error usually means that you cannot reach the Timetracker web application. To diagnose Timetracker availability, just open it directly by the address you provided during installation. You can find your address in the 7pace Timetracker Configuration Tool:
 
-![FAQ_Loading_Issues_Config_Tool.png](/cms_trial/assets/b0e302e9-c877-42f5-ac58-2e4dd0a393ef.png)
+Image — asset pipeline pending  
+FAQ\_Loading\_Issues\_Config\_Tool.png
 
 If Timetracker runs properly, it should display an empty page with the following text: "Welcome to 7pace Timetracker".
 
@@ -62,7 +65,8 @@ Ensure the Application Pools "Start Mode" is set to "Always Running".
 4. Click the "Advanced Settings" button on the right panel (see screenshot, below).  
 5. In the resulting dialog box, ensure that the "Start Mode" setting is set to "Always Running".
 
-![FAQ_Loading_Issues_App_Pools.png](/cms_trial/assets/807dc20a-5978-49f9-baa8-dbdeb58b0657.png)
+Image — asset pipeline pending  
+FAQ\_Loading\_Issues\_App\_Pools.png
 
 #### **Step 2 - Check the “Regular Time Interval”:**
 
@@ -71,7 +75,8 @@ Check the Application Pools' "Regular Time Interval" to ensure that it is recycl
 1. Referencing the screenshot, above, click "Advanced Settings".  
 2. Scroll down and check the "Regular Time Interval".
 
-![FAQ_Loading_Issues_Advanced_Settings.png](/cms_trial/assets/3b2c9165-91c4-46ad-b354-6a9a680b0ae0.png)
+Image — asset pipeline pending  
+FAQ\_Loading\_Issues\_Advanced\_Settings.png
 
 #### **Step 3 - Change the “Idle Time-Out” setting**
 
@@ -83,4 +88,5 @@ Sometimes, IIS can send the application to the background when it's not getting 
 2. Scroll down and check the "Idle Time-out".  
 3. "Idle Time-out" is usually set to 20. Set it to "0".
 
-![FAQ_Loading_Issues_Idle_Timeout.png](/cms_trial/assets/171dd50c-f5a8-49e5-bcaf-79c99bbd93b6.png)
+Image — asset pipeline pending  
+FAQ\_Loading\_Issues\_Idle\_Timeout.png

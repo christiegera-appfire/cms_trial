@@ -26,15 +26,18 @@ if the Salesforce domain has not been published, custom components will not be d
 
    - **Jira Issues (NextGen)**
 
-     ![Jira Issues (NextGen) component in Lightning App Builder.](/cms_trial/assets/807cb013-2271-40d8-9f64-301477252ee1.gif)
+     Image — asset pipeline pending  
+     Jira Issues (NextGen) component in Lightning App Builder.
 4. Drag the component onto the desired location for your page layout.
 5. After you've placed the components in the desired locations for your page layout, click **Activation...** to [set your Lightning page assignment](https://help.salesforce.com/articleView?id=lightning_app_builder_customize_lex_pages_activate.htm&type=0).
 
-   ![Activation button in the Lightning App Builder for configuring a custom page layout.](/cms_trial/assets/86c15503-ab17-4492-bbb8-29351d9293df.png)
+   Image — asset pipeline pending  
+   Activation button in the Lightning App Builder for configuring a custom page layout.
 6. When you're done setting the page assignment, click **Save**.
 7. Now, when you load a record page, you can see Jira issues associated with the record.
 
-   ![Jira issues associated with a Salesforce record displayed in Lightning Experience.](/cms_trial/assets/c6d6dd38-6d11-4879-9af2-05a09c6c155e.png)
+   Image — asset pipeline pending  
+   Jira issues associated with a Salesforce record displayed in Lightning Experience.
 
 ## Next steps
 

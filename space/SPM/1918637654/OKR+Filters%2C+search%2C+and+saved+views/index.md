@@ -8,7 +8,8 @@ In the OKR module, you can customize your current view for greater flexibility a
 
 ## Modify the current view
 
-![okr-header-2.png](/cms_trial/assets/f33be9cb-ca4d-4d45-a0e4-2d8f25232706.png)
+Image — asset pipeline pending  
+okr-header-2.png
 
 Your current view can be modified in the following ways:
 
@@ -22,7 +23,8 @@ Your current view can be modified in the following ways:
 
 ### OKR Period
 
-![Period selector. The Q3 Y2025 is selected.](/cms_trial/assets/e72ba33f-be47-4f34-a7b3-036f5c5bf017.png)
+Image — asset pipeline pending  
+Period selector. The Q3 Y2025 is selected.
 
 The period selector lets you select a period from the list to display OKRs planned for that period (for example, Q3 Y2025). The selector heading shows the period you select.
 
@@ -40,7 +42,8 @@ Use **x** on or next to the selected filter value to clear it. Alternatively, cl
 
 You can filter each individual column by its respective value. Click the **filter icon** on a column and then, depending on the column type, check or enter a value.
 
-![OKR column filter.](/cms_trial/assets/73a82b39-e9b8-4167-843e-a96432086b9a.png)
+Image — asset pipeline pending  
+OKR column filter.
 
 Column filters are available on the *Overview* and *Dependencies* pages. Each active column filter is counted, and the total is displayed directly on the column.
 
@@ -60,7 +63,8 @@ The only exception is the **Period** filter. This one only appears as a column f
 
 The **View** options control the visibility of OKRs and connected items on the Overview page.
 
-![A dropdown under the View button on the OKR Overview page.](/cms_trial/assets/9dc3d93f-005c-48f6-b59d-c5a0c440ca49.png)
+Image — asset pipeline pending  
+A dropdown under the View button on the OKR Overview page.
 
 #### Show
 
@@ -89,7 +93,8 @@ The **plus icon** at the end of the column layout opens a separate panel that di
 
 The **OKR Name** column includes a search bar that lets you find a specific OKR by name. You can search a column only on the Overview page.
 
-![search bar on the okr name column.](/cms_trial/assets/b18578f2-8f42-47dd-9374-c5139b98cd8a.png)
+Image — asset pipeline pending  
+search bar on the okr name column.
 
 ### Sort a column
 
@@ -117,7 +122,8 @@ To save your new view:
 2. On the **Create New view** modal,enter your new view name.
 3. Click **Save** to finish the process.
 
-![Clicking the save button opens a menu with options to overwrite view, save as new view, or discard changes.](/cms_trial/assets/f261f599-94f0-467b-8067-96a1e2b2c067.png)
+Image — asset pipeline pending  
+Clicking the save button opens a menu with options to overwrite view, save as new view, or discard changes.
 
 ### Overwrite the view
 
@@ -132,7 +138,8 @@ Click the arrow next to the **Save as new view** button to save the changes to t
 
 The view switcher lets you navigate between the default and [saved views](https://appfire.atlassian.net/wiki/spaces/SPMDRAFT/pages/1673593469/OKR+Filters+search+and+saved+views#Save-OKR-views) in the OKR module. It also lets you search, star (add to favorites), delete, edit, and share selected views.
 
-![OKR view switcher expanded.](/cms_trial/assets/69a8fade-1392-4e62-b9f3-8b75f3245ef8.png)
+Image — asset pipeline pending  
+OKR view switcher expanded.
 
 The view switcher consists of the following elements:
 

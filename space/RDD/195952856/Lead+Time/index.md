@@ -8,7 +8,8 @@ Besides that, it’s helpful for identifying bottlenecks in the workflow that ma
 
 Do you know that you can also measure the Cycle Time? Check it out here [Cycle Time](/cms_trial/space/RDD/195952643/Cycle+Time/)
 
-![Dashboard Hub Lead time](/cms_trial/assets/fca7ba67-937c-4911-864f-8c71ff7ab66c.png)
+Image — asset pipeline pending  
+Dashboard Hub Lead time
 
 ---
 
@@ -27,9 +28,11 @@ This metric indicates the time spent working on an issue, from the moment it was
 
 Remember that issues follow a workflow (set of *statuses* and *transitions* that an issue moves through during its lifecycle). The lead time indicates the **time spent working on an issue**, from the moment **it was created** (any where the *Status Category* is To Do to do ), to the moment **the issue is completed or delivered** (any where the *Status Category* is Done done):
 
-![Dashboard Hub todo statuscategory](/cms_trial/assets/01fb17e2-91dd-46ff-be6d-d96b4a0bf80b.png)
+Image — asset pipeline pending  
+Dashboard Hub todo statuscategory
 
-![Dashboard Hub status category done](/cms_trial/assets/3c8245f1-b3a6-4e23-abd9-01254c853175.png)
+Image — asset pipeline pending  
+Dashboard Hub status category done
 
 ## Goal
 
@@ -41,13 +44,15 @@ You can set a time to beat as your metric goal. If you're doing better or worse,
 - 🟡 Yellow circle: The second ring indicates if the lead time is within the range 100% to 150% of your goal.
 - 🔴 Red circle: The third ring indicates if the lead time is within the range 150% to 200% (or higher) of your goal.
 
-![Dashboard Hub circles lead time](/cms_trial/assets/a4a01da0-3dd7-4322-8d3c-44383bd822f5.jpg)
+Image — asset pipeline pending  
+Dashboard Hub circles lead time
 
 ### List individual elements
 
 You can select this option to list the different elements individually to display their times. In the following example, we are displaying all the projects in the bottom part of the gadget:
 
-![Dashboard Hub Cycle time](/cms_trial/assets/995d9165-7e00-4a30-98dc-fb9c59794d95.png)
+Image — asset pipeline pending  
+Dashboard Hub Cycle time
 
 If you choose **Filters/Custom JQL** you won’t be able to display the elements individually to avoid really large lists that hinder performance.
 

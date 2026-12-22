@@ -4,7 +4,8 @@ Scripts can be executed locally, though connections to databases, mail servers, 
 
 For instance, create a lib directory somewhere on the disk and copy the following dependencies. Use whatever katl-commons dependency you have available
 
-![Power Scripts for Jira Cloud local script execution environment](/cms_trial/assets/f46ff00b-9052-4549-af18-d6358a053681.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud local script execution environment
 
 Now we can create a shell script so we can run SIL files, for instance for my Linux box, can save the `runsil.sh` as:
 

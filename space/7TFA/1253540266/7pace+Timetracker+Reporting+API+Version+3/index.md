@@ -16,7 +16,8 @@ For the entire API reference, please see [API reference](https://timehub.7pace.c
 
 To find your Reporting API URL, navigate to the *Settings* tab of **Timetracker** > **Reporting & REST API** section.
 
-![Reporting_API_Overview.png](/cms_trial/assets/b6427a57-41b0-40db-b9ea-b1e287ffe30d.png)
+Image — asset pipeline pending  
+Reporting\_API\_Overview.png
 
 ## Reporting and API Limits
 
@@ -274,7 +275,8 @@ All filters use OData syntax; see the syntax description [here.](http://docs.oas
 
 Use this filter to limit worklogs returned by the API. This filter should be applied first in the processing of the query, with all other filters applied after it, including workItemsFilter.
 
-![Worklogs_Filter.png](/cms_trial/assets/0dc053f7-5cf7-447a-9a32-79e17ee26962.png)
+Image — asset pipeline pending  
+Worklogs\_Filter.png
 
 How worklogsFilter is applied, only green Worklogs will be processed
 
@@ -303,7 +305,8 @@ The filter parameter ...
 
 Similar to worklogsFilter, this filter applies to the work items that will be processed by the API call. The filter is applied after worklogsFilter.
 
-![WorkItems_Filter.png](/cms_trial/assets/c53b85bc-e438-42e9-a9ab-24bd8da4087d.png)
+Image — asset pipeline pending  
+WorkItems\_Filter.png
 
 How workItemsFilter is applied, only green Worklogs and Work Items will be processed
 
@@ -361,19 +364,23 @@ To find the correct name of your custom field you will have to navigate to your 
 
 1. Double-click the query to open Power Query Editor.
 
-![Power_Query_Editor.png](/cms_trial/assets/32f02059-2523-4a90-be5e-172d496722ad.png)
+Image — asset pipeline pending  
+Power\_Query\_Editor.png
 
 2. Click **Advanced Editor** in the top-left part of the window.
 
-![Advanced_Editor.png](/cms_trial/assets/1eed8b2a-57c4-4f1c-84fd-98bb3852f9f9.png)
+Image — asset pipeline pending  
+Advanced\_Editor.png
 
 3. Add customFields/rollupFields parameter using "Query" statement with the syntax from the following screenshot and save the query.
 
-![Work_Items.png](/cms_trial/assets/4b5b6dc0-7fcf-479e-b8a3-07ceb97a199a.png)
+Image — asset pipeline pending  
+Work\_Items.png
 
 Field reference name for pt.3, above, can be found when editing a field in process customization settings in DevOps (**Organization Settings** > **Process** > **Select process** > **Select Work Item Type** > **Edit field**).
 
-![Edit_Field_Effort_Epic.png](/cms_trial/assets/6d50f7bc-e8fd-4154-aca0-4b41c4f2f7bf.png)
+Image — asset pipeline pending  
+Edit\_Field\_Effort\_Epic.png
 
 ### rollupFields
 
@@ -470,11 +477,16 @@ Below, you will find the six (6) available widget types found on the Reporting p
 
 To see our separate article with custom widgets gallery, please click [here](/cms_trial/space/7TFA/1253540063/7pace+Timetracker%27s+Reporting+Widgets+Gallery/).
 
-![Widget_Chart_Parameter_Options.png](/cms_trial/assets/b643e43b-75a9-4c72-a495-b428670eca41.png)
+Image — asset pipeline pending  
+Widget\_Chart\_Parameter\_Options.png
 
 ## Line Chart Fields
 
-![Line_Chart_Fields.png](/cms_trial/assets/9bfcc2de-96e4-48ed-93f9-eec4733b3e03.png)![Activity_Types.png](/cms_trial/assets/4096a063-01e0-4910-aa01-0e5a5a300c8f.png)
+Image — asset pipeline pending  
+Line\_Chart\_Fields.png
+
+Image — asset pipeline pending  
+Activity\_Types.png
 
 ```text
 {
@@ -519,7 +531,8 @@ To see our separate article with custom widgets gallery, please click [here](/cm
 
 ## Column Chart fields
 
-![Column_Chart_Fields.png](/cms_trial/assets/782876a9-5066-4be2-a4b6-ff2f49795491.png)
+Image — asset pipeline pending  
+Column\_Chart\_Fields.png
 
 ```text
 {
@@ -562,7 +575,8 @@ To see our separate article with custom widgets gallery, please click [here](/cm
 
 ## Stacked Bar Chart fields
 
-![Stacked_Bar_Chart_Fields.png](/cms_trial/assets/d007c395-8928-4071-bbf2-ea96fc06c975.png)
+Image — asset pipeline pending  
+Stacked\_Bar\_Chart\_Fields.png
 
 ```text
 {
@@ -613,7 +627,8 @@ To see our separate article with custom widgets gallery, please click [here](/cm
 
 ## Pie/Donut Chart fields
 
-![Pie_Chart_Fields.png](/cms_trial/assets/ff05fe69-5752-4bed-850f-ab8596abcb55.png)
+Image — asset pipeline pending  
+Pie\_Chart\_Fields.png
 
 ```text
 {
@@ -644,7 +659,8 @@ To see our separate article with custom widgets gallery, please click [here](/cm
 
 ## Number Chart fields
 
-![Number_Chart_Fields.png](/cms_trial/assets/bd70e14b-88c2-4ac8-a2d1-3de18dfec867.png)
+Image — asset pipeline pending  
+Number\_Chart\_Fields.png
 
 ```text
 {
@@ -656,7 +672,8 @@ To see our separate article with custom widgets gallery, please click [here](/cm
 
 ## Table fields
 
-![Table_Fields.png](/cms_trial/assets/22689b36-a010-4d9f-a6e2-eccdc312aa7e.png)
+Image — asset pipeline pending  
+Table\_Fields.png
 
 ```text
 {
@@ -672,7 +689,8 @@ To see our separate article with custom widgets gallery, please click [here](/cm
 
 ## Drilldown Table fields
 
-![Drilldown_Table_Fields.png](/cms_trial/assets/56cd8d13-f529-4a43-8340-372ab46aac52.png)
+Image — asset pipeline pending  
+Drilldown\_Table\_Fields.png
 
 ```text
 {
@@ -1035,11 +1053,13 @@ To connect to the API, you must first [generate a Timetracker API token](/cms_tr
 
 See the following recording for reference:
 
-![Excel_Power_BI.gif](/cms_trial/assets/97e0c3a8-a115-489a-a3d9-6a000e4ae3cc.gif)
+Image — asset pipeline pending  
+Excel\_Power\_BI.gif
 
 ## Pivot table example using Excel
 
-![Pivot_Table_Example_Excel.png](/cms_trial/assets/fd0adccd-8a50-4ab7-a60a-80c3ecbcdbab.png)
+Image — asset pipeline pending  
+Pivot\_Table\_Example\_Excel.png
 
 We have created a pivot table template which can be downloaded here: ▢   
 In this example, we are merging results from requests from two endpoints into two different tables and then summarizing this in a pivot table.
@@ -1065,15 +1085,18 @@ To get filtered worklogs, you can use a standard OData Feed **$filter** query 
 
 It can be done in Excel by Power Query. Select the *Data* tab > **Queries & Connections** and click **Edit**.
 
-![Filter_Data_Work_Item_Columns.png](/cms_trial/assets/f5106d8e-480a-4ee4-bc36-c9245b553364.png)
+Image — asset pipeline pending  
+Filter\_Data\_Work\_Item\_Columns.png
 
 You can filter values there using column filters. All changes will appear in the Advanced Editor query, which means that data is filtered on the server side.
 
-![Advanced_Editor_Date_Timezone.png](/cms_trial/assets/7f12b445-a587-4b1b-afac-d3ae21e32667.png)
+Image — asset pipeline pending  
+Advanced\_Editor\_Date\_Timezone.png
 
 To get the work item title, the **worklogsWorkItems**endpoint can be used to get the worklogs list with work items assigned. This endpoint returns the WorkItem column as a record - it can be expanded with all the DevOps fields that you need.
 
-![Search_By.png](/cms_trial/assets/e307e2df-73b0-4ef2-aae0-09ac7bbb8090.png)
+Image — asset pipeline pending  
+Search\_By.png
 
 ## C#
 
@@ -1195,7 +1218,8 @@ Remember to wrap the parameter values in your query into single (' ') quotes.
 
 3. In the table, set up the parameters list as shown in the first screenshot, below (the Reporting API uses a specific parameters format; therefore, make sure to use these parameter values - see also, second screenshot):
 
-![Insert_Table_Parameters.png](/cms_trial/assets/a4dbcd74-7713-488c-9621-5aba33dd9fda.png)
+Image — asset pipeline pending  
+Insert\_Table\_Parameters.png
 
 You must format the parameter values for "**Start Date**" and "**End Date**" in the **Parameters** column to **Text**.
 
@@ -1205,11 +1229,13 @@ You must format the parameter values for "**Start Date**" and "**End Date**" in 
 
 6. Click the **Query** tab and then click the **Edit** button to open the original query text.
 
-![Query_Edit.png](/cms_trial/assets/2d6a86f4-62ee-43d0-aee5-0d52ab52ba7b.png)
+Image — asset pipeline pending  
+Query\_Edit.png
 
 7. Click the **Advanced Editor** menu.
 
-![Advanced_Editor_Menu.png](/cms_trial/assets/7b8950e1-3789-4397-b6df-1155a2a415e7.png)
+Image — asset pipeline pending  
+Advanced\_Editor\_Menu.png
 
 The system displays the query in the advanced query editor. Below is the actual query text:
 
@@ -1227,7 +1253,8 @@ Add the variables for the parameters and replace the actual values with these pa
 
 The bold highlighted text below, represents the changes made to the original query.
 
-![Query1.png](/cms_trial/assets/9432230d-758e-4517-b829-a5d939efa1f3.png)
+Image — asset pipeline pending  
+Query1.png
 
 ```javascript
 let
@@ -1247,7 +1274,8 @@ Source
 
 10. Click the **Query** tab and select **Refresh**. You can also right-click within the sheet and select **Refresh**.
 
-![Refresh.png](/cms_trial/assets/cddb8809-cf03-4496-b751-18a541445de1.png)
+Image — asset pipeline pending  
+Refresh.png
 
 The data is loaded as per the changed parameter values. Afterwards, you can update the values in the Parameters table and refresh the query to reload the updated data.
 

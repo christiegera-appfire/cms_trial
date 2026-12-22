@@ -13,11 +13,13 @@ This option creates a new box with Jira data that is stored only in BigPicture. 
 1. Navigate to the Home box and open it in the Overview module, Hierarchy mode.
 2. Open the **Quick actions** panel. If you cannot see the panel, click the arrow at the top of your box hierarchy to open it.
 
-![The expand button for opening the Quick actions panel.](/cms_trial/assets/c10a4236-44e8-42f5-9eeb-6930a3f832a2.png)
+Image — asset pipeline pending  
+The expand button for opening the Quick actions panel.
 
 1. From the **Quick actions** panel, select the **Play with sample data** tile.
 
-![Quick action tiles in the Home box.](/cms_trial/assets/e66dbf73-2aed-4b65-abe1-20d59951ab16.png)
+Image — asset pipeline pending  
+Quick action tiles in the Home box.
 
 1. Choose the type of data you want to play with. You can create a test box with:
 
@@ -28,12 +30,14 @@ This option creates a new box with Jira data that is stored only in BigPicture. 
 - SAFe ART
 - Resource management
 
-![Play with sample data box type options.](/cms_trial/assets/bac7506b-4be1-471a-999a-7950cd65842f.png)
+Image — asset pipeline pending  
+Play with sample data box type options.
 
 1. Click the **Play Now** button.
 2. Your sample box is now displayed in the [box hierarchy](/cms_trial/space/SPM/1918535907/Box+hierarchy/) in the Home box in the Overview module. You can start playing with it.
 
-![A sample box displayed in the box hierarchy.](/cms_trial/assets/b488b86b-3be3-4448-9e1d-0247b9a5ebf5.png)
+Image — asset pipeline pending  
+A sample box displayed in the box hierarchy.
 
 ## Play with sample data (new navigation)
 
@@ -48,11 +52,13 @@ This option creates a new box with Jira data that is stored only in BigPicture. 
 1. Navigate to the Main box and open it in the Overview module, Hierarchy mode.
 2. Open the **Quick actions** panel. If you cannot see the panel, click the arrow at the top of your box hierarchy to open it.
 
-![The expand button for opening the Quick actions panel.](/cms_trial/assets/47e2751b-a842-465b-ac35-b8315691a766.png)
+Image — asset pipeline pending  
+The expand button for opening the Quick actions panel.
 
 1. From the **Quick actions** panel, select the **Play with sample data** tile.
 
-![Quick action tiles in the Home box.](/cms_trial/assets/38fb03d6-cdf0-480e-a814-5a679c6d086e.png)
+Image — asset pipeline pending  
+Quick action tiles in the Home box.
 
 1. Choose the type of data you want to play with. You can create a test box with:
 
@@ -63,9 +69,11 @@ This option creates a new box with Jira data that is stored only in BigPicture. 
 - SAFe ART
 - Resource management
 
-![Play with sample data box type options.](/cms_trial/assets/bac7506b-4be1-471a-999a-7950cd65842f.png)
+Image — asset pipeline pending  
+Play with sample data box type options.
 
 1. Click the **Play Now** button.
 2. Your sample box is now displayed in the [box hierarchy](/cms_trial/space/SPM/1918535907/Box+hierarchy/) in the Main box in the Overview module. You can start playing with it.
 
-![A sample box displayed in the box hierarchy.](/cms_trial/assets/b488b86b-3be3-4448-9e1d-0247b9a5ebf5.png)
+Image — asset pipeline pending  
+A sample box displayed in the box hierarchy.

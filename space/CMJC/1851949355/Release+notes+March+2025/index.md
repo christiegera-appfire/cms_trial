@@ -12,11 +12,13 @@ Our team is thrilled to announce the latest release of Configuration Manager for
 
 We’ve redesigned the Analyze phase UI to provide a high level of detail on what will change after deployment, helping you to better understand and manage modifications. The entire deployment scope is now displayed in a card view, making it easier to navigate and review changes.
 
-![NEWAnalyzePhaseScreen.png](/cms_trial/assets/9f28b6e7-c4aa-4aa6-b197-78ee9fa050fd.png)
+Image — asset pipeline pending  
+NEWAnalyzePhaseScreen.png
 
 Clicking any of those cards will direct you to the *Detailed Analysis Info Screen,* where you’ll see a tree view with dropdowns on the left and all the object’s info on the right. Additionally, the new interface introduces inline transformations, allowing you to make quick adjustments directly in the UI—previously only possible through a JSON file.
 
-![NEWViewAllScreen.png](/cms_trial/assets/a99e4720-e7b9-418b-bcac-722ad1d78b65.png)
+Image — asset pipeline pending  
+NEWViewAllScreen.png
 
 These improvements enhance visibility, streamline conflict resolution, and provide a more efficient change management experience.
 

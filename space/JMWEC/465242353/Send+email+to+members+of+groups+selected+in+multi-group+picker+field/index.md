@@ -26,7 +26,8 @@ This article provides the code snippet to send email to users in the group(s) se
 
 Replace `10082` with the id of the multi-group picker custom field.
 
-![JMWE for Jira Cloud email configuration for multigroup picker field notifications](/cms_trial/assets/9ededff8-5c78-4d9f-bbd8-7d8b6dbd7432.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud email configuration for multigroup picker field notifications
 
 Publish the workflow for the changes to be applied as configured.
 

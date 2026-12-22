@@ -57,18 +57,20 @@ You can add the macro to a Confluence page using one of the following methods:
 
 |  |  |
 | --- | --- |
-| **Select from the macro browser** | **Insert elements** > Native Table Enhancer Insert Native Table Enhancer macro from Insert elements |
-| **Macro shortcut (New editor)** | **Confluence page** > /Native Table Enhancer Insert Native Table Enhancer macro using macro shortcut |
+| **Select from the macro browser** | **Insert elements** > Native Table Enhancer  Image — asset pipeline pending Insert Native Table Enhancer macro from Insert elements |
+| **Macro shortcut (New editor)** | **Confluence page** > /Native Table Enhancer  Image — asset pipeline pending Insert Native Table Enhancer macro using macro shortcut |
 
 **Insert or paste a Confluence table**
 
 - Once you insert the macro, you can either insert or paste the Confluence table.
 
-  ![Insert Native Table Enhancer macro on Confluence page](/cms_trial/assets/24026680-b334-43c9-a2a7-c9f62c711934.png)
+  Image — asset pipeline pending  
+  Insert Native Table Enhancer macro on Confluence page
 
 - Add the table data, and to configure the macro, click **Edit**.
 
-  ![Native Table Enhancer_Add or paste table data and edit to configure](/cms_trial/assets/0da0f8cf-6d7e-4bf4-9d86-0e9df9559bf1.png)
+  Image — asset pipeline pending  
+  Native Table Enhancer\_Add or paste table data and edit to configure
 
 - The macro opens in setup mode, displaying the table with the column names and data. Refer to the **Set up the macro** section on this page.
 
@@ -79,13 +81,16 @@ You can add the macro to a Confluence page using one of the following methods:
 - For reference, the table displays download, row styling, and dropdown column filters. For more information, refer to [Set up the Native Table Enhancer macro features](/cms_trial/space/TBL/3568173057/Set+up+the+Native+Table+Enhancer+%5BBeta%5D+macro+features/).
 - To apply the configurations, click **Save**.
 
-  ![Native Table Enhancer_configure features in setup mode](/cms_trial/assets/58b877ec-0f9f-4056-9ff4-df3685e90476.png)
+  Image — asset pipeline pending  
+  Native Table Enhancer\_configure features in setup mode
 - Once you save the macro, the table appears in Confluence page edit mode. The Confluence page edit mode does not show the applied feature configurations, and the native table is displayed as is.
 
-  ![Table enhancer_Page edit mode does not display the configured features](/cms_trial/assets/54998bb2-85ee-4e45-8c70-4b83f9a77014.png)
+  Image — asset pipeline pending  
+  Table enhancer\_Page edit mode does not display the configured features
 - **Publish** the page to view the table with all applied feature configurations.
 
-  ![Table enhancer_publish changes and the page view mode displays the features configured](/cms_trial/assets/4735b4ae-2b04-42de-9cb3-5518916e5a50.png)
+  Image — asset pipeline pending  
+  Table enhancer\_publish changes and the page view mode displays the features configured
 
 Your native Confluence table data is now ready to view and analyze directly within Confluence. To analyze the table data, refer to the page [Analyze Native Table Enhancer data with Atlassian Rovo](/cms_trial/space/TBL/3568173411/Analyze+Native+Table+Enhancer+%5BBeta%5D+macro+data+with+Atlassian+Rovo/).
 

@@ -8,7 +8,8 @@ The Date Expression Compare precondition compares the value of a date field with
 
 You must select the date field, the comparison condition, the date expression, and whether to include the time part for comparison.
 
-![Example configuration for the Date Expression Compare precondition as described on this page.](/cms_trial/assets/c1c7a4f8-fbed-4287-8310-3e49711618a3.png)
+Image — asset pipeline pending  
+Example configuration for the Date Expression Compare precondition as described on this page.
 
 ## Example
 

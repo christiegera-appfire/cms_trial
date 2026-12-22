@@ -26,7 +26,11 @@ This page shows how you create a simple table from JSON data using the [JSON Tab
 
 ## Parameters set in the macro editor
 
-![Advanced Tables JSON Table macro settings for Jira version list](/cms_trial/assets/aba6315f-20ae-4f28-ae27-ac401277b992.png)![Advanced Tables Jira version list rendered from JSON data](/cms_trial/assets/2a9d6e3d-5bc3-4cf2-88d3-d51e7bc36bb8.png)
+Image — asset pipeline pending  
+Advanced Tables JSON Table macro settings for Jira version list
+
+Image — asset pipeline pending  
+Advanced Tables Jira version list rendered from JSON data
 
 ## Wiki markup input (Old editor)
 

@@ -2,7 +2,8 @@
 
 The *Priority Poker game list* screen allows you to find the game you already created, see the list of the games you can join, or inspect the games that were already finished and prioritized issues. Once you created some poker sessions, you can view, join, or invite other people to the game.
 
-![ Go to Priority poker screen in Foxly Jira app](/cms_trial/assets/df4948d6-d8a8-4ac1-9776-abb9fbfdec46.png)
+Image — asset pipeline pending  
+ Go to Priority poker screen in Foxly Jira app
 
 ## How to find the list of active poker games
 
@@ -10,7 +11,8 @@ The *Priority Poker game list* screen allows you to find the game you already cr
 2. Inspect the *Active games* section of the page.
 3. You will find the list of all active games that weren’t yet finished by the admin with the following information: **Game name**, **Issues to prioritize**, **Poker admin**, **Created at**.
 
-![See active priority poker games in Foxly Jira app](/cms_trial/assets/65c37b80-f180-411c-b6d8-37468c2b6374.png)
+Image — asset pipeline pending  
+See active priority poker games in Foxly Jira app
 
 ## How to work with an active poker game
 

@@ -12,4 +12,5 @@ Display a table from the metal price API.
 - Perform complex calculations on the fly to show live results.
 - Some advanced layout (using standard CSS flex layout).
 
-![Dashboard Hub Metal price API custom report preview](/cms_trial/assets/eac5e807-6d2e-409a-bbfd-d8afb4a48d67.png)
+Image — asset pipeline pending  
+Dashboard Hub Metal price API custom report preview

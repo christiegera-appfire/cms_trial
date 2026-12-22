@@ -138,7 +138,10 @@ Configuring webhooks in Power Scripts lets you define what URI and HTTP method(s
 2. To create a webhook entry:
 
    1. Click **Add webhook**.
-   2. Fill in the required settings and parameters.![Power Scripts for Jira Cloud token generation interface](/cms_trial/assets/dfd12bd3-202c-4714-bf34-9ed48afd85fd.png)
+   2. Fill in the required settings and parameters.
+
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud token generation interface
 
 ### Key configuration settings
 
@@ -152,7 +155,8 @@ Configuring webhooks in Power Scripts lets you define what URI and HTTP method(s
 1. Save the configuration.  
    The new webhook entry displays on the configuration page as illustrated in the screenshot below:
 
-   ![Power Scripts for Jira Cloud webhook icon](/cms_trial/assets/3b52e103-a95f-442b-969c-d67afbffb3b5.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud webhook icon
 
 The **URI** column in the configuration table displays the unique endpoint path for each webhook. To construct the complete URL for calling your webhook, you'll need to combine this path with your Power Scripts base URL.
 
@@ -172,7 +176,8 @@ To generate a token for webhook access:
 4. Select the HTTP method (GET, POST, PUT, etc.) you intend to use.
 5. Copy the generated token immediately, as it will not be displayed again.
 
-![Power Scripts for Jira Cloud JSON escape character demonstration](/cms_trial/assets/0514a0cb-5164-432c-a64f-0a1c2e64f468.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JSON escape character demonstration
 
 ### Authenticating your API calls
 
@@ -231,7 +236,8 @@ If you want to revoke a token that is accidentally shared or compromised:
 
 - Navigate to the *SIL Wehooks Configuration* page and click the **Expire tokens** icon for the selected webhook. This will immediately revoke all existing tokens for all HTTP methods for this webhook, requiring new tokens to be generated for any further access.
 
-![Power Scripts for Jira Cloud JSON quotes demonstration](/cms_trial/assets/cd6d360b-d1ac-4dd1-b564-e2a2528e8a28.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JSON quotes demonstration
 
 ---
 

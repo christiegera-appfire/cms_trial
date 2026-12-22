@@ -20,14 +20,20 @@ This page provides an example to enforce user-defined styles in columns. For thi
 
 ### Parameters set in the macro editor
 
-![Advanced Tables Table Plus macro settings for column styles](/cms_trial/assets/0fe6e6f4-fabb-46aa-98ad-20b21fba61fb.png)![Specify the column Styles ](/cms_trial/assets/d3727d41-6bc2-4b9c-b940-99d9dfc7bb18.png)
+Image — asset pipeline pending  
+Advanced Tables Table Plus macro settings for column styles
+
+Image — asset pipeline pending  
+Specify the column Styles
 
 ### Example result
 
 When the *Apply Column styles to data column cells* is disabled, certain styles like padding and text color are not applied due to the existing default Confluence styles as shown:
 
-![Advanced Tables table before userdefined column styles](/cms_trial/assets/cb564c0b-c2e3-4a68-a852-7d5e635075b5.png)
+Image — asset pipeline pending  
+Advanced Tables table before userdefined column styles
 
 When the *Apply Column styles to data column cells* is enabled, the table is displayed with all the specified styles after overriding the default Confluence styles as shown:
 
-![Advanced Tables table after userdefined column styles persist](/cms_trial/assets/a71edcdd-102f-4444-a71f-bad628b6bd9c.png)
+Image — asset pipeline pending  
+Advanced Tables table after userdefined column styles persist

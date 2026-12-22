@@ -28,7 +28,8 @@ Verify that your Jira instance has a group that includes all team members who ar
    2. When viewing the Workflow in **Text** view, click the name of the Transition then select the **Condition** tab. Click **Add condition** at the top of the list of existing post functions.
    3. Select ***User Condition (JMWE app)*** from the list of conditions and click **Add**.
 
-![JMWE for Jira Cloud transition editing for project lead and product owner restrictions](/cms_trial/assets/9e876fb1-2ab0-4828-a31d-89473cb81f3b.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud transition editing for project lead and product owner restrictions
 
 ### 3. Configure the condition
 
@@ -46,7 +47,8 @@ Set the following configurations (Figure 2, right):
 
 **Note:** When adding Conditions to a Jira Workflow, there is a native configuration for ‘**All of the following conditions’** or ‘**Any of the following conditions’**. You should set this as needed for your workflow.
 
-![JMWE for Jira Cloud condition configuration for rolebased issue closing permissions](/cms_trial/assets/d5050085-606d-427b-be50-a34482d06647.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud condition configuration for rolebased issue closing permissions
 
 ### 4. Repeat as needed
 

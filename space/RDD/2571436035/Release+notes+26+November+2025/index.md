@@ -15,7 +15,8 @@ This change does not affect public links, which use a different format.
 
 When a user tries to access a dashboard with an old-format URL, the link migration message displays, with links to go directly to the dashboard and to copy the new URL and manually update it.
 
-![The link migration tool as described on this page.](/cms_trial/assets/22892010-7dd4-4ff9-9c9b-25c52ae20557.png)
+Image — asset pipeline pending  
+The link migration tool as described on this page.
 
 To manually update the internal link:
 
@@ -24,7 +25,8 @@ To manually update the internal link:
 3. Click **Share Dashboard**.
 4. Paste the URL in the **Internal Link** field.
 
-   ![The Share Dashboard internal link input field.](/cms_trial/assets/6f11ba69-44c2-42f4-a9ee-bf7d1eee7a8f.png)
+   Image — asset pipeline pending  
+   The Share Dashboard internal link input field.
 
 ---
 

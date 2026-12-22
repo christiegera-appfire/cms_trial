@@ -24,15 +24,18 @@ The Connector doesn't natively capture the Salesforce user who clicks the button
 
    - **Trigger** **the Flow When**: **A record is updated**
 
-     ![A record is updated option](/cms_trial/assets/f5092ce0-86bc-42ca-b5d9-f06b7ae29af6.png)
+     Image — asset pipeline pending  
+     A record is updated option
 4. Click the **Plus** ( + ) icon to add a new element.
 
-   ![Add element](/cms_trial/assets/93df0fe1-5bc8-42df-9647-a0379c628865.png)
+   Image — asset pipeline pending  
+   Add element
 5. Select **Update Related Records** and set this element as follows:
 
    1. For **How to Find Records to Update and Set Their Values** select the **Use the case record that triggered the flow** option.
 
-      ![Use the case record that triggered the flow option.](/cms_trial/assets/4038d507-3318-4578-a2b6-5536dd09f97d.png)
+      Image — asset pipeline pending  
+      Use the case record that triggered the flow option.
    2. For **Field**, select the text field you created in Step 1,
    3. For **Value**, paste the following value `{!$Record.Current_User_Email__c}` . This approach follows the methodology outlined in the [Changing Reporter/Assignee using Case Owner email](/cms_trial/space/CSFJIRA/3091400759/Changing+Reporter%2FAssignee+using+Case+Owner+email/) article.
 6. Click **Activate** to enable the Flow.

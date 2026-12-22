@@ -57,13 +57,15 @@ See [Assets Custom Charts](/cms_trial/space/RDD/3294855178/Assets+Custom+Charts/
 
 You can now customize the variable label in the Formula Cards gadget. Instead of default labels, such as `a` or `b`, custom variables let you define your own labels to reference when writing a formula expression, for example, `donework-updatedrecently =`.
 
-![DH-Formula-Cards-variables.png](/cms_trial/assets/63ee9f66-065f-4d71-bbba-cfaf6a3bad5a.png)
+Image — asset pipeline pending  
+DH-Formula-Cards-variables.png
 
 ### Transition Time From Status to Status
 
 We added an option to the Transition Time From Status to Status to better support migrations of the Time to Next Status report from Dataplane Reports. The gadget now includes a Direct transition only option that counts only transitions that move directly between the selected statuses, ignoring any intermediate statuses.
 
-![DH-direct-transitions-only.png](/cms_trial/assets/7450162b-445a-4535-9da1-92b6022444bb.png)
+Image — asset pipeline pending  
+DH-direct-transitions-only.png
 
 ---
 

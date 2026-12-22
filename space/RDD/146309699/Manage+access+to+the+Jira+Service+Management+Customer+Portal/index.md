@@ -10,7 +10,8 @@ Dashboard Hub lets your administrator share specific reporting dashboards throug
 
 Go to **Dashboard Hub** > **App Settings** > **Global Access Restrictions**. Turn on **Restrict Access to the Customer Portal**.
 
-![The Restrict Access to the Customer Portal option turned on in Global Settings](/cms_trial/assets/2776d7de-d34d-476b-8b49-2161629bea69.png)
+Image — asset pipeline pending  
+The Restrict Access to the Customer Portal option turned on in Global Settings
 
 Admins can then add customers and organizations to view dashboards through the JSM Customer Portal. Customer portal users can’t be granted Edit permissions. In the next section, we’ll explain how to grant access to dashboards JSM Customer Portal users.
 
@@ -33,17 +34,20 @@ To open Dashboard Settings from a dashboard, select **More actions** (**…**) >
 
 You can create a single dashboard for all your organizations (for example, to showcase your public roadmap or work in progress) and use **Allow any organization**.
 
-![The Allow any organization option selected in the Customer Portal panel in dashboard settings.](/cms_trial/assets/97e9ed2b-6169-40b8-9336-84bbd975a86f.png)
+Image — asset pipeline pending  
+The Allow any organization option selected in the Customer Portal panel in dashboard settings.
 
 Jira users won’t appear here, just users of your Customer Portal and organizations. Select the ones you’d like to provide access to.
 
-![The dashboard settings dialog lists groups, organizations, projects, and users with access, including Iris Foster as a user.](/cms_trial/assets/397c6b0d-0a12-4f1b-90a3-47b026e50d13.png)
+Image — asset pipeline pending  
+The dashboard settings dialog lists groups, organizations, projects, and users with access, including Iris Foster as a user.
 
 ## Content filtering of shared dashboards
 
 Enable content filtering to limit the dashboard's content to the viewer's specific organization.
 
-![DH-enable content filtering.png](/cms_trial/assets/04f639dd-ca03-4463-aaf3-3df91a15e07e.png)
+Image — asset pipeline pending  
+DH-enable content filtering.png
 
 Even if the viewer has access to this dashboard, the content displayed will be limited to issues/tickets belonging to their organization.
 
@@ -64,11 +68,13 @@ It means that the content has been filtered.
 
 When the customer accesses to the portal, a new **Dashboard Hub** option appears in the menu.
 
-![The Dashboard Hub option in the user menu of a customer portal.](/cms_trial/assets/8afb73c0-d5f9-47f1-bcf8-ad86424bbede.png)
+Image — asset pipeline pending  
+The Dashboard Hub option in the user menu of a customer portal.
 
 This option redirects the customer to a window with all the dashboards to which this customer has been granted access.
 
-![Example dashboards available to a customer in the customer portal.](/cms_trial/assets/0ac748f8-9641-4079-9714-ef270660bf68.png)
+Image — asset pipeline pending  
+Example dashboards available to a customer in the customer portal.
 
 ## See also
 

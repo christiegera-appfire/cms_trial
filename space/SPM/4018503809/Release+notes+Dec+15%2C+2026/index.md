@@ -14,13 +14,15 @@ This page outlines the updates included in the latest release of BigPicture.
 
 The [Data Quality](/cms_trial/space/SPM/4014211402/Data+quality+(Infobar)/) scanner helps you identify scheduling conflicts, dependency issues, and incomplete work item data directly in the Gantt module. It helps maintain accurate schedules, prevent delays, and improve delivery predictability.
 
-![Data quality tab in the Gantt module.](/cms_trial/assets/b9c02fe1-a3de-46cb-82b9-f657c8fd8ea7.png)
+Image — asset pipeline pending  
+Data quality tab in the Gantt module.
 
 ## OKR report in the Reports module BigPicture Advanced
 
 The new [OKR report](/cms_trial/space/SPM/3881566462/OKR+report/) available in the Reports module provides an overview of Objectives and Key Results (OKRs) within a selected box, helping you monitor progress and identify areas that need attention.
 
-![Screenshot of the OKR report in the Reports module.](/cms_trial/assets/ba8b47cd-e21c-4d1f-ba29-4487b31855db.png)
+Image — asset pipeline pending  
+Screenshot of the OKR report in the Reports module.
 
 Watch the video to learn more.
 
@@ -82,7 +84,8 @@ Enable the[**Include all children recurringly**](/cms_trial/space/SPM/1918765868
 
 For example, if your selected Jira filter returns only epics, enabling this option also includes all their child work items, including nested sub-items.
 
-![Screenshot of the Include all children recurringly option.](/cms_trial/assets/2b8413c7-d9fd-4df6-8127-dd4a382adf42.png)
+Image — asset pipeline pending  
+Screenshot of the Include all children recurringly option.
 
 ## Time spent breakdown by contributor ROLLING OUT
 
@@ -96,7 +99,8 @@ You can now see how much time each person logged on a work item, regardless of w
 
 In-module permissions are now available under **Administration** > **Security** > **OKR module permissions**.
 
-![Screenshot of the OKR in-module permissions tab.](/cms_trial/assets/204eb1ed-bf79-4683-8d5b-e71a99ed80de.png)
+Image — asset pipeline pending  
+Screenshot of the OKR in-module permissions tab.
 
 Access to the OKR module is based on:
 
@@ -155,13 +159,15 @@ See you in the next video!
 
 When using the [**Link to box**](/cms_trial/space/SPM/1918834116/Link+OKR+to+box/) button, you can select individual parent OKRs from the context menu or select a parent OKR and all of its child OKRs.
 
-![The Manage connected OKRs modal with a list of available OKRs.](/cms_trial/assets/752fc98d-08b5-4485-bd2c-9b9be9d1c309.png)
+Image — asset pipeline pending  
+The Manage connected OKRs modal with a list of available OKRs.
 
 ### OKR activity tracking
 
 The [**Activity**](/cms_trial/space/SPM/1918536390/OKR+details+page/) section provides a chronological history of changes to your OKRs, including manual and automated status and progress updates. It also tracks changes to OKR fields, linked boxes, and linked work items, as well as posted progress updates.
 
-![Screenshot of the Activity section in the OKR module.](/cms_trial/assets/d034bf3e-4f44-469c-a415-d8436a2077d8.png)
+Image — asset pipeline pending  
+Screenshot of the Activity section in the OKR module.
 
 ## Jira Teams integration restored
 
@@ -171,7 +177,8 @@ The [Create teams based on Jira teams](/cms_trial/space/SPM/1918801541/Create+te
 
 The [workload contouring](/cms_trial/space/SPM/1918767273/Workload+contouring/) aggregation matches the Resource’s module timeline aggregation (daily, weekly, monthly, etc.).
 
-![Screenshot of the Workload contouring aggregation.](/cms_trial/assets/3be1997e-912a-4d03-8211-e08ef5b5ba75.png)
+Image — asset pipeline pending  
+Screenshot of the Workload contouring aggregation.
 
 ---
 

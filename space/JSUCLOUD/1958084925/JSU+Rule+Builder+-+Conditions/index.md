@@ -32,7 +32,8 @@ The rule builder is the same whether you use the old workflow editor or the new 
 7. To add an optional note to help with workflow management, click the **Add note** icon next to the branch header on the left side of the rule builder.
 8. Click **Add** at the bottom of the page to save the rule.
 
-   ![Screenshot of the JSU Rule Builder - Conditions as described on this page.](/cms_trial/assets/7c08bbf2-e3bc-4a93-b9bf-85e3f4d1f97c.png)
+   Image — asset pipeline pending  
+   Screenshot of the JSU Rule Builder - Conditions as described on this page.
 
 ### Condition expressions
 
@@ -42,7 +43,8 @@ By default, a condition is set to `IS`, which means the statement must be true f
 
 Atlassian considers some conditions expensive when they require large amounts of data to be checked. For example, User in group might involve checking against thousands of users and multiple groups. The additional resource needed for these checks can slow down the system. Atlassian limits expensive operations to 10 per rule. Expensive operations are indicated in the app with a brain icon.
 
-![User in group condition showing the expensive operation icon.](/cms_trial/assets/f5b3df55-f54e-4c23-8a19-9ec86a0a49ff.png)
+Image — asset pipeline pending  
+User in group condition showing the expensive operation icon.
 
 Refer to Atlassian’s [developer documentation](https://developer.atlassian.com/cloud/jira/software/jira-expressions/#restrictions) to learn more about how they identify expensive operations.
 
@@ -55,7 +57,8 @@ You can use the rule builder to build complex rules to meet a variety of use cas
 You can add multiple conditions under a single IF block using different expressions. For example, you can create a condition that checks if a user is in a selected group and then another to check that the parent work item is a particular status using the `AND` expression.  
 JSU checks both conditions before moving to the next check. In the example below, the user must be in the Approvers group, and the Parent work item (issue) must be in the approved status for the check to pass.
 
-![JSU-CV showing multiple conditions.](/cms_trial/assets/e21f70d7-5a2b-4eaa-b17a-1dfd4a94ea5f.png)
+Image — asset pipeline pending  
+JSU-CV showing multiple conditions.
 
 ### Add duplicate conditions
 

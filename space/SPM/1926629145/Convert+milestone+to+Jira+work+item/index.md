@@ -14,7 +14,8 @@ In the Gantt module, you can convert a milestone to a Jira issue (and a [Jira is
 1. Right-click a milestone or a diamond on the timeline to prompt the context menu.
 2. Select **Convert to Jira issue**.
 
-![A menu for converting a milestone to Jira issue.](/cms_trial/assets/2a7928c6-b0e7-402b-a642-8993c199def1.png)
+Image — asset pipeline pending  
+A menu for converting a milestone to Jira issue.
 
 1. On the **Convert Basic task to Jira issue** screen:
 
@@ -29,7 +30,8 @@ In the Gantt module, you can convert a milestone to a Jira issue (and a [Jira is
 1. Select a milestone or a diamond on the timeline to highlight it and prompt the editor slider.
 2. From the editor slider, select **More actions** (**…**) > **Convert to Jira issue**.
 
-![A menu for converting a milestone to Jira issue.](/cms_trial/assets/65c6eb27-363c-444c-8a55-1ab6a4a49934.png)
+Image — asset pipeline pending  
+A menu for converting a milestone to Jira issue.
 
 1. On the **Convert Basic task to Jira issue** screen:
 
@@ -53,14 +55,16 @@ In the Gantt module, you can convert a milestone to a Jira work item (and a [Jir
 1. Right-click a milestone or a diamond on the timeline to prompt the context menu.
 2. Select **Convert to Jira issue**.
 
-   ![Screenshot of the Convert to Jira issue option.](/cms_trial/assets/1b0aff13-6bd1-43bc-8477-162bb16a504a.png)
+   Image — asset pipeline pending  
+   Screenshot of the Convert to Jira issue option.
 3. On the **Convert BigPicture task to Jira issue** screen:
 
    1. select Jira space from the dropdown
    2. select Jira work item type from the dropdown
 4. Click **Next**.
 
-   ![Screenshot of the Convert BigPicture task to Jira issue window.](/cms_trial/assets/bd58ab1a-d776-4e22-b410-9069161ed33e.png)
+   Image — asset pipeline pending  
+   Screenshot of the Convert BigPicture task to Jira issue window.
 5. Provide Jira work item details.
 6. Click **Create** to finish the process.
 
@@ -69,7 +73,8 @@ In the Gantt module, you can convert a milestone to a Jira work item (and a [Jir
 1. Select a milestone or a diamond on the timeline to highlight it and prompt the editor slider.
 2. From the editor slider, select **More actions** (**…**) > **Convert to Jira issue**.
 
-   ![Screenshot of the Editor slider with the More actions menu button highlighted in the Gantt module.](/cms_trial/assets/29879e07-e82a-43f9-9ebf-af906c60b42b.png)
+   Image — asset pipeline pending  
+   Screenshot of the Editor slider with the More actions menu button highlighted in the Gantt module.
 
 1. On the **Convert BigPicture task to Jira issue** screen:
 

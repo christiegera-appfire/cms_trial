@@ -1,6 +1,7 @@
 # 7pace Timetracker to Jira synchronization
 
-![7pace-to-jira-sync.png](/cms_trial/assets/bd18fee3-2a96-4827-b759-108dc2161274.png)
+Image — asset pipeline pending  
+7pace-to-jira-sync.png
 
 The Jira synchronization settings allow administrators to control whether time logged within 7pace Timetracker automatically exports to Jira worklogs.
 

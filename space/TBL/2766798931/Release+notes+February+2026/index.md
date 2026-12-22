@@ -30,13 +30,16 @@ To upgrade the app to the Forge Remote version, you need administrative privileg
 4. From the **Connected apps** page, you can view, update, configure, and uninstall installed apps.
 5. The Advanced Tables for Confluence app displays an **Update** label. Click **View app details**.
 
-   ![Advanced Tables connected app details page for Advanced Tables for Confluence](/cms_trial/assets/7653eb53-006e-40c0-a49b-6558ddb8fcf0.jpg)
+   Image — asset pipeline pending  
+   Advanced Tables connected app details page for Advanced Tables for Confluence
 6. To upgrade the app, click **Update**.
 
-   ![Advanced Tables app update screen in Confluence administration](/cms_trial/assets/b5bdef6b-7936-447a-8fc7-8058c8245ad9.png)
+   Image — asset pipeline pending  
+   Advanced Tables app update screen in Confluence administration
 7. The *Confirm app update* dialog opens. Click **Update**.
 
-   ![Advanced Tables confirm app update dialog](/cms_trial/assets/1d62ae15-7ebc-4b22-8f1e-445af89c4388.png)
+   Image — asset pipeline pending  
+   Advanced Tables confirm app update dialog
 
 - **Do not access the app** in the cloud **until the upgrade is complete and a few minutes have passed** to allow the cloud processing to finish.
 - Take a look at the Atlassian article [Data recovery for apps with hosted storage](https://developer.atlassian.com/platform/forge/runtime-reference/storage-api/#data-recovery-for-apps-with-hosted-storage). If you have any questions, contact our [support team](https://appf.re/support).
@@ -56,11 +59,13 @@ After migration to Forge remote, the Advanced Tables for Confluence macros inclu
 - The **Table Plus macro** editor now opens in a dialog box, providing a more streamlined experience.
 - The macro parameter configuration remains unchanged.
 
-![Advanced Tables Table Plus macro configuration in Forge editor](/cms_trial/assets/bdfed39d-53b8-4c02-b60d-8f8f841f8924.jpg)
+Image — asset pipeline pending  
+Advanced Tables Table Plus macro configuration in Forge editor
 
 Previously, the Table Plus macro legacy editor appeared as a right-hand panel on the Confluence page.
 
-![Advanced Tables Table Plus macro configuration in legacy editor](/cms_trial/assets/1523a068-f109-453d-895d-b4215df1e8ba.jpg)
+Image — asset pipeline pending  
+Advanced Tables Table Plus macro configuration in legacy editor
 
 ---
 
@@ -68,11 +73,13 @@ Previously, the Table Plus macro legacy editor appeared as a right-hand panel on
 
 The **CSV macro** editor opens in a dialog, just like the legacy editor, with minor CSS improvements.
 
-![Advanced Tables CSV macro editor in Forge remote](/cms_trial/assets/1cb12dd5-ea43-4953-8f1a-f51e59d87d0c.jpg)
+Image — asset pipeline pending  
+Advanced Tables CSV macro editor in Forge remote
 
 CSV macro legacy editor
 
-![Advanced Tables CSV macro configuration in legacy editor](/cms_trial/assets/625992ad-0c1b-4573-b48c-3122ec060724.jpg)
+Image — asset pipeline pending  
+Advanced Tables CSV macro configuration in legacy editor
 
 ---
 
@@ -80,11 +87,13 @@ CSV macro legacy editor
 
 The **JSON macro** editor opens in a dialog, just like the legacy editor, with minor CSS improvements.
 
-![Advanced Tables JSON macro editor in Forge remote](/cms_trial/assets/da1e157e-f2f6-4561-9990-2ae8c78a1a7d.jpg)
+Image — asset pipeline pending  
+Advanced Tables JSON macro editor in Forge remote
 
 JSON macro legacy editor
 
-![Advanced Tables JSON macro configuration in legacy editor](/cms_trial/assets/e392273e-5be8-4166-8e84-79a4f8d8fe77.jpg)
+Image — asset pipeline pending  
+Advanced Tables JSON macro configuration in legacy editor
 
 ---
 
@@ -93,11 +102,13 @@ JSON macro legacy editor
 - The **Attachment Table macro** editor now opens in a dialog box, providing a more streamlined experience.
 - The macro parameter configuration remains unchanged.
 
-![Advanced Tables Attachment Table macro configuration in Forge editor](/cms_trial/assets/8363bf19-4ba7-4dd5-a325-1639bd99bcdd.jpg)
+Image — asset pipeline pending  
+Advanced Tables Attachment Table macro configuration in Forge editor
 
 Attachment Table macro legacy editor
 
-![Advanced Tables Attachment Table macro configuration in legacy editor](/cms_trial/assets/dc4af260-1bfc-41c3-9b5d-19002fa64c8b.jpg)
+Image — asset pipeline pending  
+Advanced Tables Attachment Table macro configuration in legacy editor
 
 ---
 
@@ -106,11 +117,13 @@ Attachment Table macro legacy editor
 - The Advanced Table Viewer macro editor now opens as a full-screen overlay on the Confluence page; previously, it opened as a full-screen dialog.
 - You can still switch to Full-screen view from the Confluence page **view** mode; previously, it was available in both **view** and **edit** mode.
 
-![Advanced Tables Advanced Table Viewer in old editor](/cms_trial/assets/d3eb141a-03f2-44c3-99a5-8a4bc8854c01.jpg)
+Image — asset pipeline pending  
+Advanced Tables Advanced Table Viewer in old editor
 
 Previously, the editor opened a full-screen dialog.
 
-![Advanced Tables Advanced Table Viewer macro in old editor](/cms_trial/assets/4c1ffae0-bf65-4c2b-a7ff-66ba178871df.jpg)
+Image — asset pipeline pending  
+Advanced Tables Advanced Table Viewer macro in old editor
 
 ---
 

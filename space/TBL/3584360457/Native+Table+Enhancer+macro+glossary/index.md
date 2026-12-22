@@ -11,7 +11,8 @@ This page provides definitions for key terms used in the Native Table Enhancer m
 
   - With configuration changes: *Changes appear on the published page after save and publish*.
 
-    ![NTE_setup mode.png](/cms_trial/assets/cd6a15bf-11ea-4727-9abf-27e5e404be8d.png)
+    Image — asset pipeline pending  
+    NTE\_setup mode.png
 
 [Unmapped macro: refined-tab — no content to fall back on]
 
@@ -32,10 +33,12 @@ The **Full screen** feature lets you view the macro with the table data and all 
 - It maximizes data visibility and minimizes distractions, allowing you to focus on data analysis and work more efficiently.
 - You can switch to **Full screen** view from the Confluence page view mode. To view the data in full screen, click **Full screen**.
 
-  ![NTE_Page View mode.png](/cms_trial/assets/d23c9676-8aa5-4816-9082-9e9d61eff73e.png)
+  Image — asset pipeline pending  
+  NTE\_Page View mode.png
 - The full screen view displays the contextual message:
 
   - *View mode. You are now viewing the table.*
 - You can interact with your data, but cannot save changes while in full screen view. To exit the **Full screen** view, click **Close**.
 
-  ![NTE_Full screen_close.png](/cms_trial/assets/7e5832b9-384f-4e5b-9be8-40c44db4d67d.png)
+  Image — asset pipeline pending  
+  NTE\_Full screen\_close.png

@@ -16,7 +16,8 @@ To get more context for the items matching your search, adjust the settings to s
 
 Note: **Show filtered items descendants** is unchecked by default.
 
-![Strategic area - show descendants.mov](/cms_trial/assets/67d6525a-c8e2-4b48-83e8-b62bb5449747.mov)
+Image — asset pipeline pending  
+Strategic area - show descendants.mov
 
 ---
 

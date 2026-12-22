@@ -39,7 +39,8 @@ A workflow post-function that sets the value(s) of a selected field to the valu
 5. Select `Copy field value from linked issues` from the list of post-functions.
 6. Click on `Add` to add the post-function on the transition.
 
-   ![JMWE for Jira Cloud workflow transition function for copying linked issue field values](/cms_trial/assets/250489f8-e740-4a92-b47a-d08750aa6c0d.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud workflow transition function for copying linked issue field values
 7. Select the field from the `Field` drop-down.
 8. Select the destination field from the `Destination field` drop-down. See below for information on this option.
 9. Select the link from the `Issue Link Type` drop-down.

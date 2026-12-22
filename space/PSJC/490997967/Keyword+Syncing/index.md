@@ -4,14 +4,16 @@
 
 When you first decide to use the JQL feature, you must trigger an initial synchronization. First, you need to decide what to index: projects, project categories, or the global level. It’s recommended to index only what you need, so you may want to add projects and project categories to meet your needs:
 
-![Power Scripts for Jira Cloud JQL project configuration dialog](/cms_trial/assets/77e09cfc-0805-4eb2-b05f-47ba93cfc425.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL project configuration dialog
 
 After defining what to index, click **Save & Synchronize**.  
 If you need to synchronize the entire Jira instance, ensure that you don't have any projects or project categories added, then click **Synchronize**.
 
 After beginning the synchronization, the progress bar under **Synchronize** will display the synchronization completion percentage and the number of process issues, relative to the total number of issues to be indexed.
 
-![Power Scripts for Jira Cloud JQL keyword synchronization interface](/cms_trial/assets/9eb6a4a0-83c4-4fc4-9eb4-53b35e0aea1a.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL keyword synchronization interface
 
 Depending on the number of issues and the complexity of your search scripts, synchronization may take some time.
 
@@ -30,7 +32,8 @@ Since a JQL keyword is metadata for an issue that has been evaluated and saved 
 
 For example, the issue link keywords will be updated when an issue link creation/update event is triggered. Power Scripts attempts to keep the keywords up to date; however, keep in mind that Jira and Power Scripts are separate products with a network in between.
 
-![Power Scripts for Jira Cloud keyword sync status display](/cms_trial/assets/286aa382-44d6-4ad8-9240-24d481693736.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud keyword sync status display
 
 ## Manual Synchronization
 

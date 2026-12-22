@@ -1,12 +1,14 @@
 # Jira Misc Workflow Extensions for Jira Cloud
 
-![JMWE for Jira Cloud logo and branding display for product identification](/cms_trial/assets/c015b045-e2f5-4f51-9f4c-6738fd69a820.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud logo and branding display for product identification
 
 [Search our docs →](/cms_trial/search/)
 
 [Switch to JMWE for Jira Data Center](78053508)
 
-![JMWE for Jira Cloud hero graphic illustrating workflow growth and enhancement features](/cms_trial/assets/3040ad63-f277-4ced-ad28-23c3ccad3950.svg)
+Image — asset pipeline pending  
+JMWE for Jira Cloud hero graphic illustrating workflow growth and enhancement features
 
 ## Powerful, all-in-one Jira automation app to customize and expand your workflows
 

@@ -12,15 +12,18 @@ A game can be created in only two steps:
 
 **Step 1: Create the game**
 
-![contentId-9568521](/cms_trial/assets/895c7a2a-356f-49d6-a8ee-23e7a3a972b1.png)
+Image — asset pipeline pending  
+contentId-9568521
 
 **Step 2: Select the issues**
 
-![Screenshot 2024-11-05 at 21.58.46.png](/cms_trial/assets/b3fe89e2-f326-4818-a48a-5fc4492217ef.png)
+Image — asset pipeline pending  
+Screenshot 2024-11-05 at 21.58.46.png
 
 **Step 3: Start the game!**
 
-![image-20241105-190029.png](/cms_trial/assets/3a9586bd-f80a-46e5-aa67-2e581ca0876c.png)
+Image — asset pipeline pending  
+image-20241105-190029.png
 
 ---
 
@@ -42,7 +45,8 @@ In Planning Poker for Jira, you have several options on your card deck, includin
 
 Planning Poker games are not tied to specific Jira projects or boards; they are available to everyone within the entire instance. They can be either **Public** or **Private**. By default, each game is public, but you can toggle **Private game** to hide the game from the list.
 
-![image-20240728-220126.png](/cms_trial/assets/468a4440-730f-4db8-b125-cf4fdf32cc81.png)
+Image — asset pipeline pending  
+image-20240728-220126.png
 
 - **Public** – provides unrestricted game access. Every Jira Software user can access a public session and update its configuration and participants list, including the roles. However, Jira restrictions still apply, meaning that users without access to the specific project, board, or issue will not be able to see restricted data. Nonetheless, they can still join and modify a public estimation session in Planning Poker.
 - **Private** – restricts session access. Private games can be seen and accessed only by invited Estimators and Spectators. They can join it via email invitation.
@@ -56,13 +60,16 @@ Following Jira architecture and Scrum plot, Planning Poker divides users into di
 - **Administrator –** The user with all the rights of the player and the spectator roles, combined with vast privileges to control the game. The admin is responsible for configuring the game options and editing its backlog. The user who started the game becomes its administrator initially and is considered a participant in the game.   
   More admins can be added at any time during the game by clicking **Edit game** and adding the names of the administrators:
 
-![image-20240728-220621.png](/cms_trial/assets/63944a4e-0932-4bb5-9471-e262f30135d6.png)
+Image — asset pipeline pending  
+image-20240728-220621.png
 
-![Screenshot 2024-07-29 at 01.07.36.png](/cms_trial/assets/abcb8d88-b0d8-4332-96f2-8bd16a9d61b4.png)
+Image — asset pipeline pending  
+Screenshot 2024-07-29 at 01.07.36.png
 
 The admin can become a spectator by clicking **Switch to spectator** anytime during the course of the round, and once the admin returns, regains all administrative rights. The admin can also change a player's role from spectator to estimator, and vice versa..
 
-![Screenshot 2024-07-29 at 01.08.55.png](/cms_trial/assets/a8099c9c-c3c1-40bc-ad8e-44e9584417b0.png)
+Image — asset pipeline pending  
+Screenshot 2024-07-29 at 01.08.55.png
 
 - **Player –** This participant actively engages in each round's phases, primarily by strategically playing cards during the Voting phase to assess various issues. The player can become a spectator by clicking **Become spectator** anytime during the course of the round.
 - **Spectator –** A spectator is limited to watching the game unfold, with no active participation in the round phases. They cannot play cards to assess issues and are not counted as participants in the game. Users can start as spectators but switch to participants by clicking **Become estimator** at any time during the round.
@@ -89,7 +96,8 @@ Planning Poker games are available to everyone within the entire instance. To ac
 
 **Data center**
 
-![image-20240731-185348.png](/cms_trial/assets/b81fed2f-fa92-427d-9249-44ec671f50b3.png)
+Image — asset pipeline pending  
+image-20240731-185348.png
 
 For Data Center, you can search for a specific game, create a new game, share a game with others by copying the game URL (desktop only), or filter them based on their status or the creator's identity. Let’s look at the components in more detail:
 
@@ -107,7 +115,8 @@ For Data Center, you can search for a specific game, create a new game, share a 
 
 **Cloud**
 
-![image-20240728-221803.png](/cms_trial/assets/d9b4b8e1-5856-4a04-851e-f266b709e010.png)
+Image — asset pipeline pending  
+image-20240728-221803.png
 
 In Cloud, you can search for a specific game, create a new game, share a game with others by copying the game URL (desktop only), or filter them based on their status or the creator's identity. To join, simply click on the game’s title.
 

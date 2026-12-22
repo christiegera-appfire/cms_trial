@@ -32,7 +32,8 @@ You are viewing the documentation for **Jira Cloud**.
    3. For **Which Change?** select `Earliest`.
 9. Click **Save**.
 
-![Jira Misc Custom Fields (JMCF) Cloud first approver screen association](/cms_trial/assets/9b9ca55a-e934-4d9a-b354-e404fc26e86a.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud first approver screen association
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -52,4 +53,5 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog](/cms_trial/assets/1cb60ac6-6146-43e0-bcdc-fd54a97dd69f.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog

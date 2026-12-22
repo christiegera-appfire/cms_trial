@@ -1,6 +1,7 @@
 # 3.2.7 Release notes
 
-![Release Notes.png](/cms_trial/assets/481fbc4a-0c5e-47bf-8f61-4571cdb61827.png)
+Image — asset pipeline pending  
+Release Notes.png
 
 **Release date**: January 15, 2025
 

@@ -33,6 +33,7 @@ BA_createSingleCheckbox("cbx 2", true, false, false, "description for checkbox 2
 BA_createSingleCheckbox("cbx 3", true, true, false, "description for checkbox 3");
 ```
 
-![Power Scripts for Jira Cloud checkbox form component](/cms_trial/assets/87abacbe-bc9c-470d-b77d-114c8f0c4488.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud checkbox form component
 
 ## See also

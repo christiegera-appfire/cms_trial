@@ -1,6 +1,7 @@
 # Manage roles and permissions
 
-![TryItButton (2).png](/cms_trial/assets/f87a7b0c-d5fe-4fad-b84e-fc891df548dd.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 The Role Management settings enable administrators to configure which Jira users have access to 7pace Timetracker tools and what they can do within the tool.
 
@@ -22,7 +23,8 @@ To access the Role Management tool:
 2. Click **Settings** in the left-hand column.
 3. Click **Role Management**. The *Manage Roles* window opens (pictured, below).
 
-   ![Manage Roles dialog with roles displayed.](/cms_trial/assets/1bd8de22-e9b4-431f-8e37-632260e44079.png)
+   Image — asset pipeline pending  
+   Manage Roles dialog with roles displayed.
 
 The *Manage Roles* configurations are organized into four tiers each with different permissions within 7pace Timetracker. Hover over the **Help** icon to the right of each role to see the included permissions.
 
@@ -123,4 +125,5 @@ All changes save automatically.
 
 Changes to direct user assignments apply right away. Changes to Jira group membership can take some time to show up in 7pace Timetracker, including in approval reminders and manager lists. To apply group changes faster, click **Refresh cache to ensure permissions are up to date** on the *Manage Roles* page.
 
-![Manager Roles dialog with Refresh cache option highlighted.](/cms_trial/assets/b8dcbfb4-426b-4f8e-a3d2-ac58bc762fb3.png)
+Image — asset pipeline pending  
+Manager Roles dialog with Refresh cache option highlighted.

@@ -10,7 +10,8 @@ Learn how to fine-tune your instance for optimal performance, tailored to your u
 
 Navigate to “Manage apps” (only admins) and to “Global Settings” under the Dashboard Hub section. Change to the “Performance Options” tab and select the **Auto refresh time interval**.
 
-![Dashboard Hub auto refresh time interval setting](/cms_trial/assets/a8f78e6b-aa28-4d61-b7a3-6a8b4b9ef6b2.png)
+Image — asset pipeline pending  
+Dashboard Hub auto refresh time interval setting
 
 Improve the performance of your instance by disabling or increasing the time of the automatic data refresh. If you **disable auto refresh**, the data will still be updated when you reload the dashboard.
 

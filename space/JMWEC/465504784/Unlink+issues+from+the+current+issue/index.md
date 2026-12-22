@@ -8,7 +8,8 @@ When you add this post function to a transition and trigger it, the add-on check
 
 After adding, move the post function to the appropriate position according to [Placing post functions in a transition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=MWECS&title=Adding%20post%20functions%20to%20transitions&linkCreation=true&fromPageId=448497512) document.
 
-![Unlink Issues configuration screen](/cms_trial/assets/47044f5d-16b6-4602-a881-aed9ee25a658.png)
+Image — asset pipeline pending  
+Unlink Issues configuration screen
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 

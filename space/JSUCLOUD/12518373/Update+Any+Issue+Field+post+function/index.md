@@ -12,7 +12,8 @@ In addition to setting values to fields, the Update Any Issue Field post functi
 
 You must specify the field and the desired value. For example:
 
-![Example configuration of the JSU post function Update Any Issue Field](/cms_trial/assets/13652acd-c51a-4a63-a981-51f8c3ad3a25.png)
+Image — asset pipeline pending  
+Example configuration of the JSU post function Update Any Issue Field
 
 ## Precondition
 
@@ -30,7 +31,8 @@ The precondition setting is available on our post function configuration pages, 
 
 Most of JSU's workflow post functions have the option to define the scope of related issues. For example, instead of copying a field within an issue for a post function, you can copy it to a subtask.
 
-![A list of issue relation options in JSU post functions.](/cms_trial/assets/92eecb57-82a8-49eb-80ba-4a446b9ded7d.png)
+Image — asset pipeline pending  
+A list of issue relation options in JSU post functions.
 
 ## Types of issue relations
 
@@ -62,7 +64,8 @@ While we try to execute as many configurations as possible, you should keep some
 
 Perform As User is a configuration option in JSU post functions. It lets you choose the user who acts on the post function when it runs. When choosing a user account to run a post function, the specified user account must have the appropriate permissions to perform the actions, such as creating an issue or adding a comment.
 
-![The Perform as User options for JSU post functions.](/cms_trial/assets/c05cec1b-93f4-4c92-9248-e9e7df71ba36.png)
+Image — asset pipeline pending  
+The Perform as User options for JSU post functions.
 
 If JSU can’t impersonate the specified user, it executes the rule using the JSU Add-on user. This is displayed in the Execution Log as a success and includes a warning.
 
@@ -76,7 +79,8 @@ If you don't specify a different option, the transition on the related issue is 
 
 When the JSU Add-On User makes changes to issues, you can see the changes in the *Activity* section of the issue:
 
-![Jira issue history showing an automation was run as the JSU add-on user.](/cms_trial/assets/fd0be499-77d3-40b7-b614-4e9400e1db4e.png)
+Image — asset pipeline pending  
+Jira issue history showing an automation was run as the JSU add-on user.
 
 ### **Initiating User**
 

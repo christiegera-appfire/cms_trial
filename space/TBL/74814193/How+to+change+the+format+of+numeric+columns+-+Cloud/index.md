@@ -19,7 +19,8 @@ The formatting options listed on this page can be defined through the *Column ty
 
 ## Screenshot
 
-![Advanced Tables numeric column formatting settings](/cms_trial/assets/ed96a95b-0db9-46b9-af06-c63dc7c30092.jpg)
+Image — asset pipeline pending  
+Advanced Tables numeric column formatting settings
 
 ## Formatting options
 

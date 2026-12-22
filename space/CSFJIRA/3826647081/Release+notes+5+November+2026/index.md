@@ -18,7 +18,8 @@ This page outlines the updates included in the latest release of Connector for S
 
 Connector for Salesforce & Jira now checks Salesforce connection health on the Connections page. Administrators can identify connections with authentication problems, view available failure reasons, and see when each connection was last used, so they can reuse idle connections before they expire. Each connection is checked individually.
 
-![image-20261105-103640.png](/cms_trial/assets/6dacb376-7758-46ce-9158-8ad3f82c0cb6.png)
+Image — asset pipeline pending  
+image-20261105-103640.png
 
 ### Related articles
 

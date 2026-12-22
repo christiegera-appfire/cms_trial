@@ -10,7 +10,8 @@ You can define rules to filter which dashboard is shown to either all users or a
 
 Read more information in [Filter Rules: Display Dashboards by Redirecting Users and/or Groups](/cms_trial/space/RDD/146309478/Filter+Rules%3A+Display+Dashboards+by+Redirecting+Users+and%2For+Groups/).
 
-![Dashboard Hub Dashboard Hub for Confluence features dashboard preview](/cms_trial/assets/bcfba1bc-0976-4b4c-bd63-b4588eb135ac.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard Hub for Confluence features dashboard preview
 
 ## Confluence macros
 
@@ -21,7 +22,8 @@ A macro for Confluence that lets you insert a whole dashboard or an individual c
 - Enjoying the integration of metrics from several products: Confluence, Jira Work Management, Jira Software, Jira Service Management, Insight, Bitbucket, Opsgenie, StatusPage, Projectrak (by DEISER)…
 - Displaying animated slideshows
 
-![Dashboard Hub Dashboard Hub for Confluence features dashboard preview](/cms_trial/assets/5e9e9aaa-efe7-459c-873b-f710d6364d7e.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard Hub for Confluence features dashboard preview
 
 Read more information in [Dashboard macro for Confluence](/cms_trial/space/RDD/146309561/Dashboard+macro+for+Confluence/) and [Gadget macro for Confluence](/cms_trial/space/RDD/146309543/Gadget+macro+for+Confluence/).
 

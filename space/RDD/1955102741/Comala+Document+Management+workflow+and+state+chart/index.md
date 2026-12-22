@@ -29,7 +29,8 @@ To connect Confluence data to Dashboard Hub, you need to configure a REST API da
    4. **Password**: Paste the Atlassian API token you generated earlier.
 4. Click **Add**.
 
-   ![The Custom Report configuration page as described on this page.](/cms_trial/assets/663cc470-0795-44ec-9af6-e77e78680f85.png)
+   Image — asset pipeline pending  
+   The Custom Report configuration page as described on this page.
 
 ## How to use the Workflows and state chart report
 
@@ -45,7 +46,8 @@ To connect Confluence data to Dashboard Hub, you need to configure a REST API da
 7. (Optional) To customize the report layout, fields, chart type, or styling, click **Open Editor** then edit the parameters you want to change.
 8. When the report is ready to use, click **Add**. The report appears similar to the example below.
 
-   ![An example workflow and state chart.](/cms_trial/assets/3c195d4b-ad45-4bf1-a30f-ced9d0226452.png)
+   Image — asset pipeline pending  
+   An example workflow and state chart.
 
 See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) for a video walkthrough of how to customize your report.
 

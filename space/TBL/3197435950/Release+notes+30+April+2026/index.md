@@ -20,7 +20,8 @@ The Advanced Table Viewer macro now supports column grouping. You can group and 
 - Nest grouping across multiple columns, up to one less than the total number of columns.
 - For more information, refer to [Group columns with Advanced Table Viewer macro](/cms_trial/space/TBL/3211755580/Group+columns+with+Advanced+Table+Viewer+macro/).
 
-  ![Advanced Table Viewer showing grouped columns with expandable rows and a grouping icon in the column header.](/cms_trial/assets/8c33c8db-17df-4dde-9c5e-0b3aaa316e7a.jpg)
+  Image — asset pipeline pending  
+  Advanced Table Viewer showing grouped columns with expandable rows and a grouping icon in the column header.
 
 ### Pagination
 
@@ -30,7 +31,8 @@ The Advanced Table Viewer macro now includes pagination, enabling you to navigat
 - Navigate across pages using the previous, next, and direct page number controls.
 - Set the number of rows displayed per page using the **Rows per page** option.
 
-  ![Table with pagination controls showing row range, page numbers, and a Rows per page dropdown at the bottom.](/cms_trial/assets/4e426bf4-d4d1-42c7-85a8-a850db5104de.jpg)
+  Image — asset pipeline pending  
+  Table with pagination controls showing row range, page numbers, and a Rows per page dropdown at the bottom.
 
 ---
 
@@ -47,7 +49,8 @@ The Sum-up type feature now includes new calculation types in addition to the ex
 - **Count** - Counts the total number of non-empty cells in the column.
 - **Distinct** - Counts unique values only, ignoring duplicates and empty cells.
 
-![Advanced Table Viewer displaying column summary options including Sum, Average, Minimum, Maximum, Count, and Distinct.](/cms_trial/assets/5b61aaf8-07af-414d-9f0a-b3c41b5894ce.jpg)
+Image — asset pipeline pending  
+Advanced Table Viewer displaying column summary options including Sum, Average, Minimum, Maximum, Count, and Distinct.
 
 ---
 

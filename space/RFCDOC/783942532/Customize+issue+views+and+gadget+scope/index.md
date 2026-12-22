@@ -14,7 +14,8 @@ When you've worked through all the steps in this tutorial, you should have:
 - There are two Rich Filter Results gadgets with tabs available to display separate views, each showing a different set of issues.
 - A Rich Filter Controller gadget containing filters that can be used to filter the issues shown in both results gadgets.
 
-![Rich Filter Controller gadget with filters controlling issues displayed in results gadgets.](/cms_trial/assets/ed39ac25-d71c-46af-a9ed-f344e49193ca.png)
+Image — asset pipeline pending  
+Rich Filter Controller gadget with filters controlling issues displayed in results gadgets.
 
 ## Rich filter and dashboard basic setup
 
@@ -24,7 +25,8 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard in Jira (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the Two-column layout. It’s a default setting, but you can select it if required using the **Change layout** menu at the top of the dashboard.
 
-   ![Dashboard layout menu showing Two-column layout option for Rich Filters.](/cms_trial/assets/619070e0-89c5-4072-9617-915f3daab0f9.png)
+   Image — asset pipeline pending  
+   Dashboard layout menu showing Two-column layout option for Rich Filters.
 4. Add **Rich Filter Results** gadget to your dashboard and configure it based on your rich filter (Learn more about [creating a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/)).
 5. After saving your gadget's configuration, you can move it to the right-hand column of your dashboard by dragging and dropping it.
 6. Click **Done** to exit dashboard edit mode.
@@ -40,7 +42,8 @@ Let's create a more useful default view to show some issue details and who repor
 1. Go to your rich filter config screen.
 2. Select the **Views** tab and click **Create View** in the top-right corner.
 
-   ![Views tab in Rich Filter configuration with Create View button.](/cms_trial/assets/eba156df-f052-4f6f-8502-503f4ca81bab.png)
+   Image — asset pipeline pending  
+   Views tab in Rich Filter configuration with Create View button.
 3. In the resulting dialog box, enter `Requester` and click **Create**.
 4. In the resulting *Requester* view config screen:
 
@@ -51,7 +54,8 @@ Let's create a more useful default view to show some issue details and who repor
       3. Select the *Issue Type*option that appears to add it to the list.
    2. Add the columns *Key, Priority, Summary, Reporter, and Status* in the same way as above.
 
-      ![Custom view columns (Key, Priority, Summary, Reporter, Status) added to Rich Filter view.](/cms_trial/assets/60188f18-5235-470b-a86e-44b90a32df92.png)
+      Image — asset pipeline pending  
+      Custom view columns (Key, Priority, Summary, Reporter, Status) added to Rich Filter view.
 5. Click the **Views** tab to go back to the main views config screen, and you will find your Requester view available there (which is helpful if you want to edit it later on).
 6. To see your new view in your Rich Filter Results gadget, return to your dashboard and click the [*Optimized refresh*](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/) button in the controller.
 
@@ -63,7 +67,8 @@ Now, let's add a second view to allow you to look at Jira issues according to th
 2. Add another *Delivery* view with the columns *Issue Type, Key, Priority, Summary, Assignee, Status, and Resolution*.
 3. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). The Rich Filter Results gadget should now show a separate tab for each view — select them to move between the two.
 
-   ![Rich Filter Results gadget with tabs for separate views (Delivery and others).](/cms_trial/assets/6436c7bb-660a-4764-a907-09b66d30a33b.png)
+   Image — asset pipeline pending  
+   Rich Filter Results gadget with tabs for separate views (Delivery and others).
 
 ## Choose the views to display inside your gadget.
 
@@ -74,15 +79,18 @@ To configure this:
 1. Go to your dashboard and click the **Edit** button at the top-right corner if the dashboard is not already in edit mode.
 2. Go to your results gadget and select **Configure** from the **Menu** (▢) in the top-right corner.
 
-   ![Menu button on Rich Filter Results gadget with Configure option.](/cms_trial/assets/0b7c389e-6cdc-4cc1-937d-b097ad301237.png)
+   Image — asset pipeline pending  
+   Menu button on Rich Filter Results gadget with Configure option.
 3. In the *Views* section of the resulting gadget form, you'll see that **All views** are currently selected and are being shown.
 
-   ![Views section of gadget form showing All views selected in Rich Filters.](/cms_trial/assets/39b5a05a-1cc2-48eb-bcf8-1eaf705b4eba.png)
+   Image — asset pipeline pending  
+   Views section of gadget form showing All views selected in Rich Filters.
 4. To show only a subset, click the **Customize shown views** radio button.   
    This will cause an **Add a view** dropdown to appear. As with other dropdowns in rich filters, you can type in some text to filter the available options before selecting the ones you want.
 5. Select **Requester** from the dropdown and then **Delivery**. They will both appear in a vertical list.
 
-   ![Views dropdown selecting Requester and Delivery views to display.](/cms_trial/assets/5428c63b-9d02-4de7-ab10-853dc574db5e.png)
+   Image — asset pipeline pending  
+   Views dropdown selecting Requester and Delivery views to display.
 6. Try dragging and dropping the two views (you can also Tab to a view to focus it, press Space, and then use the up and down cursor keys to adjust its position). Change the order here to change the order in which the view tabs appear in the Rich Filter Results gadget.
 7. Click the trash can icon next to one of the views and **Submit**. You'll see that the gadget now only shows one single view with no tabs.
 8. Update the config form so the Rich Filter Results gadget shows both views again.
@@ -96,7 +104,8 @@ Rich filters provide an easier way to update your configuration information. In 
 
 This menu provides two very useful options for much quicker configuration:
 
-![Configure gadget](/cms_trial/assets/82f4a877-5e4e-4208-8a73-affa71cb65e7.png)
+Image — asset pipeline pending  
+Configure gadget
 
 - **Configure gadget**: Opens the config form for that gadget without entering dashboard edit mode.
 - **Open rich filter config***:* This opens the config screen for the rich filter the gadget is based on in a new tab.
@@ -117,15 +126,18 @@ You can set a working query on any rich filter gadget, except the Rich Filter Co
 2. Find the *Working query* field near the top. This is where your working query JQL goes.
 3. Enter "`resolution in (EMPTY, Fixed, Done)`." This JQL filtering condition will always be combined (ANDed) with the base JQL filter that feeds the gadget. This gadget will display only issues with no resolution or the resolution **Fixed** or **Done** (this is what we consider to mean "not canceled" in this example).
 
-   ![JQL filter field showing resolution condition for Rich Filter Results gadget.](/cms_trial/assets/5da6e8f0-c976-4ea1-9968-2cfc53e6d229.png)
+   Image — asset pipeline pending  
+   JQL filter field showing resolution condition for Rich Filter Results gadget.
 4. Click **Submit**.
 5. Rename the gadget to `Not canceled` so its purpose is easy to understand. Just click the name and start typing. Click the **Check** icon when ready.
 
-   ![Gadget name field being edited to Not canceled in Rich Filters.](/cms_trial/assets/0970f2be-6c88-45b6-967a-1fc042e68ffc.png)
+   Image — asset pipeline pending  
+   Gadget name field being edited to Not canceled in Rich Filters.
 
 The Rich Filter Results gadget will now show only the not canceled issues (i.e., issues with resolution either *EMPTY* (Unresolved) or *Fixed*or*Done*). You can check this by switching to the *Delivery* view and looking at the *Resolution* column.
 
-![Rich Filters for Jira Dashboards gadget displaying issues with Fixed or Done resolution status.](/cms_trial/assets/da892f8b-e4b1-4236-a866-8afcd1397326.png)
+Image — asset pipeline pending  
+Rich Filters for Jira Dashboards gadget displaying issues with Fixed or Done resolution status.
 
 We define canceled issues as issues with a non-empty resolution other than *Fixed* and *Done*. Depending on your Jira configuration, you might have different resolutions and conventions.
 
@@ -138,11 +150,13 @@ We define canceled issues as issues with a non-empty resolution other than *Fix
 5. Rename it to `Canceled`**.**
 6. Give it a different highlight color to stand out from the other one. The**Highlight color**options are available in dashboard edit mode, as shown below.
 
-![Dashboard edit mode showing highlight color options for a Rich Filter Results gadget.](/cms_trial/assets/6d9879c1-7bab-4911-9502-b2b6c8eefe04.png)
+Image — asset pipeline pending  
+Dashboard edit mode showing highlight color options for a Rich Filter Results gadget.
 
 You should end up with two Rich Filter Results gadgets that look like this:
 
-![Two Rich Filter Results gadgets side by side with different highlight colors on a dashboard.](/cms_trial/assets/2c3901a1-95dc-4f37-8cfc-f9a0beaa5777.png)
+Image — asset pipeline pending  
+Two Rich Filter Results gadgets side by side with different highlight colors on a dashboard.
 
 Rich Filters for Jira Dashboards also provides a dedicated feature for managing customized lists of issues specific to Rich Filter Results gadgets. This is called [Queues](/cms_trial/space/RFCDOC/783942406/Configure+queues/) and is covered elsewhere.
 
@@ -158,12 +172,14 @@ Let's freeze some columns in your *Delivery* view to see how this works:
 2. Click your **Delivery** view to open its configuration.
 3. Click the **Freeze** (▢) icon for the **Issue Type**, **Key,** and **Summary** columns to freeze them.
 
-   ![Rich Filters for Jira Dashboards gadget with Freeze icons visible in the Issue Type, Key, and Summary column headers.](/cms_trial/assets/f022a6f3-54af-4002-b45f-73dbaa97e468.png)
+   Image — asset pipeline pending  
+   Rich Filters for Jira Dashboards gadget with Freeze icons visible in the Issue Type, Key, and Summary column headers.
 4. Go back to your dashboard and click the **Optimized refresh** button in the controller to see the changes.
 
 Now, when you switch to the *Delivery* view in your *Rich Filter Results* gadget, start scrolling horizontally. You'll see that the **Issue Type**, **Key,** and **Summary** columns remain fixed on the left side while other columns scroll past them.
 
-![Rich Filter Results gadget scrolling horizontally with Issue Type, Key, and Summary columns frozen on the left.](/cms_trial/assets/9d25f96c-854c-4543-a852-c351d1c4d18d.gif)
+Image — asset pipeline pending  
+Rich Filter Results gadget scrolling horizontally with Issue Type, Key, and Summary columns frozen on the left.
 
 Freeze your most important columns to ensure users can always identify which issues they're looking at, even when exploring additional details in other columns.
 
@@ -182,7 +198,8 @@ If you use a rich filter from a previous tutorial, you may already have some fil
 
 Try applying some filters in the controller. You'll see that both Rich Filter Results gadgets update live to add these extra filtering criteria over the top of the working queries active in each one. **Controllers use the same rich filter to filter the information shown in all the gadgets.**
 
-![Rich Filters for Jira Dashboards controller gadget with filter options and two Rich Filter Results gadgets below it.](/cms_trial/assets/235c70af-d8eb-4f09-816d-42a645ee3c2a.png)
+Image — asset pipeline pending  
+Rich Filters for Jira Dashboards controller gadget with filter options and two Rich Filter Results gadgets below it.
 
 ## Next steps
 

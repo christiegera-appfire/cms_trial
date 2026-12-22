@@ -21,7 +21,8 @@ Clicking the Quick Start button will launch a new menu to create a new script fr
 - **File name** – this is the name you wish to give to the new file and is also required. We suggest using intuitive names and including the .sil extension in the file name (not mandatory).
 - **Snippet** - this is the bit of reusable code you wish to start writing the script with.
 
-![Power Scripts for Jira Cloud snippet settings interface](/cms_trial/assets/0f719ac0-8db7-4810-8a21-f8f793f59c33.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud snippet settings interface
 
 ## Inserting snippet code
 
@@ -29,10 +30,12 @@ If a script is already open, there will be two options in the menu bar for inser
 
 1. **Insert** - this menu contains the snippets specifically designed for syntax code, such as loops and conditional statements. See the Syntax Snippets section of the [Script Snippets Code](/cms_trial/space/PSJC/723320880/Script+Snippets+Code/) page for more information about these snippets.
 
-   ![Power Scripts for Jira Cloud script storage configuration interface](/cms_trial/assets/5419a8ba-9b04-452c-83ae-b6b00c4007f8.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud script storage configuration interface
 2. **Snippets** - this menu contains the functional code snippets, such as creating a new Jira issue. See the Functional Snippets section of the [Script Snippets Code](/cms_trial/space/PSJC/723320880/Script+Snippets+Code/) page below for more information about these snippets.
 
-   ![Power Scripts for Jira Cloud SIL configuration panel](/cms_trial/assets/28e49ee7-bcb8-4066-9ebb-2a90a3a63052.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud SIL configuration panel
 
 **Note:** The same snippets exist between these two menus, and the menu shown for creating a new file from a snippet.
 

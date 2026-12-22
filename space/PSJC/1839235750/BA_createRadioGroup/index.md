@@ -33,6 +33,7 @@ BA_createRadioGroup("radio 1", {"option 1", "option 2"}, "option 2", true, false
 BA_createRadioGroup("radio 2", {"option 1", "option 2"}, "", false, true, "select some options");
 ```
 
-![Power Scripts for Jira Cloud radio button group form component](/cms_trial/assets/7a53605a-ad2d-4293-9f6b-c8f1e81780fc.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud radio button group form component
 
 ## See also

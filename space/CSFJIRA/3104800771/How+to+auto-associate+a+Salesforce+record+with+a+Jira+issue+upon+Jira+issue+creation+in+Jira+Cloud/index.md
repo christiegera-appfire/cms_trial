@@ -36,7 +36,8 @@ Jira Automation allows us to automatically send a web request to edit the entity
    - **Change type**: `Any changes to the field value`
    - **For**: `Create issue`
 
-![Field value changed screen with Fields to monitor for changes, Change type and For fields](/cms_trial/assets/b00fe125-0374-417f-a598-3ea9456ff97c.png)
+Image — asset pipeline pending  
+Field value changed screen with Fields to monitor for changes, Change type and For fields
 
 1. Click **Add Component** > **IF: Add a condition** > **{{smart values}} condition**.  
     This ensures that our agents/customers add the correct ID of the configured object. In this example, the Case Object type is used.
@@ -49,7 +50,8 @@ Ensure you utilize the field ID corresponding to the field you created on your i
 
 See the [Salesforce Object Key Prefix List | Salesforce Ben](https://www.salesforceben.com/salesforce-object-key-prefix-list/) documentation to find the right prefix for your object type.
 
-![smart values condition page with First value, Condition, and Second value fields](/cms_trial/assets/c13000ff-99de-4e05-97b7-7ec873241442.png)
+Image — asset pipeline pending  
+smart values condition page with First value, Condition, and Second value fields
 
 1. Click **Next** > **Add an action** > **Create variable** and set the component as follows:
 
@@ -58,7 +60,8 @@ See the [Salesforce Object Key Prefix List | Salesforce Ben](https://www.salesfo
 
 This helps update the JSON file in the web request.
 
-![Create variable screen with Variable name and Smart value fields](/cms_trial/assets/90baab1a-9e60-4726-b095-7846fba07b95.png)
+Image — asset pipeline pending  
+Create variable screen with Variable name and Smart value fields
 
 1. Click **Next** > **Add Component** > **IF: Add a condition** > **{{smart values}} condition** and set the component as follows:
 
@@ -68,7 +71,8 @@ This helps update the JSON file in the web request.
 
 This helps to verify that the added ID is the correct length.
 
-![smart values condition screen with First value, condition and Second value fields](/cms_trial/assets/0cae5fa2-d24f-4d6e-89a4-7033fe23021a.png)
+Image — asset pipeline pending  
+smart values condition screen with First value, condition and Second value fields
 
 1. Set the **Web Request URL** with the URL according to your Jira environment:
 
@@ -76,7 +80,8 @@ This helps to verify that the added ID is the correct length.
    - Jira Cloud Rest of the World: `https://sfjc.integration.appfire.app/external/api/association?allowUpsert=true`
 2. In a new tab, navigate to **Jira > Apps > Connector for Salesforce > Connections** > click the 3 dots next to your connection > **API Access Token** > Select the **REST API token** lifespan and copy the token shown at the bottom.
 
-   ![Connector for Salesforce and Jira API Access Token dialog showing REST API token lifespan options.](/cms_trial/assets/0bb9d925-afc2-4780-8ed1-4970e5ec48e4.png)
+   Image — asset pipeline pending  
+   Connector for Salesforce and Jira API Access Token dialog showing REST API token lifespan options.
 3. Go back to the automation and in the *Headers* section, set the **Key** name as `Authorization`.
 4. Set the **Value** as `JWT <REST API Token>`
 5. Set the **HTTP Method** to `POST` and select the **Delay execution** option.
@@ -95,11 +100,13 @@ This helps to verify that the added ID is the correct length.
 
    The web request component up to this point looks like the following:
 
-   ![Jira automation web request component configuration with headers, authentication, and body parameters.](/cms_trial/assets/065eb4d4-4606-4325-bd36-762548f24c8b.png)
+   Image — asset pipeline pending  
+   Jira automation web request component configuration with headers, authentication, and body parameters.
 7. Click **Next** > **Add Component** > **THEN: Add an action** > **Re-fetch issue data**.  
    Overview of the final automation:
 
-   ![Jira automation workflow showing THEN action with Re-fetch issue data component.](/cms_trial/assets/f12c0b7d-26c8-48b3-8cda-69a568d468ee.png)
+   Image — asset pipeline pending  
+   Jira automation workflow showing THEN action with Re-fetch issue data component.
 
    Now, if you add the Salesforce Object ID within the Case ID field after creating a Jira issue, the automation associates that record with the created Jira issue.
 

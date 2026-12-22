@@ -61,7 +61,11 @@ You are viewing the documentation for **Jira Cloud**.
 | On This Page |
 | --- |
 
-![Time in Status Screen](/cms_trial/assets/8ffcdd04-e2a0-4e71-ad62-d22edf114d0f.png)![customField-AssociateScreens.png](/cms_trial/assets/a8ebef3d-394f-433c-9a6d-d1b602eae48f.png)
+Image — asset pipeline pending  
+Time in Status Screen
+
+Image — asset pipeline pending  
+customField-AssociateScreens.png
 
 ## Edit a custom field
 

@@ -33,6 +33,7 @@ BA_createCheckboxGroup("cbx 1", {"option 1", "option 2", "option 3"}, {"option 1
 BA_createCheckboxGroup("cbx 2", {"option 1", "option 2", "option 3"}, "option 1", false, true, "select some options");
 ```
 
-![Power Scripts for Jira Cloud checkbox group form element](/cms_trial/assets/c4b955ec-95db-46a4-ae4f-2e0a269677e9.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud checkbox group form element
 
 ## See also

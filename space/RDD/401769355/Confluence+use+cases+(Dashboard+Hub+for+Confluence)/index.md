@@ -1,6 +1,7 @@
 # Confluence use cases (Dashboard Hub for Confluence)
 
-![Dashboard Hub Confluence logo](/cms_trial/assets/dda5049d-68f3-4116-b5c5-82260ced87bf.png)
+Image — asset pipeline pending  
+Dashboard Hub Confluence logo
 
 These pages outline the additional use cases that apply to **Dashboard Hub for Confluence users**.
 

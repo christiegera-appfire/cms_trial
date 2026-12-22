@@ -17,7 +17,8 @@ There are four default colors available (presently, non-editable):
 - Orange
 - Red
 
-![contentId-1918767574](/cms_trial/assets/1c024c58-dbec-4e14-ab6f-b7eacd8780d4.png)
+Image — asset pipeline pending  
+contentId-1918767574
 
 ## Heatmap mode - Risks module (new navigation)
 
@@ -34,4 +35,5 @@ There are four default colors available (presently, non-editable):
 - Orange
 - Red
 
-![Screenshot of the Risks module when the Heatmap mode is enabled.](/cms_trial/assets/ea1f79f5-b200-4007-863c-3ac050f60d27.png)
+Image — asset pipeline pending  
+Screenshot of the Risks module when the Heatmap mode is enabled.

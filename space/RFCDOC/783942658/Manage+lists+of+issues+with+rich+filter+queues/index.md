@@ -16,7 +16,8 @@ Once you've worked through the steps in this tutorial, you should have a dashboa
 - A Rich Filter Controller gadget including quick filters to provide interactive filtering on your queues.
 - A Rich Filter Results gadget has five work management queues, some with multiple views of the displayed issues.
 
-![Rich Filters dashboard with dynamic filters applied to multiple queues for interactive filtering.](/cms_trial/assets/6b8a9aec-002b-4fce-8224-0fbe020cc7fa.png)
+Image — asset pipeline pending  
+Rich Filters dashboard with dynamic filters applied to multiple queues for interactive filtering.
 
 ## Rich filter and dashboard basic setup
 
@@ -26,7 +27,8 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it is using the **One column** layout so you can easily see what is going on in the **Rich Filter Results** gadget you'll add below. You can select it using the **Change layout** menu at the top of the dashboard.
 
-   ![Dashboard layout menu showing one-column layout selection in Rich Filters for Jira Dashboards.](/cms_trial/assets/4b3e4d5d-0dae-4808-825e-57ab9a49427d.png)
+   Image — asset pipeline pending  
+   Dashboard layout menu showing one-column layout selection in Rich Filters for Jira Dashboards.
 4. Add a **Rich Filter Results** gadget and a **Rich Filter Controller** gadget to your dashboard, both based on your Rich filter (See also: [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/)).
 5. After saving your gadgets' configuration, ensure the controller is above the results gadget; you can drag and drop it if necessary.
 
@@ -48,14 +50,16 @@ Let's create two initial queues — one to display top-priority work items and o
 1. Open your rich filter config (described in [Easier configuration with the](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)).
 2. Select the **Lists** > **Queues** tab, and click **Create queue**.
 
-   ![Create queue dialog in Rich Filters for Jira Dashboards with Lists and Queues tab.](/cms_trial/assets/5fb9b7ca-d4e0-445a-a518-ed64b4c15b81.png)
+   Image — asset pipeline pending  
+   Create queue dialog in Rich Filters for Jira Dashboards with Lists and Queues tab.
 3. Enter the following details in the resulting dialog box and click **Create**.
 
    - **Color**: Red
    - **Name**: `Top priority`
    - **JQL**: `priority in (Highest, High) AND status != Closed`
 
-     ![Rich Filters queue configuration with JQL filter for high priority open issues.](/cms_trial/assets/3257886e-4a52-4db4-a970-0a2a41f66984.png)
+     Image — asset pipeline pending  
+     Rich Filters queue configuration with JQL filter for high priority open issues.
 4. In the same way, as above, create another queue with these settings:
 
    1. **Color**: Blue (the default)
@@ -63,7 +67,8 @@ Let's create two initial queues — one to display top-priority work items and o
    3. **JQL**: Nothing (leave empty)
 5. The *Queues* tab will now summarize your new queue details. You can edit or delete your queues using the edit and delete buttons (pen and trash can icons).
 
-   ![Rich Filters Queues tab summarizing queue details with edit and delete icon buttons.](/cms_trial/assets/6c7ac492-7b54-49b2-aa51-6667029e115d.png)
+   Image — asset pipeline pending  
+   Rich Filters Queues tab summarizing queue details with edit and delete icon buttons.
 
 ## Display your queues
 
@@ -72,10 +77,12 @@ If you go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942
 1. Open the configuration form of your **Rich Filter Results** gadget (as described in the [Easier configuration with the](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)).
 2. Under **Display**, click **Configured lists** to make the gadget display lists; the *Configured lists* section is now displayed in the config form instead of the *Views* section. Leave the default **Show all** option selected, as shown below.
 
-   ![Rich Filters configuration form Display section with Configured lists dropdown option.](/cms_trial/assets/543f8814-71b9-45c7-b2ce-451d3bae5a49.png)
+   Image — asset pipeline pending  
+   Rich Filters configuration form Display section with Configured lists dropdown option.
 3. Click **Submit** to save your config. Your Rich Filter Results gadget will now display your queues. Note how, in our Top priority queue, only a subset of the data is being shown — the total issues number is smaller as we only look at our filtered top-priority items.
 
-   ![Rich Filters Results gadget displaying multiple queues including Top priority queue.](/cms_trial/assets/bf45c92b-717c-488f-a3cb-d8832ec10ff1.png)
+   Image — asset pipeline pending  
+   Rich Filters Results gadget displaying multiple queues including Top priority queue.
 
 There are several things worth noting about the queue display:
 
@@ -111,7 +118,8 @@ Let's get this done.
 3. It would make sense to show the *All issues* queue first so the work management queues can all be next to one another. Drag and drop *All issues* to the top of the list.
 4. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). You'll now see all five of your queues displayed.
 
-   ![Rich Filters dashboard displaying five configured queues as separate queue tabs.](/cms_trial/assets/9777bfd1-5058-4eed-90f6-161eb92b1669.png)
+   Image — asset pipeline pending  
+   Rich Filters dashboard displaying five configured queues as separate queue tabs.
 
 ## Static and fixed-order queues
 
@@ -120,7 +128,8 @@ There are a couple of queue config options we have not yet covered and are impor
 1. Go back to the *Queues* tab of the rich filter config screen.
 2. Click the **Top priority** queue's edit button (pen icon) and examine the options in the **Queue behavior options** in the *Update queue* dialog box.
 
-![Update queue dialog box with Top priority queue details entered](/cms_trial/assets/8613e277-269d-4374-81aa-5b38949b39ab.png)
+Image — asset pipeline pending  
+Update queue dialog box with Top priority queue details entered
 
 The options are as follows:
 
@@ -133,10 +142,12 @@ Let's add these options to a couple of appropriate queues
 2. In the same way as above, update the *Backlog* queue by checking its **Fixed-order queue** checkbox and clicking **Update**. For example, we will keep the backlog sorted in order of priority as specified by the `ORDER BY` clause in the queue's JQL.
 3. Your *Queues* tab should now include *Static* and *Fixed Order* labels to show where those settings are applied. Check it before moving on.
 
-   ![Rich Filters Queues tab showing Static and Fixed Order labels on queue entries.](/cms_trial/assets/67876266-dd7f-45c7-a634-a222c565baed.png)
+   Image — asset pipeline pending  
+   Rich Filters Queues tab showing Static and Fixed Order labels on queue entries.
 4. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). Try filtering and reordering the two queues we updated to see the effect of the applied settings. Note how a dot in the *Top priority* tab denotes a static queue, while on the fixed-order *Backlog* queue, the arrows in the columns used for quick reordering no longer appear.
 
-   ![Rich Filters dashboard queues showing dot indicator on static queue and fixed order queue.](/cms_trial/assets/d1b42012-2e9c-4b69-8e23-d13ab47fe433.png)
+   Image — asset pipeline pending  
+   Rich Filters dashboard queues showing dot indicator on static queue and fixed order queue.
 
 ## Display different views on different queues.
 
@@ -152,10 +163,12 @@ First, we will create some views:
    3. `Closed`: Include the columns *Issue Type*, *Key*, *Priority*, *Summary*, *Reporter*, *Assignee*, Fix versions*, Resolution*, and *Resolved*.
 3. Your *Views* tab should now look like this. Check it before moving on.
 
-   ![Rich Filters Views tab configured with Summary, Product detail, and Closed view tabs.](/cms_trial/assets/3a4c7dfe-8dd7-4b9b-9e7e-616abe475f56.png)
+   Image — asset pipeline pending  
+   Rich Filters Views tab configured with Summary, Product detail, and Closed view tabs.
 4. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). You'll now see the *Summary,* *Product detail*, and *Closed* views beside the Queues as differently-styled tabs. Think of the views as sub-tabs inside each queue. Try clicking on a queue and then looking at the different views of that queue to see the difference.
 
-   ![Rich Filters dashboard displaying queues and multiple views as differently-styled tabs.](/cms_trial/assets/858700a0-947d-4783-9dc7-e4937c717a55.png)
+   Image — asset pipeline pending  
+   Rich Filters dashboard displaying queues and multiple views as differently-styled tabs.
 
 By default, all views are shown for all queues. Next, let's examine how to display different views in different queues.
 
@@ -173,10 +186,12 @@ By default, all views are shown for all queues. Next, let's examine how to displ
    4. *Closed*: *Closed*.
 4. Your *Queues* tab should now look like this. Check it before moving on.
 
-   ![Rich Filters Queues tab showing queue and view combinations with different tab layouts.](/cms_trial/assets/6e2d08fd-fd55-4759-aa21-fdd228cae069.png)
+   Image — asset pipeline pending  
+   Rich Filters Queues tab showing queue and view combinations with different tab layouts.
 5. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). Visit the different queue tabs to see the difference in displayed views.
 
-   ![Rich Filters dashboard queue tabs showing different views available within each queue.](/cms_trial/assets/d239a292-15b2-47cc-8b36-287356c9941f.png)
+   Image — asset pipeline pending  
+   Rich Filters dashboard queue tabs showing different views available within each queue.
 
 If multiple views are selected in the *Select one or more views...* dropdown, you can drag and drop them to change their display order.
 
@@ -189,7 +204,8 @@ As mentioned earlier, queues can be combined with other features to provide even
 3. Add a *Teams* smart filter to your rich filter, as described in [Create a Teams smart filter](/cms_trial/space/RFCDOC/783942590/Use+custom+smart+filters+and+smart+columns+on+your+dashboard/). Smart filters can also be used as smart columns—you could add a *Teams* smart column to your views to see which team is responsible for actioning each issue.
 4. Refresh your dashboard and try using your new filters to filter your queues.
 
-   ![Rich Filters dashboard with dynamic filters applied to multiple queues for interactive filtering.](/cms_trial/assets/6b8a9aec-002b-4fce-8224-0fbe020cc7fa.png)
+   Image — asset pipeline pending  
+   Rich Filters dashboard with dynamic filters applied to multiple queues for interactive filtering.
 
 Also, we've kept the example generic in this article so that it can be easily followed by any Jira user, regardless of what Jira application you are using. If you are using [Jira Software](https://www.atlassian.com/software/jira), you could try the following:
 

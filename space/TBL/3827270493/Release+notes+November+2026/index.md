@@ -28,11 +28,13 @@ Administrators can scan a space for legacy macros, review the expected migration
 
 - Select a space and provide a label (optional) to set up the migration scope and scan the space for legacy macros.
 
-  ![Select a space and provide a label (optional) to set up the migration scope and scan the space for legacy macros](/cms_trial/assets/0dfdf1af-a7a7-4791-bbd4-85253bfc7a55.png)
+  Image — asset pipeline pending  
+  Select a space and provide a label (optional) to set up the migration scope and scan the space for legacy macros
 
 - Review the list of legacy macros and their migration impact, then run the bulk migration. For more information, refer to [Migrate legacy table macros to new Advanced Tables macros](/cms_trial/space/TBL/3815178296/Migrate+legacy+table+macros+to+new+Advanced+Tables+macros/).
 
-  ![Review the list of legacy macros and their migration impact, then run the bulk migration](/cms_trial/assets/c99acd75-dd97-4af6-bb85-20fc6521fe76.png)
+  Image — asset pipeline pending  
+  Review the list of legacy macros and their migration impact, then run the bulk migration
 
 Macros that cannot be migrated are automatically excluded from bulk migration.
 
@@ -46,7 +48,8 @@ You need Confluence Site or Organization administrator permissions to manage dom
 
 **Action required**: The Advanced Tables macros already using external URLs to import CSV, JSON, Excel, and profile data will stop loading data until a Site or Organization administrator approves the domain. Users see an error instead of the table data.
 
-![AT_Table not available message on page_users view.png](/cms_trial/assets/cad8de8d-9354-4c49-84ab-1863aa21d90b.png)
+Image — asset pipeline pending  
+AT\_Table not available message on page\_users view.png
 
 **Administrators can:**
 
@@ -56,7 +59,8 @@ You need Confluence Site or Organization administrator permissions to manage dom
 
 To add and approve domains, go to **Advanced Tables Configuration** > ***External data access***, and add the specific HTTPS domains. For more details, refer to [Manage external data access for Advanced Tables for Confluence](/cms_trial/space/TBL/3842179130/Manage+external+data+access+for+Advanced+Tables+for+Confluence/).
 
-![To add and approve domains, go to Advanced Tables Configuration then External data access and add the specific HTTPS domains](/cms_trial/assets/dbbcbc80-2254-42f4-bae9-6ddf63f32d52.png)
+Image — asset pipeline pending  
+To add and approve domains, go to Advanced Tables Configuration then External data access and add the specific HTTPS domains
 
 ---
 

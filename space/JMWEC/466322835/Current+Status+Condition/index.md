@@ -4,7 +4,8 @@ A workflow condition that lets you hide/show a particular transition from the li
 
  This is especially useful to hide Global transitions from multiple statuses. The transition on which the condition is configured will be available only if the issue is in one of the selected status(es). When you add this condition to a transition, the add-on checks the current status of the issue. If the issue is in one of the selected statuses, then the transition will be available to the user. If not, the transition will be hidden.
 
-![JMWE for Jira Cloud current status condition configuration with status selection options](/cms_trial/assets/e20da21d-b289-4aad-8163-42f2a74e56cd.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud current status condition configuration with status selection options
 
 **To add 'Current Status Condition' to a transition:**
 

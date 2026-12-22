@@ -29,13 +29,17 @@ Find out how [Synapse ITS](https://appfire.com/resources/resource-library/custom
 
 ## Functionalities overview
 
-![Priorities module card.png](/cms_trial/assets/2be7deff-b3de-4918-bee9-510871686100.png)
+Image — asset pipeline pending  
+Priorities module card.png
 
-![OKR module card.png](/cms_trial/assets/1c63e85e-2906-4005-b2f3-b55973281b80.png)
+Image — asset pipeline pending  
+OKR module card.png
 
-![Financials module card.png](/cms_trial/assets/2a74544d-1e11-447b-8216-3606f2e0a30a.png)
+Image — asset pipeline pending  
+Financials module card.png
 
-![Risk management module card.png](/cms_trial/assets/d6a80c5c-71bc-47a2-96f5-6a1fedb73439.png)
+Image — asset pipeline pending  
+Risk management module card.png
 
 Find step-by-step guides, feature documentation, tutorials, and best practices to help your team get the most out of BigPicture.
 

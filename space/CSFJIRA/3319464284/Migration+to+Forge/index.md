@@ -35,17 +35,20 @@ For more information, see: [Atlassian's official announcement on Connect end of 
 
 Admin pages (such as *Connections*, *Bindings*, and *Settings*) are now located in **Jira admin settings** under **Apps**.
 
-![Jira admin settings ](/cms_trial/assets/2b8dd33a-045c-49e1-8acc-496605e86065.png)
+Image — asset pipeline pending  
+Jira admin settings
 
 To access administrator pages, go to **Apps** > **Connector for Salesforce and Jira Cloud** > **App settings**.
 
-![App settings](/cms_trial/assets/bf564327-0742-4c42-83ab-ccbaa7abcb62.png)
+Image — asset pipeline pending  
+App settings
 
 ### **Documentation link**
 
 The direct documentation link from the old top-navigation dropdown has been removed. You can access documentation from the **Help menu** under the **Jira admin settings** pages.
 
-![Documentation link](/cms_trial/assets/8fbcc09f-d38c-436a-a77d-544875ce5ac3.png)
+Image — asset pipeline pending  
+Documentation link
 
 ## For DC customers
 

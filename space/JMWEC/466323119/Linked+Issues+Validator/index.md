@@ -12,7 +12,8 @@ Please reach out to Appfire support if you have any questions or experience any 
 
 A workflow validator that ensures the issues linked to the current issue (existing and ones added during the transition) have certain characteristics. The transition to which the validator is added will pass only when the linked issues respect these characteristics.
 
-![JMWE for Jira Cloud linked issues validator setup with validation rules](/cms_trial/assets/ccefc130-0fde-4688-9258-d65e16eb6013.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud linked issues validator setup with validation rules
 
 When you add this validator to a transition and trigger the transition, the add-on checks the specified condition on linked issues (existing and ones added during the transition) that are of the specified issue link type and issue type; all the other linked issues will be considered as satisfying the condition and hence pass the validation. You can further customize the validation using the details mentioned in the next section.
 

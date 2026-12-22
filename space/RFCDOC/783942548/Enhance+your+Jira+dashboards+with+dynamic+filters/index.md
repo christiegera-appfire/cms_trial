@@ -14,7 +14,8 @@ When you've worked through all the steps in this tutorial, you should have:
 - This is a Rich Filter Controller gadget with several dynamic filters. These filters allow you to filter the issues displayed in other rich filter gadgets by individual values.
 - This is a Rich Filter Results gadget that displays the list of issues and allows you to see the effect of the filtering.
 
-![Dashboard with multiple dynamic filters and a Rich Filter Results gadget showing filtered issues.](/cms_trial/assets/f0124651-3ea2-41af-818e-26530283694b.png)
+Image — asset pipeline pending  
+Dashboard with multiple dynamic filters and a Rich Filter Results gadget showing filtered issues.
 
 ## Rich filter and dashboard basic setup
 
@@ -24,7 +25,8 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the Two-column layout. This is usually the default setting, but you can select it if required using the **Change layout** menu at the top of the dashboard.
 
-   ![Newly created dashboard with Change layout option selected and two columns option highlighted](/cms_trial/assets/a8900e05-ff50-4460-ac6d-72c72706d609.png)
+   Image — asset pipeline pending  
+   Newly created dashboard with Change layout option selected and two columns option highlighted
 
 If you want a more detailed explanation of creating a new dashboard, see [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/).
 
@@ -39,20 +41,24 @@ Let's start by adding dynamic filters to a Rich Filter Controller gadget.
 3. Open your rich filter page (described in [Easier configuration with the](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [*Rich filter*](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/) [menu](/cms_trial/space/RFCDOC/783942532/Customize+issue+views+and+gadget+scope/)).
 4. Select the *Dynamic Filters* tab.
 
-   ![Dynamic Filters tab in Rich Filter Controller gadget configuration interface.](/cms_trial/assets/ce45e0a7-3f2d-49b9-93c6-1cbcd88d0e6a.png)
+   Image — asset pipeline pending  
+   Dynamic Filters tab in Rich Filter Controller gadget configuration interface.
 5. Add a dynamic filter based on the Assignee field.
 
    1. Start typing "Assignee" into the *Pick a field...* text input.
    2. Select *Assignee* from the list of options presented to you.
    3. An Assignee dynamic filter will appear above the text input.
 
-      ![Dynamic filters config with a single dynamic filter created for assignee](/cms_trial/assets/dff17c68-af1e-451c-9d1f-74658c0b2dfe.png)
+      Image — asset pipeline pending  
+      Dynamic filters config with a single dynamic filter created for assignee
 6. In the same way as before, add dynamic filters based on the *Priority*, *Status*, *Labels*, and *Resolution* fields.
 
-   ![Dynamic filters config with dynamic filters created for assignee, priority, status, labels, and resolution](/cms_trial/assets/0bfd60fa-cb54-4c45-9ac2-a900dcd9240f.png)
+   Image — asset pipeline pending  
+   Dynamic filters config with dynamic filters created for assignee, priority, status, labels, and resolution
 7. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/); you should now see the dynamic filters on your controller.
 
-   ![Rich Filters for Jira Dashboards dashboard with dynamic filters visible in the controller gadget.](/cms_trial/assets/d80bfbe0-6f3c-4fbc-873e-4b12130de159.png)
+   Image — asset pipeline pending  
+   Rich Filters for Jira Dashboards dashboard with dynamic filters visible in the controller gadget.
 
 ## Filter the issues in a Rich Filter Results gadget.
 
@@ -63,7 +69,8 @@ Now we've got a controller with some dynamic filters, and we need another gadget
 3. In the gadget config form, ensure the *Rich filter* is set to the same rich filter as your controller, then click *Submit*.
 4. Try clicking some of the dynamic filters in the controller, selecting a few values, clicking **Apply**, and seeing how the list of issues displayed in your Rich Filter Results gadget changes based on your selections. Note also how the dynamic filters display a number to tell you how many values you have selected inside each one.
 
-   ![Rich Filter Results gadget showing filtered issue list after applying dynamic filter selections.](/cms_trial/assets/96e64c6b-84bf-42b3-ad58-9270ee701e18.png)
+   Image — asset pipeline pending  
+   Rich Filter Results gadget showing filtered issue list after applying dynamic filter selections.
 
 Unlike static filters, which apply automatically when toggled on or off, dynamic filter changes aren't used to your dashboard until you click the **Apply filters** button in the controller when changes have been made.
 
@@ -71,15 +78,18 @@ This is because dynamic filter settings usually involve selecting several option
 
 1. Clear the filters by clicking the X button in the bottom-right corner of the controller.
 
-![X button in the bottom-right corner of the Rich Filter Controller to clear all filters.](/cms_trial/assets/61e23e87-6e58-4735-baaf-38af0c79c322.png)
+Image — asset pipeline pending  
+X button in the bottom-right corner of the Rich Filter Controller to clear all filters.
 
 It's also worth knowing that once a selection or value has been chosen in a dynamic filter, you can clear the individual selection by clicking the x button on the right-hand side when the pointer hovers over the number of selections.
 
-![Individual x button on a dynamic filter value to clear that single selection.](/cms_trial/assets/b0a6cda2-8e73-4214-a410-04dc46c64307.png)
+Image — asset pipeline pending  
+Individual x button on a dynamic filter value to clear that single selection.
 
 If you select multiple options inside a single dynamic filter, the issues displayed will match **any** specified values (i.e., the values are ORed) by default. However, you can use the control buttons in the filter dropdown menu to change that behavior to NOT (match all values but the selected ones) and AND (match issues with all the selected values simultaneously) where appropriate.
 
-![Dynamic filter dropdown with control buttons for AND and OR logic in Rich Filters for Jira Dashboards.](/cms_trial/assets/d59b0dc9-40b8-49b3-ba8d-edde7c798128.png)
+Image — asset pipeline pending  
+Dynamic filter dropdown with control buttons for AND and OR logic in Rich Filters for Jira Dashboards.
 
 ## Searching and range selection of filter options
 
@@ -87,7 +97,8 @@ Before moving on, you should be aware of two more power-user features that can e
 
 First, when you click on a dynamic or smart filter, in addition to displaying the available options, the filter box becomes a text field into which you can type search terms to filter those options. This is useful if you have a filter containing many options and want to focus on a smaller group that interests you.
 
-![Dynamic filter box with search field and filtered options list.](/cms_trial/assets/32ebced1-becc-4e1b-8473-774199a18265.png)
+Image — asset pipeline pending  
+Dynamic filter box with search field and filtered options list.
 
 Second, you can Shift + click the displayed options to select or deselect a range of options:
 
@@ -116,7 +127,8 @@ In this section, you'll make your controller more powerful by adding a dynamic f
 2. Add a dynamic filter based on the Created field (or another appropriate date/datetime field).
 3. Return to your dashboard, [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/), and play with your new dynamic filter to see how it updates the listed issues.
 
-   ![Dashboard displaying a date dynamic filter for the Created field in Rich Filters for Jira Dashboards.](/cms_trial/assets/1f9973b6-0c22-4d7e-a44a-6d4b0db4b4c0.png)
+   Image — asset pipeline pending  
+   Dashboard displaying a date dynamic filter for the Created field in Rich Filters for Jira Dashboards.
 4. Clear all the filters by clicking the X button in the bottom-right corner of the controller.
 
 The selected date values are inclusive, meaning that they are included in the filter range.
@@ -140,7 +152,8 @@ The selected date values are inclusive, meaning that they are included in the fi
 2. Add a dynamic filter based on the Summary field (or another appropriate text field).
 3. Return to your dashboard, [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/), and play with your new dynamic filter to see how it updates the listed issues.
 
-   ![Dashboard displaying a text dynamic filter for the Summary field in Rich Filters for Jira Dashboards.](/cms_trial/assets/9ce71471-3190-4ff7-8156-99887d0dd917.png)
+   Image — asset pipeline pending  
+   Dashboard displaying a text dynamic filter for the Summary field in Rich Filters for Jira Dashboards.
 4. Clear all the filters by clicking the X button in the bottom-right corner of the controller.
 
 **Advanced syntax details about text dynamic filters:**
@@ -154,7 +167,8 @@ The selected date values are inclusive, meaning that they are included in the fi
 2. Add a dynamic filter based on an appropriate numeric field like Story Points.
 3. Return to your dashboard, [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/), and play with your new dynamic filter to see how it updates the listed issues.
 
-   ![Dashboard displaying a numeric dynamic filter for Story points in Rich Filters for Jira Dashboards.](/cms_trial/assets/9c6e09cd-7ee7-4968-b262-a1c9154d75ab.png)
+   Image — asset pipeline pending  
+   Dashboard displaying a numeric dynamic filter for Story points in Rich Filters for Jira Dashboards.
 4. Clear all the filters by clicking the X button in the bottom-right corner of the controller.
 
 **Advanced syntax details about number dynamic filters:**
@@ -172,7 +186,8 @@ Refer to our [Dynamic Filter Types](/cms_trial/space/RFCDOC/783941707/Configure+
 
 Your final result should look like this:
 
-![Dashboard with multiple dynamic filters and a Rich Filter Results gadget showing filtered issues.](/cms_trial/assets/f0124651-3ea2-41af-818e-26530283694b.png)
+Image — asset pipeline pending  
+Dashboard with multiple dynamic filters and a Rich Filter Results gadget showing filtered issues.
 
 ## Next steps
 

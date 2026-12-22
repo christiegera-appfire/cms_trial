@@ -14,17 +14,20 @@ Version: 8.3.0
 
 Administrators can now access the Advanced Tables Configuration page directly from **Confluence administration** > **Apps** > **Advanced Tables Configuration**. [Learn more.](/cms_trial/space/TBL/74812041/Configuration+-+Cloud/)
 
-![AT_Global configuration page.png](/cms_trial/assets/563e38b4-3ac9-47df-97c5-d4c5bae246e7.png)
+Image — asset pipeline pending  
+AT\_Global configuration page.png
 
 ### Column filters for Advanced Tables macros
 
 - The **CSV**, **Table Plus**, **JSON Table,** and **Attachment Table** macros now include the **Display column filters** option on the **Sort and Filter** tab.
 
-  ![CSV macro_display column filters](/cms_trial/assets/a75d36d5-693d-4f6f-bf9e-010e1af21bb6.png)
+  Image — asset pipeline pending  
+  CSV macro\_display column filters
 
 - When you select the **Display column filters** option, a dropdown appears under each column header so you can filter rows by unique column values.
 
-  ![When column filters is enabled, it display a dropdown under column header to filter rows by column values](/cms_trial/assets/6126bd33-78e8-44b3-88d6-56a8ea7fb06f.png)
+  Image — asset pipeline pending  
+  When column filters is enabled, it display a dropdown under column header to filter rows by column values
 
 ## JSON Table macro
 
@@ -32,7 +35,8 @@ Administrators can now access the Advanced Tables Configuration page directly fr
 
 The JSON Table macro now includes the **Show result as table** option on the **Structure and Data** tab. Clear this option to display JSON data as plain text, without whitespace or column delimiters. For more information, refer to [JSON Table macro - Cloud](/cms_trial/space/TBL/74812316/JSON+Table+macro+-+Cloud/).
 
-![JSON macro configuration_Show result as table](/cms_trial/assets/6fa35bab-1b95-4cee-b954-c7a4ef7cdece.png)
+Image — asset pipeline pending  
+JSON macro configuration\_Show result as table
 
 ---
 

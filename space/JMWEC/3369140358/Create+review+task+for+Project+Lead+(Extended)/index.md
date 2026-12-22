@@ -27,7 +27,8 @@ Verify that your Jira instance has a custom field that can be used to designate 
 6. Select **Create issue(s)** from the list of post functions (**Point 1**, **Figure 1**, right).
 7. Continue the post function configuration in the next section, below.
 
-![JMWE for Jira Cloud Shared action configuration](/cms_trial/assets/331ba471-1abb-4aea-91a7-209aad9fdc70.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Shared action configuration
 
 ## 3. Configure the *Create issue(s)* post function
 
@@ -80,7 +81,8 @@ You **MUST** update the `<your field id>` placeholder in the scripts above with 
 
 For more information on using Story Points, see <https://support.atlassian.com/jira-software-cloud/docs/estimate-an-issue/>.
 
-![JMWE for Jira Cloud Create issue post function configuration](/cms_trial/assets/476d6d0b-50ba-4f31-a4a6-1a406fca3e3f.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Create issue post function configuration
 
 ## 4. Create the Event-based action
 
@@ -99,7 +101,8 @@ After you have built the Shared action, you need to add it to both your Workflow
 
 You do not need to add conditional execution to the Shared action post function, because the **Create issue(s)** post function contained in the Shared action runs conditionally. The Shared action will trigger for every Epic that is updated, but the Create issue post function will only run for Epics that match your conditional execution requirements.
 
-![JMWE for Jira Cloud Event-based action configuration screen](/cms_trial/assets/a7e9f1b1-b52b-4f0e-adb4-0890afc1804a.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Event-based action configuration screen
 
 ## 5. Update your workflow
 
@@ -119,7 +122,8 @@ Leave all fields at their default values unless specified below!
 
 You do not need to add conditional execution to the Shared action post function, because the **Create issue(s)** post function contained in the Shared action runs conditionally. The Shared action will trigger for every item created, but the Create issue post function will only run for Epics.
 
-![Add the JMWE Cloud Shared action post function](/cms_trial/assets/53fff3a1-156e-455e-8ea4-b76a69854597.png)
+Image — asset pipeline pending  
+Add the JMWE Cloud Shared action post function
 
 ## 6. Add the *Field Required* validator
 
@@ -161,4 +165,5 @@ Save your Workflow and publish the changes. To test that the post function is co
 
 Larger development work items will now be guaranteed a review by the Project Lead, and will not be able to start until the Project Lead has approved them!
 
-![Field Required validator configured to require the Approved by Lead field for Epic work items.](/cms_trial/assets/0a844388-a94d-4b6c-b5e9-428b5a744cf4.png)
+Image — asset pipeline pending  
+Field Required validator configured to require the Approved by Lead field for Epic work items.

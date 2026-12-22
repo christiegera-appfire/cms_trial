@@ -40,7 +40,8 @@ The solution will be comprised 2 main parts:
 
 The diagram below provides details about the data flow implemented for this solution:
 
-![Power Scripts for Jira Cloud bidirectional sync workflow diagram](/cms_trial/assets/7e879754-88d3-4bce-80d9-be013d7d2688.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud bidirectional sync workflow diagram
 
 ## Reused resources
 
@@ -189,18 +190,21 @@ See the [webhook documentation](https://appfire.atlassian.net/wiki/spaces/PSJC/p
 
 **Step 1** - A webhook configuration must be made first
 
-![Power Scripts for Jira Cloud external system integration configuration](/cms_trial/assets/1d01759c-b3db-4e89-b851-0a0b1fb623e1.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud external system integration configuration
 
 While multiple methods can be used since the data being sent will contain a payload, the POST method should be used.
 
 **Step 2** - Create an API token
 
-![Power Scripts for Jira Cloud sync mapping settings panel](/cms_trial/assets/69f7003a-6f5b-4f7d-8cf1-18ea7e3c8460.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud sync mapping settings panel
 
 1. Notice that the name of the webhook configuration becomes part of the URI. In this example the full endpoint URI would be: <https://us1.powerscripts.anova.appfire.app/rest/keplerrominfo/refapp/latest/webhooks/jiraDataSync/run>
 2. Using the icons on the right side of the configuration, an API token can be generated.
 
-   ![Power Scripts for Jira Cloud field mapping configuration](/cms_trial/assets/f1a6bfc3-8e14-4b47-b91b-4bbcbd208e7b.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud field mapping configuration
 
 **Step 3** - Configure the external system to use the new REST endpoint for sending outgoing webhook events. See the screenshot above, where details are given on passing the API token for authentication.
 
@@ -266,7 +270,8 @@ The outgoing sync script must be configured differently then the incoming script
 
 See the [documentation](/cms_trial/space/PSJC/490997990/SIL+Listeners/) for more detailed information on configuring SIL Listeners however we will cover some key points here.
 
-![Power Scripts for Jira Cloud integration status display](/cms_trial/assets/d397930c-b9c8-4164-9f8b-b46265ebcba0.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud integration status display
 
 1. Since the script is performing a task on an external system it may be a good idea to select the Asynchronous option since there is no point in the Jira user waiting around for the results of the execution.
 2. The purpose of selecting a user to run the script is if there are operations in Jira that the triggering user is unable to perform because of set permissions. Since this script is not performing any actions in Jira a user is not required.

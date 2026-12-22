@@ -33,6 +33,7 @@ BA_createInput("input 2", "default value for field 2", false, false, "descriptio
 BA_createInput("input 3", "read-only default value for field 3", true, false, "description of field 3");
 ```
 
-![Power Scripts for Jira Cloud input text form field](/cms_trial/assets/5f0c2a60-6909-4b8f-9cdd-88e4a610a7e3.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud input text form field
 
 ## See also

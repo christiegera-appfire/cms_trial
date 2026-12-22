@@ -25,33 +25,40 @@ Follow these steps to establish the app connection between Advanced Tables for C
 - Go to [admin.atlassian.com](https://admin.atlassian.com) and sign in.
 - Select your **Organization** if you manage more than one.
 
-  ![Select your organization to navigate to connected apps](/cms_trial/assets/608bfd41-c539-4e13-ac9c-e0d96fd5f908.png)
+  Image — asset pipeline pending  
+  Select your organization to navigate to connected apps
 - In the left navigation, select **Apps**, then choose **Sites**.
 - Select your target site.
 
-  ![Under Apps_select target site.png](/cms_trial/assets/b6218341-271d-40fc-9aec-8a2c5197f0bb.png)
+  Image — asset pipeline pending  
+  Under Apps\_select target site.png
 - In the left navigation, select **Connected apps**.
 - The **Connected apps** page displays the list of apps currently installed in your instance.
 - Find the Advanced Tables for Confluence app in the list of installed apps. You can use the quick search bar if needed.
 - For the Advanced Tables for Confluence app, click **View app details**.
 
-  ![In the Connected apps list, find Advanced Tables for Confluence and click View app details](/cms_trial/assets/5433901a-9567-4c0f-9964-a89eee9fefec.png)
+  Image — asset pipeline pending  
+  In the Connected apps list, find Advanced Tables for Confluence and click View app details
 
 ### **App connections**
 
 - On the app details page, click the **Connections** tab.
 
-  ![from the Advanced Tables details page, click Connections tab](/cms_trial/assets/a87f2768-6569-48f8-bcd2-eaae158de7ac.png)
+  Image — asset pipeline pending  
+  from the Advanced Tables details page, click Connections tab
 - The **App Connections** page displays a list of all Atlassian products (for example, Jira, Confluence) that this app can integrate with, along with their status (**Connected** or **Not connected**).
 - To connect the **Jira** **app**, click **Connect** under **Actions**.
 
-  ![Click Connect for Jira apps](/cms_trial/assets/123769a2-b6ab-4c26-a9e5-ab4876ebb90e.png)
+  Image — asset pipeline pending  
+  Click Connect for Jira apps
 - Review the permissions in the right panel detailing what data the app will access in Jira. Click **Connect** to grant permissions.
 
-  ![Review permissions and click Connect](/cms_trial/assets/2f9236f6-32fd-4a5d-a452-c1fda6b6d719.png)
+  Image — asset pipeline pending  
+  Review permissions and click Connect
 - The connection status for **Jira Apps** updates to **Connected**.
 
-  ![Advanced Tables for Jira apps is connected to Jira Apps](/cms_trial/assets/3e50d1d6-f354-4735-a4d3-02c91d9df86b.png)
+  Image — asset pipeline pending  
+  Advanced Tables for Jira apps is connected to Jira Apps
 - Once connected, users can now configure the Advanced Table Viewer macro to import data from the connected Jira site. Refer to [Configure Jira work items in Advanced Table Viewer macro](/cms_trial/space/TBL/3510927447/Configure+Jira+work+items+in+Advanced+Table+Viewer+macro/).
 
 - Once the app connection is established, the link stays active until an administrator disconnects it or authorization is revoked in Jira.

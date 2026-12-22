@@ -6,7 +6,8 @@ When you add this post function to a transition and that transition is triggered
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![Configuration screen for JMWE Cloud post function 'Copy comments to related issues'](/cms_trial/assets/b950e6b0-edbf-4258-8e00-71a90e07b4a4.png)
+Image — asset pipeline pending  
+Configuration screen for JMWE Cloud post function 'Copy comments to related issues'
 
 ## Issue(s) to operate on
 

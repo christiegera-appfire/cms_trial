@@ -17,7 +17,8 @@ Regions cannot be chosen, since these are based on your current location. To vie
 1. Go to [admin.atlassian.com](http://admin.atlassian.com/). Select your organization if you have more than one.
 2. Select **Data management** > **Data residency**.
 
-![Dashboard Hub Atlassian data residency locations](/cms_trial/assets/9a2769b2-d64b-4887-a9c8-cca05c250fc3.png)
+Image — asset pipeline pending  
+Dashboard Hub Atlassian data residency locations
 
 Based on your current location, Dashboard Hub services and data are in the following regions:
 
@@ -28,7 +29,8 @@ Based on your current location, Dashboard Hub services and data are in the follo
 | **Europe** | - Europe (Frankfurt and Ireland) | - Services in Europe (Frankfurt) - Data in Europe (Frankfurt) |
 | **USA** | - US (US East and US West) | - Services in US (N. Virginia) - Data in US East (Ohio) |
 
-![Dashboard Hub Data Residency (Cloud) data residency configuration](/cms_trial/assets/767865a9-9445-44fc-929f-f8b9651facbc.png)
+Image — asset pipeline pending  
+Dashboard Hub Data Residency (Cloud) data residency configuration
 
 Do you need a new region? [Contact us](https://roninpixels.atlassian.net/servicedesk/customer/portal/7)
 

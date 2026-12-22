@@ -28,7 +28,8 @@ There are a few places you need to check for obsolete post functions, and each h
 
 ### JMWE Workflow Extensions
 
-![JMWE for Jira Cloud workflow extensions page with name filtering capabilities](/cms_trial/assets/cf225a87-e700-4791-9043-916da1248e8a.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud workflow extensions page with name filtering capabilities
 
 The **JMWE Workflow Extensions** page lists all JMWE extensions that have been added to each Workflow. You can use this page to locate any obsolete post functions by using the filter on the **Name** column (pictured right).
 

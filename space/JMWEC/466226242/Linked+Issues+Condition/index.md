@@ -6,7 +6,8 @@ A workflow condition that allows you to hide/show a particular transition from t
 - Beware of the default "relates to" link type, which can cause confusion. The problem stems from the fact that "relates to" is both the *inward* *direction* and the *outward direction* of the "Relates" link type. We recommend that you rename one of the directions to "is related to" to avoid confusion. This can be done on the Issue Linking Jira admin page.
 - Jira portfolio links are not supported in Jira expressions and hence not available in the condition.
 
-![Linked Issues configuration screen](/cms_trial/assets/c549f3f2-af53-4b0b-afab-38ba0242b5d1.png)
+Image — asset pipeline pending  
+Linked Issues configuration screen
 
 **To add 'Linked Issues Condition' to a transition:**
 

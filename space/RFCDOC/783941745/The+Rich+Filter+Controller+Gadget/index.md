@@ -4,23 +4,27 @@
 
 The *Rich Filter Controller* gadget controls what other rich filter gadgets display (on the same dashboard and based on the same rich filter as the controller). The controller does not display any issue data; it only shows the quick filters defined in the rich filter. Instead of forcing teams to navigate between multiple saved filters and static dashboards, the Controller acts as a centralized switch, instantly synchronizing the data displayed across all connected dashboard gadgets the moment you apply a filter.
 
-![ Controller gadget](/cms_trial/assets/78123751-e208-4b41-99e4-b1c7d530d734.png)
+Image — asset pipeline pending  
+ Controller gadget
 
 The quick filters can be reordered and organized in sections. Additionally, the *Rich Filter Controller* lets you export the dashboard content to PDF or Excel files: for more details, see the [Exporting data](/cms_trial/space/RFCDOC/783942966/Export+data/) documentation page.
 
 Example 1: controller gadget displaying filters organized in named sections:
 
-![filters organized in named sections](/cms_trial/assets/211e2108-cc81-4d87-b486-e8349a28bbe6.png)
+Image — asset pipeline pending  
+filters organized in named sections
 
 Example 2: controller gadget with configured presets for a Green team:
 
-![Rich Filter Controller gadget with presets configured for a team in Rich Filters.](/cms_trial/assets/07d22c08-4007-4ab9-846c-8e3cf39ece58.png)
+Image — asset pipeline pending  
+Rich Filter Controller gadget with presets configured for a team in Rich Filters.
 
 ## Configure the Rich Filter Controller gadget
 
 [Add](https://support.atlassian.com/jira-core-cloud/docs/add-and-customize-a-gadget/) a new or edit an existing *Rich Filter Controller* gadget in your [Jira dashboard](https://support.atlassian.com/jira-core-cloud/docs/what-is-a-jira-dashboard/). The configuration form of the gadget is displayed.
 
-![Rich Filter Controller gadget configuration form with fields to set up filters, sections, and display options.](/cms_trial/assets/2c8252ff-c7d9-430a-a606-f710ac89bd1b.png)
+Image — asset pipeline pending  
+Rich Filter Controller gadget configuration form with fields to set up filters, sections, and display options.
 
 ### **Rich Filter**
 
@@ -36,15 +40,18 @@ Once you have selected a rich filter for your gadget, you can customize which qu
 
 If you choose the *Customize shown filters* option, the configuration form changes to display the list of quick filters. You can add, remove, or reorder (drag the vertical “grid” icon) the quick filters to be displayed.
 
-![Quick filters configuration form with list of filters, drag handle grid icons to reorder, and add or remove options.](/cms_trial/assets/52dd243b-46da-4daa-8b1b-0e8f5b9205f5.png)
+Image — asset pipeline pending  
+Quick filters configuration form with list of filters, drag handle grid icons to reorder, and add or remove options.
 
 You can also organize your quick filters in named sections and customize filter colors.
 
-![organize your quick filters](/cms_trial/assets/4e4c18a4-8579-40fb-8f0f-0224054fb059.png)
+Image — asset pipeline pending  
+organize your quick filters
 
 In addition to the individual quick filters, the custom list menu includes three grouping options: *All Static*, *All Dynamic,* and *All Smart*. If these options are used, the gadget will display all the quick filters of the specified type in their place *except*those that are explicitly included. For example, you can use this to show the *Labels* dynamic filter first, then all static filters, and then all dynamic filters other than *Labels,* if any.
 
-![Select quick filters](/cms_trial/assets/77ff8339-dc3d-4730-ba6e-ee4dae42b9ff.png)
+Image — asset pipeline pending  
+Select quick filters
 
 ## Filter modes
 
@@ -52,17 +59,20 @@ The user can select a filtering mode alongside the values for the dynamic filter
 
 - **OR**: this is the default filtering mode: when multiple values are selected in a dynamic filter, they are combined with OR, which means that the filter returns the issues that match any (at least one) of the selected values:
 
-  ![or operator as the default filtering mode](/cms_trial/assets/d17b3d24-c0d5-47bf-b377-0f6e5df05e33.png)
+  Image — asset pipeline pending  
+  or operator as the default filtering mode
 
   The JQL generated for the example above is "`component in (Admin, Architecture)`," which is functionally equivalent to "component = Admin OR component = Architecture."
 - **AND**: The default OR behavior isn't always what you need. The AND filtering mode is available for fields that can have several values simultaneously. For example, a label field can store multiple values for a single issue. When multiple values are selected in a dynamic filter, they are combined with AND, which means that the filter returns the issues that match all the selected values simultaneously:
 
-  ![AND operator filtering mode](/cms_trial/assets/b474573a-fa44-4438-a938-c46b6212a88a.png)
+  Image — asset pipeline pending  
+  AND operator filtering mode
 
   The JQL generated for the example above is "`component = Admin AND component = Architecture"`.
 - **NOT**: available for all fields: the selected values are negated and combined with AND, which means that the filter returns the issues that don't match any of the selected values:
 
-  ![NOT operator operator filtering mode ](/cms_trial/assets/0ebbdfe8-fd89-41e4-b192-a956416f51bd.png)
+  Image — asset pipeline pending  
+  NOT operator operator filtering mode
 
   The JQL generated for the example above is "`component not in (Admin, Architecture) OR component is EMPTY`," which is functionally equivalent to "(component != Admin AND component != Architecture) OR component is EMPTY."
 
@@ -76,7 +86,8 @@ Dashboard state permalinks are URLs that encode the current state of the *Rich F
 
 The permalink can be generated by clicking the **Permalink** icon in the footer of the *Rich Filter Controller* gadget. It will then be automatically copied to the clipboard.
 
-![Rich Filter Controller gadget footer showing Permalink icon to generate and copy a dashboard state URL.](/cms_trial/assets/d4e54985-ceaf-439b-937e-c886fd6c50ac.png)
+Image — asset pipeline pending  
+Rich Filter Controller gadget footer showing Permalink icon to generate and copy a dashboard state URL.
 
 The generated URL can be bookmarked or sent to another user. When the URL is opened, the rich filter gadgets are restored to the same state as when the link was generated: the same quick filters are selected in the *Rich Filter Controller* gadgets.
 
@@ -86,19 +97,23 @@ Presets are saved combinations of quick filter selections that can be applied wi
 
 In the footer, select **Menu** > **Show presets** to open preset configuration or show the presets section if presets already exist.
 
-![Show presets option](/cms_trial/assets/6c873eac-186b-492d-ac52-efa1c333d9ff.png)
+Image — asset pipeline pending  
+Show presets option
 
 When creating a preset, users can configure their filters and customize both the label and display color to help them quickly identify different presets.
 
-![Save preset](/cms_trial/assets/39d13934-0d70-4805-b97d-eef767e02403.png)
+Image — asset pipeline pending  
+Save preset
 
 You can create multiple presets to suit various filtering needs, and switch between them by clicking the corresponding toggle buttons displayed at the top of the Rich Filter Controller.
 
-![Switch between presets](/cms_trial/assets/02368402-db15-44bc-8a72-a006398431aa.png)
+Image — asset pipeline pending  
+Switch between presets
 
 Modifying the presets or hiding the presets section is available through the **Menu** icon that appears when hovering the **Presets** (▢) icon
 
-![Edit presets](/cms_trial/assets/9d65d38b-035a-4c5b-a4e3-9688205ec740.png)
+Image — asset pipeline pending  
+Edit presets
 
 The preset configuration is saved in the Jira user preferences, ensuring personal presets remain available when working with the dashboard on different browsers or computers.
 
@@ -106,7 +121,11 @@ The preset configuration is saved in the Jira user preferences, ensuring persona
 
 You can move back and forth between previous filter states in the dashboard: just like navigating through your browser history. Simply click the **Arrow** icons (▢) to step through your filter history without the need to apply the filters again.
 
-![click to go back option](/cms_trial/assets/0775db38-757d-4a8d-8c3b-caccf88f20b4.png)![Click to go forward](/cms_trial/assets/036e11d8-3b83-4d40-a4cc-a4e785f5e195.png)
+Image — asset pipeline pending  
+click to go back option
+
+Image — asset pipeline pending  
+Click to go forward
 
 You can use keyboard to navigate between the dynamic filters for the *Rich filter Controller* gadget. Navigate filter options using arrow keys, select filters with Enter, and close dropdowns with Esc. When you press Enter, the focus moves to the **Apply** button. So you can apply the filters using your keyboard.
 

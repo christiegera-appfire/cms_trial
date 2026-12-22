@@ -16,7 +16,8 @@ Advanced date sorting support with the *M* column type is provided using Javascr
 
 On specifying just the *M* column type, default date parsing recognizes a number of common date formats including those recognized by the browser specific Javascript implementation. However, there can be browser specific inconsistencies. The following **ISO-8601** formats are recognized consistently across browsers:
 
-![Advanced Tables ISO 8601 column type formats for advanced date sorting](/cms_trial/assets/c78fbc0f-82dc-4dfb-9d25-20f2312e633e.jpg)
+Image — asset pipeline pending  
+Advanced Tables ISO 8601 column type formats for advanced date sorting
 
 ## User-specified formats
 

@@ -17,7 +17,8 @@ If you move a task to an appropriate place in the task structure, BigPicture can
 
 Find out more the [Manage task structure](/cms_trial/space/SPM/1918667217/Manage+task+structure/) page.
 
-![contentId-1918535176](/cms_trial/assets/e6b63374-74db-41a5-ae82-4998d89573be.png)
+Image — asset pipeline pending  
+contentId-1918535176
 
 ### Scheduling rules - priorities
 
@@ -45,7 +46,8 @@ You can also define dependencies between initiatives such as versions or project
 
 If you **do NOT** want dependencies to affect tasks, you can turn off automation by setting an appropriate scheduling mode.
 
-![contentId-1918535176](/cms_trial/assets/64ec65f6-464d-4107-984e-76f8027d62f6.png)
+Image — asset pipeline pending  
+contentId-1918535176
 
 Find out more on the [Dependencies](/cms_trial/space/SPM/1918536086/Dependencies/) page.
 
@@ -62,11 +64,11 @@ The scheduling mode is a task parameter in BigPicture that determines what autom
 
 | **Scheduling mode** | **Description** |
 | --- | --- |
-| Auto basic auto-basic.png | Auto basic mode is the default scheduling mode in **BigPicture**.  Tasks in Auto basic mode react to automation based on non-working days, dependencies, and parents in Auto top-down and Locked mode.  Tasks set to Auto basic mode do **NOT** affect children’s dates (as tasks in Auto bottom-up mode) and do **NOT** shift children’s tasks when tasks are moved. gantt-auto-basic.png |
-| Auto bottom-up contentId-1918535176 | Parent task dates are adjusted to match the period of their children’s tasks.  **Use case:** You want the end date of the epic to be defined by the latest task that belongs to the epic. contentId-1918535176 |
-| Auto top-down contentId-1918535176 | A parent task repositions its children tasks to fit within a parent task period.  **Use case:** You want tasks to be moved back in time so that they do not exceed the end date of a version or project. contentId-1918535176 |
-| Manual contentId-1918535176 | Automation mechanisms such as dependencies, calendars, and parent-child relations **do NOT** work on such tasks.  **Use case:** You want a task to be completed on the weekend or **unaffected** by any automation mechanism (task dates have to be manually changed). contentId-1918535176 |
-| Locked contentId-1918535176 | The mode blocks the possibility of changing the duration and position of tasks by automation and other users.  Children tasks dates **do NOT** exceed the end date of a parent task (as in the auto top-down mode).  **Use case:** You want a task to be necessarily scheduled on specified dates.  To change the start/end dates of a locked task, you have to change the scheduling mode first. contentId-1918535176 |
+| Auto basic  Image — asset pipeline pending auto-basic.png | Auto basic mode is the default scheduling mode in **BigPicture**.  Tasks in Auto basic mode react to automation based on non-working days, dependencies, and parents in Auto top-down and Locked mode.  Tasks set to Auto basic mode do **NOT** affect children’s dates (as tasks in Auto bottom-up mode) and do **NOT** shift children’s tasks when tasks are moved.  Image — asset pipeline pending gantt-auto-basic.png |
+| Auto bottom-up  Image — asset pipeline pending contentId-1918535176 | Parent task dates are adjusted to match the period of their children’s tasks.  **Use case:** You want the end date of the epic to be defined by the latest task that belongs to the epic.  Image — asset pipeline pending contentId-1918535176 |
+| Auto top-down  Image — asset pipeline pending contentId-1918535176 | A parent task repositions its children tasks to fit within a parent task period.  **Use case:** You want tasks to be moved back in time so that they do not exceed the end date of a version or project.  Image — asset pipeline pending contentId-1918535176 |
+| Manual  Image — asset pipeline pending contentId-1918535176 | Automation mechanisms such as dependencies, calendars, and parent-child relations **do NOT** work on such tasks.  **Use case:** You want a task to be completed on the weekend or **unaffected** by any automation mechanism (task dates have to be manually changed).  Image — asset pipeline pending contentId-1918535176 |
+| Locked  Image — asset pipeline pending contentId-1918535176 | The mode blocks the possibility of changing the duration and position of tasks by automation and other users.  Children tasks dates **do NOT** exceed the end date of a parent task (as in the auto top-down mode).  **Use case:** You want a task to be necessarily scheduled on specified dates.  To change the start/end dates of a locked task, you have to change the scheduling mode first.  Image — asset pipeline pending contentId-1918535176 |
 
 Find out more on the [Scheduling mode](/cms_trial/space/SPM/1918831395/Scheduling+mode/) page.
 
@@ -96,7 +98,8 @@ Find out more on the [Task dates based on estimates](/cms_trial/space/SPM/191853
 
 BigPicture offers the possibility to align task dates with iteration dates automatically. With such a solution, you can see a visualization of tasks in the Gantt module, or it is possible to automatically set expected end dates for tasks (e.g., bug type) that are assigned to a given sprint.
 
-![contentId-1918535176](/cms_trial/assets/241ff743-dce6-4e4c-ba59-c5ab29da9f1b.png)
+Image — asset pipeline pending  
+contentId-1918535176
 
 Find out more on the [Define task period alignment](/cms_trial/space/SPM/1918830096/Define+task+period+alignment/) page.
 

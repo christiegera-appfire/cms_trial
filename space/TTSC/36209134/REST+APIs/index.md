@@ -32,11 +32,14 @@ You need a JWT token to authenticate your API requests.
 
 1. Go to **Settings** > **API Token** in Time to SLA.
 
-   ![image-20261111-004140.png](/cms_trial/assets/16a5c6ee-9508-4555-b4c1-93c9ccde675c.png)
+   Image — asset pipeline pending  
+   image-20261111-004140.png
 2. Click the **+ Token** button. The token creation dialog opens.
 3. Configure your token:
 
-   ![The token creation process on the Time to SLA app.](/cms_trial/assets/982d7037-3046-47d0-b714-81d8f8d94528.png)
+   Image — asset pipeline pending  
+   The token creation process on the Time to SLA app.
+
    - Name your token.
    - Select when it'll expire, or check the *Never expire* box if you want the token to remain active indefinitely.
    - Determine the level of access that the token will have.
@@ -48,7 +51,8 @@ For instructions on reviewing and revoking tokens, see [Manage API tokens](/cms_
 1. Click **Generate**. The *JWT Token* appears.
 2. Copy the generated JWT token and store it securely. **You won't be able to view it again after closing the dialog**.
 
-   ![The JWT token section in the Time to SLA app.](/cms_trial/assets/7f413e09-9bfe-41cc-b593-febdeb811720.png)
+   Image — asset pipeline pending  
+   The JWT token section in the Time to SLA app.
 3. Click **Cancel** to close the dialog. The token appears in the token list.
 
 ### Authenticate API requests

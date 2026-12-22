@@ -22,15 +22,18 @@ Only links not mapped or otherwise used as structure builders can be selected.
 
 Links **can’t** be used for synchronization and as structure builders simultaneously. When a link is synchronized, you cannot use a structure builder based on that link.
 
-![contentId-1918767832](/cms_trial/assets/73bb983e-f9a0-4852-a5ce-f6e92fcf256f.png)
+Image — asset pipeline pending  
+contentId-1918767832
 
 The cloned issue will have a link:
 
-![contentId-1918767832](/cms_trial/assets/e089aa45-941d-496f-bc6b-dfe034c20679.png)
+Image — asset pipeline pending  
+contentId-1918767832
 
 The original issue will have a link:
 
-![contentId-1918767832](/cms_trial/assets/df02ee36-b49d-4c6a-844b-b2291ca1f8c2.png)
+Image — asset pipeline pending  
+contentId-1918767832
 
 ## Related pages
 
@@ -58,15 +61,18 @@ Only links not mapped or otherwise used as structure builders can be selected.
 
 Links **can’t** be used for synchronization and as structure builders simultaneously. When a link is synchronized, you cannot use a structure builder based on that link.
 
-![contentId-1918767832](/cms_trial/assets/73bb983e-f9a0-4852-a5ce-f6e92fcf256f.png)
+Image — asset pipeline pending  
+contentId-1918767832
 
 The cloned work item will have a link:
 
-![contentId-1918767832](/cms_trial/assets/e089aa45-941d-496f-bc6b-dfe034c20679.png)
+Image — asset pipeline pending  
+contentId-1918767832
 
 The original work item will have a link:
 
-![contentId-1918767832](/cms_trial/assets/df02ee36-b49d-4c6a-844b-b2291ca1f8c2.png)
+Image — asset pipeline pending  
+contentId-1918767832
 
 ## Related pages
 

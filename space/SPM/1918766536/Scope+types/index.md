@@ -10,7 +10,8 @@ There are three different scope types:
 - Sub-scope
 - None (aggregations only)
 
-![work-items-scope-type.png](/cms_trial/assets/ba2262e1-d91c-47ec-8801-3fcb355b644b.png)
+Image — asset pipeline pending  
+work-items-scope-type.png
 
 ## Security and access
 
@@ -23,7 +24,7 @@ The table presents what you can configure at the box type level.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Add work items from Jira**. work-items-scope-type.png | For a box type (all boxes of a given type), you can configure:   - Scope type |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Add work items from Jira**.  Image — asset pipeline pending work-items-scope-type.png | For a box type (all boxes of a given type), you can configure:   - Scope type |
 
 ## Own-scope
 
@@ -47,7 +48,10 @@ See the [Sub-scope](/cms_trial/space/SPM/1918799715/Sub-scope/) page to learn mo
 
 When you select the sub-scope in the box type settings, a new section **Sub-scope definition template** appears, and you can choose the field to synchronize with it.
 
-![sub-scope-definition-template.png](/cms_trial/assets/978ecbcf-dfc3-4f8b-95b8-c83ee4527827.png)See the example
+Image — asset pipeline pending  
+sub-scope-definition-template.png
+
+See the example
 
 For example, the 'Program Increment 1' subbox of the 'PI planning (Smart house project)' has the scope type set to sub-scope. A box admin cannot change the scope of the 'Program increment' but can configure the synchronization of the 'Iteration 1.1' subbox.
 

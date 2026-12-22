@@ -10,7 +10,8 @@ The first step in effective financial tracking is to define a clear and realisti
 
 You can define a budget for portfolio and initiative levels. In both cases, the budget field is available in the Actual vs Planned view, top-left section:
 
-![budget.png](/cms_trial/assets/273b4e11-a460-426f-a1f9-df45d59de95b.png)
+Image — asset pipeline pending  
+budget.png
 
 Click the edit icon and set the value. Now, the budget line is also visible in the chart.
 
@@ -18,7 +19,8 @@ Hold the pointer over the info icon to check the date, time, and editor name of 
 
 In the portfolio view, you can also change a budget for an initiative using an inline edit in the Initiatives costs and budgets:
 
-![initiative-budget.png](/cms_trial/assets/ee889dd9-fe2a-4199-ba09-b17b0ca1e8ed.png)
+Image — asset pipeline pending  
+initiative-budget.png
 
 ## Baseline
 
@@ -26,7 +28,8 @@ Baseline is a snapshot of your budget at a specific point in time, typically at 
 
 Keeping your project's budget on track can be tricky, especially when plans change over time. With the simplified budget-setting feature, you can quickly **set up a cost baseline** and **take snapshots along the way**. This makes it simple to compare your original planned costs with your actual or current cost estimates. By regularly checking these baselines, program and portfolio managers can stay in control, spot issues early, and make smarter decisions from start to finish.
 
-![financials-module-cost-variance-tab.png](/cms_trial/assets/e1dd3b1f-7be1-422c-8824-a38521c21d06.png)
+Image — asset pipeline pending  
+financials-module-cost-variance-tab.png
 
 ### About the snapshots
 
@@ -62,7 +65,8 @@ In the Financials module:
 
 1. Go to the *Cost variance* tab in the side panel.
 
-![financials-module-switch-to-cost-variance-tab.png](/cms_trial/assets/bdd074b5-8cc0-4cc6-9cb9-a342ce1d69c1.png)
+Image — asset pipeline pending  
+financials-module-switch-to-cost-variance-tab.png
 
 #### How to interpret the data
 
@@ -70,19 +74,21 @@ The app compares each snapshot with the current data.
 
 On the left, you see the current information based on project boxes in a portfolio. On the right, you see data from the selected snapshots.
 
-![financials-module-cost-variance-box-data-vs-baseline.png](/cms_trial/assets/b22882d0-f2e7-49bb-a2a9-e96363df2f33.png)
+Image — asset pipeline pending  
+financials-module-cost-variance-box-data-vs-baseline.png
 
 | **Cost variance** | **Description** |
 | --- | --- |
-| Negative cost variance negative-variance-red.pngnegative-cost-variance-yellow.png | Costs increased compared to the snapshot. |
-| Positive cost variance positive-cost-variance-green.png | Costs decreased compared to the snapshot. |
-| Grey icon without numbers no-cost-varicance-grey.png | No discrepancy between the snapshot and current data. |
+| Negative cost variance  Image — asset pipeline pending negative-variance-red.png  Image — asset pipeline pending negative-cost-variance-yellow.png | Costs increased compared to the snapshot. |
+| Positive cost variance  Image — asset pipeline pending positive-cost-variance-green.png | Costs decreased compared to the snapshot. |
+| Grey icon without numbers  Image — asset pipeline pending no-cost-varicance-grey.png | No discrepancy between the snapshot and current data. |
 
 #### Select snapshots for cost variance calculation
 
 You can select **multiple snapshots** for comparison.
 
-![financials-module-cost-variance-multiple-snapshots.png](/cms_trial/assets/d4976f0e-a24b-414d-b15a-bd7ac3a55211.png)
+Image — asset pipeline pending  
+financials-module-cost-variance-multiple-snapshots.png
 
 #### Add snapshots to the view
 
@@ -99,7 +105,8 @@ In the *Cost variance* tab of the Financials module:
 1. Click the plus button to adjust the view.
 2. In the **Snapshots to compare** section, click the bin icon.
 
-![financials-module-cost-variance-remove-snapshots-from-view.png](/cms_trial/assets/882bf18e-44a5-4ea3-b9b0-3a4739d8714a.png)
+Image — asset pipeline pending  
+financials-module-cost-variance-remove-snapshots-from-view.png
 
 ### Configuration
 
@@ -116,7 +123,8 @@ To set a baseline:
 
 Snapshot information and automation settings can be found in **App Administration** > **Financials** tab > **Baselines**.
 
-![image-20250402-095623.png](/cms_trial/assets/6e980255-7386-4f52-adff-95aefe9ca7e0.png)
+Image — asset pipeline pending  
+image-20250402-095623.png
 
 #### Automation settings
 

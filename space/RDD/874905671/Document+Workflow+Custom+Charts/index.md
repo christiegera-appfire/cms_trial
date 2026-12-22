@@ -8,7 +8,8 @@ It offers the ability to visualize and analyze document lifecycles, workflow sta
 
 The Document Workflow Custom Charts gadget is only available for [Comala Document Management Data Center](https://marketplace.atlassian.com/apps/142/comala-document-management?hosting=datacenter&tab=overview). If you're using Comala Document Management Cloud, you should use our [Custom Reports](/cms_trial/space/RDD/1529219266/Custom+Reports+-+REST+API+integration/) gadget.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/bc41f5d1-1c35-4135-9378-ce70617aef2f.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ## Confluence Query Language (CQL) to search and filter
 
@@ -24,7 +25,8 @@ The Comala Document Management app provides several CQL fields that can be used 
 
 ## Available field types
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/b263b2db-a66f-44ae-bdae-23c2b58b7fda.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ### Dashboard Hub macros
 
@@ -42,7 +44,8 @@ See the following topics to learn about our macros
 
 **Workflow parameters are customizable placeholders** for values such as reviewer names, content expiry durations, labels, categories, departments... Users can update these reference values as needed, to ensure flexibility throughout the workflow process.
 
-![Dashboard Hub workflow parameter](/cms_trial/assets/b1c47029-1024-45a8-8f11-6295682dbda8.png)
+Image — asset pipeline pending  
+Dashboard Hub workflow parameter
 
 **Available workflow parameters**: Those configured by users, more information <https://appfire.atlassian.net/wiki/spaces/CDML/pages/649726186>.
 
@@ -70,7 +73,8 @@ Write the following in the CQL input field:
 
 `awphasworkflow = "true" AND approvalassignee = "cowens" AND state = "Ready" AND workflowName = "Editor and staff approval workflow" AND statechange >now("-1M")`
 
-![Dashboard Hub cql cdm](/cms_trial/assets/c9b42e14-c905-417a-b7c3-cdf5d4f885f3.png)
+Image — asset pipeline pending  
+Dashboard Hub cql cdm
 
 See more CDM built-in fields to improve your CQL filter:
 
@@ -81,7 +85,8 @@ See more CDM built-in fields to improve your CQL filter:
 
 View the results of your CQL query as a table, where you can select which columns are displayed.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/fe7e9a28-0380-4a63-9ce4-09dada32f90f.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ### Group results
 
@@ -99,7 +104,8 @@ Aggregations are also common in the SQL domain. These functions get the values o
 
 example For example, if we want to calculate how many pages with a worfklow are in each space with a state “Approved”, use the following CQL `awphasworkflow = "true" AND state = "Approved"` , add space as a column, enable group result and add an aggregation to count the number of pages.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/87b09560-d1fe-4bcd-b1f3-477577b2764a.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ---
 
@@ -119,7 +125,8 @@ The elements of the 1D pivot table are as follows:
 
 The 2D Pivot Table view introduces a second dimension (2D) to expand on the capabilities of the 1D Pivot Table. Select 2 different fields (rows and columns) to cross-tabulate data to analyze data across both dimensions simultaneously.
 
-![Dashboard Hub Document Workflow Custom Charts report preview](/cms_trial/assets/98a6b77c-e859-444a-8ea9-2cef63ee652d.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts report preview
 
 The elements of the 2D pivot table are as follows:
 
@@ -146,13 +153,15 @@ A line chart represents the results of your CQL query as a series of data points
 
 This chart is a line chart with more than one line, which is useful when we need to compare data in a time series or trends.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/f5e25fad-acc7-4f68-86c0-a707ee96d182.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ### Tile chart
 
 This visual representation presents the information in a set of tiles. You can display the result of your CQL and apply aggregations. For example, you can display the number of pages per current state.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/b9a0c8e3-e220-4de1-85b7-b5465962c4f2.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ### Bar chart
 
@@ -166,7 +175,8 @@ We can perform more complex comparisons of the information returned by our CQL q
 
 Similar to the grouped bar chart, but in this case, the combined results of the groups are on top of each other. Thus, the height is the combined result, making it not appropriate for cases with negative values.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/401118d6-0151-40ab-a5e8-bc95ddf6454e.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ### Show trend line for bar charts and stacked bar charts
 
@@ -178,7 +188,8 @@ Users can select a custom color for the trend line.
 
 Trend lines are only available for bar charts and stacked bar charts.
 
-![Image showing the trend line for bar charts and stacked bar charts.](/cms_trial/assets/3f6e4588-68f5-4334-b884-94088edf7fd6.png)
+Image — asset pipeline pending  
+Image showing the trend line for bar charts and stacked bar charts.
 
 ### Pie chart
 
@@ -190,7 +201,8 @@ When the field selected in “Chart by” has a **date format** e.g., Created Da
 
 This chart adds one more dimension to the pie chart, so users can compare sets of information within a single chart. Just add a new field to the “Group By” to display the values in the second ring.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/dae1bc1a-4b60-4f76-b016-fcb06b164a69.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ### Area chart
 
@@ -200,7 +212,8 @@ An area chart is a visualization that represents the results of your CQL query a
 
 A stacked area chart is a variation of the area chart where the areas are stacked on top of each other instead of being overlaid. Each stack represents a category or a group, and the height of the stack represents the total value of the group. It's useful for showing the relative contribution of each group to the total, as well as for tracking changes in the total over time. However, stacked area charts may not be suitable for displaying negative values, as they can become difficult to read.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/eec9353b-ea02-4265-8e75-3f70c0d42a9a.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ---
 
@@ -212,7 +225,8 @@ Colors have the power to communicate meaning, provoke emotions, and highlight in
 
 Whenever you select a chart, you’ll be able to select the color 🔵 of each specific segment or value of it:
 
-![Dashboard Hub color pallete](/cms_trial/assets/f0f9b9d6-0dc6-4468-ae46-6fbcff70c522.jpg)
+Image — asset pipeline pending  
+Dashboard Hub color pallete
 
 The color picker allows the selection of color either by hexadecimal code, RGB, or our pre-defined 24-color palette (selected based on the right contrasts and tones).
 
@@ -222,7 +236,8 @@ Not all the results are needed when communicating information in a chart, someti
 
 Clicking on the 👁 eye icon, the corresponding segment is hidden (or shown) in the chart:
 
-![Dashboard Hub hide segments](/cms_trial/assets/dadebcfc-2dd5-4319-b532-658e9a415113.png)
+Image — asset pipeline pending  
+Dashboard Hub hide segments
 
 ### Reorder segments
 
@@ -230,13 +245,15 @@ In the same line of hiding segments or customizing the colors of our charts, rea
 
 Just drag and drop any segment or value from the **six dots** on the left side of the segments and move it upwards or downwards to the correct place, and the chart will be updated accordingly.
 
-![Dashboard Hub reorder segments](/cms_trial/assets/e87e23f6-4839-40e0-84db-375904cc54fc.png)
+Image — asset pipeline pending  
+Dashboard Hub reorder segments
 
 ### Normalized charts
 
 Normalized charts adjust data for fair comparisons, ensuring that segments are proportionate relative to 100%, facilitating accurate insights across varying scales or sizes.
 
-![Dashboard Hub Document Workflow Custom Charts chart preview](/cms_trial/assets/62f90c91-37e7-457f-a82b-fa14b123c1af.png)
+Image — asset pipeline pending  
+Dashboard Hub Document Workflow Custom Charts chart preview
 
 ---
 

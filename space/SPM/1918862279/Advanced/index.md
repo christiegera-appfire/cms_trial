@@ -11,4 +11,5 @@ Only Jira administrators can access this page.
 
 1. Click the wrench icon at the top right and select **Advanced** from the drop-down list.
 
-![contentId-1918862279](/cms_trial/assets/7ce76de8-ee35-4a7d-9234-a98637a45379.png)
+Image — asset pipeline pending  
+contentId-1918862279

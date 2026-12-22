@@ -4,7 +4,8 @@ You can manage your API tokens from **Administration** > **API Tokens** in Time 
 
 The API Tokens page displays each token's name, status, access level, last-used information, creator, creation date, and expiration date.
 
-![image-20261111-004140.png](/cms_trial/assets/b6b50d2d-fb09-4b9b-bb40-3099b0f3eacf.png)
+Image — asset pipeline pending  
+image-20261111-004140.png
 
 ### Find and review API tokens
 

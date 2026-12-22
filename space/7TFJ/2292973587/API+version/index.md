@@ -1,6 +1,7 @@
 # API version
 
-![TryItButton (2).png](/cms_trial/assets/0fc3af17-30de-4a3f-a620-40c1bf18964a.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 This initial release of the API includes endpoints for accessing worklogs, worklog changes, and custom field data. It includes endpoints for creating, updating and deleting worklogs.
 

@@ -63,13 +63,16 @@ Available to:
 1. Try to reload the page first and wait a few seconds.
 2. Go to **Data** > **Resynchronization**.
 
-   ![Screenshot of the Resynchronize button in the Gantt module.](/cms_trial/assets/b5e9d4bc-80be-4d30-9582-16a768405122.png)
+   Image — asset pipeline pending  
+   Screenshot of the Resynchronize button in the Gantt module.
 3. Click **Resynchronize**to confirm.
 
-   ![Screenshot of confirming the resynchronize action. ](/cms_trial/assets/798b896d-8736-466d-b951-2fa095deef03.png)
+   Image — asset pipeline pending  
+   Screenshot of confirming the resynchronize action.
 4. Task synchronization progress is indicated in the box icon. A green checkmark indicates the process is complete.
 
-   ![Screenshot of the green checkmark indicating that the resynchronization is completed. ](/cms_trial/assets/82faff00-d31d-4bc7-a731-914b973f6f7f.png)
+   Image — asset pipeline pending  
+   Screenshot of the green checkmark indicating that the resynchronization is completed.
 
 ### Gantt live sync
 
@@ -85,7 +88,8 @@ An incremental sync is scheduled daily at a randomized hour: between 20:00 and 
 
 - The **Resynchronize** feature is not available for portfolio boxes (non-scope boxes).
 
-  ![Screenshot of the portfolio box in the Gantt module.](/cms_trial/assets/61797c9f-7811-46a6-b20b-c703f7347650.png)
+  Image — asset pipeline pending  
+  Screenshot of the portfolio box in the Gantt module.
 
 ## OKRs data sync across modules
 

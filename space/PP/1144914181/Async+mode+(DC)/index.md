@@ -28,7 +28,8 @@ Then, you can continue creating the game itself. Here is how:
 
 1. In the **Estimate (async mode)** tab, participants vote using a deck of cards to estimate the issue.
 
-   ![contentId-1144914181](/cms_trial/assets/f11b770c-57f0-4c83-8069-7ee02af0c9d9.png)
+   Image — asset pipeline pending  
+   contentId-1144914181
 2. To view results, refresh the page and click **Show all estimates**.
 
 ### Summary phase
@@ -36,7 +37,8 @@ Then, you can continue creating the game itself. Here is how:
 1. The summary of all estimates from all users will be grouped by the Story Points values. You can click **Cancel my estimate** to remove your card.
 2. Reach a consensus and click the suggested card to assign the estimation value.
 
-   ![contentId-1144914181](/cms_trial/assets/412dcdd8-0674-4fd6-8e57-85ff6ec3b1b7.gif)
+   Image — asset pipeline pending  
+   contentId-1144914181
 3. To start fresh, you can use the **Reset all estimates** button, which clears previous estimates and restarts the estimation.
 
 That’s it! This provides a flexible and convenient way for teams who want to keep things at the issue level. However, if you don’t need this feature, you can remove the Async mode tab from your issue view by opening the app’s global settings, as described above, and checking the **Hide "Async mode" tab on issue details page** box.

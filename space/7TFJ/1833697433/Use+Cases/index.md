@@ -1,6 +1,7 @@
 # Use Cases
 
-![TryItButton (2).png](/cms_trial/assets/a57a6be3-87ef-42fd-9dcb-8c6de4e64fb8.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 Your time and your team’s time are the most valuable resources. **7pace Timetracker for Jira** provides extensive tools for tracking time spent - all without wasting precious time trying to capture actionable data!
 

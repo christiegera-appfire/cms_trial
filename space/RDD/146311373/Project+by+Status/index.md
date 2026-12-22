@@ -8,7 +8,8 @@ Projectrak allows you to track and monitor KPIs and metrics to support business 
 
 This gadget displays the percentage of projects per status in a pie chart, from the set of projects returned by a PQL query.
 
-![Dashboard Hub project by status](/cms_trial/assets/d02b7e5b-e39d-4950-9d39-f4fc8f07c2ee.png)
+Image — asset pipeline pending  
+Dashboard Hub project by status
 
 ## Configuration
 
@@ -20,7 +21,8 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
 ## Integrations
 
-- ![contentId-146311373](/cms_trial/assets/52efb4ac-b02d-435e-ac97-de38167c1a70.png)
+- Image — asset pipeline pending  
+  contentId-146311373
 
 Projectrak
 

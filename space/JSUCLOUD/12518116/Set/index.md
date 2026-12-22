@@ -6,7 +6,8 @@ Use the Set sub-function with the Create a Linked Issue post function to set the
 
 ## Configuration
 
-![contentId-12518116](/cms_trial/assets/ac63d3af-f380-4520-8696-731c6916c231.png)
+Image — asset pipeline pending  
+contentId-12518116
 
 Select **Add** **Configuration** to add more field settings.
 

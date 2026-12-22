@@ -14,10 +14,12 @@ Atlassian [is updating](https://community.atlassian.com/t5/Automation-articles/U
 2. Go to **Space settings** from the side menu.
 3. Select **Automation** and click **Create rule** > **Create from scratch**.
 
-   ![Time to SLA Jira automation notification rule configuration](/cms_trial/assets/e4335b00-2a24-4434-92d3-45319821ed8e.png)
+   Image — asset pipeline pending  
+   Time to SLA Jira automation notification rule configuration
 4. Choose the **Integrations** category, then select **Incoming webhook as the trigger**.
 
-   ![Time to SLA Jira automation notification webhook settings](/cms_trial/assets/961635be-6514-45aa-99bb-d5f163a84196.png)
+   Image — asset pipeline pending  
+   Time to SLA Jira automation notification webhook settings
 5. Click **Next** and configure your needed actions. You can add multiple actions, such as sending comments, assigning work items, creating incidents, and more.
 
 Time to SLA provides various smart values to customize your actions dynamically. You can use:
@@ -41,12 +43,14 @@ elapsedPercentage: {{webhookData.elapsedPercentage}}
 1. Once you’re satisfied with your rule, click **Turn on rule**.
 2. Jira will generate a unique webhook URL and a secret. Copy and save them for later.
 
-   ![Time to SLA Jira automation rule with SLA notification trigger](/cms_trial/assets/f9492e70-d1fc-4273-9cde-2e8d62993b31.png)
+   Image — asset pipeline pending  
+   Time to SLA Jira automation rule with SLA notification trigger
 3. Ensure the **Issues provided in the webhook HTTP POST body** option is selected.
 
 In this example, we have set up a rule to send a comment utilizing parameters when it's triggered:
 
-![Time to SLA Jira automation action configuration dialog](/cms_trial/assets/9e34da05-ec94-4dce-ac89-948327f3c95c.png)
+Image — asset pipeline pending  
+Time to SLA Jira automation action configuration dialog
 
 ## Step 2: Create a TTS notification
 
@@ -58,12 +62,14 @@ Next, configure a Time to SLA notification to link with your Jira automation rul
 4. For *When triggered...*, select **Trigger a Jira automation rule** as the action.
 5. Paste the **Automation Webhook URL** and **Automation Webhook Secret** copied in [Step 1.7](/cms_trial/space/TTSC/1464075666/Use+SLA+actions+with+Jira+automation/).
 
-   ![Time to SLA Jira automation field mapping dialog](/cms_trial/assets/f93b4b0d-c0cb-45bb-a5c3-32e6a4422be4.png)
+   Image — asset pipeline pending  
+   Time to SLA Jira automation field mapping dialog
 6. Click **Save** to finish the setup.
 
 Now, when the SLA is breached, the Jira automation rule will be triggered, executing the configured action (for example, `Add comment to work item`):
 
-![Time to SLA Jira automation release note image showing rule configuration](/cms_trial/assets/b72075c8-c18e-48d7-a76e-fa584a521e0a.png)
+Image — asset pipeline pending  
+Time to SLA Jira automation release note image showing rule configuration
 
 ## Jira automation usage limits
 

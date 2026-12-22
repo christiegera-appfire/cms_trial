@@ -46,7 +46,8 @@ for(string argument in argv) {
 
 While it is usually better to use a [parameter script](/cms_trial/space/PSJC/490998740/Parameters+in+SIL+Runner+Gadget/) to create input fields, generic parameters can be used and passed to the script.
 
-![Power Scripts for Jira Cloud script editor showing argv variable configuration](/cms_trial/assets/386fdec4-5aea-47ec-905f-aff28ee1dd9c.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud script editor showing argv variable configuration
 
 The values of the parameters can be accessed using the argv variable:
 
@@ -77,7 +78,8 @@ call("", "Functions/getFileName.sil", "C:/Jira/someFile.txt")
 
 For this example we have a scheduled script that will check the weather for several US ZIP codes and create new issues with the weather information.
 
-![Power Scripts for Jira Cloud arguments variable configuration panel](/cms_trial/assets/a3d8cbed-ef3f-49aa-86b0-3fa3792f6cff.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud arguments variable configuration panel
 
 The following code excerpt shows how the arguments can be iterated over to perform the action for each ZIP code:
 

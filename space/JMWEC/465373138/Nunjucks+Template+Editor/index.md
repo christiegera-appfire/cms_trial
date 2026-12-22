@@ -1,6 +1,7 @@
 # Nunjucks Template Editor
 
-![JMWE for Jira Cloud Nunjucks template editor with basic editing interface](/cms_trial/assets/eb28b8bb-ca51-4788-8e86-f2d86e82f005.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Nunjucks template editor with basic editing interface
 
 JMWE for Jira Cloud provides a Nunjucks template editor in various post-function configuration screens. The Nunjucks editor includes an inline help system detailing standard fields, blocks, tags, and global variables. Additionally, the Nunjucks editor in JMWE Cloud is available for all input fields that support Nunjucks annotations. This editor includes a number of features for creating Nunjucks templates, including:
 

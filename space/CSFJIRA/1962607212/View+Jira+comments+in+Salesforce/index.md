@@ -32,7 +32,11 @@ Your administrator must have also [set up the Jira Comments panel with Visualfo
 
 1. View a Salesforce Case that has an [association](/cms_trial/space/CSFJIRA/3091760268/Work+with+associations/). Depending on how your administrator configured the view, the Jira Issue comments are displayed in their own section within the Case, similar to this:
 
-   ![Salesforce Case record displaying Jira Issue comments section below standard case fields.](/cms_trial/assets/7aafbabd-03f5-4b2e-bec8-d2d2a2e7838d.png)![salesforce and jira comments](/cms_trial/assets/d1235dd6-522c-4ac5-a829-ed6e1479c967.png)
+   Image — asset pipeline pending  
+   Salesforce Case record displaying Jira Issue comments section below standard case fields.
+
+   Image — asset pipeline pending  
+   salesforce and jira comments
 
    The comments in blue are from Salesforce, and the comments in grey are from Jira.
 
@@ -46,7 +50,8 @@ You will see Jira comments in Chatter if:
 - The Jira comment satisfies comment privacy and hashtag filters set by your administrator.
 - The associated Jira issue is not marked as **View-only**.
 
-  ![Jira comments in Chatter](/cms_trial/assets/e59d0fb5-5b36-402a-8361-4cc7de0bfd9a.png)
+  Image — asset pipeline pending  
+  Jira comments in Chatter
 
 The Chatter post is posted by an administrator account due to a limitation of the Salesforce Chatter API. However, a remark is provided to indicate the user who left the comment in Jira.
 

@@ -9,7 +9,8 @@ There are two possible field options:
 
 When adding a column, the icon on the right indicates what data will be shown—whether it will be based on a value of a Jira field, Trello field, or a built-in field.
 
-![image-20250403-112339.png](/cms_trial/assets/364e5887-4bbd-4c53-b97c-bb279823a451.png)
+Image — asset pipeline pending  
+image-20250403-112339.png
 
 The Jira icon column displays values from Jira only. This means that nothing is displayed for Trello cards and Basic tasks.
 
@@ -23,14 +24,16 @@ The Built-in icon column displays all values; it finds the appropriate field val
 
 Hover your cursor over any field value to see the present setup of the column.
 
-![image-20250403-112703.png](/cms_trial/assets/55406d77-0d62-4944-b8c8-b79bc713d09c.png)
+Image — asset pipeline pending  
+image-20250403-112703.png
 
 **Method 2:**
 
 1. Click **… More actions** next to the column.
 2. Click **Column info**.
 
-![image-20250403-113006.png](/cms_trial/assets/94b3b251-5363-4957-9e29-57f641c22971.png)
+Image — asset pipeline pending  
+image-20250403-113006.png
 
 ## Custom fields created at the BigPicture installation
 

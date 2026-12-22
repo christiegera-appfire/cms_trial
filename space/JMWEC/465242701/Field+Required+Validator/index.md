@@ -12,7 +12,8 @@ Please reach out to Appfire support if you have any questions or experience any 
 
 A workflow validator that ensures the specified field or fields have a value during a transition.
 
-![Field Required configuration screen](/cms_trial/assets/cd86dab3-e0a6-4c33-b93a-2a318ce43a64.png)
+Image — asset pipeline pending  
+Field Required configuration screen
 
 When this validator is added to a transition and that transition is triggered, the extension checks for a value in the selected field or fields. If no values are found, an error message is displayed; this error message will display a default value, or it can be customized.
 

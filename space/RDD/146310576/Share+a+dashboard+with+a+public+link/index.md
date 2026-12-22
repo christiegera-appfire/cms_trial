@@ -39,7 +39,8 @@ If your dashboard gadgets use the instance datasource, users with the link will 
 
 If you want to stop sharing the dashboard publicly, click the **share icon** in the top navigation bar or in the [How to manage dashboards](/cms_trial/space/RDD/146309328/How+to+manage+dashboards/)section. Toggle the option to disable the public link, which is indicated in grey.
 
-![Share dashboard options in Dashboard Hub.](/cms_trial/assets/605ae3d0-f416-4fb5-a2e8-17cfbd2a2de7.png)
+Image — asset pipeline pending  
+Share dashboard options in Dashboard Hub.
 
 ### Password-protect the link
 

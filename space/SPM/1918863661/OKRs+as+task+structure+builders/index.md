@@ -23,11 +23,13 @@ Under the **Advanced Configuration** tab, you can see that your task tree will b
 
 Objective and Key Result (Strategic Theme > Objective > Key Result) > Epic > Sub-tasks.
 
-![Screenshot of the Objective and Key Result task structure in the box configuration.](/cms_trial/assets/5617a147-0fcb-4cdd-9952-07b74fa12fb3.png)
+Image — asset pipeline pending  
+Screenshot of the Objective and Key Result task structure in the box configuration.
 
 If your Objectives or sub-objectives have other Objectives as their parent(s), this relationship will also be reflected on the task tree in the Gantt module.
 
-![Screenshot of the Objectives and Key Results column view in the Gantt module.](/cms_trial/assets/6753601a-eb96-4f9d-af68-21f38b47b9e0.png)
+Image — asset pipeline pending  
+Screenshot of the Objectives and Key Results column view in the Gantt module.
 
 When you activate the **Objectives & Key Results** structure builder, the app pulls Objectives and Key Results data from the respective fields in the OKR module. See the [OKR fields vs Jira fields page](/cms_trial/space/SPM/1918765790/OKR+fields+vs+BigPicture+fields/) for more information.
 

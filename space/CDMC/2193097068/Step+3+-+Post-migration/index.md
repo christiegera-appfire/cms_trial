@@ -35,7 +35,8 @@ Reapply workflows in each space using the app space settings.
 
 - [Apply workflows at the space level](/cms_trial/space/CDMC/2193033075/At+space+level/)
 
-![contentId-2193097068](/cms_trial/assets/91509f70-96e3-4ae3-89d7-a6a7f5cd4605.png)
+Image — asset pipeline pending  
+contentId-2193097068
 
 When [multiple workflows are active in a space](/cms_trial/space/CDMC/2193033075/At+space+level/), you should review their order and any labels to ensure they are applied in the required order.
 
@@ -53,7 +54,8 @@ You can manually update any mismatched workflow states:
 - On a page-by-page basis, using the workflow state dialog box on each document, or
 - Initialize states for all documents with an active workflow using the app space settings.
 
-![contentId-2193097068](/cms_trial/assets/a9e7dff9-07e3-4d1e-8dd0-19980bb1300f.png)
+Image — asset pipeline pending  
+contentId-2193097068
 
 See: [Space administration](/cms_trial/space/CDMC/2192776249/Space+administration/)
 
@@ -69,7 +71,8 @@ The macro retrieves only the metadata and values included in the migrated docume
 
 The macro can be added to a page, and a migrated metadata value can be displayed by adding the name.
 
-![contentId-2193097068](/cms_trial/assets/5e833493-7c94-4857-867c-304f1fbf0cbf.png)
+Image — asset pipeline pending  
+contentId-2193097068
 
 ### **Hosted workflow markup view for migrated workflows**
 
@@ -77,6 +80,7 @@ The [Migrated workflow view](https://appfire.atlassian.net/wiki/spaces/CDMC/page
 
 It can be accessed via the **Migrated workflow** button next to the two existing options ([visual builder editor](https://appfire.atlassian.net/wiki/spaces/CDMCD/pages/614009868) and [JSON code editor](https://appfire.atlassian.net/wiki/spaces/CDMCD/pages/614010155)).
 
-![contentId-2193097068](/cms_trial/assets/5016e99d-701f-4b4a-b622-bf4a80117b67.png)
+Image — asset pipeline pending  
+contentId-2193097068
 
 The view is only visible for workflows that have been migrated from a **DC instance**, providing better insight into the original hosted app workflow configuration post-migration.

@@ -15,7 +15,8 @@ Such a combination of links on these two tasks would result in Task A rescheduli
 
 This sort of paradox would create an infinitive number of data re-calculation and could possibly crush the environment. This is why the App will not allow it and will return a warning. For example, let's try to create a link between BPV-12 and BPV-10 (parent task):
 
-![contentId-1918700470](/cms_trial/assets/8fbf28a8-1ad6-4d14-b41a-0966d64c2972.png)
+Image — asset pipeline pending  
+contentId-1918700470
 
 ## Finding the source of constraints
 
@@ -25,24 +26,30 @@ We could cause a change that might reschedule their whole Gantt, sometimes even 
 
 You can always go directly to the issue page and check the list of Boxes with that particular issue in scope. All dependencies will be listed and you will be able to edit/delete them.
 
-![contentId-1918700470](/cms_trial/assets/95d4d0d5-168e-4a99-bd77-d530c4656220.png)
+Image — asset pipeline pending  
+contentId-1918700470
 
 In the Gantt module, click the task on the timeline and a pop-up will appear with all dependencies listed:
 
-![contentId-1918700470](/cms_trial/assets/32eaf752-1f3f-42c5-b552-4c2c35f70267.png)
+Image — asset pipeline pending  
+contentId-1918700470
 
 Dependencies outside the scope of a Box can't be edited within it (you can go to the issue page to manage them). If the issue is not in scope you will see:
 
-![contentId-1918700470](/cms_trial/assets/bd26a208-1c6a-465e-8c4f-85b9f975676f.png)
+Image — asset pipeline pending  
+contentId-1918700470
 
 Or:
 
-![image-20250306-093001.png](/cms_trial/assets/5684ffba-cc9a-40a5-a615-0db9e0209ae9.png)
+Image — asset pipeline pending  
+image-20250306-093001.png
 
 To delete a link on Gantt, make sure dependencies are expanded (otherwise, they will be displayed as non-interactive dots)
 
-![image-20250306-093017.png](/cms_trial/assets/53c2d3da-6af4-455f-a4f2-d49fea832378.png)
+Image — asset pipeline pending  
+image-20250306-093017.png
 
 Then, right-click on a link to see the context menu.
 
-![contentId-1918700470](/cms_trial/assets/f6895f96-8bd5-40e4-9ff6-18258b1b4d85.png)
+Image — asset pipeline pending  
+contentId-1918700470

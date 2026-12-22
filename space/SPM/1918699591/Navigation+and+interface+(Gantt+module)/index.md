@@ -11,7 +11,8 @@ The Gantt module consists of four main sections:
 - Infobar
 - Resources panel (Shows workload and capacity of the resources assigned to the box)
 
-![Gantt module full view.](/cms_trial/assets/602cbb1f-4c1b-4ad8-a740-cd9a01b2be57.png)
+Image — asset pipeline pending  
+Gantt module full view.
 
 ## Main sections
 
@@ -52,7 +53,8 @@ The panel shows all the resources assigned to the box and displays their total w
 
 You can customize the view on the task structure and Gantt timeline sides using the options in the upper menu. Some of these options also let you carry out specific actions associated with the Gantt module.
 
-![Gant module view adjustment options.](/cms_trial/assets/436a629a-51d5-458c-9313-e1f2b3eb4e0e.png)
+Image — asset pipeline pending  
+Gant module view adjustment options.
 
 ### [+Add new](/cms_trial/space/SPM/1918800322/Create+tasks/)
 
@@ -99,7 +101,8 @@ The **View** options control the settings dedicated to the task structure and Ga
 
 Alternatively, click **More actions** (**…**) on the **Summary** column (or the column set as the tree root in the [column view configuration](/cms_trial/space/SPM/1918668503/Column+view+creator/)) and mouse over the **Expand / collapse all** option.
 
-![Expand collapse all view option in the gantt module.](/cms_trial/assets/53116f4c-22eb-4b30-9a28-2beb96cc49d9.png)
+Image — asset pipeline pending  
+Expand collapse all view option in the gantt module.
 
 - Layout (customize the column view layout)
 
@@ -221,7 +224,8 @@ The Gantt module consists of four main sections:
 - Infobar
 - Resource panel (Shows workload and capacity of the resources assigned to the box)
 
-![Screenshot of the Gantt module.](/cms_trial/assets/f4bc83b0-4215-4788-aa4d-982be113230b.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt module.
 
 ## Main sections
 
@@ -258,7 +262,8 @@ You can open the [Resource panel](/cms_trial/space/SPM/1918798033/Resources+pane
 
 The panel shows all the resources assigned to the box and displays their total workload. In addition, the [Workload Details](/cms_trial/space/SPM/1918864229/Workload+details/) dialog lists all the tasks the resource is currently assigned to and shows the remaining capacity of that resource.
 
-![Screenshot of the Resource panel in the Gantt module.](/cms_trial/assets/2cc268c5-5d3a-4cc3-830a-c920446c8ff1.png)
+Image — asset pipeline pending  
+Screenshot of the Resource panel in the Gantt module.
 
 ## View adjustment and actions
 
@@ -282,7 +287,8 @@ The import and export features are available with the BigTemplate App from the 
 - [Set scheduling mode for all tasks](/cms_trial/space/SPM/1918831395/Scheduling+mode/) (overwrites the scheduling mode for all tasks in a box)
 - [Resynchronize](/cms_trial/space/SPM/1918404058/Data+synchronization+with+connected+tools/) (triggers box data resynchronization with Jira/another connected tool)
 
-![Screenshot of the Gantt module with the Tasks menu expanded.](/cms_trial/assets/b3c39484-7431-46e6-9b88-a3f41316f158.png)
+Image — asset pipeline pending  
+Screenshot of the Gantt module with the Tasks menu expanded.
 
 ### View
 
@@ -357,7 +363,8 @@ Alternatively, click **More actions** (**…**) on the **Summary** column (or th
 - [Editor slider](/cms_trial/space/SPM/1918635307/Editor+slider/)
 - [Resource panel](/cms_trial/space/SPM/1918798033/Resources+panel+in+Gantt+module/)
 
-![Screenshot of the View menu in the Gantt module.](/cms_trial/assets/154bafd8-db95-4574-87f3-73d45f6df138.png)
+Image — asset pipeline pending  
+Screenshot of the View menu in the Gantt module.
 
 ### Indicators
 
@@ -377,7 +384,8 @@ Under the Indicators menu, you’ll find the following features:
 - [Critical path](/cms_trial/space/SPM/1918405060/Critical+path/)
 - [Overdue tasks](/cms_trial/space/SPM/1918537803/Overdue+tasks/)
 
-![Screenshot of the Indicators menu in the Gantt module.](/cms_trial/assets/2515e520-7415-4112-ab2a-83262d164228.png)
+Image — asset pipeline pending  
+Screenshot of the Indicators menu in the Gantt module.
 
 ### Export
 

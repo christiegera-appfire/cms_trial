@@ -14,7 +14,8 @@ To navigate to the configuration page from **Settings**:
 2. In the left navigation, under **Apps**, click **Advanced Tables Configuration**.
 3. The *Advanced Tables Configuration* page opens.
 
-   ![Advanced Tables Global configuration page with app settings](/cms_trial/assets/a8a9b301-3ff0-4a3c-b9c1-d4616c36d662.png)
+   Image — asset pipeline pending  
+   Advanced Tables Global configuration page with app settings
 
 To navigate to the configuration page from the **App** **connections** section.
 
@@ -23,16 +24,20 @@ To navigate to the configuration page from the **App** **connections** section.
 3. The **Site settings** page opens. Under **Site settings**, click **Connected apps**.
 4. On the **Connected apps** page, search for **Advanced Tables for Confluence** and click **View app details**.
 
-   ![Advanced Tables for Confluence in the Connected apps list](/cms_trial/assets/76bffa18-0287-4448-b97a-c470a4900844.jpg)
+   Image — asset pipeline pending  
+   Advanced Tables for Confluence in the Connected apps list
 5. The app **Details** page opens. Go to the **Connections** tab.
 
-   ![Advanced Tables app details page with the Connections tab](/cms_trial/assets/35c5b5b2-221b-45ad-877f-fc7ba0896eb4.png)
+   Image — asset pipeline pending  
+   Advanced Tables app details page with the Connections tab
 6. In the **App connections** section, for the Confluence app, under **Actions**, click **Configure**.
 
-   ![Advanced Tables App connections section with the Configure option](/cms_trial/assets/22826e09-cfe3-4b83-a9f3-5307cf4f4daa.png)
+   Image — asset pipeline pending  
+   Advanced Tables App connections section with the Configure option
 7. The **Advanced Tables** **Configuration** page opens.
 
-   ![Advanced Tables Global configuration page](/cms_trial/assets/3daf14b6-e80a-4717-b597-bb16cd95e9c6.png)
+   Image — asset pipeline pending  
+   Advanced Tables Global configuration page
 
 The following configuration options are available:
 
@@ -45,7 +50,8 @@ The following configuration options are available:
 
 Use the *Global configuration* tab to manage app settings, including Rovo access and usage data collection.
 
-![Advanced Tables Global configuration settings](/cms_trial/assets/3daf14b6-e80a-4717-b597-bb16cd95e9c6.png)
+Image — asset pipeline pending  
+Advanced Tables Global configuration settings
 
 Click **Save** to save the modified settings.
 
@@ -74,7 +80,8 @@ The *Profiles* tab lists the available profiles and displays details such as **P
 
 1. To add a profile, click **Add profile.**
 
-   ![Advanced Tables Profiles tab with configured profiles](/cms_trial/assets/0efccc32-b572-4329-a57a-5e1d1a0f4020.png)
+   Image — asset pipeline pending  
+   Advanced Tables Profiles tab with configured profiles
 
 You can perform the following actions on this page:
 
@@ -83,7 +90,8 @@ You can perform the following actions on this page:
 
 1. Enter the profile details and click **Save**.
 
-   ![Advanced Tables Add profile dialog with profile configuration fields](/cms_trial/assets/bd8cb203-a42d-41f6-92da-c8628f8fbe06.png)
+   Image — asset pipeline pending  
+   Advanced Tables Add profile dialog with profile configuration fields
 
 | **Parameter** | **Description** |
 | --- | --- |
@@ -120,7 +128,8 @@ As a Confluence administrator, you can:
 - Review migration results.
 - Review migration history and retry failed migrations or failed macros.
 
-![Advanced Tables Migration tab for migrating legacy macros](/cms_trial/assets/5a429fc2-e4c0-4a0f-8266-af5ff2682bb5.png)
+Image — asset pipeline pending  
+Advanced Tables Migration tab for migrating legacy macros
 
 You can migrate macros in one Confluence space at a time, and you can't roll back an entire bulk migration. For detailed migration steps and limitations, refer to [Migrate legacy table macros to new Advanced Tables macros](/cms_trial/space/TBL/3815178296/Migrate+legacy+table+macros+to+new+Advanced+Tables+macros/).
 
@@ -137,7 +146,8 @@ As a Confluence Site or Organization administrator, you can:
 - View and manage approved domains.
 - Remove individual domains or all domains at once.
 
-![Advanced Tables External data access tab with approved and saved domains](/cms_trial/assets/ae625201-eda1-4549-abbc-0a4c0766adbb.png)
+Image — asset pipeline pending  
+Advanced Tables External data access tab with approved and saved domains
 
 For detailed configuration steps, managing domains, and troubleshooting, refer to [Manage external data access for Advanced Tables for Confluence](/cms_trial/space/TBL/3842179130/Manage+external+data+access+for+Advanced+Tables+for+Confluence/).
 

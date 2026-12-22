@@ -17,7 +17,8 @@ You can connect a Trello instance using the **+Add new integration** button in:
 
 See the [Connect Trello](/cms_trial/space/SPM/1918536760/Connect+Trello/) page to learn more about connecting Trello.
 
-![Screenshot of adding a new integration on the Scope definition page.](/cms_trial/assets/737b49f1-460a-4f24-8953-18ea32244500.png)
+Image — asset pipeline pending  
+Screenshot of adding a new integration on the Scope definition page.
 
 ## Trello tasks (new navigation)
 
@@ -36,4 +37,5 @@ You can connect a Trello instance using the **+Add new integration** button in:
 
 See the [Connect Trello](/cms_trial/space/SPM/1918536760/Connect+Trello/) page to learn more about connecting Trello.
 
-![add-new-integration-work-items.png](/cms_trial/assets/3231c05e-fce8-4b53-9345-42d05a99be8b.png)
+Image — asset pipeline pending  
+add-new-integration-work-items.png

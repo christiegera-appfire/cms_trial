@@ -6,7 +6,8 @@ The Created vs Resolved Work Items gadget provides a clear view of work item cre
 
 The area chart visualizes the work items across a selected time period, using color-coded areas to clearly indicate whether the team is accumulating new debt or reducing existing debt at a specified point. The **Created** value represents all issues; **Resolved** shows the number of resolved issues in the selected time period.
 
-![Dashboard Hub Dashboard Hub Created vs Resolved Work Items](/cms_trial/assets/974a475d-ed27-4a1e-9da6-dc8989974010.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard Hub Created vs Resolved Work Items
 
 The gadget combines two key metrics using the number of items created and resolved within the defined date range. Current Period Accumulated Debt shows how work is accumulating right now, while Historical Debt shows what has carried over unresolved from previous periods. Both trending downward over time is a strong indicator of a team successfully managing its workload.
 

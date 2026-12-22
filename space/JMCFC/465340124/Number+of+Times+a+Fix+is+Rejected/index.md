@@ -31,7 +31,8 @@ You are viewing the documentation for **Jira Cloud**.
    2. From the **To Status** pulldown menu, select `Rejected`.
 9. Click **Save**.
 
-![Jira Misc Custom Fields (JMCF) Cloud times rejected field screen association](/cms_trial/assets/327de402-0de6-4a37-b20b-fb8d09546614.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud times rejected field screen association
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -51,4 +52,5 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog](/cms_trial/assets/bcb2668a-011c-4f37-86a5-779678737ed4.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog

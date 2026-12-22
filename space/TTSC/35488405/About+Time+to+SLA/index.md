@@ -20,7 +20,8 @@ Time to SLA combines simplicity with enterprise-grade flexibility, without the l
 - [**REST API access**](/cms_trial/space/TTSC/36209134/REST+APIs/): Retrieve and manage SLA data programmatically.
 - [**Powerful reporting**](/cms_trial/space/TTSC/36012079/Reports/): Track performance with visual reports and dashboard gadgets.
 
-![An image showing user pain points and Time to SLA's solutions.](/cms_trial/assets/3174f1dc-7b61-4038-9133-9e5b96334e85.png)
+Image — asset pipeline pending  
+An image showing user pain points and Time to SLA's solutions.
 
 ## **Who is it for?**
 
@@ -42,11 +43,14 @@ Time to SLA lets you:
 
 Visualize progress directly within Jira work items with the SLA panel, and dive deeper into your performance with visual reports and customizable dashboards.
 
-![image-20260713-224820.png](/cms_trial/assets/6e26afea-8266-4072-8bbf-82e376d0cfc7.png)
+Image — asset pipeline pending  
+image-20260713-224820.png
 
-![An image showing SLA gadgets on a Jira dashboard.](/cms_trial/assets/1b197cfb-2c6f-45f4-b995-3ff43af24686.png)
+Image — asset pipeline pending  
+An image showing SLA gadgets on a Jira dashboard.
 
-![An image showing an SLA Durations line report.](/cms_trial/assets/6a57889b-8f7e-4fc3-9381-4b0e0923a3c9.png)
+Image — asset pipeline pending  
+An image showing an SLA Durations line report.
 
 ---
 

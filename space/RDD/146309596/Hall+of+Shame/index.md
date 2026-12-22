@@ -6,7 +6,8 @@ The Hall of Shame gadget displays failed pipeline events, including tests, deplo
 
 To showcase all the successful pipeline activity instead, use our [Hall of Fame](/cms_trial/space/RDD/146309449/Hall+of+Fame/) gadget.
 
-![Dashboard Hub Hall of Shame](/cms_trial/assets/406b5a14-08ae-45f7-8e0f-e5e0734a7274.png)
+Image — asset pipeline pending  
+Dashboard Hub Hall of Shame
 
 ## Configuration
 

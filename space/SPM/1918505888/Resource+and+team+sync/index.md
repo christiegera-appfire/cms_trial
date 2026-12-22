@@ -4,7 +4,8 @@
 
 Which Resource attributes are synchronized with Tempo? When synchronizing Resources, BigPicture synchronizes Workload and Holiday Plans. Regarding other attributes (name, surname, avatar, etc.), those are being pulled directly from Jira, as both BigPicture and Tempo are Jira plugins and use the same pool of information.
 
-![image-20240122-085327.png](/cms_trial/assets/3e663f62-4148-4fff-9a3f-aa5395592e57.png)
+Image — asset pipeline pending  
+image-20240122-085327.png
 
 ### Resource synchronization rules
 

@@ -69,4 +69,5 @@ The last step is to publish your updated workflow and then test the new version 
 
 The End dates for your work items will now be updated automatically, keeping your Gantt chart current and accurate!
 
-![Transition Issue post function configuration screen](/cms_trial/assets/b773abb7-25ae-4381-90f6-bd1c4a65a310.png)
+Image — asset pipeline pending  
+Transition Issue post function configuration screen

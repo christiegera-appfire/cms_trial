@@ -19,7 +19,8 @@ You can now export data from the **Global Document Report** to a CSV file.
 - The CSV file includes content title, space name, workflow name, scope, state, reviewers, creator, owner, updated by, and updated date.
 - If you apply column filters, the CSV includes only the matching rows.
 
-  ![CDM_Global Document Report_Export to CSV](/cms_trial/assets/f9ad2edc-b81d-49cc-8fc5-b380ba0ca865.png)
+  Image — asset pipeline pending  
+  CDM\_Global Document Report\_Export to CSV
 
 ## Workflow builder
 
@@ -39,7 +40,8 @@ You can now export data from the **Global Document Report** to a CSV file.
     - **Equals:** The trigger runs when the page is updated with any of the specified labels.
     - **Not equals:** The trigger runs when the page does not include any of the specified labels.
 
-      ![CDM_Add trigger_On label added.png](/cms_trial/assets/d4c67417-b096-421a-ac6b-06c7957cf344.png)
+      Image — asset pipeline pending  
+      CDM\_Add trigger\_On label added.png
 
 ### Condition: Has label
 
@@ -52,7 +54,8 @@ The workflow trigger conditions now include a new **Has Label** condition. You c
   - **Equals**: The trigger runs only when the page has at least one of the specified labels.
   - **Not equals**: The trigger runs only when the page has none of the specified labels.
 
-    ![CDM_Triggers_Has label condition](/cms_trial/assets/c21700fb-c400-4621-b66b-a3abc4b5e2ab.png)
+    Image — asset pipeline pending  
+    CDM\_Triggers\_Has label condition
 
 ---
 

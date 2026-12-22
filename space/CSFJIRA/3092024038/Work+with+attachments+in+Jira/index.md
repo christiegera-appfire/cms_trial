@@ -36,7 +36,8 @@ Similar to push:
 
 ## Work with Salesforce Files
 
-![Connector for Salesforce and Jira (Cloud) setting to create Salesforce attachments as Jira files.](/cms_trial/assets/176fcaa9-0ba3-4478-9d89-dea8eb614a83.png)
+Image — asset pipeline pending  
+Connector for Salesforce and Jira (Cloud) setting to create Salesforce attachments as Jira files.
 
 Connector for Salesforce & Jira is compatible with the Salesforce Files feature.
 
@@ -46,7 +47,8 @@ Attachments attached to a Salesforce record using the Feed tab (Chatter) are sup
 
 ## Work with Synchronize Inline Attachments
 
-![Connector for Salesforce and Jira (Cloud) setting to synchronize Salesforce Chatter inline attachments.](/cms_trial/assets/3d99ea52-3dd4-442f-97ef-f7614d16c20c.png)
+Image — asset pipeline pending  
+Connector for Salesforce and Jira (Cloud) setting to synchronize Salesforce Chatter inline attachments.
 
 When **Synchronize Inline Attachments** is enabled, it ensures that once attachments/files are detected within a Jira comment, the connector synchronizes and creates a copy of the attachments in Salesforce.
 

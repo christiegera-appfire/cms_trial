@@ -4,7 +4,8 @@
 
 After applying the [API access token](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/470754678/Setting+up+a+connection+to+Jira) on the Salesforce package, an "*Unknown error! Please contact your administrator*" message appears even though the Connection seems to be successfully established:
 
-![Unknown error message appearing in Connector for Salesforce and Jira after token application.](/cms_trial/assets/0990f794-8d1e-44a2-b802-dabe67f4da13.png)
+Image — asset pipeline pending  
+Unknown error message appearing in Connector for Salesforce and Jira after token application.
 
 ## Environment
 
@@ -37,7 +38,8 @@ Something might be blocking the connection (for example firewall, proxy, securit
 
 Here is an example of a proxy connectivity issue:
 
-![Proxy connectivity issue error log example for Salesforce package troubleshooting.](/cms_trial/assets/f6811cad-89bd-47b9-bc53-e27b4903d29e.png)
+Image — asset pipeline pending  
+Proxy connectivity issue error log example for Salesforce package troubleshooting.
 
 ## Workaround
 

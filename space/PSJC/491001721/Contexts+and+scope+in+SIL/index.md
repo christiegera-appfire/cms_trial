@@ -65,11 +65,13 @@ When running scripts from the SIL Manager, you can use the **Default Script Cont
 1. Open a SIL script in the SIL Manager.
 2. Select **Run** > **Default Script Context**.
 
-![Power Scripts for Jira Cloud default script context configuration](/cms_trial/assets/b9851e93-c120-4598-99fd-65c7c4d499a0.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud default script context configuration
 
 1. In the *Script context configuration* window that opens, enter the issue key of the issue you want to use for testing.
 
-![Power Scripts for Jira Cloud issue context settings panel](/cms_trial/assets/bf9b0178-d6a4-427c-be2a-fc4a748bd5f6.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud issue context settings panel
 
 1. Click **OK**.
 

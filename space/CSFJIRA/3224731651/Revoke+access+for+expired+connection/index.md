@@ -33,14 +33,16 @@ You’ll need:
 3. Under *Connector for Salesforce and Jira*, select **Connections**.   
    The *Connections* page displays.
 
-   ![Connections](/cms_trial/assets/db30de5f-7ee9-44c3-9bb6-19aa563e35f7.png)
+   Image — asset pipeline pending  
+   Connections
 4. An expired connection shows the status Expired.
 
 ## Re-authorize the connection
 
 1. On the Connections page, select **Revoke access** for the expired connection.
 
-![image-20261201-115113.png](/cms_trial/assets/e2d63677-80f2-4f04-9eda-5219614057f0.png)
+Image — asset pipeline pending  
+image-20261201-115113.png
 
 1. Click **Revoke** toconfirm. The status changes to Not Authorized.
 2. Click **Authorize and continue**.
@@ -49,7 +51,8 @@ You’ll need:
 
 Make sure you close the window with the **X** button. If you click save, the objects imported with your configuration data will be overwritten.
 
-![image-20261201-091621.png](/cms_trial/assets/0722e0b6-b3d9-4b4c-b64c-bd4ddbf8e2b4.png)
+Image — asset pipeline pending  
+image-20261201-091621.png
 
 1. Repeat the steps for each expired connection.
 
@@ -62,7 +65,8 @@ This step is required if you use the Jira connections in Salesforce.
 3. Look for *Jira Cloud for Salesforce* and click **Configure**.
 4. Click **Change access token** next to the connection and keep the Salesforce window open.
 
-   ![Change access token ](/cms_trial/assets/02595f90-80d2-46fb-9b57-62f4eedd7e29.png)
+   Image — asset pipeline pending  
+   Change access token
 5. Switch to Jira and go to **Apps** from the left sidebar.
 6. Under *Connector for Salesforce*, click **Connections**.
 7. Click **Menu** (▢)> **API Access Token.**
@@ -71,9 +75,11 @@ This step is required if you use the Jira connections in Salesforce.
    API Access Token
 8. The *API Access Token*dialog window appears with the **Salesforce access token.** Copy the Salesforce access token and save it to paste it in the next step.
 
-   ![image-20261201-115416.png](/cms_trial/assets/fc41dbe6-2a53-4d82-ac26-f4ea8f548298.png)
+   Image — asset pipeline pending  
+   image-20261201-115416.png
 9. Under **Access Token** in the *Change Access Token* window, paste the new Salesforce Access Token you have just copied in step 9.
 
-![Access Token ](/cms_trial/assets/4d02b435-6596-4af9-8e7b-b08a7be44ea5.png)
+Image — asset pipeline pending  
+Access Token
 
 1. Click **Save**.

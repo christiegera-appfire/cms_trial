@@ -30,19 +30,26 @@ To connect Trello using the Box configuration page:
 
 Once you choose the platform, click the 'Add new connection' box. To add a new tool, you need to allow pop-ups in your browser as the authentication screen opens in a new window:
 
-![Screenshot of adding a new integration on the Scope definition page.](/cms_trial/assets/fcfac601-8208-4895-b528-0114192115de.png)![contentId-1918536760](/cms_trial/assets/fbb71c78-1ac6-49de-aad2-e07625c27f3e.png)
+Image — asset pipeline pending  
+Screenshot of adding a new integration on the Scope definition page.
+
+Image — asset pipeline pending  
+contentId-1918536760
 
 You can connect your Trello accounts, so there is no need for additional authorization, but you can also switch to a different Trello account. The next step is to accept the relevant policies and grant access to your Trello account:
 
-![contentId-1918536760](/cms_trial/assets/c174789b-0d59-484b-8b2f-d3cb0d17ded4.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 Next, select the team to connect with; let's choose the 'BigPicture' team and click the Connect button. The connection name is generated based on the team name, but you can rename it anytime.
 
-![contentId-1918536760](/cms_trial/assets/046d9bc1-547c-4ff4-a932-725219332d4c.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 The new connection is now established and appears in the Connection box. Select the connection and click the **Add** button:
 
-![contentId-1918536760](/cms_trial/assets/fcfac601-8208-4895-b528-0114192115de.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
  You can now select from the list of available Boards and add different task types such as Cards, Lists, CheckItems, Boards, and Checklists.
 
@@ -54,11 +61,13 @@ The mappings need to be set manually when connecting with Trello.
 
 You can leave the '[Not Synchronized](/cms_trial/space/SPM/1918507050/Start%2Fend+date+fields/)' status if you don't want to set dates from the BigPicture level.
 
-![contentId-1918536760](/cms_trial/assets/afddad82-ddf4-405b-aa25-ccbed56639f3.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 To structure your Trello tasks, go to **Box configuration > Tasks > Task structure** page and activate the structure builder. Let's structure the tasks using the Boards and Lists structure builders, so it resembles the Trello board:
 
-![contentId-1918536760](/cms_trial/assets/7acddb0d-7fe4-4519-9381-a1e17b00ac28.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 Now, let's compare the result using the Gantt module with the connected Trello Board:
 
@@ -66,11 +75,13 @@ You can add different fields specific to the platform you connect using the Colu
 
 Trello tasks in the Roadmap module:
 
-![contentId-1918536760](/cms_trial/assets/4a6b3ab3-7231-4745-83eb-4c24ffbf69a1.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 Trello Board:
 
-![contentId-1918536760](/cms_trial/assets/2429a34a-51b4-44c8-8bdd-48acc5999769.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 ## Trello field synchronization
 
@@ -78,13 +89,15 @@ When you map a new Trello instance connection, its **Start Date** and **End Date
 
 The mappings need to be set manually when connecting with Trello. See the [Fields](/cms_trial/space/SPM/1918635376/Fields/) page to learn more.
 
-![Screenshot of the Trello field mapping.](/cms_trial/assets/894445ed-8b24-4120-8c9f-99f724998de6.png)
+Image — asset pipeline pending  
+Screenshot of the Trello field mapping.
 
 ## Trello structure builders
 
 When you connect to Trello, you will see an additional section with the specific structure builders. In the case of Trello, these include boards, lists, checklists, and checklist items. See the [Manage task structure](/cms_trial/space/SPM/1918667217/Manage+task+structure/) page to learn more.
 
-![Screenshot of available structure builders for Trello.](/cms_trial/assets/7acddb0d-7fe4-4519-9381-a1e17b00ac28.png)
+Image — asset pipeline pending  
+Screenshot of available structure builders for Trello.
 
 ## Terminate Trello connection
 
@@ -92,7 +105,8 @@ You can remove the connection from the list by clicking the '...' button next to
 
 Before you terminate a connection, make sure that users confirm that it is no longer used. Otherwise, they will be required to redefine the scope and lose some of the current task structure.
 
-![image2021-12-23_14-47-42.png](/cms_trial/assets/020fcd42-685c-4e3d-91d9-20b9d7e876fc.png)
+Image — asset pipeline pending  
+image2021-12-23\_14-47-42.png
 
 ## Connected instance requires your attention
 
@@ -138,19 +152,23 @@ To connect Trello using the Box configuration page:
 
 Once you choose the platform, click the 'Add new connection' box. To add a new tool, you need to allow pop-ups in your browser as the authentication screen opens in a new window:
 
-![add-new-integration.png](/cms_trial/assets/e0e8e376-c668-41aa-8a22-c2e587deb4b5.png)
+Image — asset pipeline pending  
+add-new-integration.png
 
 You can connect your Trello accounts, so there is no need for additional authorization, but you can also switch to a different Trello account. The next step is to accept the relevant policies and grant access to your Trello account:
 
-![contentId-1918536760](/cms_trial/assets/c174789b-0d59-484b-8b2f-d3cb0d17ded4.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 Next, select the team to connect with; let's choose the 'BigPicture' team and click the Connect button. The connection name is generated based on the team name, but you can rename it anytime.
 
-![contentId-1918536760](/cms_trial/assets/046d9bc1-547c-4ff4-a932-725219332d4c.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 The new connection is now established and appears in the Connection box. Select the connection and click the **Add** button:
 
-![contentId-1918536760](/cms_trial/assets/fcfac601-8208-4895-b528-0114192115de.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 You can now select from the list of available Boards and add different task types such as Cards, Lists, CheckItems, Boards, and Checklists.
 
@@ -162,11 +180,13 @@ The mappings need to be set manually when connecting with Trello.
 
 You can leave the '[Not Synchronized](/cms_trial/space/SPM/1918507050/Start%2Fend+date+fields/)' status if you don't want to set dates from the BigPicture level.
 
-![contentId-1918536760](/cms_trial/assets/afddad82-ddf4-405b-aa25-ccbed56639f3.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 To structure your Trello tasks, go to **Box configuration > Tasks > Task structure** page and activate the structure builder. Let's structure the tasks using the Boards and Lists structure builders, so it resembles the Trello board:
 
-![contentId-1918536760](/cms_trial/assets/7acddb0d-7fe4-4519-9381-a1e17b00ac28.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 Now, let's compare the result using the Gantt module with the connected Trello Board:
 
@@ -174,11 +194,13 @@ You can add different fields specific to the platform you connect using the Colu
 
 Trello tasks in the Roadmap module:
 
-![contentId-1918536760](/cms_trial/assets/4a6b3ab3-7231-4745-83eb-4c24ffbf69a1.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 Trello Board:
 
-![contentId-1918536760](/cms_trial/assets/2429a34a-51b4-44c8-8bdd-48acc5999769.png)
+Image — asset pipeline pending  
+contentId-1918536760
 
 ## Trello field synchronization
 
@@ -186,13 +208,15 @@ When you map a new Trello instance connection, its **Start Date** and **End Date
 
 The mappings need to be set manually when connecting with Trello. See the [Fields](/cms_trial/space/SPM/1918635376/Fields/) page to learn more.
 
-![Screenshot of the Trello field mapping.](/cms_trial/assets/894445ed-8b24-4120-8c9f-99f724998de6.png)
+Image — asset pipeline pending  
+Screenshot of the Trello field mapping.
 
 ## Trello structure builders
 
 When you connect to Trello, you will see an additional section with the specific structure builders. In the case of Trello, these include boards, lists, checklists, and checklist items. See the [Manage task structure](/cms_trial/space/SPM/1918667217/Manage+task+structure/) page to learn more.
 
-![Screenshot of available structure builders for Trello.](/cms_trial/assets/7acddb0d-7fe4-4519-9381-a1e17b00ac28.png)
+Image — asset pipeline pending  
+Screenshot of available structure builders for Trello.
 
 ## Terminate Trello connection
 
@@ -200,7 +224,8 @@ You can remove the connection from the list by clicking the '...' button next to
 
 Before you terminate a connection, make sure that users confirm that it is no longer used. Otherwise, they will be required to redefine the scope and lose some of the current task structure.
 
-![image2021-12-23_14-47-42.png](/cms_trial/assets/020fcd42-685c-4e3d-91d9-20b9d7e876fc.png)
+Image — asset pipeline pending  
+image2021-12-23\_14-47-42.png
 
 ## Connected instance requires your attention
 

@@ -6,11 +6,13 @@ Why are we doing what we do? Let’s look at the goals for this sprint! The spri
 
 The gadget that displays the sprint goals acts as a beacon, helping the team to stay focused on achieving their goal. It serves as a reminder of the team's purpose and helps to keep everyone on track.
 
-![Dashboard Hub sprint goals](/cms_trial/assets/8d12d0bb-33f3-4dee-b908-317b220faecd.png)
+Image — asset pipeline pending  
+Dashboard Hub sprint goals
 
 In monday.com dev, the board *Sprints Metadata* contains a column *Sprint Goals*. This column is where teams write their goals per sprint.
 
-![Dashboard Hub sprint goals board](/cms_trial/assets/f19f669b-988d-471d-9556-1151b2f354d0.png)
+Image — asset pipeline pending  
+Dashboard Hub sprint goals board
 
 Write a goal per line with the following syntax:
 
@@ -18,7 +20,8 @@ Write a goal per line with the following syntax:
 - Starting by (/) will render a green ticket ✅ that is, the goal was met
 - Starting by (x) will render a red cross ❌ that is, the goal was not met
 
-![Dashboard Hub sprint goals syntax](/cms_trial/assets/4eb4537c-e15b-41d9-9505-66ecedd0ddf8.png)
+Image — asset pipeline pending  
+Dashboard Hub sprint goals syntax
 
 ## Configuration
 

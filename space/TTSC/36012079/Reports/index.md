@@ -11,7 +11,8 @@ To open the Reports page:
 1. Go to **Apps** > **Time to SLA**.
 2. Select **Reports** from the top navigation.
 
-![Reports page showing the navigation sidebar with report categories and the Generate new report page.](/cms_trial/assets/55d4f5c7-98f4-4647-80fe-157178184173.png)
+Image — asset pipeline pending  
+Reports page showing the navigation sidebar with report categories and the Generate new report page.
 
 The **Generate new report** page opens by default. From this page, you can choose the type of report you want to create.
 
@@ -75,10 +76,12 @@ To save a report configuration:
 2. Create the report configuration you want to save for later.
 3. Click **Save filter as**.
 
-   ![Report toolbar showing the Save filter as option.](/cms_trial/assets/8470ebfc-cdbf-474b-960d-089a925c690b.png)
+   Image — asset pipeline pending  
+   Report toolbar showing the Save filter as option.
 4. Give your filter a name.
 
-   ![Save filter dialog for entering a name for a report configuration.](/cms_trial/assets/95129695-da48-40d5-aa64-30575df29652.png)
+   Image — asset pipeline pending  
+   Save filter dialog for entering a name for a report configuration.
 5. Click **Save**.
 
 Saved configurations appear under **Report configurations** in the sidebar.
@@ -95,7 +98,8 @@ Here is a list of things you can do on this screen:
 
 You can star your favorite report configurations to list them at the top of the *Report configurations* section in the sidebar.
 
-![Reports sidebar showing report configurations with the option to mark a configuration as a favorite.](/cms_trial/assets/db8e12bc-9cde-4e05-b01b-53207893e3d0.png)
+Image — asset pipeline pending  
+Reports sidebar showing report configurations with the option to mark a configuration as a favorite.
 
 ### Filter options
 

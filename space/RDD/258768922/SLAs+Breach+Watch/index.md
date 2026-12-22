@@ -25,24 +25,28 @@ The information provided for each issue is:
 
 This view is thought to display a lesser number of issues but in a more clean way.
 
-![Dashboard Hub SLAs breach watch extended](/cms_trial/assets/831c9436-7371-46c6-b708-05548881de49.png)
+Image — asset pipeline pending  
+Dashboard Hub SLAs breach watch extended
 
 ### List View
 
 This view is intended for those cases where the need to display issues goes beyond a few items. All the key information is still available but using a lean design.
 
-![Dashboard Hub SLAs breach watch list](/cms_trial/assets/34ea9a20-972e-4e90-89ba-35831e170bf1.png)
+Image — asset pipeline pending  
+Dashboard Hub SLAs breach watch list
 
 Important:
 
 - The gadget displays all issues with SLAs that are breached or about to be breached. If an issue has multiple SLAs in it, then each issue will be displayed
 - The **API token** you need from Time to SLA to create a datasource requires the SLA and Issue SLA generate to use in Dashboard Hub has to have the "SLA" and "Issue SLA" access
 
-![Dashboard Hub API token configuration](/cms_trial/assets/f6888531-44b2-43ef-83f8-90555fbbedce.png)
+Image — asset pipeline pending  
+Dashboard Hub API token configuration
 
 ## Configuration
 
-![Dashboard Hub SLAs Breach Watch SLA breach watch config](/cms_trial/assets/0ad67f96-fee4-4690-84b5-848b723d7eae.png)
+Image — asset pipeline pending  
+Dashboard Hub SLAs Breach Watch SLA breach watch config
 
 Name your gadget meaningfully, so everyone knows at a glance what it is about and when to use it. Fill out the rest of the fields as applicable, namely:
 

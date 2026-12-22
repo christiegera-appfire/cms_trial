@@ -4,7 +4,8 @@ A workflow condition that allows you to hide or show a particular transition fro
 
 When you add this condition to a transition, the add-on checks the *Status* of the current issue's linked issues. If the linked issues of the specified issue link type and issue type respect the conditions specified against selected statuses, then the transition is available to the user. If not, the transition is hidden.
 
-![Linked Issues Status configuration screen](/cms_trial/assets/45dc2ac4-847e-42a8-a827-79266c59f307.png)
+Image — asset pipeline pending  
+Linked Issues Status configuration screen
 
 **To add 'Linked Issues Status Condition' to a transition:**
 

@@ -9,7 +9,8 @@ You can generate separate reports for each team and see the summary for all team
 
 Click **Board** > **Reports view** to enable the reporting functionality. Under the **View** menu, you can change report type and aggregation settings.
 
-![Screenshot of the Reports view in the Board module. ](/cms_trial/assets/e28cf9e2-e001-4262-860b-fa724689c27c.png)
+Image — asset pipeline pending  
+Screenshot of the Reports view in the Board module.
 
 ## Reporting using the full scope
 
@@ -17,13 +18,15 @@ When you enable the **Reports view**, charts will be generated for each timebox.
 
 Use the **Show full scope** feature to generate reports for the whole PI, including the Iteration level.
 
-![Screenshot of the Show full scope button in the Backlog tab in the Board module.](/cms_trial/assets/73690a64-2bf6-49a9-871a-8da4995a363b.png)
+Image — asset pipeline pending  
+Screenshot of the Show full scope button in the Backlog tab in the Board module.
 
 ## Edit charts
 
 After generating the chart, you can exclude different categories from it by clicking on the legend.
 
-![Video of the report and its legend in the Board module.](/cms_trial/assets/367dfa15-2b70-4ce1-ae51-1b432d29be2b.mp4)
+Image — asset pipeline pending  
+Video of the report and its legend in the Board module.
 
 ## Chart types
 
@@ -35,7 +38,8 @@ Pie charts show the percentage distribution across different categories defined 
 
 Bar charts will adjust the scale depending on the values presented and show data source categories as bars. Hover over the bar to display a tooltip with details.
 
-![Screenshot of the Reports type option in the Board module.](/cms_trial/assets/ab362a8c-b9f7-4aa0-8f5e-ae74dae94e4e.png)
+Image — asset pipeline pending  
+Screenshot of the Reports type option in the Board module.
 
 ## Data source
 
@@ -78,4 +82,5 @@ For example:
 
 Work progress depends on the [Aggregation](/cms_trial/space/SPM/1918666880/Aggregations/) settings.
 
-![Screenshot of the Work progress Aggregation type selected in the Board module. ](/cms_trial/assets/dc636e33-5537-498d-a13e-40d8c936c1e6.png)
+Image — asset pipeline pending  
+Screenshot of the Work progress Aggregation type selected in the Board module.

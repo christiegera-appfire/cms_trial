@@ -19,7 +19,8 @@ For example, when a Salesforce agent needs to escalate a case to the development
 
 1. In a Salesforce record, click **Create.**
 
-   ![Create button in Connector for Salesforce and Jira Jira Issues panel on Salesforce record.](/cms_trial/assets/a513372b-d477-42bf-9ddb-ef599c63f5ce.png)
+   Image — asset pipeline pending  
+   Create button in Connector for Salesforce and Jira Jira Issues panel on Salesforce record.
 
    The **Create Jira Issue** window appears.  
 
@@ -44,7 +45,8 @@ For example, when a Salesforce agent needs to escalate a case to the development
 
    [Unmapped macro: inline-media-image — no content to fall back on]
 
-   ![Create Jira Issue dialog with form fields and Create or Review and Create buttons in Connector.](/cms_trial/assets/5e7f2863-ccb6-45ef-87ff-a48720f0e544.png)
+   Image — asset pipeline pending  
+   Create Jira Issue dialog with form fields and Create or Review and Create buttons in Connector.
 
    You can always add, edit, or delete the values if necessary. For more information, see [Notes on Supported Fields](/cms_trial/space/CSFJIRA/3091792703/Create+a+Jira+work+item+from+Salesforce/).
 5. Upon successful creation, Issue created successfully message will be shown.  

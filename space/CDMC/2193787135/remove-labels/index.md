@@ -4,13 +4,15 @@
 
 You can use the **remove-labels action** in a workflow trigger to automate the removal of one or more specified labels from a page or blog post. This workflow trigger action can help reduce inconsistencies in document labeling and reduce the manual workload for your team.
 
-![Comala removelabels trigger action for page only with two labels](/cms_trial/assets/138d1385-83ab-4808-b244-fb3938e2329d.png)
+Image — asset pipeline pending  
+Comala removelabels trigger action for page only with two labels
 
 Additionally, you can configure this action to only remove labels from **direct child pages** of a document with the applied workflow.
 
 When the **Remove only from child pages** configuration is **True**, the specified labels are removed from the **immediate children** of the page, but not from the parent page itself or any further level of child pages.
 
-![Comala removelabels trigger action for immediate child pages only](/cms_trial/assets/36cf0bd7-9f92-444a-b121-51c283281586.png)
+Image — asset pipeline pending  
+Comala removelabels trigger action for immediate child pages only
 
 When a workflow trigger event occurs, the system checks if all required conditions are met. If they are, the **remove-labels** action deletes one or more specified labels from the document or its immediate child pages.
 

@@ -12,7 +12,8 @@ The Foxly *Prioritization* tab is available in the menu of every Jira project. B
 2. Click **Project** in the filters area.
 3. Select projects.
 
-![Foxly priorities tab with Project filter dropdown and multiple projects selected](/cms_trial/assets/c01e6f78-706d-4030-abd0-172a0b2699e8.png)
+Image — asset pipeline pending  
+Foxly priorities tab with Project filter dropdown and multiple projects selected
 
 Issues from selected projects now appear in the Priorities table.
 
@@ -26,4 +27,5 @@ You can show the **Project** field as a column in your Prioritization table to e
 2. Select the **Project** field in the drop-down
 3. The **Project** column appears in the table.
 
-![Foxly priorities table with Project column displayed to identify issues across projects](/cms_trial/assets/29b831f7-9dae-4426-b86e-ed76ecfae5dc.png)
+Image — asset pipeline pending  
+Foxly priorities table with Project column displayed to identify issues across projects

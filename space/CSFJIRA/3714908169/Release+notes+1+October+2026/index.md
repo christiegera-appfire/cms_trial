@@ -22,7 +22,8 @@ For example, you can create a record-triggered flow that pushes Case updates to 
 
 For details, see [Automatically create Jira work items with Salesforce Flows](/cms_trial/space/CSFJIRA/3627581468/Automate+Jira+actions+with+Salesforce+Flow+Builder/).
 
-![Push updates to Jira](/cms_trial/assets/a8002e52-de9c-4a08-9dd7-1119fe07f463.png)
+Image — asset pipeline pending  
+Push updates to Jira
 
 ---
 

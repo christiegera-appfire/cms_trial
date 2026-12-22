@@ -18,7 +18,8 @@ You can now apply dynamic filters to dashboards embedded in Confluence pages wit
 
 You can now configure status-type gadgets to display statistics to users. This applies to the following gadgets: Time in Status, Status Transition Count, Transition Time From Status, and Work Items Entering Status by Date. All applicable statistics are shown to users by default.
 
-![Time in Status gadget with all statistics selected in the configuration page.](/cms_trial/assets/58455f3e-796b-4a63-88ed-9049b9453fb0.png)
+Image — asset pipeline pending  
+Time in Status gadget with all statistics selected in the configuration page.
 
 ## Dark mode
 

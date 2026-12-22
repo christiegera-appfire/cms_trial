@@ -36,7 +36,8 @@ The field mapping can also be configured from the global configuration level on 
 
 If you set the default field mapping rules for the whole BigPicture, all tasks will follow the same rule unless a custom configuration is created for a project.
 
-![contentId-1918539473](/cms_trial/assets/8916b4e4-a7bf-43ae-9a04-3c3ad0f3eb26.png)
+Image — asset pipeline pending  
+contentId-1918539473
 
 ### Field mapping scenarios
 
@@ -58,15 +59,27 @@ When task dates are calculated based on estimates, the “Start Date” field is
 
 - Changing the “Start Date” (11/Apr → 10/Apr) moves a task, and the “Original Estimate” **remains unchanged**:
 
-![contentId-1918539473](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![contentId-1918539473](/cms_trial/assets/8984066d-246e-4f46-a036-641e75a29d0f.png)
+Image — asset pipeline pending  
+contentId-1918539473
+
+Image — asset pipeline pending  
+contentId-1918539473
 
 - Changing the “End Date” (13/Apr → 12/Apr) **resizes** a task, and the “Original Estimate” is changed (-1 MD):
 
-![contentId-1918539473](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![contentId-1918539473](/cms_trial/assets/844346a0-f6a6-440a-9877-d1b5977fa569.png)
+Image — asset pipeline pending  
+contentId-1918539473
+
+Image — asset pipeline pending  
+contentId-1918539473
 
 - Changing the “Duration Working Days” field (3d → 1d) **results in changing the “End Date”** (-2 days) and the “Original Estimate” (-2 MD):
 
-![contentId-1918539473](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![contentId-1918539473](/cms_trial/assets/2b3ff0f9-c1aa-4c09-aa30-6fe1bc072aa7.png)
+Image — asset pipeline pending  
+contentId-1918539473
+
+Image — asset pipeline pending  
+contentId-1918539473
 
 ## Rules for editing “Original Estimate”
 
@@ -76,13 +89,21 @@ When the “Start Date” or “End Date” is synchronized with the “Original
 
 Changing the “Original Estimate” (3d → 4d) results in changing the “**Start Date”**.
 
-![contentId-1918539473](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![contentId-1918539473](/cms_trial/assets/c9e5e829-e6c1-453b-895f-5f19a5732685.png)
+Image — asset pipeline pending  
+contentId-1918539473
+
+Image — asset pipeline pending  
+contentId-1918539473
 
 - **The “End Date” is synchronized with the “Original Estimate”:**
 
 Changing the “Original Estimate” (3d → 4d) results in changing the **“End Date”**.
 
-![contentId-1918539473](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![contentId-1918539473](/cms_trial/assets/ad78f598-5e1b-47da-b874-c075cd516bac.png)
+Image — asset pipeline pending  
+contentId-1918539473
+
+Image — asset pipeline pending  
+contentId-1918539473
 
 When the “Original Estimate” field is set, the “Remaining Estimate” field is overwritten, as long as there is no time logged on a task.
 
@@ -99,19 +120,23 @@ Find out more in the example below.
 - You set the **“Remaining Estimate”** to 3 MD.  
   You can also complete the “Original Estimate” field (the “Original Estimate” will overwrite the “Remaining Estimate” field as long as there is no time logged on a task yet).
 
-![contentId-1918539473](/cms_trial/assets/dfeb08f8-c305-4085-a6ec-8c669cab2bc4.png)
+Image — asset pipeline pending  
+contentId-1918539473
 
 - You start working and spend 1 MD on a task. The “Remaining Estimate” changes from 3 MD to 2 MD. The “Original Estimate” and task dates remain unchanged.
 
-![contentId-1918539473](/cms_trial/assets/b3303493-d568-4821-9bde-649d4c8fc978.png)
+Image — asset pipeline pending  
+contentId-1918539473
 
 - You spend another 3 MD on a task (the time allocated to a task is exceeded by 1 MD). The “Remaining Estimate” value changes from 2 MD to 0. The “End Date” of a task changes (is 1 MD more). The “Original Estimate” remains unchanged so that you can check the initial estimate of a task.
 
-![contentId-1918539473](/cms_trial/assets/7ff73a3e-ace6-4431-842f-9104c6f05df2.png)
+Image — asset pipeline pending  
+contentId-1918539473
 
 - If you need to spend 1 MD more to complete a task, you can modify the “Remaining Estimate” field (e.g., in Jira) by entering 1 MD. Then, the “End Date” is automatically updated.
 
-![contentId-1918539473](/cms_trial/assets/10ad296d-ff21-4441-b312-0b64e1779e15.png)
+Image — asset pipeline pending  
+contentId-1918539473
 
 ## Milestones
 
@@ -161,7 +186,8 @@ If tasks in your box belong to more than one Jira space and those spaces have se
 2. Click the **plus** button in the column view.
 3. On the modal, click **Field mapping**.
 
-![Accessing box-level Field mapping.](/cms_trial/assets/2d4159c6-f94b-4ccf-af72-e32388bb4198.png)
+Image — asset pipeline pending  
+Accessing box-level Field mapping.
 
 Alternatively:
 
@@ -170,7 +196,8 @@ Alternatively:
 
 A **Field sync configuration** modal displays.
 
-![Field sync configuration modal inside a box.](/cms_trial/assets/46becaa7-d913-4d55-a123-2f2682bdefdf.png)
+Image — asset pipeline pending  
+Field sync configuration modal inside a box.
 
 On this modal, you can:
 
@@ -187,7 +214,8 @@ You can also configure field mapping at the global configuration level.
 
 Default field-mapping rules apply to all tasks in BigPicture boxes unless a custom project configuration overrides them.
 
-![Field mapping page in App settings.](/cms_trial/assets/306277d7-d6f2-48c9-b850-9dc8b9f5c967.png)
+Image — asset pipeline pending  
+Field mapping page in App settings.
 
 ### Field mapping scenarios
 
@@ -209,15 +237,27 @@ When task dates are calculated from estimates, the Start Date field is updated. 
 
 - Changing the Start Date (11/Apr → 10/Apr) moves a task, and the Original Estimate remains unchanged:
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/8984066d-246e-4f46-a036-641e75a29d0f.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
+
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 - Changing the End Date (13/Apr → 12/Apr) resizes a task, and the Original Estimate is changed (-1 MD):
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/844346a0-f6a6-440a-9877-d1b5977fa569.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
+
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 - Changing the Duration Working Days field (3d → 1d) changes the End Date (-2 days) and the Original Estimate (-2 MD):
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/2b3ff0f9-c1aa-4c09-aa30-6fe1bc072aa7.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
+
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 ## Rules for editing Original Estimate
 
@@ -225,11 +265,19 @@ When the Start Date or End Date is synchronized with the Original Estimate field
 
 - The Start Date is synchronized with the Original Estimate: Changing the Original Estimate (3d → 4d) changes the Start Date.
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/c9e5e829-e6c1-453b-895f-5f19a5732685.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
+
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 - The End Date is synchronized with the Original Estimate: Changing the Original Estimate (3d → 4d) changes the End Date.
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/84bea431-e742-4dd0-9295-89fddaedeced.png)![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/ad78f598-5e1b-47da-b874-c075cd516bac.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
+
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 When the Original Estimate field is set, the Remaining Estimate field is overwritten, provided no time has been logged on the task.
 
@@ -245,19 +293,23 @@ Example:
 
 - You set the Remaining Estimate to 3 MD. You can also fill the Original Estimate field (the Original Estimate will overwrite the Remaining Estimate field as long as no time has been logged on the task yet).
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/dfeb08f8-c305-4085-a6ec-8c669cab2bc4.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 - You start working and spend 1 MD on a task. The Remaining Estimate changes from 3 MD to 2 MD. The Original Estimate and task dates remain unchanged.
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/b3303493-d568-4821-9bde-649d4c8fc978.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 - You spend another 3 MD on a task (the time allocated to a task is exceeded by 1 MD). The Remaining Estimate value changes from 2 MD to 0. The task's End Date changes (by 1 MD). The Original Estimate remains unchanged, so you can check the task's initial estimate.
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/7ff73a3e-ace6-4431-842f-9104c6f05df2.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 - If you need to spend 1 MD more to complete a task, you can modify the Remaining Estimate field (for example, in Jira) by entering 1 MD. Then the End Date updates automatically.
 
-![Partial screenshot of the task list and Gantt timeline.](/cms_trial/assets/10ad296d-ff21-4441-b312-0b64e1779e15.png)
+Image — asset pipeline pending  
+Partial screenshot of the task list and Gantt timeline.
 
 ## Milestones
 

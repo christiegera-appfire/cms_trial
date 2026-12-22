@@ -12,4 +12,5 @@ Displays the top-rated GitHub repos in cards.
 
 ### Sample
 
-![Dashboard Hub GitHub public repositories custom report](/cms_trial/assets/d139610f-4cef-4fb4-9124-f509902ad7d5.png)
+Image — asset pipeline pending  
+Dashboard Hub GitHub public repositories custom report

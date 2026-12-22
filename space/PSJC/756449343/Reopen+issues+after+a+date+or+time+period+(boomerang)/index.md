@@ -64,6 +64,7 @@ NOTE: This script can be modified so that it **clones** the closed issue instead
 
 This script is designed to be run periodically using the [SIL Scheduler](/cms_trial/space/PSJC/490998807/SIL+Scheduler/). The script can be configured to run daily using an interval (as shown below) or can be configured with more granular control using a CRON schedule. An easy way to create the CRON schedule is to use a tool like [www.cronmaker.com](http://www.cronmaker.com).
 
-![Power Scripts for Jira Cloud trace enablement settings](/cms_trial/assets/12461fb0-66cd-4840-9614-dac39e500605.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud trace enablement settings
 
 Notice the arguments being passed to the script. These represent the project keys that they script should scan for issues that need to be reopened. The script is designed to loop through these project keys are search through the issues one-by-one. This can be seen in line 7 in each of the scripts. For more information on how to use the argv variable to pass arguments see [this page](/cms_trial/space/PSJC/756252819/Arguments+(argv+variable)/).

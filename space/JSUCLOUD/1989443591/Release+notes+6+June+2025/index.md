@@ -14,7 +14,8 @@ You now have a new way to add JSU conditions and validators to your project work
 
 The new rule builders include 11 new conditions and validators previously available only with our Data Center app. You can use these new features to add more complex workflow rules for better control and improved compliance.
 
-![JSU-Rule-Builder-CV-Release.png](/cms_trial/assets/beec1973-5a26-4d83-a6fb-990c0e113c35.png)
+Image — asset pipeline pending  
+JSU-Rule-Builder-CV-Release.png
 
 See [JSU Rule Builder - Conditions](/cms_trial/space/JSUCLOUD/1958084925/JSU+Rule+Builder+-+Conditions/) and [JSU Rule Builder - Validators](/cms_trial/space/JSUCLOUD/1973288961/JSU+Rule+Builder+-+Validators/) to get started.
 

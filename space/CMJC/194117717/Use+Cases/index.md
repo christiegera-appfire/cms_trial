@@ -8,7 +8,8 @@ Whether you're deploying configuration changes between Jira Cloud sites, migrati
 
 Explore the use cases below to understand how CMJ Cloud can support your specific scenario.
 
-![contentId-194117717](/cms_trial/assets/1cc5c1f8-4659-4551-9fc3-5b1d4bdf8710.png)
+Image — asset pipeline pending  
+contentId-194117717
 
 ## Use cases
 

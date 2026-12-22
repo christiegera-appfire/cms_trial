@@ -13,4 +13,5 @@ With gadgets, you can know the workload of all your agents, see customer satisfa
 
 Learn more about [how to level up IT Service Management](/cms_trial/space/RDD/146309720/How+to+level+up+your+IT+Service+Management/).
 
-![Dashboard Hub Display data from different JSM projects dashboard preview](/cms_trial/assets/44c23ef4-c2a0-4731-a3e9-9b1a6bae71ac.png)
+Image — asset pipeline pending  
+Dashboard Hub Display data from different JSM projects dashboard preview

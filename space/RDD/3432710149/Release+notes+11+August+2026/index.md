@@ -14,7 +14,8 @@ Dashboard Hub’s **BigPicture OKRs** gadget lets you display your BigPicture OK
 
 This gadget integrates with [BigPicture Advanced](https://marketplace.atlassian.com/apps/1212259/bigpicture-project-management-ppm?hosting=cloud&tab=overview). Make sure you have BigPicture Advanced installed and access to the OKR module.
 
-![BigPicture OKRs gadget in Dashboard Hub showing objective statuses by team](/cms_trial/assets/92b4d331-3b17-46ff-b2ab-44e9b76a9173.png)
+Image — asset pipeline pending  
+BigPicture OKRs gadget in Dashboard Hub showing objective statuses by team
 
 ## Example use cases
 
@@ -57,7 +58,8 @@ You can also try out the BigPicture Custom Charts gadget, part of our BigPicture
 - Run now: a manual snapshot capture
 - Actions menu for each subscription that includes **Edit**, **Run now**, and **Unsubscribe**.
 
-![My subscriptions page in Dashboard Hub showing the options available in the Actions menu.](/cms_trial/assets/f3b933cd-48bd-4070-8d11-b6524d41a9fa.png)
+Image — asset pipeline pending  
+My subscriptions page in Dashboard Hub showing the options available in the Actions menu.
 
 **Unsubscribe**: We added an Unsubscribe link to the subscription snapshot emails. This lets individual users unsubscribe from a subscription. To resubscribe, a user must contact the subscription creator.
 
@@ -94,7 +96,8 @@ See [Adaptive filters](https://support.appfire.com/space/RDD/146309549/Adaptive+
 
 Charts that plot a large number of data points now keep their x-axis labels legible. Previously, when many values were displayed, the x-axis labels could overlap and become difficult to read. This enhancement ensures x-axis labels remain clear and readable even when a chart contains a high data density.
 
-![Dashboard Hub gadget showing the improved x-axis layout with clearer labels.](/cms_trial/assets/f823f529-a954-4dd1-b42b-71a18ad8619e.png)
+Image — asset pipeline pending  
+Dashboard Hub gadget showing the improved x-axis layout with clearer labels.
 
 ---
 

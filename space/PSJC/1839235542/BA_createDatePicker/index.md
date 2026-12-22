@@ -32,6 +32,7 @@ BA_createDatePicker("date 1", currentDate(), true, false, "description for date 
 BA_createDatePicker("date 2", (date), false, true, "description for date 2");
 ```
 
-![Power Scripts for Jira Cloud date picker form field](/cms_trial/assets/7f4e9846-8a75-41b2-a9c8-98a8e9bfae18.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud date picker form field
 
 ## See also

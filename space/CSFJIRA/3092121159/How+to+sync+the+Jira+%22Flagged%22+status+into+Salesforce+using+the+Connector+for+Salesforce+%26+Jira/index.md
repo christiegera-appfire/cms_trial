@@ -24,7 +24,8 @@ To sync the **Flagged** status into Salesforce, follow this approach:
    2. Map the custom Jira text field (for example, `Jira Flagged Status`) to the appropriate **Salesforce field** (for example, a text or boolean field).  
       Example mapping:
 
-      ![Example field mapping between Jira Flagged Status and Salesforce text field.](/cms_trial/assets/4c93c670-3d53-480b-9e67-d6726dd76329.png)
+      Image — asset pipeline pending  
+      Example field mapping between Jira Flagged Status and Salesforce text field.
 4. Configure **Value mapping** forthe **Flagged** field**.**
 
    1. Navigate to the **Field Mapping Configuration**.
@@ -34,7 +35,8 @@ To sync the **Flagged** status into Salesforce, follow this approach:
       This ensures that flagged work items in Jira are represented accurately in Salesforce.  
       Example mapping:
 
-      ![values configuration for field mapping](/cms_trial/assets/0a02e1a6-0d5f-4aa1-88a7-389302b77c7b.png)
+      Image — asset pipeline pending  
+      values configuration for field mapping
 5. Automate the **Flagged** field updatein Jira.
 
    To ensure the custom field in Jira is updated when a work item is flagged:
@@ -45,27 +47,33 @@ To sync the **Flagged** status into Salesforce, follow this approach:
 
       - **Trigger**: Field value changed → **Flagged**.
 
-        ![Field value changed](/cms_trial/assets/ab8162da-f80c-43e7-972c-54ffe15f4b7b.png)
+        Image — asset pipeline pending  
+        Field value changed
       - Add **Condition**:   
         IF Flagged = **"Impediment"**, update the custom text field with **"Yes"**.
 
-        ![If block example](/cms_trial/assets/f1126816-cd69-47d9-b806-22d92fb8b10b.png)
+        Image — asset pipeline pending  
+        If block example
       - **THEN Add an action**: **Edit work item** → Select the Jira custom field and set the value to “yes”
 
-        ![Edit work item with the value set to yes](/cms_trial/assets/c27da9f2-950d-46a6-9956-843edf23c9a7.png)
+        Image — asset pipeline pending  
+        Edit work item with the value set to yes
       - **Condition**: click **Add else** > **Add condition** > **Work item fields condition** and set it:
 
         - **Field**: **Flagged**
         - **Condition**: **is empty**
 
-          ![Condition rule set to is empty for syncing Jira Flagged status.](/cms_trial/assets/8ecb663f-2cc2-45bd-ac46-50c39d53e096.png)
+          Image — asset pipeline pending  
+          Condition rule set to is empty for syncing Jira Flagged status.
       - **THEN: Add an action**: **Edit work item**: Select the Jira custom field and set the value to “no”
 
-        ![Edit work item example](/cms_trial/assets/4c71f879-d8d3-4290-b279-05fd5efd22bd.png)
+        Image — asset pipeline pending  
+        Edit work item example
 
 Here is an overview of the Automation:
 
-![Automation overview](/cms_trial/assets/35a904e8-de1b-4312-bb26-51408f85555b.png)
+Image — asset pipeline pending  
+Automation overview
 
 **Result**:
 

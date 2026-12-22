@@ -12,7 +12,8 @@ Centralizing key metrics in a single display provides you with a bird’s eye vi
 
 Dashboard Hub gives your team a single reference point where they can analyze key statistics and be kept up-to-date on the relevant project information.
 
-![Dashboard Hub Centralyze 1](/cms_trial/assets/f2e702a1-752b-4e47-9041-33fa63778012.jpeg)
+Image — asset pipeline pending  
+Dashboard Hub Centralyze 1
 
 ## See also
 

@@ -16,7 +16,8 @@ Version: 2.4.0
 
 The CSV data connector in the Advanced Table Viewer macro now supports the **Insert CSV** option to add or paste CSV code directly into the macro. For more information, refer to [Configure Advanced Table Viewer [Beta] macro - cloud](/cms_trial/space/TBL/1782972884/Configure+CSV+data+source+in+Advanced+Table+Viewer+macro/).
 
-![Advanced Tables Insert CSV code data source in release notes](/cms_trial/assets/d66ee9bd-e819-423d-836c-7c768db7f11c.jpg)
+Image — asset pipeline pending  
+Advanced Tables Insert CSV code data source in release notes
 
 ---
 

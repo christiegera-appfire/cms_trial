@@ -15,7 +15,8 @@ The following bugs are fixed in this release:
 - Resolved the issue where the CSV macro inserted blank rows when the attached CSV file contained CR+LF line breaks. Now, the CR+LF is handled as expected, and the macro loads content correctly.
 - Now, both the JSON and CSV Table macros display appropriate error messages if the specified profile in the macro is not found.
 
-  ![Advanced Tables error message for missing profile in release notes](/cms_trial/assets/402bbded-c468-4ac9-acf9-80a553bd8320.jpg)
+  Image — asset pipeline pending  
+  Advanced Tables error message for missing profile in release notes
 - Resolved an issue where the JSON Table macro failed to render data when the profile was configured with a base URL, and additional URL details were added in the **"**URL to JSON data**"** macro field. Now, the macro handles the extra URL details correctly and renders the data from the endpoint.
 - Minor security fixes.
 

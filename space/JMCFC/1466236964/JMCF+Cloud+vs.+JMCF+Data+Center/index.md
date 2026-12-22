@@ -54,4 +54,5 @@ The Administration pages for each product vary based on the capabilities of each
 | [Calculations](/cms_trial/space/JMCFC/465633417/Calculations/) | ✅ | ❌ |
 | [Error Logs](/cms_trial/space/JMCFC/465436864/Error+Logs/) | ✅ | ❌ |
 
-![Jira Misc Custom Fields (JMCF) Cloud native UI custom field interface](/cms_trial/assets/242b3019-5ec3-4a95-87e1-caaaa541c436.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud native UI custom field interface

@@ -24,11 +24,13 @@ With the pivot view, you can:
 
 The Advanced Table Viewer macro displays summarized table data in the pivot view.
 
-![Advanced Table Viewer macro displaying a pivot table](/cms_trial/assets/c8b7273b-dd1a-4d6b-9bd8-6607d85d4a6b.png)
+Image — asset pipeline pending  
+Advanced Table Viewer macro displaying a pivot table
 
 The Native Table Enhancer macro displays summarized table data in the pivot view.
 
-![Native Table Enhancer macro displaying a pivot table](/cms_trial/assets/f0ae98ee-f9b3-4091-bc2e-d400cda72430.png)
+Image — asset pipeline pending  
+Native Table Enhancer macro displaying a pivot table
 
 Viewers can also explore different pivot configurations without affecting the saved default configuration.
 
@@ -54,11 +56,13 @@ The table configuration toolbar now includes four categories: **Table tools**, *
 
 The redesigned **Advanced Table Viewer** setup interface includes a categorized configuration toolbar. In setup mode, you can now access **Edit data source** on the left side of the interface.
 
-![Advanced Tables - - Advanced Table Viewer macro setup mode with redesigned configuration toolbar](/cms_trial/assets/6e8545e8-ba52-427d-a97b-97fa1bcda93b.png)
+Image — asset pipeline pending  
+Advanced Tables - - Advanced Table Viewer macro setup mode with redesigned configuration toolbar
 
 The redesigned **Native Table Enhancer** setup interface includes a categorized configuration toolbar.
 
-![Advanced Tables - Native Table Enhancer macro setup mode with configuration toolbar](/cms_trial/assets/6a2095ff-a99b-43a3-9ef1-a19ee8c5ed1a.png)
+Image — asset pipeline pending  
+Advanced Tables - Native Table Enhancer macro setup mode with configuration toolbar
 
 ---
 

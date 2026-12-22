@@ -19,7 +19,8 @@ To help you understand what to expect, we’ve broken down the rollout into clea
 
 After you switch to the new navigation, you’ll see a four-step onboarding process. It walks you through the key changes in the new navigation.
 
-![image-20260129-083119.png](/cms_trial/assets/f3ca150d-cee9-43e9-af35-dbed65188875.png)
+Image — asset pipeline pending  
+image-20260129-083119.png
 
 ## Rollout FAQ
 
@@ -43,4 +44,5 @@ The new navigation will be available only on Cloud.
 
 We’d love to hear from you. Click the **Feedback** button available in all modules and share your thoughts. Alternatively, you can create a [Support](https://appfire.atlassian.net/servicedesk/customer/portal/11) ticket to submit your feedback.
 
-![image-20260206-120801.png](/cms_trial/assets/13e6c466-43c3-4a17-9006-4fbc7932208e.png)
+Image — asset pipeline pending  
+image-20260206-120801.png

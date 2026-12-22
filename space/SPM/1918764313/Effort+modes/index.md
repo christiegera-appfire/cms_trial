@@ -36,4 +36,5 @@ If you’re using time-based units, you can provide task estimates in:
 
 Select **Modes** in the header to access effort modes and units.
 
-![resources-modes-units (1).png](/cms_trial/assets/1beb8452-fda3-4a38-a6d9-cd8edfa1a4ed.png)
+Image — asset pipeline pending  
+resources-modes-units (1).png

@@ -27,7 +27,8 @@ How can you provide this level of reporting in an easy-to-digest format, all in 
 
 To provide a solution to satisfy the use case detailed above, we are going to show you how to create the following dashboard:
 
-![Service management dashboard with Rich Filter time series gadgets tracking multiple date-based metrics.](/cms_trial/assets/47f3e12c-9f67-4e29-b6fa-51ef958769a4.png)
+Image — asset pipeline pending  
+Service management dashboard with Rich Filter time series gadgets tracking multiple date-based metrics.
 
 First of all, however, we'll explore how this dashboard works and how it can facilitate effective, powerful reporting across all your projects, customers, and teams. Later on, we'll walk you through how to build it.
 
@@ -35,15 +36,18 @@ First of all, however, we'll explore how this dashboard works and how it can fac
 
 On the left-hand side of the dashboard, we've got a set of gauges that provides a top-level view of where we are in terms of meeting our SLAs. Here we are showing % of met for both time to first response (TTFR) and time to resolution (TTR) SLAs:
 
-![Rich Filter Simple Gauges gadget displaying time to first response (TTFR) metric.](/cms_trial/assets/f46696ed-1467-4657-bcb1-4a6f846945df.png)
+Image — asset pipeline pending  
+Rich Filter Simple Gauges gadget displaying time to first response (TTFR) metric.
 
 This is a good place to talk about the quick filters inside the *Rich Filter Controller*. We can use these controls to filter the data shown in all the other rich filter gadgets, meaning that we can dynamically create more specific data breakdowns whenever needed. For example, we can filter by**Team** and **Project**: *Fox Service Desk*:
 
-![Rich Filters for Jira Dashboards controller with Team and Project filters.](/cms_trial/assets/b666e6cd-0019-47ab-bfb1-b897e0016eb8.png)
+Image — asset pipeline pending  
+Rich Filters for Jira Dashboards controller with Team and Project filters.
 
 Our gauges will now show % of met for our SLAs, only for *Green Team* working on the *Fox Service Desk* project:
 
-![SLA gauges filtered by Team and Project in Rich Filters dashboard.](/cms_trial/assets/a67bad1e-5f0d-41cd-adb0-1a4c7b42a835.png)
+Image — asset pipeline pending  
+SLA gauges filtered by Team and Project in Rich Filters dashboard.
 
 ### Break down SLA targets by team and project
 
@@ -51,15 +55,18 @@ If you want permanent views of specific data breakdowns that you find important,
 
 First of all, we show the issue count, TTR % breached, and customer satisfaction for each of our teams:
 
-![Rich Filter Statistics gadget showing customer satisfaction metrics by team.](/cms_trial/assets/a4a252e4-dc95-43ed-87f4-ec0ea457462a.png)
+Image — asset pipeline pending  
+Rich Filter Statistics gadget showing customer satisfaction metrics by team.
 
 We can also show a two-dimensional breakdown: in the next statistic gadget; we show the TTFR % met for each combination of team and customer request type, so we can see how each team is performing in each kind of request and where potential weaknesses are. The customer request types are ordered, ascending from lowest performance to highest.
 
-![Rich Filter Two-Dimensional Statistics gadget with two-way data breakdown.](/cms_trial/assets/2b7dbbbb-e250-45cf-a3df-047e7f1ae9d0.png)
+Image — asset pipeline pending  
+Rich Filter Two-Dimensional Statistics gadget with two-way data breakdown.
 
 Finally, we show a two-dimensional breakdown of the TTR % breached for each organization and service management project combination.
 
-![Rich Filter Two-Dimensional Statistics gadget showing time to resolution breaches.](/cms_trial/assets/7598fb07-3b8d-4fdf-b17e-9d68b77ba9cb.png)
+Image — asset pipeline pending  
+Rich Filter Two-Dimensional Statistics gadget showing time to resolution breaches.
 
 You can create data breakdowns based on whatever statistics you wish, and you can also filter any of them using the quick filters in your controller.
 
@@ -67,11 +74,13 @@ You can create data breakdowns based on whatever statistics you wish, and you ca
 
 You can dynamically create a quick chart to summarize the data in any statistics gadget by clicking the **Switch to quick chart view** button in the bottom-right-hand-corner:
 
-![Switch to quick chart view button in Rich Filter Statistics gadget.](/cms_trial/assets/9afd8e2d-98d7-4ed0-b58c-f448ca7cf61f.png)
+Image — asset pipeline pending  
+Switch to quick chart view button in Rich Filter Statistics gadget.
 
 Clicking the button displays a chart summarizing the data in the statistics table. For example:
 
-![Quick chart visualization summarizing data from statistics table.](/cms_trial/assets/b35dbf4b-b149-43cf-85d4-1a3d4ac8332c.png)
+Image — asset pipeline pending  
+Quick chart visualization summarizing data from statistics table.
 
 Note that chart gadgets (e.g., Rich Filter Flexi Charts, Rich Filter Time Series Chart) have a Show table button in the bottom-right-hand corner to generate quick tables from charts.
 
@@ -81,15 +90,18 @@ Our last category of gadgets in this dashboard provides breakdowns and views of 
 
 First, we've got another statistics gadget showing columns for several useful statistic types: number of created issues, TTFR % met, TTFR average, TTR % met, TTR average, and customer satisfaction. We show historic monthly totals for each statistic type in each row, with the most recent month at the top.
 
-![Rich Filter Statistics gadget displaying historic monthly support totals.](/cms_trial/assets/584edd4d-a152-4b14-a160-2258561bbe8d.png)
+Image — asset pipeline pending  
+Rich Filter Statistics gadget displaying historic monthly support totals.
 
 We can also provide charts to summarize our data. In a flexi chart gadget, we show the TTR % met by the team and TTR over historic weeks.
 
-![Rich Filter Flexi Charts gadget displaying team response time targets met as a bar chart.](/cms_trial/assets/9d015a85-6001-49da-ac5b-2fb03bc45d77.png)
+Image — asset pipeline pending  
+Rich Filter Flexi Charts gadget displaying team response time targets met as a bar chart.
 
 Finally, we use a dedicated time series chart to show the historic weekly trends for the TTFR and TTR average in hours.
 
-![Rich Filter Time Series Chart gadget showing trends across multiple date fields.](/cms_trial/assets/87b228a0-7297-4ad2-926a-0e6ed4e52b5a.png)
+Image — asset pipeline pending  
+Rich Filter Time Series Chart gadget showing trends across multiple date fields.
 
 ## Rich filter features resources.
 
@@ -115,7 +127,8 @@ In this section, you'll create a new rich filter and a dashboard with minimal co
 
 You should now have a basic dashboard that contains a single Rich Filter Controller gadget:
 
-![Single Rich Filter Controller gadget on a new support request reporting dashboard.](/cms_trial/assets/b5ba4785-0c0b-43c9-a2d6-a80e6a902312.png)
+Image — asset pipeline pending  
+Single Rich Filter Controller gadget on a new support request reporting dashboard.
 
 Important time-saving tips:
 
@@ -143,7 +156,8 @@ As an alternative to the above JQL, you might want to filter each team's Jira is
 
 Go back to your dashboard and refresh it. Your controller should now look like this:
 
-![Configured Rich Filter Controller gadget with filters applied and refreshed.](/cms_trial/assets/019e4aa9-92f9-4735-b888-93fa4f4e8232.png)
+Image — asset pipeline pending  
+Configured Rich Filter Controller gadget with filters applied and refreshed.
 
 ## Set up your time series
 
@@ -185,7 +199,8 @@ Repeat the process to create five more time series; choose a custom color for ea
 
 Your *Time Series* tab should now look like this:
 
-![Time Series tab in Rich Filters for Jira Dashboards showing support metrics over time.](/cms_trial/assets/ede42e4d-5a10-4034-b6ac-912dd8328944.png)
+Image — asset pipeline pending  
+Time Series tab in Rich Filters for Jira Dashboards showing support metrics over time.
 
 ## Set up the Rich Filter Simple Gauges gadget
 
@@ -202,7 +217,8 @@ Let's get your dashboard set up! You'll start by adding the Rich Filter Simple G
 
 Your Rich Filter Simple Gauges gadget will now look like this:
 
-![Rich Filter Simple Gauges gadget displaying time to first response (TTFR) metric.](/cms_trial/assets/f46696ed-1467-4657-bcb1-4a6f846945df.png)
+Image — asset pipeline pending  
+Rich Filter Simple Gauges gadget displaying time to first response (TTFR) metric.
 
 ## Set up the first Rich Filter Statistics gadget
 
@@ -221,7 +237,8 @@ Next, you'll add a Rich Filter Statistics gadget, which provides a simple breakd
 
 Your left-hand Rich Filter Statistics gadget should look like this:
 
-![Rich Filter Statistics gadget showing customer satisfaction metrics by team.](/cms_trial/assets/a4a252e4-dc95-43ed-87f4-ec0ea457462a.png)
+Image — asset pipeline pending  
+Rich Filter Statistics gadget showing customer satisfaction metrics by team.
 
 ## Set up the first Rich Filter Two Dimensional Statistics gadget
 
@@ -239,7 +256,8 @@ Now, you'll add a Rich Filter Two-Dimensional Statistics gadget, which will prov
 
 Your left-hand Rich Filter Two-Dimensional Statistics gadget should look like this:
 
-![Rich Filter Two-Dimensional Statistics gadget with two-way data breakdown.](/cms_trial/assets/2b7dbbbb-e250-45cf-a3df-047e7f1ae9d0.png)
+Image — asset pipeline pending  
+Rich Filter Two-Dimensional Statistics gadget with two-way data breakdown.
 
 ## Set up the second Rich Filter Two Dimensional Statistics gadget
 
@@ -256,7 +274,8 @@ To provide useful variety in reporting, you will now add another Rich Filter Two
 
 Your right-hand Rich Filter Two-Dimensional Statistics gadget should look like this:
 
-![Rich Filter Two-Dimensional Statistics gadget showing time to resolution breaches.](/cms_trial/assets/7598fb07-3b8d-4fdf-b17e-9d68b77ba9cb.png)
+Image — asset pipeline pending  
+Rich Filter Two-Dimensional Statistics gadget showing time to resolution breaches.
 
 ## Set up the second Rich Filter Statistics gadget
 
@@ -281,7 +300,8 @@ Your next gadget will be another Rich Filter Statistics gadget. With this, you'l
 
 Your right-hand Rich Filter Statistics gadget should look like this:
 
-![Rich Filter Statistics gadget displaying historic monthly support totals.](/cms_trial/assets/584edd4d-a152-4b14-a160-2258561bbe8d.png)
+Image — asset pipeline pending  
+Rich Filter Statistics gadget displaying historic monthly support totals.
 
 ## Set up the Rich Filter Flexi Charts gadget
 
@@ -300,7 +320,8 @@ Now, you'll add a Rich Filter Flexi Charts gadget; you'll use this to create a c
 
 Your Rich Filter Flexi Charts gadget should look like this:
 
-![Rich Filter Flexi Charts gadget displaying team response time targets met as a bar chart.](/cms_trial/assets/9d015a85-6001-49da-ac5b-2fb03bc45d77.png)
+Image — asset pipeline pending  
+Rich Filter Flexi Charts gadget displaying team response time targets met as a bar chart.
 
 ## Set up the Rich Filter Time Series Chart gadget
 
@@ -316,10 +337,12 @@ Finally, you'll add a Rich Filter Time Series Chart gadget. This will show a han
 
 Your Rich Filter Time Series Chart gadget should look like this:
 
-![Rich Filter Time Series Chart gadget showing trends across multiple date fields.](/cms_trial/assets/87b228a0-7297-4ad2-926a-0e6ed4e52b5a.png)
+Image — asset pipeline pending  
+Rich Filter Time Series Chart gadget showing trends across multiple date fields.
 
 Time series gadgets allow you to report on multiple date fields in the same chart, as seen in this example.
 
 ## Final result
 
-![Service management dashboard with Rich Filter time series gadgets tracking multiple date-based metrics.](/cms_trial/assets/47f3e12c-9f67-4e29-b6fa-51ef958769a4.png)
+Image — asset pipeline pending  
+Service management dashboard with Rich Filter time series gadgets tracking multiple date-based metrics.

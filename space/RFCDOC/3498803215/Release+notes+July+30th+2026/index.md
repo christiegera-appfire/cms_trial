@@ -14,7 +14,8 @@ You can now search the **Rich filters** list by the administrator, making it eas
 
 This feature is being rolled out gradually and may not yet be available on all instances.
 
-![Enhancement feature for Rich Filters for Jira Dashboards being gradually rolled out.](/cms_trial/assets/a6873905-1033-4a91-97e9-e64bbaad1fbb.png)
+Image — asset pipeline pending  
+Enhancement feature for Rich Filters for Jira Dashboards being gradually rolled out.
 
 For details, see [Find an existing rich filter](/cms_trial/space/RFCDOC/783941683/Manage+Rich+Filters/).
 

@@ -4,11 +4,13 @@
 
 You can use the **Add Labels** action in a workflow trigger to automate adding one or more labels to a page or blog post. This can help reduce inconsistencies in document labeling and reduce your team's manual workload.
 
-![Comala addlabels trigger action with two labels applied to page only](/cms_trial/assets/881e7441-6ab7-44f3-9a20-339c1fd5e823.png)
+Image — asset pipeline pending  
+Comala addlabels trigger action with two labels applied to page only
 
 When you set the **Add only to child pages** configuration to **True**, labels are applied to the page's **immediate children** but not to the parent page itself or any further level of child pages.
 
-![Comala addlabels trigger action with two labels applied to immediate child pages only](/cms_trial/assets/663497f0-adfc-4ccc-ba7c-c0d35ad08d35.png)
+Image — asset pipeline pending  
+Comala addlabels trigger action with two labels applied to immediate child pages only
 
 ## Add Labels action parameters
 
@@ -25,7 +27,8 @@ This Add Label trigger action is part of a gradual rollout of new features and i
 
 An **Add Restrictions** workflow trigger action added using the visual editor is automatically displayed as an `“add-restrictions”` trigger action code editor.
 
-![Comala code editor showing addrestrictions trigger configuration](/cms_trial/assets/0e6739ab-ad0f-44a5-ae44-e8de54118a8e.png)
+Image — asset pipeline pending  
+Comala code editor showing addrestrictions trigger configuration
 
 You can also use the code editor to add the workflow trigger and the `“add-restrictions”` action.
 
@@ -104,11 +107,13 @@ The workflow trigger below uses the `"add-labels"` action with `"children": tru
 
 For example, applying the workflow to the page, **HR policies** with the following child page tree:
 
-![Comala Confluence page tree structure](/cms_trial/assets/70481919-f9aa-4cba-bb72-eecc5409ed8e.png)
+Image — asset pipeline pending  
+Comala Confluence page tree structure
 
 - only adds the **policy** label to the immediate direct child pages, **Wellness policy**, **Staff support policy**, and **Leave policy**
 
-![Comala page tree with labels added to immediate child pages](/cms_trial/assets/74a28a7c-d023-4bfe-927c-419f2ee2bfdf.png)
+Image — asset pipeline pending  
+Comala page tree with labels added to immediate child pages
 
 The workflow trigger does not apply the **policy** label to the **HR policies** page or any subsequent children in the page tree, such as the **Wellness survey** **page**.
 

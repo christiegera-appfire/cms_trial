@@ -56,7 +56,8 @@ We have data filled in a work item for the effort field but when we export the B
 
 The Budgets export does not look at the Effort field itself, but instead at whatever is selected in Work Item Automation settings for Pace Calculation:
 
-![Work_Item_Automation.png](/cms_trial/assets/319c15bd-362e-4a25-b86d-8c2390ef2de1.png)
+Image — asset pipeline pending  
+Work\_Item\_Automation.png
 
 If you select the Effort field for Pace Calculation, it will be reflected in the export.
 

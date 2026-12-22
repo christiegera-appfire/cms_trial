@@ -40,7 +40,11 @@ Nearly any scenario can be addressed where both:
 7. The *Issue Transitioned* configuration window will open (**Figure 2**, right). For **To status**, select *Done* and click **Save**.
 8. Under **IF SCOPE**, select the projects and/or issue types that should trigger the Event-based option. If the post functions should be run for all projects and/or all issue types, leave the values as `Any`, as appropriate.
 
-![Event-based Action Select Event](/cms_trial/assets/29412cf6-4c0b-481a-b49e-b102a5c72bfd.png)![Issue Transitioned configuration](/cms_trial/assets/0da545c2-4cf7-4dda-93bb-e7b6c50bb2f6.png)
+Image — asset pipeline pending  
+Event-based Action Select Event
+
+Image — asset pipeline pending  
+Issue Transitioned configuration
 
 ## 2. Add the *Transition issue(s)* post-function
 
@@ -75,4 +79,5 @@ In the main Event-based Action editor, click **Save** to complete the configurat
 
 ### Congratulations!
 
-![Transition Issue configuration screen](/cms_trial/assets/8775c170-f429-45fe-a3f5-02944647aeba.png)
+Image — asset pipeline pending  
+Transition Issue configuration screen

@@ -14,14 +14,17 @@ Make sure you have:
 1. Select **Apps** from the left sidebar in Jira.
 2. Next to *Connector for Salesforce,* click **Menu** (▢) > **App settings**.
 
-   ![Menu options for Connector for Salesforce and Jira (Cloud) app in Jira](/cms_trial/assets/fd0ae13c-d058-42dc-adb5-2108efa56f19.png)
+   Image — asset pipeline pending  
+   Menu options for Connector for Salesforce and Jira (Cloud) app in Jira
 3. Under *Connector for Salesforce*, select **Connections**.
 4. Select the connection you want to configure and click **Menu** (▢) > **Configure**.
 
-   ![Connection configuration screen with Menu and Configure options](/cms_trial/assets/20425c1a-283e-4af9-b965-3296aa429797.png)
+   Image — asset pipeline pending  
+   Connection configuration screen with Menu and Configure options
 5. On the **Connection configuration** screen, scroll down to the **Filter Comments by Tag** section.
 
-   ![Filter Comments by Tag section](/cms_trial/assets/9dd31c47-dba1-4599-a945-f0bb9848087e.png)
+   Image — asset pipeline pending  
+   Filter Comments by Tag section
 6. For **Comment Privacy** settings, select which Salesforce comments are visible in Jira based on their privacy:
 
    - All comments
@@ -41,11 +44,13 @@ Tags must be preceded by a *#* and separated by a space.
 
 Filtered comments appear in a Jira work item based on the **Comment Privacy** settings and the hashtags configured by the administrator (see above).
 
-![Jira work item with filtered Salesforce comments based on hashtags](/cms_trial/assets/492ea870-8c8a-4e35-850b-6b5877393979.png)
+Image — asset pipeline pending  
+Jira work item with filtered Salesforce comments based on hashtags
 
 In Salesforce, to add a hashtag to a **Case Comment**, simply edit the comment and add the hashtag anywhere in the comment:
 
-![Salesforce Case Comment with hashtag added for filtering in Connector for Salesforce and Jira (Cloud)](/cms_trial/assets/4297d37a-c92f-450e-abfb-55496d0f80c7.png)
+Image — asset pipeline pending  
+Salesforce Case Comment with hashtag added for filtering in Connector for Salesforce and Jira (Cloud)
 
 ## Related articles
 

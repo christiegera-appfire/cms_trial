@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of the Dashboard H
 
 The new JQL Custom Segments gadget lets you compare custom subsets of Jira data on a single chart. Define a base JQL query, then add up to 10 named segments, each with its own JQL or saved filter, then view them side by side as bars, lines, areas, or pie slices. It works like the Jira Custom Charts gadget, but instead of grouping by a single Jira field, each segment has its own query, so you can compare across criteria that don’t map to any one field. This replaces the need to set up multiple separate gadgets to compare different views of the same data. You can also add an *All* segment to compare your subsets against the full base query, while the automatic *Other* segment groups any work items not covered by your named segments.
 
-![JQL Custom Segment gadget rendered as a bar chart in Dashboard Hub.](/cms_trial/assets/45808cc3-bf78-4348-a929-d53794eca097.png)
+Image — asset pipeline pending  
+JQL Custom Segment gadget rendered as a bar chart in Dashboard Hub.
 
 Use a single gadget to explore subsets of the same data, such as:
 

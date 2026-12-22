@@ -6,7 +6,8 @@ Only Jira administrators can access this page.
 
 1. Click the **wrench** **icon** at the top right and select**Advanced** from the drop-down list. Next, go to the **Technical info** tab.
 
-   ![image-20250325-113630.png](/cms_trial/assets/b68197a1-5e78-4699-83b4-c7f67aa45705.png)
+   Image — asset pipeline pending  
+   image-20250325-113630.png
 
 ## Technical info and troubleshooting
 
@@ -24,7 +25,8 @@ The features for checking and clearing the cache are available on the [Plugin c
 
 Turn the onboarding tour pop-ups on/off by toggling the switch.
 
-![contentId-1918766683](/cms_trial/assets/c492617a-46d1-4564-83cf-2a1c5cac14ba.png)
+Image — asset pipeline pending  
+contentId-1918766683
 
 ## Hide onboarding entry pages
 

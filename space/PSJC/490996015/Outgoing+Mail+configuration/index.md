@@ -9,7 +9,8 @@ To access the Outgoing Mail configuration:
 1. Click **Settings** > **Marketplace Apps**.
 2. Go to **Power Scripts** > **Configurations** > **Integrations** > **Outgoing Mail**.
 
-![Power Scripts for Jira Cloud gadget parameter configuration](/cms_trial/assets/5baee7c3-560a-4eff-b2a0-4831ca2272ab.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud gadget parameter configuration
 
 ---
 
@@ -37,7 +38,8 @@ Email templates in Power Scripts for Jira Cloud support multiple languages, enab
   - Any text editor of your choice.
   - The built-in template editor in SIL Manager, accessible from the `kepler` home tree view as shown in the screenshot below:
 
-    ![SIL Manager templates folder.](/cms_trial/assets/e572224d-ce66-44a3-854f-3f1a6be72815.png)
+    Image — asset pipeline pending  
+    SIL Manager templates folder.
 - For optimal language resolution, we recommend organizing your email templates in the following structure within your specified templates directory:
 
 | **For…** | **Use…** | **Example** |

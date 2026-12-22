@@ -4,7 +4,8 @@ The SIL Help tab provides quick reference for SIL functions and syntax while you
 
 The SIL Help panel shows essential information for immediate reference. For comprehensive examples and detailed explanations, use the online documentation link provided in each help entry.
 
-![Power Scripts for Jira Cloud SIL Manager startup interface](/cms_trial/assets/60c59c87-6f29-4fd3-8d3a-bae3b1df9b9c.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL Manager startup interface
 
 Here are some examples of how you can use the SIL Help panel:
 

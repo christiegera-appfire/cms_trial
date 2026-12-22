@@ -1,6 +1,7 @@
 # Settings: Custom Fields
 
-![TryItButton (2).png](/cms_trial/assets/54e26556-c792-4371-baaa-7d9562ead8b8.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 ## Endpoint specification
 

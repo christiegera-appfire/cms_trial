@@ -16,7 +16,8 @@ Time to SLA provides three asset commitment templates.
 
 You can use these commitment types to evaluate different aspects of asset performance. For example, an asset may meet its availability commitment despite experiencing frequent short outages that cause it to exceed its reliability commitment.
 
-![Asset Status Dashboard_ 30-Day Overview.png](/cms_trial/assets/fb5017b6-fca0-4db2-82c7-44c5e2880d6b.png)
+Image — asset pipeline pending  
+Asset Status Dashboard\_ 30-Day Overview.png
 
 ## How asset commitments work
 

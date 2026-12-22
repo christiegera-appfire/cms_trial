@@ -6,7 +6,8 @@ This version, released on December 17, 2024, includes the following changes:
 
 ### Formatters for custom fields
 
-![JMCFC-Formatters.png](/cms_trial/assets/9624ce3a-bb16-47fe-adb3-e509b28b28d2.png)
+Image — asset pipeline pending  
+JMCFC-Formatters.png
 
 It is now possible to control the display format of your custom fields! With Formatters, you can set various properties of your custom field values, including background and font colors, font size, and capitalization. Additionally, you can add prefixes and suffixes, and control display formats for date and datetime fields! See [Formatters](/cms_trial/space/JMCFC/1559003309/Formatters/) for more information.
 

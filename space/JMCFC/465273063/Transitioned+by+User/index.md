@@ -58,7 +58,8 @@ Follow the steps above to add a custom field to your Jira instance, then follow 
 
 You are viewing the documentation for **Jira Cloud**.
 
-![Transitioned by User Screen](/cms_trial/assets/30c03fb4-d924-4b33-837b-dda349e7a4c2.png)
+Image — asset pipeline pending  
+Transitioned by User Screen
 
 ## Edit a custom field
 

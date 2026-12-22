@@ -6,7 +6,8 @@ This page describes features that are supported **only** in [**BigPicture Advanc
 
 You can move individual OKRs up and down on the [*OKR Overview*](/cms_trial/space/SPM/1918834317/OKR+Overview/) page. To move an OKR, drag it and drop it in its new location.
 
-![A partial screenshot of the OKR hierarchy.](/cms_trial/assets/47a64ad7-6615-4632-9ded-08d9a6e28106.png)
+Image — asset pipeline pending  
+A partial screenshot of the OKR hierarchy.
 
 ## Limitations
 

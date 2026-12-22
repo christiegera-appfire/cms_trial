@@ -17,7 +17,8 @@ For example, you have a Transition issue post-function with a lengthy template t
 
 When you try to save the post-function you will see this error:
 
-![JMWE for Jira Cloud configuration panel with text handling options](/cms_trial/assets/0a081224-3753-4a1d-9962-c3fd3af24c80.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud configuration panel with text handling options
 
 ## Workaround
 

@@ -28,6 +28,7 @@ BA_createHtmlContent("Lorem ipsum");
 BA_setActionTitle("New Title");
 ```
 
-![Power Scripts for Jira Cloud action title configuration dialog](/cms_trial/assets/e307776e-662e-4050-8f06-d16568821b64.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud action title configuration dialog
 
 ## See also

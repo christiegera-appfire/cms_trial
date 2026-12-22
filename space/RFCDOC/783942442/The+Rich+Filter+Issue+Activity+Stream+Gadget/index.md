@@ -13,13 +13,15 @@ The *Issue Activity Stream* gadget displays the recent activity on the issues.
 
 Watch the video to see the Issue Activity Stream gadget features:
 
-![Video thumbnail for Rich Filters Issue Activity Stream gadget feature demonstration.](/cms_trial/assets/bdd1e576-8292-474b-a2bc-0ab2a51a40ae.png)
+Image — asset pipeline pending  
+Video thumbnail for Rich Filters Issue Activity Stream gadget feature demonstration.
 
 ## Configuring the Issue Activity Stream gadget
 
 [Add](https://support.atlassian.com/jira-core-cloud/docs/add-and-customize-a-gadget/) a new or edit an existing *Issue Activity Stream* gadget in your [Jira dashboard](https://support.atlassian.com/jira-core-cloud/docs/what-is-a-jira-dashboard/). The configuration form of the gadget will be displayed:
 
-![Issue Activity Stream gadget configuration form for Rich Filters with display and filter options.](/cms_trial/assets/3c3dde25-4ade-4686-b743-aa664ac499a2.png)
+Image — asset pipeline pending  
+Issue Activity Stream gadget configuration form for Rich Filters with display and filter options.
 
 Edit the gadget configuration as described in the following table:
 
@@ -44,7 +46,8 @@ This optional setting lets to filter activity items by **Author***,* **Applicati
 
 The available activity type filtering options are *Issue created*, *Issue edited*, *Issue transitioned*, *Issue resolved*, and *Comment*.
 
-![Activity type filtering options for Rich Filters Issue Activity Stream gadget.](/cms_trial/assets/4073e2fa-35d6-4335-914b-2ee353bbd1e3.png)
+Image — asset pipeline pending  
+Activity type filtering options for Rich Filters Issue Activity Stream gadget.
 
 ### **Maximum initial items**
 

@@ -16,7 +16,8 @@ Version: 7.3.0
 
 The full screen view on the Confluence page view mode now opens as a modal rather than an overlay, providing a more focused data analysis experience.
 
-![Advanced Tables Advanced Table Viewer fullscreen view](/cms_trial/assets/8d93e0f1-debc-459b-a335-c07cfbee6304.jpg)
+Image — asset pipeline pending  
+Advanced Tables Advanced Table Viewer fullscreen view
 
 ---
 

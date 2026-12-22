@@ -18,10 +18,12 @@ The **Ask Rovo** button embedded in the **Advanced Table Viewer** macro now incl
 
 - If the **Enable Ask Rovo** toggle is disabled in Global configuration, it prompts you to contact your Confluence Administrator. Refer to [Global configuration](/cms_trial/space/TBL/74812041/Configuration+-+Cloud/).
 
-  ![Global Config_Rovo disabled.png](/cms_trial/assets/987a7f40-250b-4724-ba09-3de856776d80.png)
+  Image — asset pipeline pending  
+  Global Config\_Rovo disabled.png
 - If the macro dataset exceeds 1.5 MB, it prompts you to reduce or filter the dataset before sharing.
 
-  ![Ask Rovo_Disabled_tool tip.png](/cms_trial/assets/d40ad9e4-423a-4d2a-993a-1f794e2ff257.png)
+  Image — asset pipeline pending  
+  Ask Rovo\_Disabled\_tool tip.png
 
 For more information, refer to [Analyze Advanced Table Viewer data with Atlassian Rovo](/cms_trial/space/TBL/3429499007/Analyze+Advanced+Table+Viewer+data+with+Atlassian+Rovo/).
 
@@ -29,7 +31,8 @@ For more information, refer to [Analyze Advanced Table Viewer data with Atlassia
 
 - Renamed **Edit sum up type** to **Edit column calculation**.
 
-  ![Edit column calculation](/cms_trial/assets/6b8ea448-6d5a-42f1-a205-2f0131bcc133.png)
+  Image — asset pipeline pending  
+  Edit column calculation
 
 ---
 

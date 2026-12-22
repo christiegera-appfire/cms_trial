@@ -45,11 +45,13 @@ Ready to unlock deeper context across your enterprise portfolio? Start building 
 
 You create OKR custom fields in the **OKR module** > **Settings** > **Fields** tab.
 
-![The Fields tab in OKR Settings.](/cms_trial/assets/22c1af16-fd8e-4241-9820-0ed138dc7aef.png)
+Image — asset pipeline pending  
+The Fields tab in OKR Settings.
 
 For that reason, you need one of the [permissions to access the OKR module Settings](/cms_trial/space/SPM/1918765815/OKR+module+permissions/) (basic or advanced). The *Fields* tab requires the **Manage custom fields** [advanced permission](/cms_trial/space/SPM/1918767695/OKR+module+advanced+permissions/) (unless the user is already granted a sufficient basic permission, for example, **Full Access**).
 
-![OKR ownership-based roles. Manage Custom fields is highlighted.](/cms_trial/assets/b61c4df8-1f1d-4d7e-a80f-d513a2c3e03f.png)
+Image — asset pipeline pending  
+OKR ownership-based roles. Manage Custom fields is highlighted.
 
 ## Create a new OKR custom field
 
@@ -57,7 +59,8 @@ To create a new OKR custom field:
 
 1. In the *Fields* tab, click the **Create new** button. A **Create custom field** modal displays.
 
-![Create custom field modal for OKR custom field.](/cms_trial/assets/8b059741-03f8-49cb-bff9-fa5545abf653.png)
+Image — asset pipeline pending  
+Create custom field modal for OKR custom field.
 
 1. Enter a **Field name**.
 2. Select field **Type** from the dropdown:
@@ -92,7 +95,8 @@ To hide and OKR custom field:
 
 1. In the *Fields* tab, click the **eye icon** next to the OKR custom field you want to hide.
 
-![The fields tab featuring two custom fields for OKRs. One of the fields is hidden.](/cms_trial/assets/07fefaca-aa71-4d9c-a34b-06a4b103d1da.png)
+Image — asset pipeline pending  
+The fields tab featuring two custom fields for OKRs. One of the fields is hidden.
 
 1. The custom field is now hidden, and the **eye** icon changes to an **eye-slash**.
 
@@ -109,7 +113,8 @@ To edit an OKR custom field:
    - Field name
    - Description
 
-![Edit custom field modal for the OKR custom field.](/cms_trial/assets/9fdcf773-4465-4a8c-9bfc-fb1fd05f5b5b.png)
+Image — asset pipeline pending  
+Edit custom field modal for the OKR custom field.
 
 1. Click **Save** to finish.
 
@@ -121,7 +126,8 @@ To permanently delete a custom field and all data associated with that field fro
 2. Select **Delete**.
 3. A confirmation modal displays. Click **Delete** to confirm.
 
-![Delete custom field modal.](/cms_trial/assets/517ad218-5d76-4d97-97e1-af34ba785a1d.png)
+Image — asset pipeline pending  
+Delete custom field modal.
 
 ## Add custom field to OKR
 
@@ -130,25 +136,30 @@ You can add OKR custom fields on the [*Overview*](/cms_trial/space/SPM/191883431
 1. On the *Overview* page, click the **plus icon** to open column layout options.
 2. By default, OKR custom fields are enabled and located at the bottom of the list. You can move them up, unselect (to remove from the column layout view), and lock them in place in your view.
 
-![Column layout settings in the OKR module. OKR custom fields are highlighted.](/cms_trial/assets/9074851d-e93b-4c0a-829f-a143e2a9d5f7.png)
+Image — asset pipeline pending  
+Column layout settings in the OKR module. OKR custom fields are highlighted.
 
 1. All OKR custom fields that you select appear in:
 
 - **Overview** > [**Column layout**](https://appfire.atlassian.net/wiki/spaces/SPM/pages/1918835243)
 
-![Overview page, column layout. OKR custom field is highlighted.](/cms_trial/assets/1acb2f5a-4133-4de8-b364-2858aaa7854b.png)
+Image — asset pipeline pending  
+Overview page, column layout. OKR custom field is highlighted.
 
 - **Overview** > [**OKR details side panel**](/cms_trial/space/SPM/1918536390/OKR+details+page/)
 
-![OKR custom field, highlighted, on the OKR details side panel.](/cms_trial/assets/60088548-e50b-49fd-a751-8e7c0dba1843.png)
+Image — asset pipeline pending  
+OKR custom field, highlighted, on the OKR details side panel.
 
 - **Overview** > [**Tree view**](/cms_trial/space/SPM/1918801711/Tree+view/)
 
-![OKR custom field, highlighted, on the OKR tree view.](/cms_trial/assets/532df41c-356d-4606-82ca-5c569737b28c.png)
+Image — asset pipeline pending  
+OKR custom field, highlighted, on the OKR tree view.
 
 - [**OKR details**](/cms_trial/space/SPM/1918536390/OKR+details+page/) [page](/cms_trial/space/SPM/1918536390/OKR+details+page/) > **Info** section
 
-![contentId-3247341685](/cms_trial/assets/a8f44ebe-a740-4d87-8552-f3a3c490c593.png)
+Image — asset pipeline pending  
+contentId-3247341685
 
 ## Import/ Export OKR custom fields
 

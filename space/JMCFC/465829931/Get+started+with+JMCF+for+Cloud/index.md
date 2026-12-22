@@ -1,12 +1,14 @@
 # Get started with JMCF for Cloud
 
-![Jira Misc Custom Fields (JMCF) Cloud product logo and branding](/cms_trial/assets/e32504cc-eecf-4ae6-8167-4362117bd4a6.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud product logo and branding
 
 **JMCF for Jira Cloud** is our no-code solution for creating advanced custom fields for your Jira instance. JMCF custom fields enable customized filters and dashboards, as well as extended reporting capabilities.
 
 With the current collection of custom fields, you can track who changed an issue status and when, the number of times an issue has been set to a status, the status of the issue’s parent, and more. All of these can be created without writing a single line of code!
 
-![runsOnAtlassian.png](/cms_trial/assets/dd9b2b14-e3e6-4116-9160-220aa03500ab.png)
+Image — asset pipeline pending  
+runsOnAtlassian.png
 
 JMCF for Jira Cloud now [**Runs on Atlassian**](https://www.atlassian.com/trust/marketplace?source=app-listing-badge)! Forge apps certified as **Runs on Atlassian** meet advanced standards for security and data management, including data residency compliance and hosting of the app within Atlassian systems.
 

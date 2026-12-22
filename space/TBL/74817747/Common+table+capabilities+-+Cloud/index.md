@@ -105,4 +105,5 @@ These parameters are common table capabilities available across Advanced Tables 
 
 Utilize the common table capabilities of several Appfire apps, including [Advanced Tables for Confluence](https://appfire.atlassian.net/wiki/spaces/TBL), [SQL for Confluence](https://appfire.atlassian.net/wiki/spaces/SQL), and others for your table styling.
 
-![Advanced Tables styling guide with example formatted tables](/cms_trial/assets/750100ed-3dc1-4d88-8292-0a3e04f9c74e.png)
+Image — asset pipeline pending  
+Advanced Tables styling guide with example formatted tables

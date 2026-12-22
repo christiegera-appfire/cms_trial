@@ -19,7 +19,8 @@ The Advanced Table Viewer macro now supports a new Excel URL data source option,
 - You can now import data using a direct URL of an Excel file in .xls or .xlsx format of up to 10 MB.
 - Paste the direct link to your Excel file, and click **Import data**. For more information, refer to [URL](/cms_trial/space/TBL/3122888898/Configure+Excel+data+source+in+Advanced+Table+Viewer+macro/).
 
-![Advanced Tables Excel URL source with Select Columns settings](/cms_trial/assets/073dfa67-c95d-4e87-bb23-0b8510193126.jpg)
+Image — asset pipeline pending  
+Advanced Tables Excel URL source with Select Columns settings
 
 ---
 

@@ -18,7 +18,8 @@ Group calculation supports the following calculation types: Sum, Average, Minimu
   - For **Sum** and **Count,** the macro provides [conditional calculations](#Configure-conditional-group-calculation) to summarize only the values in rows that match the specified condition. This works like SUMIF and COUNTIF in spreadsheets. The condition can use any column in the table, not only the column you are calculating.
 - The macro displays the configured values in the Confluence page view mode.
 
-  ![Native Table Enhancer_Group calculation dialog](/cms_trial/assets/bca40961-f79b-4d5d-9933-78b91b22009d.png)
+  Image — asset pipeline pending  
+  Native Table Enhancer\_Group calculation dialog
 
 ## Manage group calculations
 
@@ -47,26 +48,32 @@ You need edit permissions to access the macro setup mode.
 1. Edit the macro to open setup mode. Refer to [Set up the Native Table Enhancer macro features](/cms_trial/space/TBL/3568173057/Set+up+the+Native+Table+Enhancer+%5BBeta%5D+macro+features/).
 2. Each column displays an *Edit column* ( ▢ ) option. To set up the group calculation for any column, navigate to **Edit column** > **Edit group calculation**.
 
-   ![To set up the group calculation for any column, navigate to Edit column and then Edit group calculation](/cms_trial/assets/f393aea5-d42b-4f09-95c3-5bc245046944.png)
+   Image — asset pipeline pending  
+   To set up the group calculation for any column, navigate to Edit column and then Edit group calculation
 3. For example, to apply group calculation to the **Unit Price** column at the **Category** level:
 
    1. First, group the **Category** column. Refer to [Group columns with Native Table Enhancer macro](/cms_trial/space/TBL/3559129118/Group+columns+with+Native+Table+Enhancer+%5BBeta%5D+macro/).
    2. Then, navigate to column **Unit Price** > **Edit column** > **Edit group calculation** and select **Average**.
 
-      ![Select the required Sum-up type in Edit group calculation dialog](/cms_trial/assets/d9dec48b-5572-4340-9dee-efce066c920e.png)
+      Image — asset pipeline pending  
+      Select the required Sum-up type in Edit group calculation dialog
    3. The macro calculates the average of product rows within each group and displays the result on each category group row.
 
-      ![Summarized values at each group level](/cms_trial/assets/20cc03c5-6785-488f-a940-c1a4507c53e1.png)
+      Image — asset pipeline pending  
+      Summarized values at each group level
    4. You can further group by the required columns and nest groups. The average unit price rolls up and displays at all group levels.
 
-      ![Group column calculation at nested levels](/cms_trial/assets/a1499135-94f6-4eca-b137-de1dea799bd7.png)
+      Image — asset pipeline pending  
+      Group column calculation at nested levels
    5. You can configure group calculation for multiple columns. For example, applying **Minimum** to the **Stock Qty** column displays the minimum stock quantity at all group levels.
 
-      ![Apply group calculation for multiple columns](/cms_trial/assets/b4bef3bf-b47a-489e-8084-786b871788f1.png)
+      Image — asset pipeline pending  
+      Apply group calculation for multiple columns
 
 - Group calculation does not affect the configured column-level calculation type. For example, if you set **Maximum** as the column-level calculation for Unit Price and **Minimum** for Stock Qty, these values remain unchanged when you apply or remove group calculation.
 
-  ![Group calculation does not affect the configured column-level calculation type](/cms_trial/assets/b98bf181-97cc-4b58-b3a1-ca0a011fbed3.png)
+  Image — asset pipeline pending  
+  Group calculation does not affect the configured column-level calculation type
 
 ### Configure conditional group calculation
 
@@ -83,13 +90,15 @@ Follow the steps below for Example 1:
 1. To configure **conditional** **group calculation**, edit the macro to open the setup mode. Refer to [Set up the Native Table Enhancer macro features](/cms_trial/space/TBL/3568173057/Set+up+the+Native+Table+Enhancer+%5BBeta%5D+macro+features/).
 2. Each column in the table has an *Edit column* ( ▢ ) option. To set up the group calculation for any column, navigate to **Edit column** > **Edit group calculation**. For example, for the **Est. Unit Shipping Cost** column, click **Edit group calculation**.
 
-   ![To set up the group calculation for any column, navigate to Edit column and then Edit group calculation](/cms_trial/assets/735d33f2-3335-47f6-b86c-bc4a05cf4ade.png)
+   Image — asset pipeline pending  
+   To set up the group calculation for any column, navigate to Edit column and then Edit group calculation
 3. The *Edit group calculation* dialog opens. To perform a conditional group calculation on the **Est. Unit Shipping Cost** column, select the **Sum-up type** as **Sum**.
 4. The **Add condition** toggle is off by default, and the macro calculates the total of all values in the column.
 
    - To add a condition to the **Est. Unit Shipping Cost** group calculation, enable the **Add condition** toggle.
 
-     ![To add a condition for group calculation, enable the Add condition toggle](/cms_trial/assets/88c1294b-a463-411c-8dcb-f21f5eae1955.png)
+     Image — asset pipeline pending  
+     To add a condition for group calculation, enable the Add condition toggle
    - When the Sum-up type is set to **Sum** and **Add condition** is enabled**,** you can sum only the values of rows that match a specific condition.
 
      - The first dropdown selector lists the table column names.
@@ -106,13 +115,16 @@ Follow the steps below for Example 1:
        - For example, select *Reorder Level*, *less than or equal to*, and *enter* *10*. The condition applied to the **Est. Unit Shipping Cost** column totals the unit shipping cost for products whose reorder level is less than or equal to 10.
      - To apply the condition, click **Save**.
 
-       ![To specify a condition, select the column name and conditional operator, and then select or enter a value](/cms_trial/assets/20d0f119-f5d3-43ae-bd93-c661c96c1f49.png)
+       Image — asset pipeline pending  
+       To specify a condition, select the column name and conditional operator, and then select or enter a value
 5. The macro setup mode displays the summarized value for the **Est. Unit Shipping Cost** column at each group level. The sum-up indicator (for example, SUMIF) displays the condition type. Hover over the indicator to view the applied condition.
 
-   ![Summarized values at each group level](/cms_trial/assets/32e67eb6-305e-4f05-baab-9268e0f6acb4.png)
+   Image — asset pipeline pending  
+   Summarized values at each group level
 6. Click **Save** and then **Publish** the page. You can view the summarized values at the group level in the Confluence page view mode.
 
-   ![Summarized values at the group level in the Confluence page view mode](/cms_trial/assets/a856bae9-e722-41e7-b78e-5e06064c9eed.png)
+   Image — asset pipeline pending  
+   Summarized values at the group level in the Confluence page view mode
 
 #### **Apply conditional group calculation to the COUNT calculation type**
 
@@ -125,7 +137,8 @@ Follow the steps below for Example 2:
 1. To configure **conditional** **group calculation**, edit the macro to open the setup mode. Refer to [Set up the Native Table Enhancer macro features](/cms_trial/space/TBL/3568173057/Set+up+the+Native+Table+Enhancer+%5BBeta%5D+macro+features/).
 2. For the **Reorder Level** column, navigate to **Edit column** > **Edit group calculation**.
 
-   ![To setup conditional group calculation, navigate to Edit group calculation dialog](/cms_trial/assets/05bd193a-4a43-4ad6-aff5-f7241eb5e2f1.png)
+   Image — asset pipeline pending  
+   To setup conditional group calculation, navigate to Edit group calculation dialog
 3. Select the required **Sum-up type**; for example, for the **Reorder Level** column, select **Count**. The **Add condition** toggle is off by default, and the macro returns the total number of non-empty cells in the column.
 4. To add a condition to the **Reorder Level** group calculation, enable the **Add condition** toggle.
 5. In the condition dropdowns, select the column, condition, and value in order. For example, select *Reorder Level*, *less than or equal to*, and enter *10*.
@@ -133,13 +146,16 @@ Follow the steps below for Example 2:
    - The applied condition for the **Reorder Level** column counts non-empty rows where the **Reorder Level** column value is *less than or equal to* 10.
 6. To apply the condition, click **Save**.
 
-   ![In the condition dropdown, select the column, condition, and value in order](/cms_trial/assets/e61b799b-245c-44c8-9a29-e431f8392fd3.png)
+   Image — asset pipeline pending  
+   In the condition dropdown, select the column, condition, and value in order
 7. The macro setup mode displays the summarized value for the **Reorder Level** column at each group level. The sum-up indicator (for example, COUNTIF) indicates that a condition is applied. Hover over the indicator to view the applied condition.
 
-   ![Summarized value with applied condition at each group level](/cms_trial/assets/9122aaf8-d91e-4a95-82b5-f10ac7efd99a.png)
+   Image — asset pipeline pending  
+   Summarized value with applied condition at each group level
 8. Click **Save** and **Publish** the page. You can view the summarized values in the Confluence page view mode.
 
-   ![Summarized value with applied condition at each group level in Confluence page view mode](/cms_trial/assets/1c8b18d7-956b-49b3-8837-e05cd9d883dc.png)
+   Image — asset pipeline pending  
+   Summarized value with applied condition at each group level in Confluence page view mode
 
 **Disable group calculation**
 
@@ -150,7 +166,9 @@ Follow the steps below for Example 2:
      1. Click the **Stock Qty** Edit column. The **Edit group calculation** dialog opens.
      2. Select **None**, and click **Save**.
 
-        ![To disable group calculation for any column, select None](/cms_trial/assets/79be7561-2f3e-4e1f-b103-ea46fd2f96f2.png)
+        Image — asset pipeline pending  
+        To disable group calculation for any column, select None
 2. When you click **Disable grouping** (▢), the macro hides the grouped view and saves the group calculation set for each column. When you enable grouping again and group columns, the macro displays the saved group calculations.
 
-   ![Disable grouping - hides the grouped view and saves the group calculation set for each column](/cms_trial/assets/ac41b235-7584-45b9-9847-e418f99e7d5b.png)
+   Image — asset pipeline pending  
+   Disable grouping - hides the grouped view and saves the group calculation set for each column

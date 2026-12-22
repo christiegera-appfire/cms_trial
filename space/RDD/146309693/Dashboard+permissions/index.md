@@ -27,7 +27,8 @@ This setting means that **anyone** in your Jira or Confluence instance can acces
 
 Accessible content does not include datasources. Datasources have their own access restrictions; refer to [Learn about datasources](https://support.appfire.com/space/RDD/146309943/Learn+about+datasources).
 
-![Dashboard Hub Dashboard permissions page example](/cms_trial/assets/fdbfd1a7-e926-4ef9-9604-97ba4d70e662.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard permissions page example
 
 If you want everyone to have viewing permission but only specific users, groups and/or projects to edit it, then select **Anyone can view, some can edit.**
 
@@ -44,7 +45,8 @@ When you select this option, you are restricting who can edit the dashboard. But
 
 If you cannot search for users/groups, remember that you need the **Global permission** "**Browse users and groups**". If a user is unable to find users, it is likely that they are not part of a group with this permission. See the [Confluence support article](https://confluence.atlassian.com/jirakb/unable-to-browse-for-users-and-groups-120521888.html) for more information.
 
-![Dashboard Hub Dashboard permissions dashboard preview](/cms_trial/assets/e8b2a26e-f940-4e30-b57f-f9ff06ee4d0e.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard permissions dashboard preview
 
 **Assign users/groups/projects to edit**
 
@@ -68,7 +70,8 @@ This setting means that **only selected users/groups/projects** in your Jira or 
 
 This is the most restrictive setting. Your dashboard can be completely private or restricted to a few selected users/groups/projects.
 
-![Dashboard Hub Dashboard permissions dashboard preview](/cms_trial/assets/21d75012-87e2-47a5-8f39-c0dbf00cdbe6.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard permissions dashboard preview
 
 **Assign users/groups/projects to view and/or edit**
 
@@ -91,7 +94,8 @@ In addition to selecting individual users or groups, you can add **Jira projects
 
 What are Project roles in Jira? Similar in concept to groups, with the main difference being that group membership is global, whereas project role membership is project-specific. See [What are Jira Permissions? | Atlassian](https://www.atlassian.com/software/jira/guides/permissions/overview#what-are-project-roles) for more information.
 
-![Dashboard Hub projectbased dashboard permissions diagram](/cms_trial/assets/ef6d6f2a-b985-4c92-8b2f-5b69115e48d7.jpg)
+Image — asset pipeline pending  
+Dashboard Hub projectbased dashboard permissions diagram
 
 ### Admins
 

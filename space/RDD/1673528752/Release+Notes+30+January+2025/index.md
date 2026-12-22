@@ -12,13 +12,21 @@ Our team is thrilled to announce the latest release of the Dashboard Hub family 
 
 We’ve introduced **Datasource Viewing Modes** to give users greater flexibility in how data is displayed in gadgets. This feature allows you to control whether data is loaded based on **user credentials, viewer permissions, or dashboard owner access.** Read [more here](/cms_trial/space/RDD/146309943/Learn+about+datasources/).
 
-![Dashboard Hub Release Notes 30 January 2025 page example](/cms_trial/assets/21fb37e0-c4fc-4f20-9e3f-ceb41713c097.png)![Dashboard Hub Release Notes 30 January 2025 page example](/cms_trial/assets/b09fb65d-6326-490d-aaae-69c4faf2325c.png)![Dashboard Hub Release Notes 30 January 2025 page example](/cms_trial/assets/ad3c443d-dd60-4a2c-b149-3019827c68fa.png)
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 30 January 2025 page example
+
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 30 January 2025 page example
+
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 30 January 2025 page example
 
 ## New Datasource Allowlist
 
 We’ve introduced **Datasource Allowlist** to give admins greater control over data retrieval sources. Read [more here](/cms_trial/space/RDD/1687716085/Configure+Datasource+Allowlist+Settings/).
 
-![Dashboard Hub Release Notes 30 January 2025 page example](/cms_trial/assets/a92f8c8b-93cb-4598-8b3f-910bafc5a995.png)
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 30 January 2025 page example
 
 ## Enhancements
 

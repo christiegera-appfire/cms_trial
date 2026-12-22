@@ -4,7 +4,8 @@
 
 The Confluence Custom Charts gadget presents queried results in customizable tables and charts, allowing users to select from a range of visualization options, including pivot tables, bar charts, pie charts, line charts, and more.
 
-![Dashboard Hub confluence custom charts](/cms_trial/assets/f85a7c31-b684-4e7a-a133-c4ac174cc0b8.jpg)
+Image — asset pipeline pending  
+Dashboard Hub confluence custom charts
 
 Whether tracking project progress, analyzing content trends, or monitoring user contributions, this gadget offers a powerful solution for visualizing Confluence page data with precision and clarity.
 
@@ -20,13 +21,15 @@ Refer to the [CQL documentation](https://developer.atlassian.com/server/confluen
 
 If you aren’t familiar with CQL, you can use the set of filters we provide to retrieve your Confluence data: Title, space, creator, type, and updated date.
 
-![Dashboard Hub Confluence Custom Charts filter configuration](/cms_trial/assets/1621f196-7e91-4e30-a643-fa536f63900c.png)
+Image — asset pipeline pending  
+Dashboard Hub Confluence Custom Charts filter configuration
 
 ## View type: Table
 
 View the results of your CQL query as a table, where you can select which columns are displayed.
 
-![Dashboard Hub confluence custom charts table](/cms_trial/assets/4e7f217a-1e1f-49cc-8671-be5845252274.jpg)
+Image — asset pipeline pending  
+Dashboard Hub confluence custom charts table
 
 ### Group results
 
@@ -44,7 +47,8 @@ Aggregations are also common in the SQL domain. These functions get the values o
 
 example For example, if we want to calculate how many pages are in each space, add space as a column, enable group result and add an aggregation to count the number of pages.
 
-![Dashboard Hub group aggregation](/cms_trial/assets/5a25ce5f-e0a2-4a85-918d-4ba4578112e3.jpg)
+Image — asset pipeline pending  
+Dashboard Hub group aggregation
 
 ---
 
@@ -64,7 +68,8 @@ The elements of the 1D pivot table are as follows:
 
 The 2D Pivot Table view introduces a second dimension (2D) to expand on the capabilities of the 1D Pivot Table. Select 2 different fields (rows and columns) to cross-tabulate data to analyze data across both dimensions simultaneously.
 
-![Dashboard Hub Confluence Custom Charts report preview](/cms_trial/assets/5694a998-40b0-4535-b420-ee6c3b3b870e.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Confluence Custom Charts report preview
 
 The elements of the 2D pivot table are as follows:
 
@@ -89,13 +94,15 @@ A line chart represents the results of your CQL query as a series of data points
 
 This chart is a line chart with more than one line, which is useful when we need to compare data in a time series or trends.
 
-![Dashboard Hub confluence custom charts multi line](/cms_trial/assets/3cdd956d-1701-4f75-bd2f-ecb136c817e3.png)
+Image — asset pipeline pending  
+Dashboard Hub confluence custom charts multi line
 
 ### Tile chart
 
 This visual representation presents the information in a set of tiles. You can display the result of your CQL and apply aggregations. For example, you can display the number of pages created pages per space or per creator.
 
-![Dashboard Hub confluence custom charts tile](/cms_trial/assets/ee952f36-a8dd-40b9-884b-bed10b5eb7cf.png)
+Image — asset pipeline pending  
+Dashboard Hub confluence custom charts tile
 
 ### Bar chart
 
@@ -109,7 +116,8 @@ We can perform more complex comparisons of the information returned by our CQL q
 
 Similar to the grouped bar chart, but in this case, the combined results of the groups are on top of each other. Thus, the height is the combined result, making it not appropriate for cases with negative values.
 
-![Dashboard Hub confluence custom charts stacked horizontal](/cms_trial/assets/0237e53e-9140-4ec3-9785-4c28717be90a.jpg)
+Image — asset pipeline pending  
+Dashboard Hub confluence custom charts stacked horizontal
 
 ### Show trend line for bar charts and stacked bar charts
 
@@ -121,7 +129,8 @@ Users can select a custom color for the trend line.
 
 Trend lines are only available for bar charts and stacked bar charts.
 
-![Image showing the trend line for bar charts and stacked bar charts.](/cms_trial/assets/45d269da-aaf3-4ac9-bfb8-d2f9211dede5.png)
+Image — asset pipeline pending  
+Image showing the trend line for bar charts and stacked bar charts.
 
 ### Pie chart
 
@@ -133,7 +142,8 @@ When the field selected in “Chart by” has a **date format** for example, Cre
 
 This chart adds one more dimension to the pie chart, so users can compare sets of information within a single chart. Just add a new field to the “Group By” to display the values in the second ring.
 
-![Dashboard Hub confluence custom charts multi pie](/cms_trial/assets/c4164938-c85d-494f-9217-e4b03a7c22bd.jpg)
+Image — asset pipeline pending  
+Dashboard Hub confluence custom charts multi pie
 
 ### Area chart
 
@@ -143,7 +153,8 @@ An area chart is a visualization that represents the results of your CQL query a
 
 A stacked area chart is a variation of the area chart where the areas are stacked on top of each other instead of being overlaid. Each stack represents a category or a group, and the height of the stack represents the total value of the group. It's useful for showing the relative contribution of each group to the total, as well as for tracking changes in the total over time. However, stacked area charts may not be suitable for displaying negative values, as they can become difficult to read.
 
-![Dashboard Hub Confluence Custom Charts chart preview](/cms_trial/assets/62a54926-33b8-4edf-8683-78a189e7c376.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Confluence Custom Charts chart preview
 
 ---
 
@@ -155,7 +166,8 @@ Within our organizations and teams, it’s common to associate concepts with spe
 
 When you select a chart, you can select the corresponding color of each segment or value.
 
-![Dashboard Hub color pallete](/cms_trial/assets/4599900d-d92f-4800-af62-af0d3c4807fd.jpg)
+Image — asset pipeline pending  
+Dashboard Hub color pallete
 
 The color picker supports hexadecimal code, RGB, or our pre-defined 24-color palette (selected based on the right contrasts and tones).
 
@@ -165,7 +177,8 @@ Not all the results are needed when communicating information in a chart, someti
 
 Use the **Eye** icon to set whether the segment is hidden (or shown) in the chart:
 
-![Dashboard Hub hide segments](/cms_trial/assets/79040417-6d11-403e-add3-f422ed371129.png)
+Image — asset pipeline pending  
+Dashboard Hub hide segments
 
 ### Reorder segments
 
@@ -173,13 +186,15 @@ In the same line of hiding segments or customizing the colors of our charts, rea
 
 Drag any segment or value from the **six dots** on the left side of the segments and move it upwards or downwards to the correct place, and the chart will be updated accordingly.
 
-![Dashboard Hub reorder segments](/cms_trial/assets/b9a2eaf4-7cb4-40b0-85de-7ee3b861de05.png)
+Image — asset pipeline pending  
+Dashboard Hub reorder segments
 
 ### Normalized charts
 
 Normalized charts adjust data for fair comparisons, ensuring that segments are proportionate relative to 100%, facilitating accurate insights across varying scales or sizes.
 
-![Dashboard Hub Confluence Custom Charts chart preview](/cms_trial/assets/bbd99cc8-5c50-4eaa-9465-9a6eb7332b55.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Confluence Custom Charts chart preview
 
 ---
 

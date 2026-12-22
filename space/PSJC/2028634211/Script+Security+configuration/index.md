@@ -16,7 +16,8 @@ To access the *Script Security* page, click **Power Scripts** > **Settings** > *
 
 If the *Script Security*page displays a *Nothing here* message, this indicates that no additional permissions have been granted beyond the defaults.
 
-![Power Scripts for Jira Cloud snippet configuration dialog](/cms_trial/assets/905483e1-3a0f-4cd2-b52b-f77d5de5136a.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud snippet configuration dialog
 
 - The *Nothing here* message indicates no additional permissions have been granted beyond the defaults
 

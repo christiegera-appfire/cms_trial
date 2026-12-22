@@ -1,6 +1,7 @@
 # Product comparison
 
-![Comala Document Management product comparison header](/cms_trial/assets/bfc58785-3f5c-49b7-89e5-50e666ec1aec.png)
+Image — asset pipeline pending  
+Comala Document Management product comparison header
 
 Last updated July 10, 2026
 

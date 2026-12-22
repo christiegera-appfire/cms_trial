@@ -36,7 +36,8 @@ A workflow post-function that sets the value(s) of a selected field with value(s
 5. Select `Copy field value from parent issue` from the list of post-functions.
 6. Click on `Add` to add the post-function on the transition.
 
-   ![JMWE for Jira Cloud workflow transition function for copying parent issue field values](/cms_trial/assets/2a34347d-fd7f-4c55-852e-8157f1eb3479.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud workflow transition function for copying parent issue field values
 7. Select the field from the `Field` drop-down.
 8. Select the destination field from the `Destination field` drop-down. See below for information on this option.
 9. Click on `Add` to add the post-function to the transition.

@@ -6,7 +6,8 @@ A workflow post function that allows you to copy the values of one or more field
 
 - **Sprint** - If you are setting the **Sprint** field and you try to copy the value for a closed sprint, that value will not copy. If you are copying multiple sprint values to the **Sprint** field and one of those values is a closed sprint, that value will not be copied (but the other sprint values will be copied).
 
-![Copy Issue Fields configuration screen](/cms_trial/assets/726780fa-3568-413b-9905-670dd7e47151.png)
+Image — asset pipeline pending  
+Copy Issue Fields configuration screen
 
 **To add the 'Copy issue fields' post-function to a transition**:
 

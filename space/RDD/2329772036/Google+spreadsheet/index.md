@@ -6,7 +6,8 @@ The Google spreadsheet template lets you render a table in your dashboard based 
 
 It uses the Google Spreadsheets API and processes cells to form an array based on the headers.
 
-![Dashboard Hub Dashboard Hub Google spreadsheet example](/cms_trial/assets/1a47c6c6-54e2-4d9e-ad71-a4bf4b4dfb22.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard Hub Google spreadsheet example
 
 ## Requirements
 

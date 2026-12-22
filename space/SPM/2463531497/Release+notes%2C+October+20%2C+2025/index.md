@@ -16,7 +16,8 @@ Cloning tasks now supports cloning Jira epics. To learn more about supported fie
 
 Navigate directly to the **Budget milestones** page from the chart in the Financials module. To learn more, see the [Actual vs Planned](/cms_trial/space/SPM/2265252322/Actual+vs+Planned/) page.
 
-![right-click-manage-milestones.png](/cms_trial/assets/60015273-3019-4c64-a51c-dd197d9c3cc5.png)
+Image — asset pipeline pending  
+right-click-manage-milestones.png
 
 ## Enhancements
 
@@ -28,7 +29,8 @@ The redesigned Resources panel in the Gantt module provides enhanced customizati
 
 You can now view the team’s workload, which can be displayed in hours, man-days, percent, or Story Points.
 
-![image-20251008-074454.png](/cms_trial/assets/9ee49e74-4ce6-4c25-aab4-c275f8c71abe.png)
+Image — asset pipeline pending  
+image-20251008-074454.png
 
 ### More aggregation options
 
@@ -38,7 +40,8 @@ New aggregation options available in the Resources panel:
 - Yearly
 - By timeboxes
 
-![image-20251008-075351.png](/cms_trial/assets/5b04fd78-e7a6-418a-9c6b-5ee9f770e747.png)
+Image — asset pipeline pending  
+image-20251008-075351.png
 
 ## Capacity calculation
 

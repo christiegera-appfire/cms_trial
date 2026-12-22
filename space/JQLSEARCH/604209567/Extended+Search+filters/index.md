@@ -6,7 +6,7 @@ Extended Search filters let you save and reuse advanced JQL queries across Jira 
 
 | **Extended Search filters page** | **Jira filters list including Extended Search filters** |
 | --- | --- |
-| Extended Search filters page showing saved filter names, owners, and sync status. | Jira filters list displaying Extended Search filters alongside standard Jira filters. |
+| Image — asset pipeline pending Extended Search filters page showing saved filter names, owners, and sync status. | Image — asset pipeline pending Jira filters list displaying Extended Search filters alongside standard Jira filters. |
 
 There are important differences to remember when managing filter permissions and editing filter names and queries. The following sections explain where to perform specific actions.
 
@@ -15,10 +15,12 @@ There are important differences to remember when managing filter permissions and
 1. On the *Extended Search* page, run a JQL query.
 2. Once the search results are displayed, click **Save the query as a filter**.
 
-   ![Extended Search results page with the Save query as a filter button highlighted.](/cms_trial/assets/ed112bdc-32fc-4187-bb8b-f86b83bce9c5.png)
+   Image — asset pipeline pending  
+   Extended Search results page with the Save query as a filter button highlighted.
 3. In the *Save query as a filter* window, enter a filter name, then click **Save**. Filter names should be unique.
 
-   ![Save query as a filter window showing the filter name field and Save button.](/cms_trial/assets/21734514-8984-471d-bd8d-ee4a1e44da69.png)
+   Image — asset pipeline pending  
+   Save query as a filter window showing the filter name field and Save button.
 
    You can now search with your filter in Jira search and everywhere else, for example, `filter="All child levels - all projects"`.
 
@@ -57,7 +59,8 @@ From the *Actions* menu, you can:
 
 Editing or deleting an Extended Search filter should always be done from the *Extended Search filters* page, not directly in Jira.
 
-![Extended Search results page with the Actions button for the My Links Count Filter Name highlighted and opened.](/cms_trial/assets/2cee0f3e-1aa6-411c-bf91-f03eca69b899.png)
+Image — asset pipeline pending  
+Extended Search results page with the Actions button for the My Links Count Filter Name highlighted and opened.
 
 ### Sync a filter manually
 
@@ -65,7 +68,8 @@ Filters that you regularly use are automatically indexed (**synced**) every few 
 
 If several filters are used across your instance, you can prioritize a sync to ensure critical filters are up to date when needed. The *Last Reindexed* column shows the time of the last sync and the no sync status of filters that are not included in the automatic sync process.
 
-![Screenshot of the Extended Search filters page with the no sync status highlighted.](/cms_trial/assets/95abaeb5-a299-4f08-8da2-55b510e8edf7.png)
+Image — asset pipeline pending  
+Screenshot of the Extended Search filters page with the no sync status highlighted.
 
 **To perform a manual sync:**
 
@@ -114,7 +118,8 @@ Admins can change the owner of shared filters in Jira. Once the owner is changed
 2. Select the **More options** icon, then select **Change owner** from the list of options.
 3. Select a new owner, then click **Change owner**.
 
-   ![Filters page with the Filters tab highlighted and the Change Owner dialog opened.](/cms_trial/assets/a6ddccee-e6d0-4dd3-ade3-77395d6b1af8.png)
+   Image — asset pipeline pending  
+   Filters page with the Filters tab highlighted and the Change Owner dialog opened.
 
 You can’t reverse a change to the filter owner. Only the new owner can make changes to the permissions.
 
@@ -129,7 +134,8 @@ Extended Search filters are shared with other authenticated Jira users by defaul
 3. Under *Viewers* or *Editors*, select the desired permissions, then click **Add**. You can give edit permissions to groups or individual users. Learn more about [sharing Jira filters](https://support.atlassian.com/jira-software-cloud/docs/save-your-search-as-a-filter/#Savingyoursearchasafilter-sharing_filtersShareafilter) in Atlassian’s documentation.
 4. Once you have made all the required changes, click **Save**.
 
-   ![Edit filter dialog opened with the Viewers field highlighted and the My organization option selected.](/cms_trial/assets/dc956faa-2d4e-468f-8117-a9753ba46140.png)
+   Image — asset pipeline pending  
+   Edit filter dialog opened with the Viewers field highlighted and the My organization option selected.
 
 ## Limitations
 

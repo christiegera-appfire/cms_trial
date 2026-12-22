@@ -10,4 +10,5 @@ The following field types are supported:
 - Cost (currently available in EUR) - use this option when you rely on the Task cost.
 - Business Value - this field shows the measurement of the business value of a requirement.
 
-![Screenshot of the Fields page where you can set field mapping rules with the Progress field highlighted.](/cms_trial/assets/1054f353-141c-4aa6-9515-af770876eae1.png)
+Image — asset pipeline pending  
+Screenshot of the Fields page where you can set field mapping rules with the Progress field highlighted.

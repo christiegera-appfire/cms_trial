@@ -25,10 +25,12 @@ Open Time to SLA and Connector in two browser tabs so you can copy and paste eas
 1. In Time to SLA, go to **Administration** > **SLAs in Salesforce**.
 2. Click **+ Token**.
 
-   ![Time to SLA add Token](/cms_trial/assets/49eb154b-f6c9-484b-8b8a-5c0fe9ece153.png)
+   Image — asset pipeline pending  
+   Time to SLA add Token
 3. Click **Copy and close**. Store the API token to paste it in the next steps.
 
-   ![new API token](/cms_trial/assets/00e3d337-b246-4d44-8591-af9f201c4463.png)
+   Image — asset pipeline pending  
+   new API token
 
 ### Part 2: Paste it into Connector
 
@@ -37,22 +39,26 @@ Open Time to SLA and Connector in two browser tabs so you can copy and paste eas
 3. Under *Connector for Salesforce and Jira*, click **Integrations**.
 4. Click **Add Token**.
 
-   ![Add Token](/cms_trial/assets/b721b3f8-a571-49a3-9103-eb5437eb8d05.png)
+   Image — asset pipeline pending  
+   Add Token
 5. Select your **Time to SLA base URL** region. It must match the region of your Time to SLA instance.
 6. Paste your **Time to SLA API token**.   
    This token is shared across the tenant. Every integration you create afterward uses it to talk to Time to SLA.
 
-   ![Connect to Time to SLA](/cms_trial/assets/b1b317a2-100d-4943-a06d-d4e9db6471e8.png)
+   Image — asset pipeline pending  
+   Connect to Time to SLA
 7. Click **Save**.  
    When the status changes to ACTIVE, you can create integrations.
 
-   ![Time to SLA integrations](/cms_trial/assets/ef3e8d5c-1902-4a8e-b59d-eef8a6c476ae.png)
+   Image — asset pipeline pending  
+   Time to SLA integrations
 
 ## Create an integration
 
 1. Click **Create an integration**.
 
-   ![Create an integration](/cms_trial/assets/167af959-8f30-4e6d-bf8f-1dc824315827.png)
+   Image — asset pipeline pending  
+   Create an integration
 2. In the *New integration* window, enter the following:
 
    - **Integration name**: Enter a unique name.
@@ -61,11 +67,13 @@ Open Time to SLA and Connector in two browser tabs so you can copy and paste eas
      You can only select URLs that are authorized for your tenant and aren’t already claimed by another integration.
    - **Time to SLA scope**: Select the scope this integration uses.
 
-     ![New integration window](/cms_trial/assets/1d4ab2e1-8fa1-4faf-bbf8-60010d73b8c3.png)
+     Image — asset pipeline pending  
+     New integration window
 3. Click **Save**.   
    The integration appears in your *Integrations* list.
 
-   ![Integrations list after saving a new Time to SLA integration.](/cms_trial/assets/b129ac0a-e3c8-4bf6-a4dd-196a43fb6c8a.png)
+   Image — asset pipeline pending  
+   Integrations list after saving a new Time to SLA integration.
 
 ## Add the SLA component to a Salesforce record page
 
@@ -74,31 +82,37 @@ Finish setup in Salesforce so users can see SLAs on their records. Repeat these 
 1. In Salesforce, load a record page, for example, a Case.
 2. Click **Settings** > **Edit Page**.
 
-   ![Edit page](/cms_trial/assets/b23cda5d-7d48-4943-9fb3-5a447abe39a3.png)
+   Image — asset pipeline pending  
+   Edit page
 
    The Lightning App Builder loads.
 3. In the sidebar, scroll to the bottom to find the **Time to SLA for Jira** component.
 4. Drag the component onto the selected location for your page layout.
 
-   ![Lightning App Builder](/cms_trial/assets/990a1714-e3e8-4b21-9ffd-f252dddd5eb9.png)
+   Image — asset pipeline pending  
+   Lightning App Builder
 
    In the sidebar, scroll to the bottom to find the **Time to SLA for Jira** component.
 5. Check whether you have already added the **Jira Issue** component displaying Jira work items in the page layout. If not, add it next to the *Time to SLA for Jira* component.
 
-   ![Time to SLA for Jira component](/cms_trial/assets/5e9f13b7-a6b7-4d46-8b86-06f57ee3c533.png)
+   Image — asset pipeline pending  
+   Time to SLA for Jira component
 6. Click **Activation** and **Save**.
 7. Go back to the record page.
 8. In the Jira Issue component, click **Associate/Create**.
 
-   ![Associate Create control in the Jira Issue component on a Salesforce record page.](/cms_trial/assets/c0f52103-5568-4a42-a82f-d432f7e58662.png)
+   Image — asset pipeline pending  
+   Associate Create control in the Jira Issue component on a Salesforce record page.
 9. If you have more than one connection, select the correct one under **Select a Connection.**
 10. Under **Associate Jira Issue**, select a Jira Issue that already has SLAs set in Jira.
 11. Enable automatic pull to allow SLAs from Jira to synchronize with Salesforce, and click **Associate.**
 
-    ![Jira work item association settings, including connection selection and automatic pull.](/cms_trial/assets/04918e9a-c6cf-4127-9825-9a7acad1e3f8.png)
+    Image — asset pipeline pending  
+    Jira work item association settings, including connection selection and automatic pull.
 12. Refresh the page to display the *Time to SLA for Jira* component with SLA details.
 
-    ![Time to SLA for Jira component displaying SLA details on a Salesforce record page.](/cms_trial/assets/1f15df7e-35eb-4978-a03f-be81d42750d8.png)
+    Image — asset pipeline pending  
+    Time to SLA for Jira component displaying SLA details on a Salesforce record page.
 
 ## Related pages
 

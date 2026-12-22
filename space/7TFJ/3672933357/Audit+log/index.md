@@ -2,7 +2,8 @@
 
 The **Worklogs Audit Log** is a centralized tracking feature that gives you complete transparency and accountability over time-tracking and worklog changes across your organization. It records a detailed history of all created, edited, and deleted worklogs, helping administrators and managers audit changes, track compliance, and review historical modifications.
 
-![audit-log.png](/cms_trial/assets/ada9e906-c7de-42ee-8829-22466d1afed9.png)
+Image — asset pipeline pending  
+audit-log.png
 
 ## Key Features and Capabilities
 

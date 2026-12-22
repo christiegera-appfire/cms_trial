@@ -28,11 +28,13 @@ In Confluence global administration in your Confluence Data Center instance:
 
 - Open the **Migration Assistant**
 
-![Comala migration assistant link in global admin sidebar](/cms_trial/assets/a74c6e37-50e8-4fca-b3c4-335fda9ca3e8.png)
+Image — asset pipeline pending  
+Comala migration assistant link in global admin sidebar
 
 The **Migration Assistant home** screen takes you through several steps to prepare your migration.
 
-![Comala Cloud Migration Assistant home page](/cms_trial/assets/736d53b6-09f6-40d9-a047-5d38f6c57e5f.png)
+Image — asset pipeline pending  
+Comala Cloud Migration Assistant home page
 
 If you have previously undertaken a migration, the **Migrations dashboard** is displayed.
 
@@ -42,7 +44,8 @@ You need to:
 
 Check which vendor apps you need in Confluence Cloud, including cloud compatibility and availability.
 
-![Comala Migration Assistant assess your apps with neededincloud dropdown](/cms_trial/assets/15fb5a80-bfdc-45c2-b9b9-17b4f26f44e0.png)
+Image — asset pipeline pending  
+Comala Migration Assistant assess your apps with neededincloud dropdown
 
 Use the **Decision** menu options to set the apps that are **Needed in cloud**.
 
@@ -54,7 +57,8 @@ Use the assistant to
 - **Install** the apps set as **Needed in cloud** (and any alternative apps)
 - **Agree to app migration** to let the assistant migrate the app data
 
-![Comala Migration Assistant agree to app migration confirmation](/cms_trial/assets/a01041a1-332a-4021-add5-db299459e6e4.png)
+Image — asset pipeline pending  
+Comala Migration Assistant agree to app migration confirmation
 
 You must also use the **Migration Assistant** to
 

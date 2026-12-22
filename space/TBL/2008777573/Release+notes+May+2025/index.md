@@ -27,7 +27,8 @@ The Advanced Table Viewer BETA macro now includes **Column filtering** to filter
   - None
 - As you apply filters, the table data is dynamically filtered. For more information on how to apply column filters, refer to [Filter columns with Advanced Table Viewer [Beta] macro - cloud](/cms_trial/space/TBL/2001437596/Filter+columns+with+Advanced+Table+Viewer+macro/).
 
-  ![Advanced Table Viewer showing the Column filter.](/cms_trial/assets/95b0f2a8-3b4a-4372-b5ea-3c21717fe5c1.jpg)
+  Image — asset pipeline pending  
+  Advanced Table Viewer showing the Column filter.
 
 ---
 

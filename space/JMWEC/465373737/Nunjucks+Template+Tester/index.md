@@ -8,13 +8,15 @@ The tool is available through the *JIRA MISC WORKFLOW EXTENSIONS* section of Jir
 2. In the left-hand panel, click **Nunjucks and Jira expression tester** under the **Jira Misc Workflow** Extensions section.
 3. Under **Type** select **Nunjucks script**.
 
-![JMWE for Jira Cloud Nunjucks template tester with validation and testing tools](/cms_trial/assets/95fda9cc-2df6-4413-ad47-dd1a1e28da42.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Nunjucks template tester with validation and testing tools
 
 ## Using the Tester
 
 When testing a Nunjucks template, if the test should access only a specific type of linked issue, please be sure to select that issue type in the **Issue Link Type** pulldown below the editor. The default value for this field is *Any*, meaning the test will run against any linked issues.
 
-![JMWE for Jira Cloud Nunjucks template test confirmation dialog with results](/cms_trial/assets/6d352690-a466-45f2-8861-33e6935f0d06.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Nunjucks template test confirmation dialog with results
 
 After entering a Nunjucks template in the editor, click **Test Nunjucks template** in the upper right of the editor. A window will open (pictured right); from this window, select an issue to run the template against and, where applicable, select a linked issue. Any `issue` and `linkedIssue` variables used in the template will refer to these issues.
 

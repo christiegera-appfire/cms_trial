@@ -16,7 +16,8 @@ Available module filters:
 
 The search box and the filters option are available in the header.
 
-![Screenshot of the serach and filter options in the Gantt module.](/cms_trial/assets/972d3e7d-367f-4206-98f5-ed0feae7a1e3.png)
+Image — asset pipeline pending  
+Screenshot of the serach and filter options in the Gantt module.
 
 Click the **Filters** option to access Quick filters, Custom query, and Date range options.
 
@@ -27,7 +28,8 @@ The filter options are available in the following modules:
 - Scope
 - Risks
 
-![Screenshot of the filtering options in the Gantt module.](/cms_trial/assets/b38e2004-d79f-4d74-90d0-d85cb31c307a.png)
+Image — asset pipeline pending  
+Screenshot of the filtering options in the Gantt module.
 
 ## Active filters
 
@@ -48,7 +50,8 @@ When you activate a filter, it applies only to the module you are currently in.
 
 If needed, you can apply a current filter to all modules. This overwrites any filters that are active in other modules.
 
-![Screenshot of the filtering panel with additional filtering options in the Gantt module.](/cms_trial/assets/3b29f075-7d40-4eb5-b781-b5553461067a.png)
+Image — asset pipeline pending  
+Screenshot of the filtering panel with additional filtering options in the Gantt module.
 
 ### Filters are applied per user
 
@@ -60,4 +63,5 @@ An orange dot indicates that filters are presently active. Click the dot to clea
 
 You can also choose the **Clear all** option next to the *Filter Options* list.
 
-![Screenshot of clearing filters in the Gantt module.](/cms_trial/assets/2a0e5325-78f0-48a1-9bbe-783585d95149.png)
+Image — asset pipeline pending  
+Screenshot of clearing filters in the Gantt module.

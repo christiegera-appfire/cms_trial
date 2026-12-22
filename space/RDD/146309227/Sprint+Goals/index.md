@@ -6,7 +6,11 @@ The sprint goal is probably the most important aspect to consider in a sprint. I
 
 This gadget displays the sprint goal, a lighthouse guiding the team to focus on getting their goal.
 
-![Dashboard Hub sprint goals gadget](/cms_trial/assets/4fba5e6c-7789-4279-a67b-ef39f56f09f8.png)![Dashboard Hub sprint goals future sprint](/cms_trial/assets/c0e8142a-a2ce-4509-96d1-63fd22267f5c.png)
+Image — asset pipeline pending  
+Dashboard Hub sprint goals gadget
+
+Image — asset pipeline pending  
+Dashboard Hub sprint goals future sprint
 
 Sprints in Jira Software have a field to describe the sprint goal, which only accepts plain text. If your team works with several sprint goals to make sure all stakeholders are in the same page, then, add a sprint goal per line:
 
@@ -14,7 +18,8 @@ Sprints in Jira Software have a field to describe the sprint goal, which only ac
 - Starting by (/) will render the green ticket ✅, when the goal was met
 - Starting by (x) will render the red cross ❌, when the goal was not met
 
-![Dashboard Hub sprint goals format](/cms_trial/assets/b2adb3ec-6a4d-4dd1-8224-9a13f5cfb96a.png)
+Image — asset pipeline pending  
+Dashboard Hub sprint goals format
 
 ## Configuration
 

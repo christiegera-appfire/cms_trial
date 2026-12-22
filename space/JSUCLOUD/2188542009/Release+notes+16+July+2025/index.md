@@ -12,7 +12,8 @@ Our team is pleased to announce the latest release of JSU Automation Suite for J
 
 You can now add a custom error message on a branch in the validator rule builder to help users understand and resolve errors for each step in a rule.
 
-![Screenshot of a branch custom error message in JSU.](/cms_trial/assets/7f3b57a9-a856-4fb8-94f5-53098efed850.png)
+Image — asset pipeline pending  
+Screenshot of a branch custom error message in JSU.
 
 ### How it works
 
@@ -32,7 +33,8 @@ You can now add notes to the IF/ELSE blocks in our conditions and validators rul
 
 To add a note, click the **Note** icon next to the IF or ELSE IF header, then enter the note in the Note panel. The note summary displays in the IF/ELSE block on the left side of the rule builder.
 
-![Screenshot of the note module in the rule builder.](/cms_trial/assets/da282359-f195-4128-8902-0e02aba582b6.png)
+Image — asset pipeline pending  
+Screenshot of the note module in the rule builder.
 
 ---
 

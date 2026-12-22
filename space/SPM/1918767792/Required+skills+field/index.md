@@ -4,7 +4,8 @@ The **Required Skills** value can be synchronized with a Jira field.
 
 Default field - Labels (labels)
 
-![contentId-1918767792](/cms_trial/assets/e273ecb1-2024-4b55-a98c-451681425ec2.png)
+Image — asset pipeline pending  
+contentId-1918767792
 
 ## General vs. custom configuration
 
@@ -20,7 +21,8 @@ Skills data is stored only in the app.
 
 All fields of type "label" are supported.
 
-![contentId-1918767792](/cms_trial/assets/86b394aa-99e6-46b0-9941-c977c5c7b93f.png)
+Image — asset pipeline pending  
+contentId-1918767792
 
 Synchronization with the "labels" field makes it possible to:
 
@@ -39,7 +41,8 @@ Naming convention
 
 **skill#skillname** → skill labels always start with "**skill#,"**making it easy to find and add an appropriate label. Spaces between words are replaced by "\_" underscore signs.
 
-![contentId-1918767792](/cms_trial/assets/a0efbce6-fe64-4735-bf77-8ee11d0b9add.png)
+Image — asset pipeline pending  
+contentId-1918767792
 
 ### Requirements
 

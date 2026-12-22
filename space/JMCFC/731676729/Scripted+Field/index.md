@@ -97,7 +97,8 @@ You are viewing the documentation for **Jira Cloud**.
 | On This Page |
 | --- |
 
-![Jira Misc Custom Fields (JMCF) Cloud scripted field type selection](/cms_trial/assets/6e607da5-5d8f-4582-bec4-d7a078f0c8d1.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud scripted field type selection
 
 ## Script configuration
 
@@ -136,7 +137,8 @@ When writing your script, JMCF scans the script for dependencies in the form of 
 
 **Note**: automatic recalculation of scripted fields using dependencies requires that Jira triggers a system event when the dependency is updated. This is generally true, but may not work with all fields. In scenarios where a system event is not triggered, you can [schedule a recalculation of the scripted field](/cms_trial/space/JMCFC/1114997525/Scheduled+recalculations/).
 
-![Jira Misc Custom Fields (JMCF) Cloud scripted field editor interface](/cms_trial/assets/8b67a5bc-8412-4e20-bd33-e109ab6aea2a.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud scripted field editor interface
 
 ## Testing your script
 
@@ -183,4 +185,5 @@ For example, the JQL query `TimeInCurrentStatus > 9h30m` will search for all iss
 
 Search template flexibility will be expanded in later versions of **JMCF for Jira Cloud** as the Forge team introduces more capabilities for search.
 
-![Jira Misc Custom Fields (JMCF) Cloud scripted field test results.](/cms_trial/assets/523d41d0-0017-45f5-bf82-823a7034a898.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud scripted field test results.

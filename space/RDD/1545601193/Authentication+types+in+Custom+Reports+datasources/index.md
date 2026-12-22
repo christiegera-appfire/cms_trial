@@ -4,7 +4,8 @@
 
 Custom Reports supports multiple authentication methods to securely connect to your REST APIs. Choose the required authentication for your API and enter the necessary credentials during datasource creation.
 
-![Dashboard Hub authentication types](/cms_trial/assets/c115789c-e2dc-4f18-9980-170b9a2e6549.png)
+Image — asset pipeline pending  
+Dashboard Hub authentication types
 
 ## No Auth
 
@@ -26,7 +27,8 @@ To add a Jira or Confluence Cloud datasource for Custom Reports, you need to use
 
 If you want to use any other Jira or Confluence gadget from the catalog, use the [default datasources](/cms_trial/space/RDD/146309943/Learn+about+datasources/).
 
-![Dashboard Hub basic authentication](/cms_trial/assets/6b1681f9-d47f-4951-96f0-c6ebba7c5cec.png)
+Image — asset pipeline pending  
+Dashboard Hub basic authentication
 
 ## Query parameters
 
@@ -37,7 +39,8 @@ Examples:
 - ?status=active&dateRange=last30days
 - ?limit=50&page=2
 
-![Dashboard Hub query parameters](/cms_trial/assets/1d6baf9e-5eeb-48a7-b253-9fca7a9234d6.png)
+Image — asset pipeline pending  
+Dashboard Hub query parameters
 
 ## Headers
 
@@ -48,4 +51,5 @@ Examples:
 - Authorization: Bearer <token>
 - Content-Type: application/json
 
-![Dashboard Hub headers](/cms_trial/assets/742436bd-6246-4808-bcdb-4045c81371f8.png)
+Image — asset pipeline pending  
+Dashboard Hub headers

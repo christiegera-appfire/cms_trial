@@ -16,7 +16,8 @@ Make sure you have:
 1. Go to **Settings** (⚙️) > **Marketplace Apps** > **Power Scripts** > **SIL Manager**.
 2. In the **Files** panel, select the `silprograms` folder.
 
-   ![PS-files-panel.png](/cms_trial/assets/9e2589cd-b4f1-44f7-8860-0a89e0ff0701.png)
+   Image — asset pipeline pending  
+   PS-files-panel.png
 3. Click **File** > **New file**, or right-click the directory and select **New** > **File**. Create a SIL file named `duedate.sil`.
 4. In the editor, enter:
 
@@ -27,7 +28,8 @@ SIL scripts are case-sensitive.
 
 The `dueDate` standard variable represents the Due date field of the Jira work item. The `currentDate()` function returns the current date, and the `+` `"5d"` adds five days to the current date. You can find standard variables, functions, and other SIL syntax in[Simple Issue Language](/cms_trial/space/PSJC/434798967/Simple+Issue+Language/).
 
-![PS-sil-example.png](/cms_trial/assets/6187d12a-616d-4285-bb14-56f87400cf63.png)
+Image — asset pipeline pending  
+PS-sil-example.png
 
 ## Set the script context
 
@@ -39,7 +41,8 @@ Before you run the script, set the script context. This script changes the `dueD
 
 The selected work item is now associated with your script. When you run the script, references such as `dueDate` apply to that work item.
 
-![PS-default-script-context.png](/cms_trial/assets/d275991d-f0af-4d0b-a37a-31dc9476ee4d.png)
+Image — asset pipeline pending  
+PS-default-script-context.png
 
 ## Check and run the script
 
@@ -50,7 +53,8 @@ Now that you've selected the work item the script will run against, check the sc
 3. Click the **Run** icon.
 4. Review the execution results and confirm that the script ran successfully.
 
-![PS-sil-script.png](/cms_trial/assets/54ad5b05-c36d-4fa7-8c8e-0b7019dd7c7f.png)
+Image — asset pipeline pending  
+PS-sil-script.png
 
 ## Verify the result
 

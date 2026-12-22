@@ -10,17 +10,20 @@ The overdue tasks feature **works** for:
 
 - Tasks that have start and end dates
 
-  ![contentId-1918537803](/cms_trial/assets/747435ad-dec5-49cd-988f-c9cf8b1849a5.png)
+  Image — asset pipeline pending  
+  contentId-1918537803
 - Tasks that have only an end date (the task is semi-transparent)
 
-  ![contentId-1918537803](/cms_trial/assets/88b5e93c-feba-439d-89f1-ebbb7e9eea62.png)
+  Image — asset pipeline pending  
+  contentId-1918537803
 
 The overdue tasks feature **does NOT work** for:
 
 - Tasks without start and end dates
 - Tasks with a start date, but no end date
 
-  ![contentId-1918537803](/cms_trial/assets/7a5577eb-a95d-4559-8d29-57018838b6da.png)
+  Image — asset pipeline pending  
+  contentId-1918537803
 
 ## Overdue task color coding
 

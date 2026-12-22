@@ -10,7 +10,8 @@ Data Center version <https://appfire.atlassian.net/wiki/spaces/TTS> not availabl
 
 This gadget displays the SLA status of support tickets in a clear and easy-to-read chart, allowing teams to quickly identify which tickets are breached, met, or in progress.
 
-![Dashboard Hub met vs breach slas](/cms_trial/assets/bc3a0ed5-10e0-41c7-8377-f1eddbd394b7.png)
+Image — asset pipeline pending  
+Dashboard Hub met vs breach slas
 
 This gadget is **multi-project**, so you can report across your whole portfolio of projects.
 
@@ -23,7 +24,8 @@ Important:
 - The gadget displays the total number of SLA instances. If an issue has multiple SLAs in it, then each SLA will be counted separately.
 - The API token you need from Time to SLA to create a datasource requires the SLA and Issue SLA generate to use in Dashboard Hub has to have the "SLA" and "Issue SLA" access.
 
-![Dashboard Hub API token configuration](/cms_trial/assets/d66aec12-0d02-4522-9389-0ca43c671f5d.png)
+Image — asset pipeline pending  
+Dashboard Hub API token configuration
 
 ## Configuration
 

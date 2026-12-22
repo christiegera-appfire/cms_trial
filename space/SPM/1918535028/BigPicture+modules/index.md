@@ -50,7 +50,8 @@ Default [module availability](/cms_trial/space/SPM/1918503298/Define+available+m
 
 - Jira and App Admins can customize box type settings by enabling or disabling module availability in specific box types: **App Settings** (wrench icon) > **Administration** > **Box types** > select a **box type** from the list > **General** > **Modules**.
 
-![Accessing app settings to get to the box type configuration page.](/cms_trial/assets/040488b8-c131-46ad-8bf3-d4d63c0df5b9.png)
+Image — asset pipeline pending  
+Accessing app settings to get to the box type configuration page.
 
 - [Box Admins](/cms_trial/space/SPM/1918668158/Box+security+roles/) can change the box type settings in individual boxes to ensure their box has all the right tools to cater to their unique initiative: **Module switcher** > **Manage modules**.
 

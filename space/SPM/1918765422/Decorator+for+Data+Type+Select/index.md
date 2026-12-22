@@ -33,7 +33,8 @@ Using the Styled Text decorator:
 1. Create a Custom Field of the 'Select list (single choice)' type
 2. Add the HTML code as an option in your single select for the options to be displayed, then set the field in the scope to be "Styled text" as shown in the screenshot below:
 
-![contentId-1918765422](/cms_trial/assets/74669d9a-41d7-49a5-985c-75392a872225.png)
+Image — asset pipeline pending  
+contentId-1918765422
 
 For Text/Lozenge decorators, the field will display the code; once Styled Text is selected, it will display the chosen style.
 
@@ -41,10 +42,12 @@ Just as you would normally add options to your single-select list, you can add d
 
 Example of setup:
 
-![contentId-1918765422](/cms_trial/assets/c714f124-6976-48e5-9c73-c3b7f45e48bb.png)
+Image — asset pipeline pending  
+contentId-1918765422
 
 Thus, with three options (each containing a different HTML code), three different colors are displayed in BigPicture:
 
-![contentId-1918765422](/cms_trial/assets/c4a04057-94c4-47af-8955-5e06a0224a0b.png)
+Image — asset pipeline pending  
+contentId-1918765422
 
 For safety reasons, the new decorator ignores the remaining part of the code.

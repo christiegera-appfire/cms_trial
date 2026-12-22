@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of Time to SLA for
 
 You can now set an **Effective from** date for SLA notifications.
 
-![Time to SLA release notes May 2026 showing redesigned SLA view](/cms_trial/assets/c43318ff-0359-4a8b-97ef-b8ffa6d48760.png)
+Image — asset pipeline pending  
+Time to SLA release notes May 2026 showing redesigned SLA view
 
 This helps prevent notifications from being sent for older work items that already match your notifier rules, such as breached SLAs, upcoming breaches, or SLA threshold changes. Set a date to apply notification changes from that point forward, or leave the field empty to apply them to all existing work items retrospectively.
 

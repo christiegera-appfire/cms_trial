@@ -8,7 +8,8 @@ You can use all the gadgets, metrics, and product integrations natively for Jira
 
 > More than 70 gadgets [Dashboard gadgets - KPIs and metrics](/cms_trial/space/RDD/146309915/Dashboard+gadgets+-+KPIs+and+metrics/) and 10 product integrations [Product and data connections](/cms_trial/space/RDD/146310010/Product+and+data+connections/), so your teams can report effortlessly.
 
-![Dashboard Hub Jira dashboard with native gadgets and Dashboard Hub gadgets](/cms_trial/assets/ad1f80b0-4907-4d87-8331-914a38c7bf17.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira dashboard with native gadgets and Dashboard Hub gadgets
 
 Remember that using the native Jira Dashboards instead of the **dashboards provided by Dashboard Hub Pro** will prevent your from using features such as [Share a dashboard with a public link](/cms_trial/space/RDD/146310576/Share+a+dashboard+with+a+public+link/), [Manage access to the Jira Service Management Customer Portal](/cms_trial/space/RDD/146309699/Manage+access+to+the+Jira+Service+Management+Customer+Portal/), [Dashboard permissions](/cms_trial/space/RDD/146309693/Dashboard+permissions/) , [How to set up a slideshow](/cms_trial/space/RDD/146309888/How+to+set+up+a+slideshow/) or dark mode among others.
 
@@ -20,7 +21,8 @@ Adding one gadget from the catalog of [KPIs and Metrics from Dashboard Hub](/cms
 2. On the dashboard, click **Add gadget**. If you do not see this button, go to the **...** menu on the top right and select **Edit dashboard.** The **Add gadget**button will now appear on your dashboard.
 3. Use the gadget wizard to choose the gadgets you want to add.
 
-![Dashboard Hub Jira dashboards native gadgets and product integrations dashboard preview](/cms_trial/assets/f67714de-7703-440e-a6c4-ac691695899f.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira dashboards native gadgets and product integrations dashboard preview
 
 ## Add a datasource to a Jira dashboard
 
@@ -30,7 +32,8 @@ You can use any of your existing datasources; add a datasource as you normally d
 
 Click **Add datasource** in the *datasource* field, then complete the datasource configuration.
 
-![Dashboard Hub Jira dashboards native gadgets and product integrations dashboard preview](/cms_trial/assets/2d0aaacb-bab6-402d-b653-2a27ccf03122.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira dashboards native gadgets and product integrations dashboard preview
 
 ## Related pages
 

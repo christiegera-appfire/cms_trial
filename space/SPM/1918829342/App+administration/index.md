@@ -10,7 +10,8 @@ Only a user with the app administrator security role can access the **Administra
 2. Click the wrench icon at the top.
 3. Select the administration section you want to go to.
 
-![Screenshot of the wrench icon expanded in the Gantt module.](/cms_trial/assets/42e77105-f105-4cf8-be90-cf4ab86bb66e.png)
+Image — asset pipeline pending  
+Screenshot of the wrench icon expanded in the Gantt module.
 
 ## Features overview
 

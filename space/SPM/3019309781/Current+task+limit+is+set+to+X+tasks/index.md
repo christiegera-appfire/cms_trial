@@ -6,11 +6,13 @@
 
 - User [defined the scope for the box](/cms_trial/space/SPM/1918634319/Populate+a+box+with+work+items+from+Jira/), but cannot save it due to the following warning message:
 
-![Task limit warning saying Current task limit is set to 10 tasks.](/cms_trial/assets/e927e57b-0992-40db-a4f4-0657329d29b7.png)
+Image — asset pipeline pending  
+Task limit warning saying Current task limit is set to 10 tasks.
 
 or
 
-![Task limit warning saying task count limit exceeded.](/cms_trial/assets/9212078c-6b6d-43f6-bc19-aecc4e5af4a1.png)
+Image — asset pipeline pending  
+Task limit warning saying task count limit exceeded.
 
 ## Solution
 
@@ -23,7 +25,8 @@ To allow the box to have more tasks in its scope, a Jira/App Admin must increase
 1. Go to the **App settings > Performance > Sync rules** page.
 2. In the **Maximum number of tasks in a box** field, enter a new value. For example, 100, 600, 1250, 10700, etc.
 
-![task-limit-app-settings-page.png](/cms_trial/assets/adca5c0f-b9b1-4306-8220-31ccc0cbf4cd.png)
+Image — asset pipeline pending  
+task-limit-app-settings-page.png
 
 1. Go back to the scope definition page and define the scope for your box.
 
@@ -38,7 +41,8 @@ Another way to go about the task limit is to use JQL to narrow down the scope of
 
 For example, if the task count for a selected Jira Board (or Boards) is 275 and the task limit is 250, you can add only those tasks that meet specific criteria, such as those that are Tasks and were delivered on a specific date.
 
-![A result of the jql statement. There are now 5 tasks in the scope.](/cms_trial/assets/44ec7254-73e4-4a2e-a221-018957359d8b.png)
+Image — asset pipeline pending  
+A result of the jql statement. There are now 5 tasks in the scope.
 
 ## Current task limit is set to X tasks (new navigation)
 
@@ -46,11 +50,13 @@ For example, if the task count for a selected Jira Board (or Boards) is 275 and 
 
 - User [populates box with tasks](/cms_trial/space/SPM/1918634319/Populate+a+box+with+work+items+from+Jira/), but cannot save it due to the following warning message:
 
-![Task limit warning saying Current task limit is set to 10 tasks.](/cms_trial/assets/e927e57b-0992-40db-a4f4-0657329d29b7.png)
+Image — asset pipeline pending  
+Task limit warning saying Current task limit is set to 10 tasks.
 
 or
 
-![Task limit warning saying task count limit exceeded.](/cms_trial/assets/9212078c-6b6d-43f6-bc19-aecc4e5af4a1.png)
+Image — asset pipeline pending  
+Task limit warning saying task count limit exceeded.
 
 ## Solution
 
@@ -63,7 +69,8 @@ To allow the box to have more tasks in its scope, a Jira/App Admin must increase
 1. Go to the **App settings > Performance > Sync rules** page.
 2. In the **Maximum number of tasks in a box** field, enter a new value. For example, 100, 600, 1250, 10700, etc.
 
-![task-limit-app-settings-page.png](/cms_trial/assets/adca5c0f-b9b1-4306-8220-31ccc0cbf4cd.png)
+Image — asset pipeline pending  
+task-limit-app-settings-page.png
 
 1. Go back to the Add work items from Jira page and define the scope for your box.
 

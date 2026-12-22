@@ -6,7 +6,8 @@ The Linked Status precondition verifies that all linked issues (of a certain lin
 
 ## Configuration
 
-![Example of the Linked Status precondition as described on this page.](/cms_trial/assets/731adafe-0dbc-4c5a-a882-02979454a50d.png)
+Image — asset pipeline pending  
+Example of the Linked Status precondition as described on this page.
 
 ## Example
 

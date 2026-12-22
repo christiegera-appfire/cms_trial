@@ -1,6 +1,7 @@
 # Timer
 
-![7pace in Jira opened, the timer option highlighted.](/cms_trial/assets/f4682e94-c259-475a-8b90-8db5c02490a9.png)
+Image — asset pipeline pending  
+7pace in Jira opened, the timer option highlighted.
 
 The **Start/Stop Timer** feature lets you track your work hours in real time directly from within a Jira work item. Instead of manually logging hours after completing a task, you can simply start the timer when you begin working and stop it when you are finished, which automatically creates a corresponding worklog. This real-time approach removes the need to remember and reconstruct your work hours later, making your time tracking significantly more accurate and far less disruptive to your daily workflow.
 
@@ -8,7 +9,8 @@ The **Start/Stop Timer** feature lets you track your work hours in real time dir
 
 ### Quick Reference: Timer Controls
 
-![7pace-timer-ui.png](/cms_trial/assets/ab8e7318-54c5-480c-b9fa-ea462ff48873.png)
+Image — asset pipeline pending  
+7pace-timer-ui.png
 
 |  |  |  |
 | --- | --- | --- |
@@ -24,7 +26,8 @@ The **Start/Stop Timer** feature lets you track your work hours in real time dir
 - Navigate to the relevant Jira work item and click the **Track time** option.
 - The system will instantly switch to display an **Active timer**, which actively measures your passing work time.
 
-  ![7pace-timer.png](/cms_trial/assets/f4682e94-c259-475a-8b90-8db5c02490a9.png)
+  Image — asset pipeline pending  
+  7pace-timer.png
 
 #### Stopping and Saving Time
 
@@ -32,7 +35,8 @@ The **Start/Stop Timer** feature lets you track your work hours in real time dir
 - This action launches the **Add Time Dialog**, automatically populating your measured time into the **Duration** field.
 - **Note on Rounding:** The recorded tracking time is automatically rounded up to full minutes upon saving.
 
-![tracked-time-rounded.png](/cms_trial/assets/303d8a52-f6c8-4ff8-a4fc-852db8770d81.png)
+Image — asset pipeline pending  
+tracked-time-rounded.png
 
 #### Discarding a Session
 
@@ -49,7 +53,8 @@ To keep data clean, you can only track one work item at a time. If you attempt t
 
 Along with this warning notification, a direct link to the currently active timer is provided so you can easily navigate back to your running session and manage it:
 
-![7pace-active-tracker-warning.png](/cms_trial/assets/ef1c154a-2dc9-4bca-9ea8-78db3910d87c.png)
+Image — asset pipeline pending  
+7pace-active-tracker-warning.png
 
 ### Administrative Maximum Limits
 

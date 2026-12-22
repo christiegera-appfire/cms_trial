@@ -9,7 +9,8 @@ To access the page, go to **Power Scripts** > **Settings** > **Basic** > **SIL C
 
   You can disable this cache, but we do not recommend it as it will negatively impact performance. Conversely, if your installation uses many scripts, consider increasing the cache size to accommodate more parsed trees in memory for optimal performance.
 
-![Power Scripts for Jira Cloud SIL Mail configuration interface](/cms_trial/assets/2ca38142-9bbe-4707-8ffa-a6e362680536.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL Mail configuration interface
 
 The **SIL Home Directory** setting, which used to be part of the SIL configuration, has been moved to the [Script Storage configuration](/cms_trial/space/PSJC/490996090/Script+Storage+configuration/).
 

@@ -35,17 +35,20 @@ You can edit most of that data on the respective OKR page.
 
 The [*Tree view*](/cms_trial/space/SPM/1918801711/Tree+view/)page displays an immediate hierarchy for the selected OKR. It opens automatically after you finish creating a new OKR. Once you leave this page, you can open it again from the OKR details side panel.
 
-![A Tree view page.](/cms_trial/assets/b9edb602-74f2-4537-ad53-ac5dc1151882.png)
+Image — asset pipeline pending  
+A Tree view page.
 
 ### Dependencies
 
 The [*Dependencies*](/cms_trial/space/SPM/3850666100/OKR+Dependencies/) page provides a centralized view to track and visualize interdependencies and contributions across teams and strategic initiatives. It enables leaders and managers to identify blockers early, validate execution sequencing, and keep cross-functional efforts aligned toward company goals.
 
-![OKR Dependencies page.](/cms_trial/assets/9a06e45c-2b03-485b-ba46-efffad0074a4.png)
+Image — asset pipeline pending  
+OKR Dependencies page.
 
 ### Hierarchy
 
-![contentId-1918407031](/cms_trial/assets/18a16e37-7f55-48f9-8ba0-c26157a76db2.png)
+Image — asset pipeline pending  
+contentId-1918407031
 
 The [*Hierarchy*](/cms_trial/space/SPM/1918669889/OKR+Hierarchy/) page visualizes goals like a family tree.
 
@@ -55,7 +58,8 @@ You can zoom in or out, collapse or expand sub-item cards, and filter the view.
 
 ### Progress Dashboard
 
-![A Progress Dashboard page.](/cms_trial/assets/e132d7f0-9335-4048-9177-ba8000775328.png)
+Image — asset pipeline pending  
+A Progress Dashboard page.
 
 The [*Progress Dashboard*](/cms_trial/space/SPM/1918801225/Progress+Dashboard/) page provides a clear, visual overview of your OKRs. It visualizes team progress, successes, and areas for improvement as pie charts, bar charts, and lists.
 

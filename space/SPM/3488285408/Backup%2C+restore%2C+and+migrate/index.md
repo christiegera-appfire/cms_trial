@@ -22,7 +22,8 @@ Creating a dump of the app data IS NOT a Jira backup.
 
 BigPicture app Configuration > Advanced > **Database dumps** allow you to create (and download) a backup of the state of the BigPicture app.
 
-![image2022-1-3_13-17-32.png](/cms_trial/assets/237773e0-01dd-46f5-a519-5c85fa38bf96.png)
+Image — asset pipeline pending  
+image2022-1-3\_13-17-32.png
 
 ## Server/Data center to Cloud migration (Jira)
 
@@ -43,7 +44,8 @@ In such a situation, perform the following steps after migration.
 2. Navigate to the **Project settings > Issues > Issue security** page.
 3. For each **issue security level** that is defined, add the following **project role**: ***atlassian-addons-project-access***
 
-   ![image2023-4-27_9-1-4.png](/cms_trial/assets/2531350c-4cea-4058-ab8c-ae415ee3ca98.png)
+   Image — asset pipeline pending  
+   image2023-4-27\_9-1-4.png
 4. Click **Add** to confirm.
 5. BigPicture now has access to issues.
 
@@ -58,4 +60,5 @@ An app restore **overwrites current app data** and replaces it with the state sa
 - you can't combine two dumps
 - you can't amend an existing state
 
-![contentId-3488285408](/cms_trial/assets/ccd9872d-ffa0-4653-8446-19589a1cbaf6.png)
+Image — asset pipeline pending  
+contentId-3488285408

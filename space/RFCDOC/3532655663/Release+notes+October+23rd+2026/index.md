@@ -14,11 +14,13 @@ Rich Filters now supports issue hierarchies in the [Rich Filter Results](/cms_tr
 
 To get started, open your rich filter configuration, go to **Lists** > **Hierarchies**, and create your first hierarchy.
 
-![Hierarchies](/cms_trial/assets/5ce6a240-6e74-439e-9041-9379755f01a3.png)
+Image — asset pipeline pending  
+Hierarchies
 
 Once configured, select it in the configuration of a Rich Filter Results gadget under **Display** > **Configured lists**. The gadget can display one or several hierarchies as tabs, similar to queues.
 
-![Rich Filter Results gadget](/cms_trial/assets/3a49788c-811a-4ce6-83e0-973de18447dd.png)
+Image — asset pipeline pending  
+Rich Filter Results gadget
 
 To learn more, see:
 
@@ -40,7 +42,8 @@ To learn more, see:
 
 Queues and Hierarchies are grouped under **Lists**, with clearer navigation and breadcrumbs.
 
-![Lists option with Hierarchy and Queues](/cms_trial/assets/469cecd6-b5e2-4774-80e0-e9e1c205924d.png)
+Image — asset pipeline pending  
+Lists option with Hierarchy and Queues
 
 ---
 

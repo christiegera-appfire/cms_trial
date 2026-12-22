@@ -32,7 +32,11 @@ Look at the [Helpful resources](/cms_trial/space/TBL/74816250/How+to+style+table
 
 ### Parameters set in the macro editor
 
-![contentId-74816250](/cms_trial/assets/84a320f9-6e9f-446d-bf1d-755d0e1c618e.png)![contentId-74816250](/cms_trial/assets/151d6678-9b20-4537-9504-1939f942c543.png)
+Image — asset pipeline pending  
+contentId-74816250
+
+Image — asset pipeline pending  
+contentId-74816250
 
 ## Wiki markup input (Old editor)
 
@@ -49,7 +53,8 @@ For a table built using the [CSV (Comma Separated Values) macro](/cms_trial/spac
 
 ## Example result
 
-![contentId-74816250](/cms_trial/assets/9b7d5bbc-1d27-441e-a85d-4af733bf43f6.png)
+Image — asset pipeline pending  
+contentId-74816250
 
 ## Helpful resources
 

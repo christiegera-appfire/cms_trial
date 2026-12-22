@@ -11,27 +11,32 @@ If the system finds any errors, the import process will stop and the errors wi
 
 2. On the Times Explorer page, click **Import**.
 
-![FAQ_Import_Worklog.png](/cms_trial/assets/3d4622c7-1e4a-4c35-a071-9f798bd3050d.png)
+Image — asset pipeline pending  
+FAQ\_Import\_Worklog.png
 
 The **Import Times** page displays:
 
-![FAQ_Import_Worklog_Import_Copy.png](/cms_trial/assets/1bb2aee1-1302-4eb7-903d-fa2aca928fb2.png)
+Image — asset pipeline pending  
+FAQ\_Import\_Worklog\_Import\_Copy.png
 
 3. Paste the time details that you copied from the source application (like Excel).
 
-![FAQ_Import_Worklog_Import_Paste.png](/cms_trial/assets/88d8743e-d956-474e-8c6a-d3772114fb30.png)
+Image — asset pipeline pending  
+FAQ\_Import\_Worklog\_Import\_Paste.png
 
 4. Click the **Next** button.
 
 Timetracker analyzes the data that you pasted and displays it in a tabular format so you can properly associate each time detail in the column headers to the appropriate Timetracker field.
 
-![FAQ_Import_Worklog_Table_Format.png](/cms_trial/assets/20947998-169b-4cb1-8f33-b66cfbdd1c18.png)
+Image — asset pipeline pending  
+FAQ\_Import\_Worklog\_Table\_Format.png
 
 5. (Optional) In the far-left column, check the boxes for the time details you want to import. By default, all are selected.
 
 6. Select the "Date Format" and the "Time Format" of your preference for the import.\*
 
-![FAQ_Import_Worklog_Date_Time_Format.png](/cms_trial/assets/41ff8a24-35e4-4c8a-8253-aa7aa827b854.png)
+Image — asset pipeline pending  
+FAQ\_Import\_Worklog\_Date\_Time\_Format.png
 
 \***Note**: If you'd like to customize or change the format for your import, please find additional information at this link - [Custom Date and Format Strings](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) - and/or simply use the most popular formats (we used standard .NET Framework DateTime object format settings):
 
@@ -74,7 +79,8 @@ yyyy: year
 
 While importing, if there are any issues with the data, those issues will be highlighted and an error message will display.
 
-![FAQ_Import_Worklog_Error_Message.png](/cms_trial/assets/f411bda3-17bb-485a-9926-073ea080ebd0.png)
+Image — asset pipeline pending  
+FAQ\_Import\_Worklog\_Error\_Message.png
 
 10. (Optional) Check "Rows With Errors Only" to see just the rows that are causing issues in your import.
 

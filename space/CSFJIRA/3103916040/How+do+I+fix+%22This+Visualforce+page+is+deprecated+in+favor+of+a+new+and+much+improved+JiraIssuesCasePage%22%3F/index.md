@@ -10,6 +10,7 @@ To use the new Visualforce page:
 2. Remove the **JIRA Issues Page** (OverviewPanel) from the layout.
 3. Under the **Case Layout** panel, scroll through until you find **Visualforce Pages**.
 
-   ![Salesforce Case Layout panel with Visualforce Pages section visible.](/cms_trial/assets/8c2fea7f-7395-4bc4-bc51-66266d858386.png)
+   Image — asset pipeline pending  
+   Salesforce Case Layout panel with Visualforce Pages section visible.
 4. Now click *and* drag **JIRA Issues** to desired location.
 5. Then, click **Save**.

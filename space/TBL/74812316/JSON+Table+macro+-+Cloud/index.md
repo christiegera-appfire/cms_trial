@@ -24,14 +24,15 @@ This macro can be added to a page using any of the following methods:
 
 |  |  |
 | --- | --- |
-| **Select from the macro browser** **(Insert elements)** | *JSON Table* Insert JSON macro using Insert elements |
-| **Markup shortcut (New editor - case insensitive)** | */JSON Table* Insert JSON macro using macro shortcut |
+| **Select from the macro browser** **(Insert elements)** | *JSON Table*  Image — asset pipeline pending Insert JSON macro using Insert elements |
+| **Markup shortcut (New editor - case insensitive)** | */JSON Table*  Image — asset pipeline pending Insert JSON macro using macro shortcut |
 
 ## Parameters
 
 The macro parameters are categorized into various tabs, such as **Content**, **Source**, **Structure and Data**, **Sort** **and Filter**, **Style**, and **Export**.
 
-![JSON macro configuration dialog.jpg](/cms_trial/assets/2461c223-c92c-4314-b541-396f4f986cdf.jpg)
+Image — asset pipeline pending  
+JSON macro configuration dialog.jpg
 
 **Parameters removed**
 

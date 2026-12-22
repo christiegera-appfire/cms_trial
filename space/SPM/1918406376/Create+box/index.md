@@ -30,13 +30,15 @@ The following things determine how you can nest boxes:
 
 Parent Box types determine how you can build the Box hierarchy.
 
-![View of settings, Iteration, Parent Types](/cms_trial/assets/d3f4ff63-717f-4d1c-86cf-0333736b59d6.png)
+Image — asset pipeline pending  
+View of settings, Iteration, Parent Types
 
 ### Scope type
 
 How the scope types affect box nesting:
 
-![A table presenting scope settings](/cms_trial/assets/2a894e1e-d617-4381-940b-fd43dcb9260d.png)
+Image — asset pipeline pending  
+A table presenting scope settings
 
 ### Sequentiality
 
@@ -46,7 +48,8 @@ Sequentiality settings affect same-level Boxes (can potentially prevent box peri
 
 Only "**manual**" and "**auto top-down**" Boxes can be sequential—if set to 'sequential,' same-level sequential Boxes can't overlap.
 
-![Validation error when adding a new box](/cms_trial/assets/0d945678-00fe-4a3b-a25d-88c99bb7f05f.png)
+Image — asset pipeline pending  
+Validation error when adding a new box
 
 ### Period mode
 
@@ -101,13 +104,15 @@ The following aspects determine whether you can or cannot nest boxes of one type
 
 Parent box types determine which box type can be a parent box, so that you can build the box hierarchy.
 
-![Parent type settings for an Iteration box.](/cms_trial/assets/f276a07b-d30f-401d-8ab6-ac76e45e89e8.png)
+Image — asset pipeline pending  
+Parent type settings for an Iteration box.
 
 ### Scope type
 
 Box scope types also affect box nesting.
 
-![A table presenting scope settings](/cms_trial/assets/2a894e1e-d617-4381-940b-fd43dcb9260d.png)
+Image — asset pipeline pending  
+A table presenting scope settings
 
 ### Sequentiality
 
@@ -117,7 +122,8 @@ Sequentiality settings affect same-level boxes (which can potentially prevent bo
 
 Only the boxes in the **manual** and **auto top-down** period modes can be sequential. If the boxes are set to **sequential**, then the same-level boxes cannot overlap.
 
-![Validation error when adding a new box](/cms_trial/assets/0d945678-00fe-4a3b-a25d-88c99bb7f05f.png)
+Image — asset pipeline pending  
+Validation error when adding a new box
 
 ### Period mode
 

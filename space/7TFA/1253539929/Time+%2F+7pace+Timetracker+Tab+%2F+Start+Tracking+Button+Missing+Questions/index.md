@@ -8,7 +8,8 @@ How to completely remove Timetracker from a certain work item? (If the Timetrack
 
 This can be worked around by adjusting a layout of a given item type in Azure DevOps settings (Organization Settings -> Boards -> Process -> [Process name] -> [Item type name]). There, you can hide 7pace Timetracker controls on item level (1); or even the whole 7pace tab (2). Just consider the fact that removing 7pace tab (2) will also strip you of the beneficial insights available directly on an item, so I would recommend hiding the Timetracker section on Item detail (1) only.
 
-![Time_Tracking_Button.png](/cms_trial/assets/1b4d9513-d729-40be-8603-e95a62c89301.png)
+Image — asset pipeline pending  
+Time\_Tracking\_Button.png
 
 ## Question - Where is my 7pace Timetracker tab after a Cloud migration?
 
@@ -58,7 +59,11 @@ Here is the error message you will see in the log if this is the case:
 
 If you see this error message in the log, please first check to see if Boards have been disabled for your projects.
 
-![Time_Tracking_Button_On_Premise_Installation.png](/cms_trial/assets/f714705e-256c-4a27-808e-202349e9d69e.png)![Time_Tracking_Button_On_Premise_Installation_Details.png](/cms_trial/assets/42959076-02ff-43d4-8f9e-d038daf8905a.png)
+Image — asset pipeline pending  
+Time\_Tracking\_Button\_On\_Premise\_Installation.png
+
+Image — asset pipeline pending  
+Time\_Tracking\_Button\_On\_Premise\_Installation\_Details.png
 
 The screenshot above shows the list of enabled features for projects, including Boards. If the error message in question displays after installation and you have Board *disabled* for projects, rest assured, your work item's form contributions have been installed correctly to your projects.
 
@@ -108,7 +113,8 @@ Starting with TFS 2018, we install the "Time"/"7pace Timetracker" tab and "Start
 
 To fix this and update Work Item Extensions, like the Work Item "Time"/"7pace Timetracker" tab and "Start Tracking" button, please open the Timetracker Configuration Tool and reapply these extensions by clicking "Update Availability".
 
-![Time_Tracking_Button_Config_Tool.png](/cms_trial/assets/63932840-dbb0-40be-af61-229efb7f7216.png)
+Image — asset pipeline pending  
+Time\_Tracking\_Button\_Config\_Tool.png
 
 ## Question (on-premise only\_ - Missing “Time” tab on TFS Epics, Features, Stories, and Tasks
 
@@ -120,4 +126,5 @@ This is a known issue in TFS 2017 - TFS has recently updated the work item dial
 
 To get the "Time" tab working on the new work item form, please see the instructions below on how to configure TFS to use this new form:
 
-![Time_Tracking_Button_TFS_Dashboard.png](/cms_trial/assets/da95b3c0-94ae-4046-ad13-e62d570b20ac.png)
+Image — asset pipeline pending  
+Time\_Tracking\_Button\_TFS\_Dashboard.png

@@ -6,7 +6,8 @@ Workflows that depend on post functions being executed in a specific order can 
 
 Where possible, it is recommended to use the [Sequence of post-functions](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Sequence%20of%20Post-functions&linkCreation=true&fromPageId=536903766) post function or [Shared action](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Shared%20Action%20post-function&linkCreation=true&fromPageId=536903766) post function to execute a series of post functions in a specific sequence instead of applying a delay.
 
-![JMWE for Jira Cloud delayed execution configuration for workflow transitions](/cms_trial/assets/da776230-5b7b-4991-b459-721b0cdfd501.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud delayed execution configuration for workflow transitions
 
 ### Sample use cases for Delayed execution
 

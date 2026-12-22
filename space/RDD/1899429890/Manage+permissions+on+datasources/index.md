@@ -12,7 +12,8 @@ Datasources fetch and display information from external products, which sometime
 
 You can configure permissions when you create a datasource or by editing it on the *Manage Datasources* page.
 
-![Selecting datasource permissions from the Manage Datasources page.](/cms_trial/assets/158c3c68-dd72-4674-8093-21b8ecafcc4b.png)
+Image — asset pipeline pending  
+Selecting datasource permissions from the Manage Datasources page.
 
 ## Anyone can use and edit
 
@@ -75,7 +76,8 @@ To remove users, groups, or projects, click **Remove** next to their name.
 
 Admins can disable the sharing ability. Navigate to the app **Global Settings** > **Datasource Restrictions** and enable the **Restrict Datasource Sharing** toggle. When enabled, users won’t be able to grant permissions to others, making all datasources private and accessible only by their creators.
 
-![On the Global Settings page, the Restrict Datasource Sharing option is shown.](/cms_trial/assets/c48aae60-2f6a-419b-8ef8-cb907657cf4a.png)
+Image — asset pipeline pending  
+On the Global Settings page, the Restrict Datasource Sharing option is shown.
 
 ## Important notes
 
@@ -89,7 +91,8 @@ In addition to selecting individual users or groups, you can add **Jira projects
 
 What are Project roles in Jira? Similar in concept to groups, the main difference is that group membership is global, whereas project role membership is project-specific. See [What are project roles](https://www.atlassian.com/software/jira/guides/permissions/overview#what-are-project-roles) in the Atlassian documentation for more information.
 
-![Selecting a datasource permission for Jira projects.ts](/cms_trial/assets/8473c5a1-f344-44d4-a36d-b93554b17f2a.png)
+Image — asset pipeline pending  
+Selecting a datasource permission for Jira projects.ts
 
 ### Admins
 

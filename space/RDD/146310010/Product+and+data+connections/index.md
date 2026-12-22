@@ -46,7 +46,8 @@ Use API tokens when you want to connect to a supported third-party product, for 
 
 Generate an API token in the external product, then enter it when creating the datasource in Dashboard Hub. Data displayed is always limited to what that token has access to; it won't change based on the viewer.
 
-![Dashboard Hub product and data connections overview](/cms_trial/assets/997d53af-e6ae-4edf-bc7d-7c879ab263e0.png)
+Image — asset pipeline pending  
+Dashboard Hub product and data connections overview
 
 ### Supported third-party apps
 

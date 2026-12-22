@@ -8,7 +8,8 @@ The Regular Expression precondition compares the value of a text, number, or URL
 
 You must select the field to be checked and enter the regular expression. For example:
 
-![Example of the Regular Expression precondition as described on this page.](/cms_trial/assets/1e755638-9ffb-45fb-a4ef-db0b7f632eac.png)
+Image — asset pipeline pending  
+Example of the Regular Expression precondition as described on this page.
 
 - **[0-9]{4}-[0-9]{4}** allows numbers such as: 1245-7783
 - **[0-9]+ EUR$** allows price tags such as: 34 EUR

@@ -17,8 +17,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Gantt / Scope** > **Column views**. Screenshot of the Column views page in the box type configuration. | For a box type (all boxes of a given type), you can configure:   - Inheritance mode - Default column views |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Gantt / Scope** > **Column views**. box-config-gantt-column-views.png Alternatively, you can access the box configuration page directly from the Gantt / Scope module. Navigate to the **Current view** and select the **Manage Column views** from the drop-down menu. Gantt module. | For a particular box, you can configure:   - Column views |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Gantt / Scope** > **Column views**.  Image — asset pipeline pending Screenshot of the Column views page in the box type configuration. | For a box type (all boxes of a given type), you can configure:   - Inheritance mode - Default column views |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Gantt / Scope** > **Column views**.  Image — asset pipeline pending box-config-gantt-column-views.png  Alternatively, you can access the box configuration page directly from the Gantt / Scope module. Navigate to the **Current view** and select the **Manage Column views** from the drop-down menu.  Image — asset pipeline pending Gantt module. | For a particular box, you can configure:   - Column views |
 
 ## Inheritance mode
 
@@ -34,7 +34,8 @@ To learn more about managing column views, see the [Column view creator](/cms_t
 
 Changing the default column views doesn't impact existing boxes of a given type - only boxes created after changed settings are affected.
 
-![image-20240725-092138.png](/cms_trial/assets/f9e3b7c4-e8cc-45ed-ba08-c253b88ba496.png)
+Image — asset pipeline pending  
+image-20240725-092138.png
 
 ### Portfolio boxes (none scope boxes)
 
@@ -42,5 +43,5 @@ The table presents the default columns views for portfolio boxes.
 
 | **Module name** | **Default column views for portfolio boxes** |
 | --- | --- |
-| Gantt module | - Essentials Portfolio - Agile Portfolio - Classic Portfolio  Screenshot of default column views in the box type configuration. |
-| Scope module | - Essentials Portfolio - Agile Portfolio - Classic Portfolio - Baseline Portfolio - Time tracking Portfolio  image-20240725-092715.png |
+| Gantt module | - Essentials Portfolio - Agile Portfolio - Classic Portfolio   Image — asset pipeline pending Screenshot of default column views in the box type configuration. |
+| Scope module | - Essentials Portfolio - Agile Portfolio - Classic Portfolio - Baseline Portfolio - Time tracking Portfolio   Image — asset pipeline pending image-20240725-092715.png |

@@ -9,13 +9,17 @@ Here’s how to configure and use this post function:
 3. Select the transition where you want the SLA reset to occur. For example, if you want the SLA to reset when transitioning from `To Do` to `In Progress`, locate the specific transition within the workflow.
 4. Click **Add rule**.
 
-   ![Time to SLA reset SLA workflow rule configuration page](/cms_trial/assets/3dd7c39c-0d05-420c-a14f-af9eb0464780.png)
+   Image — asset pipeline pending  
+   Time to SLA reset SLA workflow rule configuration page
 5. Select `TTS - Reset SLA` from the list.
 
-   ![Time to SLA reset SLA workflow rule action dialog](/cms_trial/assets/06617f0f-cdeb-42e7-8ccd-f6e0d3da85c0.png)
+   Image — asset pipeline pending  
+   Time to SLA reset SLA workflow rule action dialog
 6. After selecting *TTS - Reset SLA*, you’ll have several options to configure its behavior:
 
-   ![Time to SLA reset SLA workflow rule final configuration screen](/cms_trial/assets/6caafe73-3250-4ded-8f70-c163374d3ac2.png)
+   Image — asset pipeline pending  
+   Time to SLA reset SLA workflow rule final configuration screen
+
    - **Reset type:**
 
      - **Restart current SLA**: Resets the SLA timer, starting it from the beginning.

@@ -8,7 +8,8 @@ When you add this post function to a transition and trigger it, the add-on link
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 
-![Link Issues to the Current Issue configuration screen](/cms_trial/assets/6e525ecf-191e-4307-b77d-626583d7abae.png)
+Image — asset pipeline pending  
+Link Issues to the Current Issue configuration screen
 
 ## Issues to link
 

@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of Time to SLA for
 
 We re-implemented the **SLA Calculation Scope** page and reorganized SLA scope settings into a clearer layout.
 
-![Time to SLA calculation scope](/cms_trial/assets/bd090a94-416d-4ac3-a603-de815f2aa936.png)
+Image — asset pipeline pending  
+Time to SLA calculation scope
 
 The existing **Exclude Automated Users** option, previously available under **Administration** > **Advanced**, has been moved to the new **Filter by events/webhooks** section. We also added a new webhook event **allowlist**, giving admins more control over which users’ events are processed.
 

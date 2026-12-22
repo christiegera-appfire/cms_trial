@@ -20,10 +20,12 @@ You need edit permissions to access the setup mode.
 2. Enable the **Column filtering** (▢).
 3. Once you enable column filtering, the **Column filters** feature panel appears on the right side of the configuration screen.
 
-   ![Enable column filtering in Native Table Enhancer macro](/cms_trial/assets/a4ac2276-b07a-42b2-b281-5609eac26c8c.png)
+   Image — asset pipeline pending  
+   Enable column filtering in Native Table Enhancer macro
 4. Turn on the **Column filters** toggle. You will see a list of column names, with filter options for each column. You can select the filter types for each column and save the changes.
 
-   ![Select column filters for each column](/cms_trial/assets/ca96dd9e-302f-4d71-a90f-2795da052297.png)
+   Image — asset pipeline pending  
+   Select column filters for each column
 
 - To disable column filtering, click the column filtering icon(▢).
 - To disable the column filter for any specific configured field, set the filter to **None**.
@@ -32,7 +34,8 @@ You need edit permissions to access the setup mode.
 
 - The column filters available are based on the column datatype and value.
 
-  ![Column filter datatypes](/cms_trial/assets/09bb2e98-64cd-4fc7-bc5d-aa4f2c7501ed.png)
+  Image — asset pipeline pending  
+  Column filter datatypes
 - The available column filters are:
 
 | **Column filter type** | **Description** |
@@ -55,7 +58,8 @@ You need edit permissions to access the setup mode.
    - The **Last Restocked** column displays the **From** and **To** date fields.
 3. Apply filters, and the table updates dynamically to show only the matching rows. For example, the table data is filtered by the **Category** and **Last Restocked** column filters.
 
-   ![Apply filters in Native Table Enhancer macro](/cms_trial/assets/1b1ea543-98b3-43e9-8d4e-616a0335599b.png)
+   Image — asset pipeline pending  
+   Apply filters in Native Table Enhancer macro
 
 [Unmapped macro: refined-tab — no content to fall back on]
 
@@ -75,7 +79,9 @@ The date range filter is available only for columns containing dates. This enabl
   - The **Date format** drop-down displays the formats that you can use to filter the dates.
 - Select the required **Date format** to filter the dates. The chosen format is displayed in the **From** and **To** date fields.
 
-  ![Date filter formats](/cms_trial/assets/892a3057-4f32-4c70-97f4-f5c9324f4fcd.png)
+  Image — asset pipeline pending  
+  Date filter formats
 - To filter the table data, enter the date range in the **From** and **To** fields in the chosen format, and the table filters dynamically.
 
-  ![Enter the from and to date fields to filter table](/cms_trial/assets/6e82e6c6-66e3-4b13-9d39-89c1515a43e7.png)
+  Image — asset pipeline pending  
+  Enter the from and to date fields to filter table

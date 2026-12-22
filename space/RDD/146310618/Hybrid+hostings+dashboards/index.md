@@ -30,7 +30,8 @@ Creating a hybrid dashboard requires datasources for the different types of host
 1. Select a datasource labelled Cloud, like the *Jira Cloud* datasource type. You can then connect to a cloud instance.
 2. Select a datasource labelled Data Center like the *Confluence Server/Data Center* datasource type. You can then connect to a Server or Data Center instance.
 
-![Dashboard Hub datasource type options for hybrid hosting dashboards](/cms_trial/assets/6c367c12-b74c-4494-b699-a9e6c4baf012.png)
+Image — asset pipeline pending  
+Dashboard Hub datasource type options for hybrid hosting dashboards
 
 ## Related pages
 

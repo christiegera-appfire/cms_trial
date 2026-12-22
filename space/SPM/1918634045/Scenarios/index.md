@@ -17,14 +17,16 @@ See the video to learn more.
 1. In the Gantt or Resources module, click **Change scenario**.
 2. Select **Create new scenario**.
 
-![A dropdown menu under the Change Scenario button in the Gantt module.](/cms_trial/assets/9621ad56-b0f0-456c-8d2b-3eb23e1e2f13.png)
+Image — asset pipeline pending  
+A dropdown menu under the Change Scenario button in the Gantt module.
 
 1. On the **New scenario** modal:
 2. 1. Add a scenario name.
    2. Customize color.
    3. Toggle scenario visibility (Private/Public).
 
-![The New scenario modal in the Gantt module.](/cms_trial/assets/4b182fb3-8c37-424b-85ee-e51d2affe548.png)
+Image — asset pipeline pending  
+The New scenario modal in the Gantt module.
 
 1. Click **Create**.
 
@@ -35,7 +37,8 @@ See the video to learn more.
 
 You can only edit the active scenario. To edit a different one, select it from the list first.
 
-![gantt-manage-scenarios.png](/cms_trial/assets/b9881cfb-8a3d-4f6f-88db-8d43c26ed883.png)
+Image — asset pipeline pending  
+gantt-manage-scenarios.png
 
 ### Change scenario visibility (private/public)
 
@@ -51,7 +54,8 @@ Private scenarios are visible only to the person who created them. Make a scenar
 1. Click **Change scenario**.
 2. On the dropdown, click the **eye icon** next to the scenario to make it private or public.
 
-![An eye icon next to the scenario on the dropdown menu.](/cms_trial/assets/97c648d2-05f5-4158-89e7-054668d2d343.png)
+Image — asset pipeline pending  
+An eye icon next to the scenario on the dropdown menu.
 
 ### Delete a scenario
 
@@ -78,13 +82,15 @@ The **Undo** operation appears when you switch to Scenario mode. If you have two
 
 The scenario history lets you track changes. The change counter tracks the number of changes introduced to the current scenario.
 
-![Scenario changes counter.](/cms_trial/assets/fc61b085-7f7d-48a9-8d30-032b0e67b344.png)
+Image — asset pipeline pending  
+Scenario changes counter.
 
 To review those changes, click it. Alternatively, select **Scenario history** from the dropdown under the **Change scenario** button.
 
 The **Scenario history** modal displays.
 
-![Scenario history.](/cms_trial/assets/bd4987a8-0b42-468a-b9d9-12117d59e081.png)
+Image — asset pipeline pending  
+Scenario history.
 
 For each change, the following information displays in the history modal:
 
@@ -120,7 +126,8 @@ The **Merge to live** option synchronizes scenario changes with Jira or other co
 
 Click the **Merge to live** optionnext to the **Change scenario** button.
 
-![gantt-merge-scenario-live.png](/cms_trial/assets/959e63d3-c07b-41e9-b650-7168be183d28.png)
+Image — asset pipeline pending  
+gantt-merge-scenario-live.png
 
 **Method 2**
 
@@ -134,4 +141,5 @@ Click **Merge to live** on the **Scenario history** modal.
 
 When scenario mode is activated, some actions are disabled in the task’s context menu.
 
-![Screenshot of disabled options when the scenario mode is in use in the Gantt module.](/cms_trial/assets/1d8011a8-4abc-424f-b3d7-4ca8e52d1981.png)
+Image — asset pipeline pending  
+Screenshot of disabled options when the scenario mode is in use in the Gantt module.

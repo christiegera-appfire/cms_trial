@@ -40,18 +40,19 @@ Please note that Azure DevOps Activity and 7pace Timetracker Activity Types are 
 
 When making changes to worklogs in the grid below, if you receive a message informing you that changes could not be made or that only certain rows updated, this is because you either don't have permissions to the associated work item to which the worklog belongs, it is locked, or it no longer exists.
 
-![Times_Explorer_Page.png](/cms_trial/assets/4aa2c3a0-fbc1-43e2-bec1-75990f9d07a0.png)
+Image — asset pipeline pending  
+Times\_Explorer\_Page.png
 
 | **ID** | **Description** |
 | --- | --- |
-| 1 | New Layout  Clicking on this button allows you to create a new customizable layout that will be available to you each time you navigate to the Times Explorer page: New_Layout_Name.png Once you name your layout, you can customize it to show exactly what data and columns you want to see on the Times Explorer page. You can save your column order, column width, filters, groupings, sorting, etc. You can also click on an existing layout, make changes to it, and then click New Layout, and your changes will be saved as a whole new layout. |
-| 2 | List of Times Explorer Layouts  When you first navigate to the Times Explorer page, you will see a list of pre-configured Layouts hat display for every user (the screenshot, above, shows pre-configured layouts for an administrator user). You can edit, rename, and/or delete these pre-existing Layouts as you choose. If you have already configured your Times Explorer page prior to the new Layouts feature being introduced, you will see an additional layout added to the list displayed in the above screenshot; My Layout will show the Times Explorer page as you last customized it before the Layouts feature was added.  Pre-configured layouts are created and display per user and depending on the role that user has when they first visit the Times Explorer page. If a regular user accesses the page but then gets increased permissions (like an administrator, for example) later, the admin-specific pre-configured layouts are not added.  To reset the default layouts on the page, simply delete all existing layouts and reload the page and the default layouts will appear.  The Layout section is collapsible. By clicking the < icon above the New Layout link, the list of layouts can be collapsed to give you more real estate on the Times Explorer page. Layout.png By clicking the > icon, the list of your Layout displays again. |
+| 1 | New Layout  Clicking on this button allows you to create a new customizable layout that will be available to you each time you navigate to the Times Explorer page:  Image — asset pipeline pending New\_Layout\_Name.png  Once you name your layout, you can customize it to show exactly what data and columns you want to see on the Times Explorer page. You can save your column order, column width, filters, groupings, sorting, etc. You can also click on an existing layout, make changes to it, and then click New Layout, and your changes will be saved as a whole new layout. |
+| 2 | List of Times Explorer Layouts  When you first navigate to the Times Explorer page, you will see a list of pre-configured Layouts hat display for every user (the screenshot, above, shows pre-configured layouts for an administrator user). You can edit, rename, and/or delete these pre-existing Layouts as you choose. If you have already configured your Times Explorer page prior to the new Layouts feature being introduced, you will see an additional layout added to the list displayed in the above screenshot; My Layout will show the Times Explorer page as you last customized it before the Layouts feature was added.  Pre-configured layouts are created and display per user and depending on the role that user has when they first visit the Times Explorer page. If a regular user accesses the page but then gets increased permissions (like an administrator, for example) later, the admin-specific pre-configured layouts are not added.  To reset the default layouts on the page, simply delete all existing layouts and reload the page and the default layouts will appear.  The Layout section is collapsible. By clicking the < icon above the New Layout link, the list of layouts can be collapsed to give you more real estate on the Times Explorer page.  Image — asset pipeline pending Layout.png  By clicking the > icon, the list of your Layout displays again. |
 | 3 | Add Time  Clicking on this opens the Add Time dialog box so you can manually add time for completed work. |
 | 4 | The date range or timeframe of worklog details currently displaying on the Times Explorer page. The grid pre-loads the defined number of rows into the browser's memory for the quickest response time.  By default, the page displays the worklog details for the timeframe that you set in **Configuration** > **Timetracker System Settings**. This timeframe is the total number of months prior to the current date. For more information, see this section of **Settings** > [**Rules**](/cms_trial/space/7TFA/1253540033/General+Settings/). |
 | 5 | Change Dates  By clicking this link, you can temporarily change the timeframe of displayed worklog details on the Times Explorer page. To learn how an admin can permanently change this, click [here](/cms_trial/space/7TFA/1253540033/General+Settings/).  Timetracker calculates the timeframe in the following way:   - **Start date**   `{Today} - {Time frame set in <%PRODUCTSERVERNAME%>} = month = 1st day of that month`  `Example, {8/29/2017} - {3} = 5/1/2017`   - **End date**   The date of the last recorded time in the Timetracker database.  If today's date is `8/31/2017` but the Timetracker database contains the last recorded date as `8/29/2017`, then the Times Explorer page displays `8/29/2017` as the end date.  If you change the To or From date range on the calendar picker, you must specifically click on a date within the calendar because changing the month or year automatically de-selects any date from the calendar. Once you select a specific date within the calendar and click ok, your selected date range will display in the results. |
 | 6 | Project dropdown list  You can cherry-pick/check which projects you want to display on the Times Explorer page or use the following quick filters:  All Projectsfilter selects only DevOps projects and displays work items with work item IDs associated with them.  Select All filter will display all work items from all projects, including non-DevOps items.  When you navigate away from the page, Timetracker remembers your selection when you return. |
 | 7 | Iteration dropdown list  You can cherry-pick/check which iterations you want to display on the Times Explorer page. When younavigate away from the page, Timetracker remembers your selection when you return. The Iteration column filter lists only the iterations where time was tracked on work items within those iterations. |
-| 8 | Columns  When you click this button, the Select Columns to Display box appears, allowing you to pick not only columns from the Timetracker database, but also custom columns from your Azure DevOps project.  Some columns (Budgets, Billable and Billable hours) are visible only to user users with Product (and higher) role.  Click **Save** to maintain any changes to the list of columns and the specific details of tracked time you want to display on the Times Explorer page as part of your specific Layout.  The columns on Times Explorer page's worklog details table are movable by simply dragging them to display in the order that you prefer.  They are also resizable by simply hovering your mouse to the right of each column header until a double-ended arrow icon displays and then dragging that to the right until the column is the width you prefer. You can also double-click the right column border to auto-resize the column to the maximum size of the content in that column. Auto_Resize.png Each column allows you to simply click in the field below the column header and enter or select the value you want to filter by and display in the table details.  You can also sort worklogs according to certain fields or columns by clicking the field name in the table header to sort the time details. Click the field name once to sort the time details in ascending order. Click the same field name again to sort the time details in descending order. The column header displays the appropriate icon to indicates the sorting order.   - Up arrow indicates the column is sorted in ascending order. - Down arrowindicates the column is sorted in descending order.   You can also sort by multiple columns. Press Shift + click to sort additional columns after the first one. Press Control + click in a table heading to remove the sorting of a column once multiple columns have been sorted. |
+| 8 | Columns  When you click this button, the Select Columns to Display box appears, allowing you to pick not only columns from the Timetracker database, but also custom columns from your Azure DevOps project.  Some columns (Budgets, Billable and Billable hours) are visible only to user users with Product (and higher) role.  Click **Save** to maintain any changes to the list of columns and the specific details of tracked time you want to display on the Times Explorer page as part of your specific Layout.  The columns on Times Explorer page's worklog details table are movable by simply dragging them to display in the order that you prefer.  They are also resizable by simply hovering your mouse to the right of each column header until a double-ended arrow icon displays and then dragging that to the right until the column is the width you prefer. You can also double-click the right column border to auto-resize the column to the maximum size of the content in that column.  Image — asset pipeline pending Auto\_Resize.png  Each column allows you to simply click in the field below the column header and enter or select the value you want to filter by and display in the table details.  You can also sort worklogs according to certain fields or columns by clicking the field name in the table header to sort the time details. Click the field name once to sort the time details in ascending order. Click the same field name again to sort the time details in descending order. The column header displays the appropriate icon to indicates the sorting order.   - Up arrow indicates the column is sorted in ascending order. - Down arrowindicates the column is sorted in descending order.   You can also sort by multiple columns. Press Shift + click to sort additional columns after the first one. Press Control + click in a table heading to remove the sorting of a column once multiple columns have been sorted. |
 | 9 | Export  You can export worklogs to an Excel file. Before exporting, you can filter the worklogs on the page to suit your needs and then export only those worklogs displaying on the page after matching the filter criteria.  For more information, see [Exporting Worklogs](/cms_trial/space/7TFA/1253540013/Times+Explorer/). |
 | 10 | Import  You can import worklog details that you have tracked outside of 7pace Timetracker, on the Times Explorer page.  For more information, see [Importing Worklogs](/cms_trial/space/7TFA/1253540013/Times+Explorer/). |
 | 11 | Reset Filters  Clicking this button causes the page to once again display all worklogs, unfiltered. |
@@ -59,7 +60,8 @@ When making changes to worklogs in the grid below, if you receive a message info
 
 ### Times Explorer page: A second look
 
-![Times_Explorer_Page_Second_Look.png](/cms_trial/assets/fb7f61d9-5e43-4e48-9687-8ee77a25ee10.png)
+Image — asset pipeline pending  
+Times\_Explorer\_Page\_Second\_Look.png
 
 | ID | Description |
 | --- | --- |
@@ -77,25 +79,30 @@ When making changes to worklogs in the grid below, if you receive a message info
 
 When you make edits or changes to any of your Layouts (for example, moving a column to a different location, filtering certain rows to view specific time details, or picking certain columns to display on the page), those changes are immediately saved in the Timetracker database. If you open the Times Explorer page on a different PC or browser, you will still see the page in exactly the same state as you left it. If you make any changes to an existing layout, the "Save" button will display by the name of the layout:
 
-![Make_Changes_to_Layout.png](/cms_trial/assets/970d6c84-f4ca-4734-9367-966cedbf2b9e.png)
+Image — asset pipeline pending  
+Make\_Changes\_to\_Layout.png
 
 You can then choose to **Save** by simply clicking the button, or you can click the down arrow icon to **Rename**, **Delete**, or **Undo Changes**.
 
-![Rename_Delete_Undo_Changes_Options.png](/cms_trial/assets/2179a1f9-2e09-481d-b3db-ea2a03042dfa.png)
+Image — asset pipeline pending  
+Rename\_Delete\_Undo\_Changes\_Options.png
 
 If you make changes to a layout and then navigate away from it without saving, you will receive the following prompt:
 
-![Unsaved_Changes.png](/cms_trial/assets/47ac475f-a3df-4c84-85ef-c01ac5bd36b0.png)
+Image — asset pipeline pending  
+Unsaved\_Changes.png
 
 ### Work Item form integration
 
 On the 7pace Timetracker tab of the work item form, under Work Item, a calendar icon displays next to Hours tracked on that work item.
 
-![Work_Item_Form_Integration.png](/cms_trial/assets/5c19597a-779f-4087-ad68-6124be9b38cd.png)
+Image — asset pipeline pending  
+Work\_Item\_Form\_Integration.png
 
 Click the calendar to open details on the Times Explorer page:
 
-![Calendar_Details.png](/cms_trial/assets/0ed1e110-9577-49bf-85b9-ac72c055c3f9.png)
+Image — asset pipeline pending  
+Calendar\_Details.png
 
 ### Grouping
 
@@ -103,11 +110,13 @@ Grouping is a powerful feature within the Times Explorer page that allows you to
 
 1. In the Times Explorer table, hover your mouse pointer over the top-right corner of the column header you want to be the top-level group.
 
-![Grouping.png](/cms_trial/assets/4ce0edc2-c746-4dc1-a0c7-bd2cc3e6d649.png)
+Image — asset pipeline pending  
+Grouping.png
 
 2. Click the **Add group** icon. The page filters and displays the time details of just that column, grouped accordingly (in this example, below, the "Person" column grouping displays the various Timetracker users and the worklogs associated with them.
 
-![Add_Group.png](/cms_trial/assets/44f41d9f-18db-4407-bf9e-69e403969817.png)
+Image — asset pipeline pending  
+Add\_Group.png
 
 You can group time details only for the fields that display the "Add group" icon by the column header. You can group time details for multiple fields by clicking the respective column headers. Once you group the time details of a specific column, the field names in the column header display the grouping icon without having to hover over it.
 
@@ -121,7 +130,8 @@ You can group time details only for the fields that display the "Add group" icon
 
 1. On the Times Explorer page, click the **Add Time** button.
 
-![Add_New_Worklog.png](/cms_trial/assets/f26d1a48-0b0d-4bb5-bac0-e76af864d358.png)
+Image — asset pipeline pending  
+Add\_New\_Worklog.png
 
 The system displays the Add Time dialog box.
 
@@ -139,11 +149,13 @@ The top username field defaults to the logged-in user. As an administrator, this
 
 1. In the worklog details table, click or hover over the pencil icon for the worklog or row you want to edit.
 
-![Edit_Worklog.png](/cms_trial/assets/6a69471a-81af-4431-a1b4-b50cf186f12f.png)
+Image — asset pipeline pending  
+Edit\_Worklog.png
 
 The pencil icon is enabled only for the worklogs that the logged in user has tracked/added/imported unless you have a user role that has been configured to edit/delete the worklogs of others. If the pencil icon is disabled/grayed out next to a worklog, that means that the workitem to which it belongs is closed and a 7pace Timetracker administrator has enabled Prevent Time Entry Against Closed Items in **Settings** > **Rules**.
 
-![Edit_Worklog_Closed_Item.png](/cms_trial/assets/86219b72-ec8d-4dce-a650-affcacc5cf96.png)
+Image — asset pipeline pending  
+Edit\_Worklog\_Closed\_Item.png
 
 If you try to bulk-edit worklogs by selecting multiple checkboxes/worklogs at the same time and some of the workitems of those worklogs were closed, the system will inform you that only "x number of worklogs out of <insert total> were updated".
 
@@ -163,7 +175,8 @@ You can delete time in two ways on the Times Explorer page.
 
 1. To delete multiple worklogs simultaneously, in the worklog details table, select the worklogs that you want to delete by clicking on the checkboxes by the specific rules.
 
-![Delete_Worklog.png](/cms_trial/assets/7a1a468f-ee12-4f90-82f4-f1313c7c2b32.png)
+Image — asset pipeline pending  
+Delete\_Worklog.png
 
 The Delete button is enabled on the toolbar.
 
@@ -181,11 +194,13 @@ By clicking the Change Dates link on the Times Explorer page, team members can 
 
 2. Click the **Change Dates** link.
 
-![Change_Dates.png](/cms_trial/assets/3c48ad02-42a5-4314-91a4-9a53701834e3.png)
+Image — asset pipeline pending  
+Change\_Dates.png
 
 Side-by-side calendars display:
 
-![Calendar_Side_to_Side_Display.png](/cms_trial/assets/3ed2467b-15d4-4118-b2f5-f5f674a26b81.png)
+Image — asset pipeline pending  
+Calendar\_Side\_to\_Side\_Display.png
 
 3. On the left-side calendar, select the From date.
 
@@ -201,7 +216,8 @@ The administrator role is required to perform this function.
 
 1. On the **7pace Timetracker** menu bar, click **Settings**> **Rules**.
 
-![Change_Displayed_Time_Worklog.png](/cms_trial/assets/c6e37451-a8eb-473a-9db5-980cc6c808bd.png)
+Image — asset pipeline pending  
+Change\_Displayed\_Time\_Worklog.png
 
 2. Under Times Explorer Preloaded Timeframe, type in the preferred number of months you want to be preloaded on the Times Explorer page prior to the current month.
 
@@ -211,11 +227,13 @@ The page refreshes automatically and the changes are saved. Times Explorer will 
 
 On the Times Explorer page, on the row/worklog to which you want to assign a budget, under the Budgetcolumn, click by NA or the name of the already-assigned budget if you want to change it.
 
-![Single_Assign_Budget.png](/cms_trial/assets/521cf34f-5389-4902-8558-3c132dfea520.png)
+Image — asset pipeline pending  
+Single\_Assign\_Budget.png
 
 When the list of budget names populates/displays, click on the budget you want to assign to the work log.
 
-![Single_Assign_Budget_Names_List.png](/cms_trial/assets/10e5713e-ed5f-4a90-b38c-073fb134f9dc.png)
+Image — asset pipeline pending  
+Single\_Assign\_Budget\_Names\_List.png
 
 The selected budget is verified and assigned to the specific worklog.
 
@@ -223,11 +241,13 @@ The selected budget is verified and assigned to the specific worklog.
 
 To assign a budget to multiple worklogs, select multiple rows or worklogs. When you do this, additional menu items display on the toolbar next to the Add Time button, including the Assign Budget button:
 
-![Multiple_Assign_Budget.png](/cms_trial/assets/10b55e30-8ebe-4de6-988a-20c7faf6bd88.png)
+Image — asset pipeline pending  
+Multiple\_Assign\_Budget.png
 
 When you click the Assign Budget button, the Assign Budget dialog box displays a list of configured budgets.
 
-![Multiple_Assign_Budget_Configure_List.png](/cms_trial/assets/b4301cae-7762-4209-ab4e-6f554dc4e17f.png)
+Image — asset pipeline pending  
+Multiple\_Assign\_Budget\_Configure\_List.png
 
 In the Title column, click the budget name that you want to assign and click Assign to selected. The bulk budget assignment confirmation dialog box will display, asking you if you'd like to continue. If a 7pace Timetracker administrator has enabled Prevent Time Entry Against Closed Items in **Settings** > **Rules**, you’ll receive a message from the system that not all worklogs can't be updated.
 
@@ -237,7 +257,8 @@ When you click the Assign button, the Budget column now displays the chosen bud
 
 To remove a budget from a worklog, select the worklog/row or highlight it with your mouse. In the Budget column, but still within the same row, click the budget name so that the list of budgets is displayed.
 
-![Remove_Budget.png](/cms_trial/assets/92cb3e9e-25a9-4493-b3b0-599391c04914.png)
+Image — asset pipeline pending  
+Remove\_Budget.png
 
 In the budgets list, click the [Inherited budget] budget. The previously-assigned budget for the selected time worklog is removed.
 
@@ -253,27 +274,32 @@ If the system finds any errors, the import process will stop and the errors wi
 
 2. On the Times Explorer page, click **Import**.
 
-![Import_Worklog.png](/cms_trial/assets/8bc36af8-6abb-4af4-ab66-03171e66d7cb.png)
+Image — asset pipeline pending  
+Import\_Worklog.png
 
 The Import Times page displays:
 
-![Import_Times_Page.png](/cms_trial/assets/1b045729-88f4-4cee-bc4d-5fcfac180269.png)
+Image — asset pipeline pending  
+Import\_Times\_Page.png
 
 3. Paste the time details that you copied from the source application (Excel).
 
-![Import_Times_Page_Next.png](/cms_trial/assets/ace8a389-3809-4f49-a0a5-4a00a46ba25a.png)
+Image — asset pipeline pending  
+Import\_Times\_Page\_Next.png
 
 4. Click the **Next** button.
 
 Timetracker analyzes the data that you pasted and displays it in a tabular format so you can properly associate each time detail in the column headers to the appropriate Timetracker field.
 
-![Import_Times_Table_Format.png](/cms_trial/assets/4ec07352-4f7f-48ae-9002-ce30e0ca71ad.png)
+Image — asset pipeline pending  
+Import\_Times\_Table\_Format.png
 
 5. (Optional) In the far-left column, check the boxes for the time details you want to import. By default, all are selected.
 
 6. Select the Date Format and the Time Format of your preference for the import.
 
-![Select_Date_Time_Format.png](/cms_trial/assets/846b485b-4b46-475b-ac38-9fa66bc673fd.png)
+Image — asset pipeline pending  
+Select\_Date\_Time\_Format.png
 
 If you'd like to customize or change the format for your import, please find additional information at this link - [Custom Date and Format Strings](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) - and/or simply use the most popular formats (we used standard .NET Framework DateTime object format settings):
 
@@ -315,7 +341,8 @@ yyyy: year
 
 While importing, if there are any issues with the data, those issues will be highlighted and an error message displays.
 
-![Import_Now_Error.png](/cms_trial/assets/bac6f3e2-0e90-4281-9347-5962237b165c.png)
+Image — asset pipeline pending  
+Import\_Now\_Error.png
 
 10. (Optional) Check Rows With Errors Only to see just the rows that are causing issues in your import.
 

@@ -6,6 +6,7 @@ Since the Power Apps give you the ability to connect to other databases and not 
 
 However, in order for this monitoring to take place a data source must be created in the Power Apps configuration for each database to be monitored. See [this page](/cms_trial/space/PSJC/490996148/SQL+Datasource+configuration/) for more information about configuring data sources for the Power Apps.
 
-![Power Scripts for Jira Cloud system performance monitoring interface](/cms_trial/assets/f66daf4b-dac7-46be-95e4-20e1973fdca2.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud system performance monitoring interface
 
 **See More**

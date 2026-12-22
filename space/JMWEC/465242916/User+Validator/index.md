@@ -12,7 +12,8 @@ Please reach out to Appfire support if you have any questions or experience any 
 
 A workflow validator that can validate that either the *current user* or users in a specific field meet certain criteria, such as being the reporter or assignee, belonging to certain groups or project roles, satisfying a Jira expression, etc.
 
-![JMWE for Jira Cloud user validator configuration with validation criteria](/cms_trial/assets/e77139db-2e5f-46dc-b3a0-1f0874ed5df0.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud user validator configuration with validation criteria
 
 When you add this validator to a transition and trigger the transition, the validator checks whether the configured user(s) satisfy the configured criteria, and displays a validation error message if not.
 

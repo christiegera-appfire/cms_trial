@@ -24,7 +24,8 @@ This requires adding the [User Condition](/cms_trial/space/JMWEC/465474547/User+
    2. When viewing the Workflow in **Text** view, click the name of the Transition then select the **Condition** tab. Click **Add condition** at the top of the list of existing post functions.
    3. Select ***User Condition (JMWE app)*** from the list of conditions and click **Add**.
 
-![JMWE for Jira Cloud transition editing interface for assigneeonly workflow restrictions](/cms_trial/assets/b8b3f00d-1e2a-4ec6-a18e-3fb2f75f624e.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud transition editing interface for assigneeonly workflow restrictions
 
 ### 2. Configure the condition
 
@@ -40,7 +41,8 @@ Set the following configurations (Figure 2, right):
 
 **Note:** When adding Conditions to a Jira Workflow, there is a native configuration for ‘**All of the following conditions’** or ‘**Any of the following conditions’**. You should set this as needed for your workflow.
 
-![JMWE for Jira Cloud condition configuration for assigneebased transition control](/cms_trial/assets/4a1dff37-74f6-4ccc-8f54-6a5c67e6c9dd.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud condition configuration for assigneebased transition control
 
 ### 3. Repeat as needed
 

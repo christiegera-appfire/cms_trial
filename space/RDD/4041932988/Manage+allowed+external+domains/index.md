@@ -17,7 +17,8 @@ Consider the following when adding a domain:
 - If a website redirects to another domain, you must also approve the destination domain.
 - Websites that rely on third-party cookies for authentication might not display or authenticate as expected.
 
-![The Allowed external domains page in Dashboard Hub's Global Settings](/cms_trial/assets/ab20a8d8-2d67-40de-9f75-b39e6f3596c9.png)
+Image — asset pipeline pending  
+The Allowed external domains page in Dashboard Hub's Global Settings
 
 ## How to add a domain
 
@@ -28,7 +29,8 @@ Consider the following when adding a domain:
 5. Enter the domain you want to allow, for example, `docs.example.com`.
 6. Click **Add domain**.
 
-   ![The approval confirmation window for Allowed external domains in Dashboard Hub](/cms_trial/assets/f9771692-d844-4778-939b-225d9256ba2d.png)
+   Image — asset pipeline pending  
+   The approval confirmation window for Allowed external domains in Dashboard Hub
 7. Complete the approval process required by Atlassian.
 
 Once approved, you can use the domain in the External Page gadget.

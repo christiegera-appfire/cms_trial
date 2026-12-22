@@ -13,27 +13,34 @@ By linking a Jira work item in Salesforce, you can communicate the linking infor
 
 1. In a Salesforce record, click **Associate/Create.**
 
-   ![Associate - Create button in Salesforce record for linking Jira issues.](/cms_trial/assets/35bea278-2748-4a1a-b814-bb6debb9b893.png)
+   Image — asset pipeline pending  
+   Associate - Create button in Salesforce record for linking Jira issues.
 2. Click **Create Jira Issue,** and the issue creation window appears.
 
-   ![Connector for Salesforce and Jira (Cloud) issue creation window with Associate or Create Jira Issue options.](/cms_trial/assets/0419c7c1-629d-481a-8566-3790092bd51e.png)
+   Image — asset pipeline pending  
+   Connector for Salesforce and Jira (Cloud) issue creation window with Associate or Create Jira Issue options.
 3. Choose the desired **Jira Project** and **Issue Type**. All field and value mappings set by your administrator will be used to create the Jira issue.
 
-   ![Create Jira issue dialog with Project, Issue Type, and field mappings displayed.](/cms_trial/assets/c83651f8-9bf6-4aad-b31c-81a1c34af8d7.png)
+   Image — asset pipeline pending  
+   Create Jira issue dialog with Project, Issue Type, and field mappings displayed.
 4. Click *More Fields to Review*to show the **Linked Issues** textboxes.
 
-   ![Create Jira issue window with More Fields to Review section expanded showing Linked Issues textboxes.](/cms_trial/assets/e3f9992d-d430-4cd0-b741-e47d294bb344.png)
+   Image — asset pipeline pending  
+   Create Jira issue window with More Fields to Review section expanded showing Linked Issues textboxes.
 5. In the *Linked Issues*column, choose the type of association for the linked issues and type into the search bar for the issue that you want to link with. The dropdown lists issues based on what you type, click on the relevant issue.
 
-   ![Linked Issues dropdown showing association type selector and issue search results.](/cms_trial/assets/05e6d357-a75d-42bf-b513-e2d746ef9dbb.png)
+   Image — asset pipeline pending  
+   Linked Issues dropdown showing association type selector and issue search results.
 6. Once the *Linked Issues* section has been filled, click **Create**.
 
-   ![Create Jira issue window with completed Linked Issues section and Create button ready.](/cms_trial/assets/9610226c-6e94-4019-b26b-ddf87eb54f43.png)
+   Image — asset pipeline pending  
+   Create Jira issue window with completed Linked Issues section and Create button ready.
 7. Upon successful creation, the *Issue created successfully* and the *Issue linked successfully* messages appear.
 
    **Jira view**
 
-   ![Jira issue view showing linked work items created from the Salesforce connection.](/cms_trial/assets/f4a5b14d-997e-42c0-8132-9cbf25ee2ffe.png)
+   Image — asset pipeline pending  
+   Jira issue view showing linked work items created from the Salesforce connection.
 
 ## Related information
 

@@ -10,6 +10,7 @@ Within TTS, the B2B Manager can select the *Next Business Day* option from the *
 
 The *Next Business Day* option is flexible and customizable, allowing you to select as many business days as needed, and the calculation will take into account break times. The calculation will start counting at the beginning of the next business day after the service request has been received, and the B2B Manager will have until the end of the next business day to respond.
 
-![Time to SLA next business day SLA goal settings for VIP customers](/cms_trial/assets/d01684e3-172a-40ee-9663-5c677e0b4e6e.png)
+Image — asset pipeline pending  
+Time to SLA next business day SLA goal settings for VIP customers
 
 ## Problem solved!

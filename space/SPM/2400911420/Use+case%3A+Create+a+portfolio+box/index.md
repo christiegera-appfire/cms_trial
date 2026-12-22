@@ -22,11 +22,13 @@
    4. Optional: Change the **box icon** and **color.**
 2. Click **Create**.
 
-![A dialog for creating a new portfolio box in the Overview module.](/cms_trial/assets/834659cb-d65e-4eb8-94ae-94a03a6b7a81.png)
+Image — asset pipeline pending  
+A dialog for creating a new portfolio box in the Overview module.
 
 Your box is now created and listed in the box hierarchy under the Home box in the Overview module.
 
-![A new portfolio box listed in the box hierarchy.](/cms_trial/assets/1ba96f3e-fe4e-4128-af13-0d4ac34d362b.png)
+Image — asset pipeline pending  
+A new portfolio box listed in the box hierarchy.
 
 ## What’s next?
 
@@ -36,7 +38,8 @@ The portfolio box is a [Non-scope](/cms_trial/space/SPM/1918766536/Scope+types/)
 
 To make your portfolio box useful, add a new project or program box, or move an existing box under the portfolio to nest it.
 
-![A process of nesting one box under another.](/cms_trial/assets/e4283567-7b1b-4e88-82f9-de9f6403db3e.mp4)
+Image — asset pipeline pending  
+A process of nesting one box under another.
 
 Note the consequences of moving a box due to the [inheritance mode](/cms_trial/space/SPM/1918700886/Inheritance+mode/). If the existing box you want to add to the portfolio inherited some settings from its previous parent box (if it had any), those settings might be lost upon the parent's change.
 
@@ -44,7 +47,8 @@ Note the consequences of moving a box due to the [inheritance mode](/cms_trial/s
 
 By default, the portfolio [box type](/cms_trial/space/SPM/1918830000/Box+types/) can have only the Home box (Main) as its parent. However, it is possible to nest a portfolio box under another portfolio box. For that, you must add a portfolio as the **Parent type** to the portfolio box type’s **General** > **Basics** settings.
 
-![Portfolio's parent types.](/cms_trial/assets/1904a02e-eff3-4d86-b654-d52e2f7bfaf8.png)
+Image — asset pipeline pending  
+Portfolio's parent types.
 
 This is useful when you want to organize projects and divide them into thematic business areas or departments.
 
@@ -54,7 +58,8 @@ Portfolio box rolls up data from the child boxes and displays it in its swimlane
 
 Customize the [column view](/cms_trial/space/SPM/1918404907/Column+views/) to ensure you see the exact data you want.
 
-![Portfolio box and child boxes in the Overview module.](/cms_trial/assets/8c4db3d9-3427-48e1-bfc4-5b5f7a8920e1.png)
+Image — asset pipeline pending  
+Portfolio box and child boxes in the Overview module.
 
 Remember that the Overview module offers three views:
 

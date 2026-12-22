@@ -10,7 +10,8 @@ For this example, I will be building off this page, “[Running Scripts Via REST
 2. In the right-hand side of Postman, click on the “</>” symbol to see the code converter.
 3. Select the language you would like to convert. “Java - Unirest” is the easiest because it parses the headers in a way that is easiest to refactor into SIL code.
 
-   ![Power Scripts for Jira Cloud cURL conversion example interface](/cms_trial/assets/2abc65fc-fbaf-4bb5-aa03-fd20bcd51738.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud cURL conversion example interface
 4. Create headers based on the Java code. The following copied from the Java code…
 
    ```text

@@ -63,7 +63,8 @@ Go to **Confluence Global Administration** > **Comala Document Management** > **
 - **Space Workflows Report**
 - **Page Workflows Report**
 
-![image-20260709-113640.png](/cms_trial/assets/305c52c7-92c9-4a12-a8c7-68b60d34f978.png)
+Image — asset pipeline pending  
+image-20260709-113640.png
 
 Global and space workflows are migrated to the cloud. Page workflows are not migrated; however, before migration, they can be consolidated into a labeled space workflow.
 

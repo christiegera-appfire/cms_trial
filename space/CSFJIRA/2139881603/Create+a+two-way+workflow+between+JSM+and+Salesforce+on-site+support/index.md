@@ -45,7 +45,8 @@ In this scenario, we will be using the Case object type.
    2. Click **New** to add a new Record Type: **Support Chain**.  
       Apply a **Case (Support) Layout** to the record type you created.
 
-      ![Salesforce Record Types list with Support Chain record type highlighted.](/cms_trial/assets/30aabf81-20fa-4370-b016-1a2cba462438.png)
+      Image — asset pipeline pending  
+      Salesforce Record Types list with Support Chain record type highlighted.
 2. To create custom Case fields in Salesforce for the on-site support team, navigate to **Setup** > **Object Manager** > **Case** > **Fields & Relationships**.
 3. Click **New** and create:
 
@@ -54,7 +55,8 @@ In this scenario, we will be using the Case object type.
 4. Select the **Case (Support) Layout** to include the created fields.   
    The **Support Chain** record type now has custom fields specifically for the Support Team, such as the **date of Visitation** and **the Time Slot for Visitation**.
 
-   ![New Case Support Chain form with custom fields for visitation date and time slot.](/cms_trial/assets/c3ac9be1-3f0f-4cee-b8c4-fa7db40a9b36.png)
+   Image — asset pipeline pending  
+   New Case Support Chain form with custom fields for visitation date and time slot.
 
 ### 2. Set up Jira
 
@@ -72,7 +74,8 @@ In this scenario, we will be using the Case object type.
    4. **Time Slot for Visitation** *(Select List cascading* field)  
       These fields will push data to Salesforce when the customer has changed their phone number and email, and synchronize information on the visitation time.
 
-      ![Jira issue showing internet problem with cascading field for visitation time slot.](/cms_trial/assets/ba2f6257-9bf2-4f5c-9de6-63b9d1a11189.png)
+      Image — asset pipeline pending  
+      Jira issue showing internet problem with cascading field for visitation time slot.
 
 ### 3. Map entities and fields in Connector for Salesforce & Jira
 
@@ -88,13 +91,15 @@ In this scenario, we will be using the Case object type.
    - Jira **Date of Visitation** field with the **Date of Visitation** field
    - Jira **Time Slot for Visitation** field with the **Time Slot for Visitation** field
 
-     ![Task to Case field mappings](/cms_trial/assets/7e372277-ee5d-4774-a2e5-bc2aa472470e.png)
+     Image — asset pipeline pending  
+     Task to Case field mappings
 7. For **Task** to **Contact** field mappings, map:
 
 - - Jira **Reporter’s email** field with the **Email** field
   - Jira **Updated Phone Number** field with the **Business** **Phone** field
 
-    ![Connector for Salesforce and Jira field mapping between Jira phone number and Salesforce business phone.](/cms_trial/assets/73b58bac-5b8d-42b4-ac65-e4f96b116482.png)
+    Image — asset pipeline pending  
+    Connector for Salesforce and Jira field mapping between Jira phone number and Salesforce business phone.
 
 1. Click **Save.**
 
@@ -107,11 +112,13 @@ In this scenario, we will be using the Case object type.
    2. Select **Push to Salesforce then Pull from Salesforce** from the **After associating** dropdown list to update the Contact’s data in Salesforce.
 3. Click **Create Salesforce Object** to create a **Case** object and push it to Salesforce.
 
-   ![Associated Jira task panel with Create Salesforce Object button.](/cms_trial/assets/bf33d114-f326-49dc-bf64-712f009cc66c.png)
+   Image — asset pipeline pending  
+   Associated Jira task panel with Create Salesforce Object button.
 4. Open Salesforce Case record.  
    You can now see the updated email address and the phone number directly in Salesforce.
 
-   ![Salesforce Case record displaying synced email address and phone number.](/cms_trial/assets/7c969858-3cd0-44e5-922d-48725536df14.png)
+   Image — asset pipeline pending  
+   Salesforce Case record displaying synced email address and phone number.
 
 ### 5. Automation for Jira
 

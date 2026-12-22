@@ -16,7 +16,8 @@ See the video about period warnings.
 
 The warning is displayed as a yellow box with a dashed-line frame and shows the position of the parent tasks calculated based on its children.
 
-![Gantt view with period warning displayed](/cms_trial/assets/e775916f-7e8f-401d-8a1e-f0016c281287.png)
+Image — asset pipeline pending  
+Gantt view with period warning displayed
 
 Period warnings **do NOT** consider tasks without start and end dates (tasks without dates are ignored by period warnings).
 
@@ -38,13 +39,15 @@ For more details, see the table below.
 
 The warning can only be displayed using the Gantt module. To show the warnings, click on View > Period warnings.
 
-![View options, Layout, Period warnings checked](/cms_trial/assets/f3b21eba-5b49-4209-bf89-423d924e4d12.png)
+Image — asset pipeline pending  
+View options, Layout, Period warnings checked
 
 ## Rescheduling Tasks Manually
 
 Parent tasks in manual mode can be manually rescheduled so the task period is calculated based on children tasks. To reschedule the task manually, click on the task to show the tasks' details and click Reschedule:
 
-![Period warning details displayed](/cms_trial/assets/07ffae99-a44b-48d8-9b17-b98bfa73849e.png)
+Image — asset pipeline pending  
+Period warning details displayed
 
 ## Bulk Rescheduling
 
@@ -62,7 +65,8 @@ See the video about parent task conflicts.
 
 The warning is displayed as a yellow box with a dashed-line frame and shows the position of the parent tasks calculated based on their children.
 
-![Screenshot of parent task conflicts in the Gantt module.](/cms_trial/assets/404078c9-b527-41a1-a482-fc6b50f36a2f.png)
+Image — asset pipeline pending  
+Screenshot of parent task conflicts in the Gantt module.
 
 Parent task conflicts **do NOT** consider tasks without start and end dates (tasks without dates are ignored by parent task conflicts).
 
@@ -86,7 +90,8 @@ The warning can only be displayed using the Gantt module. To show the warnings:
 
 1. Click **Indicators** > **Parent task conflicts**.
 
-   ![Screenshot of enabling the parent task conflicts option in the Gantt module.](/cms_trial/assets/fd1f1f9e-39ff-45d4-86a7-910d8860f83f.png)
+   Image — asset pipeline pending  
+   Screenshot of enabling the parent task conflicts option in the Gantt module.
 
 ## Reschedule tasks manually
 
@@ -94,7 +99,8 @@ Parent tasks in manual mode can be manually rescheduled so the task period is ca
 
 To reschedule the task manually, click on the task to show the task’s details and click **Reschedule**.
 
-![Screenshot of the Parent task conflict message in the Gantt module.](/cms_trial/assets/ecbf311d-478c-4fe3-8e5c-c4b50f227c99.png)
+Image — asset pipeline pending  
+Screenshot of the Parent task conflict message in the Gantt module.
 
 ## Bulk rescheduling
 

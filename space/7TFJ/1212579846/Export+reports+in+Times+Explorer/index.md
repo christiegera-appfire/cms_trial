@@ -1,6 +1,7 @@
 # Export reports in Times Explorer
 
-![TryItButton (2).png](/cms_trial/assets/b234c878-cb0d-4b87-8835-7268a04b286c.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 Export the *Times Explorer* to perform data analysis, calculations, backups, and offline access. You can also export a report of issues for a specific timeframe.
 
@@ -18,10 +19,12 @@ Use the following steps to export worklogs from the *Times Explorer*:
 
 1. Click the checkbox next to individual issues.
 
-   ![Enter a checkmark next to each worklog you want to export.](/cms_trial/assets/8d0a5140-c66f-4c97-b3c3-293ccc67b5fa.png)
+   Image — asset pipeline pending  
+   Enter a checkmark next to each worklog you want to export.
 2. At the bottom of the page, a worklog summary is displayed. Click Export.
 
-   ![A summary displays at the bottom of the page. Click Export.](/cms_trial/assets/09b8e5cd-079e-49a7-bee4-1d6ed4ec6f68.png)
+   Image — asset pipeline pending  
+   A summary displays at the bottom of the page. Click Export.
 3. The file downloads to your device.
 4. Open the file.
 5. The selected worklogs are displayed in a spreadsheet.
@@ -32,7 +35,8 @@ Use the following steps to export all worklogs:
 
 1. Click the select all checkbox in the column title row.
 
-   ![Click the Select All button.](/cms_trial/assets/1df2f302-eefc-4316-a26b-0cb7fa4f7e98.png)
+   Image — asset pipeline pending  
+   Click the Select All button.
 2. At the bottom of the page, a worklog summary is displayed. Click Export.
 3. The file downloads to your device.
 4. Open the file.
@@ -44,7 +48,8 @@ Use the following steps to export grouped worklogs:
 
 1. Select groups to export.
 
-   ![Select which groups you want to export.](/cms_trial/assets/5730d806-67d7-4bd2-bf4e-641b043df37d.png)
+   Image — asset pipeline pending  
+   Select which groups you want to export.
 2. At the bottom of the page, a worklog summary is displayed. Click Export.
 3. The file downloads to your device.
 4. Open the file.
@@ -56,7 +61,8 @@ Use the following steps to export worklogs for a timeframe:
 
 1. Use the date selection dropdown to select a start and end date.
 
-   ![Select a data range for the report.](/cms_trial/assets/8079ad78-c032-4d97-89d6-d54ff16986e7.png)
+   Image — asset pipeline pending  
+   Select a data range for the report.
 2. Click the select all checkbox in the column title row.
 3. At the bottom of the page, a worklog summary is displayed. Click Export.
 4. The file downloads to your device.

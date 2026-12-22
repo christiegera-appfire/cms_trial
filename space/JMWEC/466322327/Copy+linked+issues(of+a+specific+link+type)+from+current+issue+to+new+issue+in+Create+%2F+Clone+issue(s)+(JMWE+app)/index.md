@@ -29,7 +29,8 @@ The above code :
 
 With this, the issues linked to the current ticket through `is blocked by` link type will be linked to the new ticket through `is blocked by` link type. Modify the link type names as per your use case.
 
-![JMWE for Jira Cloud create issues post function with linked issue copying configuration](/cms_trial/assets/d4277896-d3e9-42ef-98a9-44d471a8e846.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud create issues post function with linked issue copying configuration
 
 ### References
 

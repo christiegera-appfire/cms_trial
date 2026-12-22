@@ -9,7 +9,8 @@ Track the number of times issues move into, out of, or between specific statuses
 - **Supports SLA management:** Tracks how often tickets leave and re-enter critical statuses, impacting time-based commitments.
 - **Streamlines workflows**: Informs data-driven adjustments to reduce unnecessary transitions.
 
-![Status transition count charts](/cms_trial/assets/5370e6ea-ccb6-4a0a-ac57-25b3653c9840.png)
+Image — asset pipeline pending  
+Status transition count charts
 
 ---
 
@@ -17,13 +18,15 @@ Track the number of times issues move into, out of, or between specific statuses
 
 Select which status transitions to include in the report.
 
-![Status transition configuration](/cms_trial/assets/0043b190-ccb3-479d-89f0-10bb1e27b354.png)
+Image — asset pipeline pending  
+Status transition configuration
 
 ### Using blank fields to track flexible transitions
 
 You can leave the **From or To status fields** blank to represent *any* status. This lets you track broader transition patterns without specifying both ends. Leave a field blank by clicking[X icon] in the field box.
 
-![Status transitions using blank fields to represent any status.](/cms_trial/assets/8fd574f2-8e15-4fba-a601-e037833599b7.png)
+Image — asset pipeline pending  
+Status transitions using blank fields to represent any status.
 
 **Example:** `→ In Progress`
 
@@ -41,7 +44,8 @@ Leaving one end blank lets you measure all transitions from or to a given status
 
 Understand individual issues and their status progression through their lifecycle. Select any number of status transitions to display a list of issues with their transition count.
 
-![Report by issue chart](/cms_trial/assets/2b740763-dccb-40ce-a7c8-71662b2b7955.png)
+Image — asset pipeline pending  
+Report by issue chart
 
 ### Report by date
 
@@ -49,7 +53,8 @@ Track issue transition counts for each status over a specific period of time (da
 
 Select any of the four **view types**: Multi-Line chart, Stacked Area chart, Stacked Bar chart, or Grouped Bar chart.
 
-![Report by date chart](/cms_trial/assets/96bae759-9444-4415-ac36-f34536b84c1c.png)
+Image — asset pipeline pending  
+Report by date chart
 
 ### Switch between chart and table view
 
@@ -57,7 +62,8 @@ A switch in the gadget header lets users choose to display the chart or a table 
 
 This option is available in the gadget’s main view when the dashboard is in **view mode**.
 
-![Dashboard showing ](/cms_trial/assets/aac6cc23-deb9-4cb8-86d7-970c9a57ab19.png)
+Image — asset pipeline pending  
+Dashboard showing
 
 ---
 
@@ -67,7 +73,8 @@ This option is available in the gadget’s main view when the dashboard is in **
 
 Enhance the precision of your report by trimming the history of your issues. This lets you filter out historical data within a specified timeframe.
 
-![Exclude history before and Exclude history after fields.](/cms_trial/assets/fa6f87a7-5ccf-4731-99e4-4b55e5cc17ab.png)
+Image — asset pipeline pending  
+Exclude history before and Exclude history after fields.
 
 ### Format
 
@@ -81,7 +88,8 @@ Use the cumulative data toggle to show the total number of status transitions ov
 
 You can select which statistics to display in the report. All available statistics are shown by default.
 
-![Dashboard Hub Status Transition Count gadget statistics options](/cms_trial/assets/4651151f-9f57-4745-b49e-9ba51d529d5f.png)
+Image — asset pipeline pending  
+Dashboard Hub Status Transition Count gadget statistics options
 
 ## Customizations
 
@@ -89,7 +97,8 @@ You can select which statistics to display in the report. All available statisti
 
 The color picker lets you select the color for each segment or value using hexadecimal code, RGB, or our predefined 24-color palette (selected for optimal contrast and tone).
 
-![Configure chart specific s](/cms_trial/assets/81c850f9-2a88-4a4e-b13a-02cd1cf59f00.png)
+Image — asset pipeline pending  
+Configure chart specific s
 
 ### Hide segments
 

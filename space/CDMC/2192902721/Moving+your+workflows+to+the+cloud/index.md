@@ -4,7 +4,8 @@
 
 Existing **global workflows** and **space workflows** are included in the migration. A **global workflow** in a space is migrated to the cloud as an **active space workflow**. If a global-scope workflow was included in a migrated space, space-scope workflows are migrated with a "~" prefix in the cloud to preserve the workflow order from the hosted instance.
 
-![contentId-2192902721](/cms_trial/assets/77b71ecb-b886-4fae-aa26-7e9fdf3b28a7.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 **Page workflows** are not migrated, but you can use the [Page Workflows dashboard](https://appfire.atlassian.net/wiki/spaces/CDML/pages/1639157765) to review active page workflows in your data center instance and consolidate them into a space workflow before migration.
 
@@ -25,7 +26,8 @@ Go to Confluence **Global Administration** > **Comala Document Management** > **
 - **Space Workflows and Linked Global Workflows Report**
 - **Page Workflows Report**
 
-![contentId-2192902721](/cms_trial/assets/14f530c4-edbd-4b75-b47f-9ce805dbf652.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 Global workflows and space workflows, including linked global workflows, are migrated to the cloud. Page workflows are not migrated, but before migration, you can [consolidate a page workflow](/cms_trial/space/CDMC/2192902721/Moving+your+workflows+to+the+cloud/) as a labeled space workflow to include in the migration.
 
@@ -33,7 +35,8 @@ Global workflows and space workflows, including linked global workflows, are mig
 
 A migration includes all global and space workflows, including global workflows linked to a space as global-scope workflows. These workflows are translated into their cloud-compatible equivalents. Global workflows are added to the app global workflows screen, and space workflows are added to the related app space settings in Confluence Cloud.
 
-![contentId-2192902721](/cms_trial/assets/9369ee23-0423-4109-81fb-4177b7ba19f9.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 Each migrated workflow includes the following supported elements:
 
@@ -57,17 +60,20 @@ Page workflows are not included in the migration. However, these can be consolid
 
 The active page workflows on a page or blog post in a space in your data center instance are displayed in the [Page Workflows dashboard](https://appfire.atlassian.net/wiki/spaces/CDML/pages/1639157765).
 
-![contentId-2192902721](/cms_trial/assets/d84db1cd-91c1-4ff4-9b16-f37aeeef8327.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 All active page workflows are listed, even if a space workflow is currently active and applied to the page.
 
 You can use the **Page Workflows dashboard** to consolidate a page workflow using the **Consolidate** option in the **Actions** menu.
 
-![contentId-2192902721](/cms_trial/assets/c1b50aeb-6ec0-47f3-afa8-977b5a1dab54.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 You must add a text string in the **Consolidate Page Workflow** dialog box. This string is used as a content label filter when you **Transform** the workflow into a space workflow.
 
-![contentId-2192902721](/cms_trial/assets/df2223aa-4ac7-4e77-8694-69ac227285ee.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 The workflow is added to the **Space Workflows** dashboard in your hosted instance as an active space workflow with a content label filter and is included in a migration as a space workflow with a label condition.
 
@@ -83,7 +89,8 @@ You can also run a [bulk consolidation of your page workflows using a script](/c
 
 The Atlassian Confluence Cloud Migration Assistant includes a vendor app and a **pre-migration workflow assessment** that checks the cloud compatibility of workflows in the migration plan.
 
-![contentId-2192902721](/cms_trial/assets/aa6ec8bb-e544-46c0-8546-4e07bec5c57b.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 You should use the [Workflows Usage reports](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649957481) in your hosted app global administration to identify where workflows are configured.
 
@@ -97,17 +104,20 @@ Page workflows are not migrated. Before migrating, you can consolidate these as 
 
 You translate a hosted app workflow to a cloud-compatible workflow template using the [Workflow Translator for Cloud](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649924970) tool.
 
-![contentId-2192902721](/cms_trial/assets/170d6715-8848-45b9-b954-6b08908253ec.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 We recommend reviewing your workflows' functionality in the cloud as part of your preparation for migrating to Confluence Cloud.
 
 The translated workflow template code can be copied and pasted into the [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/) in the document management app space settings or the global workflows screen in Confluence Cloud
 
-![contentId-2192902721](/cms_trial/assets/e9b448c4-4a95-4b18-a0b9-386a03009e21.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 Saving the copied workflow adds it to the document management app space settings or the global workflows screen.
 
-![contentId-2192902721](/cms_trial/assets/5f34e0d9-bc66-439b-aec3-51c84e5110a9.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 Not all Data Center workflow elements have cloud equivalents. Supported value references are automatically translated into cloud variables. Value references without a cloud equivalent remain unchanged and are reported in the migration messages.
 
@@ -126,7 +136,8 @@ Migrated workflows and the [Workflow Translator for Cloud](https://appfire.atlas
 
 Review these details and migration messages before using the translated workflow in cloud.
 
-![contentId-2192902721](/cms_trial/assets/c3cc74ae-85e2-4489-9de8-b099ee6223ba.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 Some workflow elements, such as layout parameters for adding footers, headers, or workflow instructions, are not supported in Confluence Cloud.
 
@@ -141,7 +152,8 @@ During migration, unsupported trigger conditions and actions are handled differe
 
 Review the migration messages and use the [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/) or [visual editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/) to edit or recreate triggers as needed.
 
-![contentId-2192902721](/cms_trial/assets/e53775a0-9f3f-4525-9d9e-ec4db28f43e4.png)
+Image — asset pipeline pending  
+contentId-2192902721
 
 ## Changes in workflow functionality
 

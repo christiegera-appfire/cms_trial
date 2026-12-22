@@ -14,7 +14,8 @@ Dashboard Hub Pro and Dashboard Hub for Confluence now have an audit log that re
 
 Only Jira or Confluence administrators can view the audit log. It records actions taken inside Dashboard Hub and doesn’t replace your site administrator audit log.
 
-![The Audit Log in Dashboard Hub](/cms_trial/assets/55c9ac13-f489-44ca-86af-bcf8cfbf76a7.png)
+Image — asset pipeline pending  
+The Audit Log in Dashboard Hub
 
 ---
 

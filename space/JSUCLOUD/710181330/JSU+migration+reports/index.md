@@ -30,18 +30,22 @@ If you use the Jira Cloud Migration Assistant (JCMA) or Appfire’s Configuratio
 2. In the JSU global navigation bar, select **Reporting** > **Migration**.
 3. Select **View Report** for the required migration.
 
-   ![Screenshot of the JSU Migration report page with the View Report button highlighted in red.](/cms_trial/assets/11c0ce49-df99-4b2b-8627-65497f324148.jpg)
+   Image — asset pipeline pending  
+   Screenshot of the JSU Migration report page with the View Report button highlighted in red.
 
    The report summary displays.
 
-   ![Screenshot of sample JSU migration report.](/cms_trial/assets/6b03142a-b774-4837-8a5a-930197496245.png)
+   Image — asset pipeline pending  
+   Screenshot of sample JSU migration report.
 4. To view details for missing references, hover over the individual rule line.
 
-   ![Screenshot of missing reference details in a JSU migration report.](/cms_trial/assets/0e40b836-655e-48bf-8864-bbbb326b1f86.png)
+   Image — asset pipeline pending  
+   Screenshot of missing reference details in a JSU migration report.
 
 The example report below illustrates three instances of missing data from the migration. The Jira admin used this information to resolve the issue that resulted in the missing custom field.
 
-![Screenshot of a sample migration report as described on this page.](/cms_trial/assets/7f7fc31c-6fd4-4220-b6ce-96d71dab58b5.png)
+Image — asset pipeline pending  
+Screenshot of a sample migration report as described on this page.
 
 ## Related pages
 

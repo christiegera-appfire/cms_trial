@@ -27,6 +27,7 @@ The returned value has no meaning
 BA_createHtmlContent("<h1>Title</h1>");
 ```
 
-![Power Scripts for Jira Cloud HTML content form field](/cms_trial/assets/4188079e-89e3-4ee7-aaeb-178329754383.PNG)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud HTML content form field
 
 ## See also

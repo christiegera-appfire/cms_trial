@@ -1,6 +1,7 @@
 # Automation (Script) Templates
 
-![Power Scripts for Jira Cloud automation templates icon](/cms_trial/assets/956be3df-cab8-4e27-920d-8af427d851bd.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud automation templates icon
 
 ## About
 
@@ -8,7 +9,8 @@ Script Templates are an easy way to add automated workflow actions instantly and
 
 However, this does not mean scripting is not used. When creating the action using a template the script gets generated for you. We do this because we firmly believe that script is the most flexible, most powerful way to incorporate automation into your Jira system. We release that not everyone is comfortable scripting so we created the templates to guide users through the process.
 
-![Power Scripts for Jira Cloud automation script templates listing](/cms_trial/assets/64f798b5-8afb-4a83-afd4-8490c908223e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud automation script templates listing
 
 In the image above, you can see the script getting written in the SIL code preview panel as the user enters information into the input fields. We do this with the hope that after seeing real word applications of the scripts you will become more familiar with the way they are written and gain confidence in modifying and writing the scripts in the future.
 
@@ -28,35 +30,42 @@ The Script Templates can be found in multiple places.
 
 Primarily they can be found on the “Find New Apps” or “Manage Apps” administrative pages in Jira.
 
-![Power Scripts for Jira Cloud template editor with script configuration](/cms_trial/assets/5493dec1-8e8f-4a87-a7f9-da78ea00c0d5.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud template editor with script configuration
 
 When using script templates from the Jira admin pages, all script types will be available for use
 
-![Power Scripts for Jira Cloud automation template configuration panel](/cms_trial/assets/9149a3ba-5be8-4761-819f-83ec2148ec55.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud automation template configuration panel
 
 ### Workflows
 
 Additionally, script templates can also be found in other areas like while editing the workflows. You must first add a SIL Condition, SIL Validator, or SIL Post Function to the workflow as seen below.
 
-![Power Scripts for Jira Cloud script template selection interface](/cms_trial/assets/946a83e8-49d1-4596-8371-c65f23e7b8c7.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud script template selection interface
 
 As seen below, when configuring the SIL Post Function the user can choose between adding a new template, writing a new script, or reusing an existing script.
 
-![Power Scripts for Jira Cloud automation workflow configuration](/cms_trial/assets/947b7a61-c005-46eb-9f80-3add3edd304e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud automation workflow configuration
 
 However, it is important to note that the templates will be filtered based on the type of workflow action being configured. So, for example, when setting up a SIL Post Function, only action script templates will be available for use.
 
-![Power Scripts for Jira Cloud template execution settings panel](/cms_trial/assets/e2871052-ad1c-45b9-8b6a-5e603ba18309.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud template execution settings panel
 
 ## What happens when the template is applied?
 
 When a template gets applied, the script that was seen in the preview window actually gets created in the system. The SIL Manager is the code editor for SIL scripts and holds the repository for all the scripts used by Power Scripts. Inside this repository you will find a folder called *generated\_templates*. Inside this folder will be subfolders that correspond to different script types and under those you will find that actual script that was generated.
 
-![Power Scripts for Jira Cloud automation rule configuration interface](/cms_trial/assets/8a153ebc-7686-45dd-bfa1-effbbcb81a31.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud automation rule configuration interface
 
 Next, a configuration must be added so that Jira knows which script corresponds to specific events or actions. For example, for a listener script to run it must be associated with an internal event within Jira. In the example below we can see which scripts correspond to events like “Issue Closed” and “User Created”.
 
-![Power Scripts for Jira Cloud template workflow settings dialog](/cms_trial/assets/f6c1d89c-e756-434c-8b8e-7563a7a52fc4.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud template workflow settings dialog
 
 Many configurations are found within the Power Scripts administration section of the Jira admin. However, this is not true for all of them. Some configurations, like actions, are added to the issues workflow. If not familiar with editing workflows this may not seem very straight forward so the configurations will get added to those workflows automatically.
 

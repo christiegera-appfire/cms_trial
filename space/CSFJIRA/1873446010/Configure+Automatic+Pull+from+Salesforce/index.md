@@ -30,11 +30,13 @@ Make sure you have:
 2. Under *Connector for Salesforce*, click **Connections**.
 3. On the *Salesforce Connections* window, navigate to the Connectionyou want to configure and click **Configure.**
 
-   ![Salesforce Connections window with Configure button for a selected connection.](/cms_trial/assets/e3a89a00-b864-4740-a349-2f0dfb74403f.png)
+   Image — asset pipeline pending  
+   Salesforce Connections window with Configure button for a selected connection.
 4. On the*Connection Configuration* window, find the *Connection Settings* and enable the **Allow Automatic Pull** option.
 5. Make sure the **Allow Modification** option is enabled.
 
-   ![Connection Configuration](/cms_trial/assets/61693cd2-3bf5-4543-8cf3-6d631143a0bc.png)
+   Image — asset pipeline pending  
+   Connection Configuration
 
 ## Enable Automatic Pull for an association
 

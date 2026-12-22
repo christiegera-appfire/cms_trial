@@ -6,4 +6,5 @@ Here, you can set a preferred 4-hour BigPicture update time window. By setting t
 
 If the toggle is switched off, an update will occur after an hour of inactivity on the platform.
 
-![update-window.png](/cms_trial/assets/59bd86ac-a549-4e53-ba04-4c1ea141b3dc.png)
+Image — asset pipeline pending  
+update-window.png

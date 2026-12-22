@@ -6,7 +6,8 @@ The AI chatbot is designed to help you quickly find answers regarding BigPicture
 
 Click the AI assistant icon in the window's upper-right corner to open the AI assistant.
 
-![ai-assistent.png](/cms_trial/assets/5bb418ab-5c68-4f26-8716-89aa1fad1ead.png)
+Image — asset pipeline pending  
+ai-assistent.png
 
 Use the preloaded suggestions or type in your question. Then, you can also ask follow-up questions.
 

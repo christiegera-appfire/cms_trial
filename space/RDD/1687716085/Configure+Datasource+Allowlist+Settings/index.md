@@ -19,7 +19,8 @@ The Allowlist must be configured in the **Global Settings** section of Dashboard
 4. Navigate to Dashboard Hub's left sidebar and click **Global Settings.**
 5. Under **Datasource Restrictions,** you can choose **Allowlist**.
 
-   ![Dashboard Hub datasource allowlist settings page](/cms_trial/assets/ad852010-fe1f-40e1-8c42-757c5ad863f7.png)
+   Image — asset pipeline pending  
+   Dashboard Hub datasource allowlist settings page
 
 ### Restriction Type
 

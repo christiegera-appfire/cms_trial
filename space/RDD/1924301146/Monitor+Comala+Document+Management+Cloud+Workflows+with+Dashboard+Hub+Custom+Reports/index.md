@@ -38,7 +38,8 @@ This chart provides a visual breakdown of pages by Workflow State, offering a qu
 
 CQL:`cw_state`
 
-![An example of a document stats report showing pages by Workflow state.](/cms_trial/assets/70bed254-bd6d-4020-a649-306acecd5ea1.png)
+Image — asset pipeline pending  
+An example of a document stats report showing pages by Workflow state.
 
 ### Pending approvals in Confluence
 
@@ -46,7 +47,8 @@ This dashboard provides a clear view of all Confluence pages with active approva
 
 CQL: `cw_approver = currentUser()`
 
-![An example of a pending approvals dashboard.](/cms_trial/assets/04ac4622-cf9e-4ed6-aec1-3d633249ad4b.png)
+Image — asset pipeline pending  
+An example of a pending approvals dashboard.
 
 ### Upcoming expiring pages
 
@@ -54,7 +56,8 @@ This table helps identify Confluence pages that are set to expire within the nex
 
 CQL: `cw_expires < now("4w")`
 
-![An example of an expiring pages table.](/cms_trial/assets/34050c5e-a045-4a22-a7ad-95ce4f5be986.png)
+Image — asset pipeline pending  
+An example of an expiring pages table.
 
 ### Draft pages per space
 
@@ -62,7 +65,8 @@ This 1D pivot table displays the number of pages in the Draft state for each spa
 
 CQL**:** `cw_state IN ("Draft")`
 
-![An example of a table showing draft pages by space.](/cms_trial/assets/884f579a-2b06-428d-9ad5-2af7ea56cb93.png)
+Image — asset pipeline pending  
+An example of a table showing draft pages by space.
 
 ## Set up
 

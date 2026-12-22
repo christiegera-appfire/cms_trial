@@ -2,9 +2,9 @@
 
 **Release date**: December 3, 2026
 
-Our team is thrilled to introduce the latest release of 7pace Timetracker for Jira.
+Our team is thrilled to announce the latest release of 7pace Timetracker for Jira.
 
-## Improvements
+## New features
 
 ### Suggestions when logging for others
 

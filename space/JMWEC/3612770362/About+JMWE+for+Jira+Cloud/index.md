@@ -1,6 +1,7 @@
 # About JMWE for Jira Cloud
 
-![contentId-3612770362](/cms_trial/assets/38e33742-878b-43c1-be6b-6fd703ef0a27.png)
+Image — asset pipeline pending  
+contentId-3612770362
 
 Manage and optimize Jira Workflows effortlessly using **JMWE for Jira Cloud**, a no-code app that delivers *unlimited automation* *executions*, irrespective of your Jira plan.
 

@@ -17,7 +17,8 @@ You can find column views in the modules and features that support a tree data s
 - App widget
 - WBS widget
 
-![Screenshot of the column view in the Scope module.](/cms_trial/assets/1f8919a3-7a93-420a-8214-5edbb4d59bf0.png)
+Image — asset pipeline pending  
+Screenshot of the column view in the Scope module.
 
 ## Source of data in column views
 
@@ -31,10 +32,12 @@ Only Jira/App Admins and Box Editors can configure and save column views.
 
 Column views for the Overview, Scope, and Gantt modules can be configured on the individual box and the box type [configuration pages](/cms_trial/space/SPM/1918503715/Manage+column+views/).
 
-![Screenshot of the Column views page in the box configuration. ](/cms_trial/assets/b101f017-e635-463f-8a2f-a7c512b991bb.png)
+Image — asset pipeline pending  
+Screenshot of the Column views page in the box configuration.
 
 ### Module, gadget, and widget pages
 
 You can also [customize the column view](/cms_trial/space/SPM/1918504788/Customize+column+views/) directly on the view while in the selected module, gadget, or widget. Save your changes as a new view so you can switch to it again when you need it. Note that you cannot save changes in the column view in the Board module, Risks module, and Gantt gadget.
 
-![Screenshot of the saved column views in the Scope module.](/cms_trial/assets/a43ae192-bec4-4586-90e3-71f2ff05a739.png)
+Image — asset pipeline pending  
+Screenshot of the saved column views in the Scope module.

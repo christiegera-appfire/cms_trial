@@ -59,7 +59,8 @@ Follow the steps above to add a custom field to your Jira instance, then follow 
 
 You are viewing the documentation for **Jira Cloud**.
 
-![Transition Count Screen](/cms_trial/assets/6ed461c2-36fd-4a0a-a785-da5c20482175.png)
+Image — asset pipeline pending  
+Transition Count Screen
 
 ## Edit a custom field
 

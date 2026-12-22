@@ -9,7 +9,8 @@ Here are some benefits of using priority planning poker:
 - Highlights outside opinions to guide the discussion in the right direction.
 - Brings fun and gamifies the prioritization meetings.
 
-![Example Priority Poker session.](/cms_trial/assets/2369257a-ad4b-4507-b243-fbfe0457d1bd.png)
+Image — asset pipeline pending  
+Example Priority Poker session.
 
 ## How to play priority planning poker
 
@@ -44,7 +45,8 @@ Everyone with Administer Foxly permission can create a poker session. When you c
 
 To create a new priority planning poker game, access Foxly by clicking the *Priorities* tab in the Project menu.
 
-![Foxly Priorities window with the Priority poker tab indicated.](/cms_trial/assets/26c9191d-38b8-42dc-824b-43c077f6f15a.png)
+Image — asset pipeline pending  
+Foxly Priorities window with the Priority poker tab indicated.
 
 1. Click **Priority poker** in the top right.
 2. Give your poker session a name.
@@ -55,7 +57,8 @@ To create a new priority planning poker game, access Foxly by clicking the *Prio
 4. Click **Next: Select metrics**,and select the metrics you want to prioritize in the session.
 5. Click **Select issues***.*
 
-![Create new Priority poker game screen with the Real-time poker option selected.](/cms_trial/assets/b866f374-16de-4ff8-a33b-21bdae4e92db.png)
+Image — asset pipeline pending  
+Create new Priority poker game screen with the Real-time poker option selected.
 
 4. Select the checkbox of the issues you want to prioritize; use filters to find the issues you need.
 
@@ -63,7 +66,8 @@ To create a new priority planning poker game, access Foxly by clicking the *Prio
 
 You’ve created a new poker game. Invite other players to the game using the link, and once you’re ready, click **Start the session**to begin voting. New players can join even after the session has already started and participate in the voting process.
 
-![Priority poker session with the issues being selected.](/cms_trial/assets/8b0692fa-9221-4cc2-914b-f544b27823a9.png)
+Image — asset pipeline pending  
+Priority poker session with the issues being selected.
 
 ## How to select the issues for prioritization
 
@@ -86,13 +90,15 @@ Then, everyone is taken to the *Results* screen to view the average votes for ea
 
 Once results are revealed, no one can vote on the issue again.
 
-![Foxly - Backlog Prioritization for Jira voting results screen showing participant votes and the View results button.](/cms_trial/assets/77c3051c-c28c-4d00-8ac2-79cee5cfc767.png)
+Image — asset pipeline pending  
+Foxly - Backlog Prioritization for Jira voting results screen showing participant votes and the View results button.
 
 ## How to accept the voting result
 
 The session admin can accept the vote by clicking **Accept results** at the bottom of the *Results* page. Once the result is accepted, the average vote is stored as the final value for that metric, and the issue priority score is recalculated accordingly.
 
-![Results page in Foxly displaying average vote graph, vote distribution, and Accept results button.](/cms_trial/assets/d6373258-a7ea-4cd6-afde-2158ebc31664.png)
+Image — asset pipeline pending  
+Results page in Foxly displaying average vote graph, vote distribution, and Accept results button.
 
 The *Results* screen then closes, and all players are presented with the next issue to prioritize.
 
@@ -106,7 +112,8 @@ If the team is dissatisfied with the results, the session admin can then retake 
 2. All players are taken back to the *Voting* screen for this issue to submit their votes.
 3. The session admin clicks **View results** to see the new results.
 
-![Foxly results page showing the Retake the vote button for session admin to restart voting.](/cms_trial/assets/ef59ec4b-7de0-424c-b8b7-6abc15116c55.png)
+Image — asset pipeline pending  
+Foxly results page showing the Retake the vote button for session admin to restart voting.
 
 ## What to do when the priority poker game finishes
 

@@ -18,7 +18,8 @@ With timebox schedules, you can:
 - Apply schedules to multiple boxes.
 - Ensure the same timebox structure across multiple projects, with a single place to manage those timeboxes.
 
-![contentId-1989116520](/cms_trial/assets/7ef28107-f51d-494b-a097-93e108e95a5c.png)
+Image — asset pipeline pending  
+contentId-1989116520
 
 Additionally, for each timebox schedule, you can perform the following actions:
 
@@ -27,7 +28,8 @@ Additionally, for each timebox schedule, you can perform the following actions:
 - Add or remove global teams
 - Remove boxes associated with the selected TS
 
-![contentId-1989116520](/cms_trial/assets/e7bf34c6-6dda-407a-96d9-b187d0089775.png)
+Image — asset pipeline pending  
+contentId-1989116520
 
 ## 7pace Timetracker for Jira integration
 
@@ -37,7 +39,8 @@ Add 7pace Timetracker columns to break down logged time by person or category (e
 
 See more on the [7pace Timetracker for Jira integration](/cms_trial/space/SPM/1961656332/7pace+Timetracker+for+Jira+integration/) page.
 
-![image-20250415-065936.png](/cms_trial/assets/dfd967cd-a57a-4ef3-b506-9bd91699a1eb.png)
+Image — asset pipeline pending  
+image-20250415-065936.png
 
 ## New swimlane filters in the Resources module
 
@@ -53,7 +56,8 @@ In addition, you can **Hide unassigned swimlanes** and **Hide swimlanes with no 
 
 To learn more, see the [Swimlane filters (Resources module)](/cms_trial/space/SPM/1989083455/Swimlane+filters+(Resources+module)/) page.
 
-![Filter individuals swimlane in the resources module.](/cms_trial/assets/72c3d835-05ed-4e37-81fd-e276386d48ab.mp4)
+Image — asset pipeline pending  
+Filter individuals swimlane in the resources module.
 
 ## Enhancements
 
@@ -69,7 +73,8 @@ You can filter the result by empty value for the following fields:
 
 To learn more, see the [Custom filters](/cms_trial/space/SPM/1918504733/Custom+filters/) page.
 
-![image-20250417-074718.png](/cms_trial/assets/892234ec-7ee4-49ad-b0f3-6efc755ef2a4.png)
+Image — asset pipeline pending  
+image-20250417-074718.png
 
 ---
 

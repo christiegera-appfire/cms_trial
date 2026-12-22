@@ -6,7 +6,8 @@ The data displayed in the gadgets can be used outside Dashboard Hub to create re
 
 To export a gadget, click the **Download** icon, then select one of the export options: **Export to CSV**, **Export to XLSX**, or **Export to PNG**.
 
-![Dashboard Hub export options](/cms_trial/assets/a7cd0f17-6b83-4e0a-8601-57fca335657c.jpg)
+Image — asset pipeline pending  
+Dashboard Hub export options
 
 This functionality is also available for users who have access to an externally shared dashboard (see [Share a dashboard with a public link](/cms_trial/space/RDD/146310576/Share+a+dashboard+with+a+public+link/)).
 
@@ -14,7 +15,8 @@ This functionality is also available for users who have access to an externally 
 
 It doesn’t really matter the source of the data, either from Bitbucket (see [How to export data from Bitbucket to CSV or XLSX](/cms_trial/space/RDD/146310599/How+to+export+data+from+Bitbucket+to+CSV+or+XLSX/)), Jira Service Management or any other product.
 
-![Dashboard Hub export open pull requests](/cms_trial/assets/739c46d4-d31b-4254-acd2-f4368981a1ec.png)
+Image — asset pipeline pending  
+Dashboard Hub export open pull requests
 
 ## Formats: CSV, XLSX and PNG
 
@@ -30,11 +32,13 @@ It doesn’t really matter the source of the data, either from Bitbucket (see [H
 
 **XLSX** is a Microsoft Open XML format for spreadsheets. This format is widely accepted by spreadsheet products like OpenOffice, LibreOffice, Google Sheets, etc.
 
-![Dashboard Hub export to XLSX open pull requests](/cms_trial/assets/6c4a402d-dfc8-4bfd-a0c3-b82332a02c45.jpg)
+Image — asset pipeline pending  
+Dashboard Hub export to XLSX open pull requests
 
 PNG **Portable Network Graphics** is a graphics format that supports lossless data compression (a W3C recommendation).
 
-![Dashboard Hub image export](/cms_trial/assets/191fcd38-6ee8-442d-ac87-8d33da5c9466.jpg)
+Image — asset pipeline pending  
+Dashboard Hub image export
 
 ## Gadgets that allow data export
 

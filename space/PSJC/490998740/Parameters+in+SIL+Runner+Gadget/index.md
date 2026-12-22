@@ -11,7 +11,8 @@ If no parameter script is given, the user will be able to add simple input field
 
 ## Example
 
-![Power Scripts for Jira Cloud gadget settings display](/cms_trial/assets/2d30d742-8e58-4e47-8b30-3ae85896e32a.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud gadget settings display
 
 The execution script is the script that will be executed. If there are any parameters declared in the parameter script, their values will be received and interpreted here. In order to get the values of the parameters, use the [parameter retrieval functions](/cms_trial/space/PSJC/434507485/Parameter+Retrieval+Functions/).
 
@@ -49,10 +50,12 @@ gadget_createCheckboxGroup("Rockets", {"A big one", "A lot of small ones"}, "", 
 
 The parameters can be set to default values, which can be edited before running the execution script. Using the scripts above, the SIL™ Runner Gadget will look like this:
 
-![Power Scripts for Jira Cloud getting started interface](/cms_trial/assets/f60ba18b-f52d-4dba-94c1-d76986d5654a.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud getting started interface
 
 The execution of the script above produces the following output:
 
-![Power Scripts for Jira Cloud SIL Manager menus overview](/cms_trial/assets/1b2554c7-a808-4044-b747-d9474d529200.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL Manager menus overview
 
 **See More**

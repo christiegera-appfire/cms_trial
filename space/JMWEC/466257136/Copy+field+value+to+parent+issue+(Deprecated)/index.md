@@ -39,7 +39,8 @@ A workflow post-function that copies the value(s) of a selected field to the sam
 5. Select `Copy field value to parent issue` from the list of post-functions.
 6. Click on `Add` to add the post-function on the transition.
 
-   ![JMWE for Jira Cloud workflow transition function for setting parent issue field values](/cms_trial/assets/08b3aec9-966f-4f5c-9f8a-63c62f5bbb1b.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud workflow transition function for setting parent issue field values
 7. Select the field from the `Field` drop-down.
 8. Select the destination field from the `Destination field` drop-down. See below for information on this option.
 9. After adding, move the post-function to the appropriate position according to [Placing post-functions in a transition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Adding%20post%20functions%20to%20transitions&linkCreation=true&fromPageId=466257136) document.

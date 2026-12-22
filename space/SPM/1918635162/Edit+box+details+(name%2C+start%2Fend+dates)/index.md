@@ -12,7 +12,8 @@ The box **Edit** option lets you change the following box details:
 
 Each detail field is required—you will not be able to **Save** your changes if the box name or start/end dates are empty.
 
-![Edit box details screen.](/cms_trial/assets/742d8bd1-c077-4f32-b8d4-ed297bdaa88d.png)
+Image — asset pipeline pending  
+Edit box details screen.
 
 ## Permissions
 
@@ -42,7 +43,8 @@ The interactive presentation below walks you through the box editing in all Over
 
 1. Select **Edit** from the dropdown.
 
-![Prompting options menu in the Overview module, hierarchy mode.](/cms_trial/assets/463489f2-f383-4d60-b7ce-8800ed0914c0.png)
+Image — asset pipeline pending  
+Prompting options menu in the Overview module, hierarchy mode.
 
 1. On the **Edit details** screen, change the box details.
 2. **Save** to finish the process.
@@ -56,7 +58,8 @@ The interactive presentation below walks you through the box editing in all Over
 
 1. Select **Edit** from the dropdown.
 
-![Prompting options menu in the Overview module, timeline mode.](/cms_trial/assets/54ef9b3f-65aa-4b78-849a-81a539b57e85.png)
+Image — asset pipeline pending  
+Prompting options menu in the Overview module, timeline mode.
 
 1. On the **Edit details** screen, change the box details.
 2. **Save** to finish the process.
@@ -68,7 +71,8 @@ The interactive presentation below walks you through the box editing in all Over
 
 - Alternatively: Click **More actions** (**…**) at the bottom of the box card.
 
-![Prompting options menu in the Overview module, kanban board mode.](/cms_trial/assets/58eb44d3-ab16-4ce7-814d-d36a44754953.png)
+Image — asset pipeline pending  
+Prompting options menu in the Overview module, kanban board mode.
 
 ### Edit box details inline
 
@@ -78,7 +82,8 @@ You can inline edit the box name and its period (start and end dates) directly i
 - Click the box **Start date** field and select a new date from the date picker.
 - Click the box **End date** field and select a new date from the date picker.
 
-![Inline editing box details. On the screen, a date picker is shown.](/cms_trial/assets/e0e2f564-bed5-4b9c-a6bc-76599b96769f.png)
+Image — asset pipeline pending  
+Inline editing box details. On the screen, a date picker is shown.
 
 ## Edit box details on the box configuration page
 
@@ -100,7 +105,8 @@ or
 
 1. On the **General** > **Basic** page, rename the box and edit its period.
 
-![Box configuration page, general settings.](/cms_trial/assets/f7c134ae-b5fc-45d1-817e-2da2a54597a0.png)
+Image — asset pipeline pending  
+Box configuration page, general settings.
 
 ## Validate box period change
 
@@ -110,7 +116,8 @@ Changes in the box start/end date(s) trigger a validation check. The box’s dur
 
 Sequentiality settings affect box types on the same level.
 
-![Box type configuration page, advanced settings.](/cms_trial/assets/2aee4132-40aa-49c8-b530-de103cc6b4f2.png)
+Image — asset pipeline pending  
+Box type configuration page, advanced settings.
 
 - **Overlapping allowed** - periods set for boxes of the same type can overlap. The rule applies to the same-level boxes in the [box hierarchy](/cms_trial/space/SPM/1918535907/Box+hierarchy/).
 - **Sequential** - periods set for boxes of the same type cannot overlap. The rule applies to the same-level boxes in the box hierarchy.
@@ -119,7 +126,8 @@ Sequentiality settings affect box types on the same level.
 - Boxes in the **Manual** and **auto top-down** modes can have their period sequential or overlapping. If they are set to **Sequential**, the same-level sequential boxes cannot overlap.
 - This validation check is also triggered when you [create a new](/cms_trial/space/SPM/1918406376/Create+box/) box whose start/end dates could conflict with the period of other boxes.
 
-![Overview module, validation error](/cms_trial/assets/396c9991-8396-47f1-9021-33d05ff6ee34.png)
+Image — asset pipeline pending  
+Overview module, validation error
 
 ### [Period mode](/cms_trial/space/SPM/1918669073/Period+mode+and+sequentiality/)
 
@@ -157,20 +165,23 @@ Effects of the parent box period mode on a child box period are outlined in the 
 
 - Closed boxes cannot be edited. The box configuration page cannot be accessed, either.
 
-![Closed box. The Configure and Edit options are grayed out.](/cms_trial/assets/a93b32c2-e6b4-406e-b295-2ce3a21b8af0.png)
+Image — asset pipeline pending  
+Closed box. The Configure and Edit options are grayed out.
 
 ### Home box
 
 - Scheduling settings are not available for the Home (root) box. But you can rename it.
 
-![Home box basic settings. The start and end date fields are grayed out.](/cms_trial/assets/365df091-f4a4-4c62-a175-78640d6265ac.png)
+Image — asset pipeline pending  
+Home box basic settings. The start and end date fields are grayed out.
 
 The start/end dates of the Home (root) box cannot be changed. That is because they are based on the duration of the boxes in the box hierarchy:
 
 - start date = the earliest start date of a child box
 - end date = the latest end date of a child box
 
-![Home box period based on the children boxes.](/cms_trial/assets/d7450ebe-30cd-48a8-8af5-a5ce6c18711e.png)
+Image — asset pipeline pending  
+Home box period based on the children boxes.
 
 ## Edit box details (new navigation)
 
@@ -184,7 +195,8 @@ The box **Edit** option lets you change the following box details:
 
 Each detail field is required—you will not be able to **Save** your changes if the box name or start/end dates are empty.
 
-![Edit box details screen.](/cms_trial/assets/742d8bd1-c077-4f32-b8d4-ed297bdaa88d.png)
+Image — asset pipeline pending  
+Edit box details screen.
 
 ## Permissions
 
@@ -214,7 +226,8 @@ The interactive presentation below walks you through the box editing in all Over
 
 1. Select **Edit** from the dropdown.
 
-![Prompting options menu in the Overview module, hierarchy mode.](/cms_trial/assets/d06c4162-033e-458e-8a78-7ff0ec6a067c.png)
+Image — asset pipeline pending  
+Prompting options menu in the Overview module, hierarchy mode.
 
 1. On the **Edit details** screen, change the box details.
 2. **Save** to finish the process.
@@ -228,7 +241,8 @@ The interactive presentation below walks you through the box editing in all Over
 
 1. Select **Edit** from the dropdown.
 
-![Prompting options menu in the Overview module, timeline mode.](/cms_trial/assets/83c1beff-dc74-4cb8-a508-875af54eca69.png)
+Image — asset pipeline pending  
+Prompting options menu in the Overview module, timeline mode.
 
 1. On the **Edit details** screen, change the box details.
 2. **Save** to finish the process.
@@ -240,7 +254,8 @@ The interactive presentation below walks you through the box editing in all Over
 
 - Alternatively: Click **More actions** (**…**) at the bottom of the box card.
 
-![Prompting options menu in the Overview module, kanban board mode.](/cms_trial/assets/181f2108-bb5f-4cc6-9245-4945ab194f53.png)
+Image — asset pipeline pending  
+Prompting options menu in the Overview module, kanban board mode.
 
 ### Edit box details inline
 
@@ -250,7 +265,8 @@ You can inline edit the box name and its period (start and end dates) directly i
 - Click the box **Start date** field and select a new date from the date picker.
 - Click the box **End date** field and select a new date from the date picker.
 
-![Date picker prompted in the End Date column.](/cms_trial/assets/b8dd8438-1e4b-4acf-86b1-9742d6503804.png)
+Image — asset pipeline pending  
+Date picker prompted in the End Date column.
 
 ## Edit box details on the box configuration page
 
@@ -272,7 +288,8 @@ or
 
 1. On the **General** > **Basic** page, rename the box and edit its period.
 
-![Box configuration page, general settings.](/cms_trial/assets/f7c134ae-b5fc-45d1-817e-2da2a54597a0.png)
+Image — asset pipeline pending  
+Box configuration page, general settings.
 
 ## Validate the box period change
 
@@ -282,7 +299,8 @@ Changes in the box start/end date(s) trigger a validation check. The box’s dur
 
 [Sequentiality settings](/cms_trial/space/SPM/1918669073/Period+mode+and+sequentiality/) affect box types on the same level.
 
-![Box type configuration page, advanced settings.](/cms_trial/assets/6dea6d62-4df0-4851-88f9-d8afaa9dd50f.png)
+Image — asset pipeline pending  
+Box type configuration page, advanced settings.
 
 - **Overlapping allowed** - periods set for boxes of the same type can overlap. The rule applies to boxes at the same level in the [box hierarchy](/cms_trial/space/SPM/1918535907/Box+hierarchy/).
 - **Sequential** - periods set for boxes of the same type cannot overlap. The rule applies to boxes at the same level in the box hierarchy.
@@ -291,7 +309,8 @@ Changes in the box start/end date(s) trigger a validation check. The box’s dur
 - Boxes in the **Manual** and **auto top-down** modes can have their period sequential or overlapping. If they are set to **Sequential**, the same-level sequential boxes cannot overlap.
 - This validation check is also triggered when you [create a new](/cms_trial/space/SPM/1918406376/Create+box/) box whose start/end dates could conflict with the period of other boxes.
 
-![Overview module, validation error](/cms_trial/assets/396c9991-8396-47f1-9021-33d05ff6ee34.png)
+Image — asset pipeline pending  
+Overview module, validation error
 
 ### Period mode
 
@@ -329,7 +348,8 @@ The effects of the parent box period mode on the child box period are outlined i
 
 - [Closed boxes](/cms_trial/space/SPM/1918829911/Box+lifecycle/) cannot be edited. The box configuration page cannot be accessed, either.
 
-![Closed box. The Configure and Edit options are grayed out.](/cms_trial/assets/a93b32c2-e6b4-406e-b295-2ce3a21b8af0.png)
+Image — asset pipeline pending  
+Closed box. The Configure and Edit options are grayed out.
 
 ### Home box
 

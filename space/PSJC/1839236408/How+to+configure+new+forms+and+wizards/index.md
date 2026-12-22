@@ -27,7 +27,8 @@ There is a limitation of one form configuration per project-issue type combinati
    2. **Description** (optional): Provide a short description about the new form.
    3. Leave the **Buttons** toggle turned off as illustrated in the screenshot below:
 
-      ![single-form-config.png](/cms_trial/assets/3991c2ff-6f60-4b6c-b08d-96c39617aefd.png)
+      Image — asset pipeline pending  
+      single-form-config.png
    4. Select the Jira projects where this form should appear.
    5. Select the Issue types where this form should appear.
    6. Select which side of the issue screen the form should appear on: the right or left column.
@@ -35,7 +36,8 @@ There is a limitation of one form configuration per project-issue type combinati
    The form appears on the *Forms and Wizards*configuration page*.*
 7. To add the scripts for your form, click the **Edit scripts and steps** icon in the *Operations* column.
 
-![single-form-entry.png](/cms_trial/assets/ca28c886-bcfd-495a-86d4-e4b8168c9a88.png)
+Image — asset pipeline pending  
+single-form-entry.png
 
 This opens the Form configuration page—a specialized version of the SIL Editor where you'll modify the three configuration scripts needed to define your form's behavior and appearance.
 
@@ -43,12 +45,14 @@ This opens the Form configuration page—a specialized version of the SIL Editor
 - The [Screen script](/cms_trial/space/PSJC/1839235307/The+Screen+script/) determines what is displayed on the form.
 - The [Action script](/cms_trial/space/PSJC/1839235954/The+Action+script/) determines what happens when the form is executed.
 
-![form-scripts-config.png](/cms_trial/assets/014e93df-1a4c-4e1f-80d6-368f87c10f60.png)
+Image — asset pipeline pending  
+form-scripts-config.png
 
 1. Modify each script and save the changes you made.  
    Once configured, the script files' color changes to green.
 
-   ![form-config-save-icon.png](/cms_trial/assets/c7c2a50c-f981-452b-b596-ec2a2369c907.png)
+   Image — asset pipeline pending  
+   form-config-save-icon.png
 2. When ready, click **Back** to return to the *Forms and Wizards* page.
 
 For detailed information about each script, see the [Forms and Wizards configuration scripts](/cms_trial/space/PSJC/1843396621/Forms+and+wizards+configuration+scripts/) section.
@@ -64,13 +68,15 @@ You configure a wizard by adding one or more steps to a single form. In the Jira
 3. If you don’t have a configured form, complete the steps in the [How to configure a single form](/cms_trial/space/PSJC/1839236408/How+to+configure+new+forms+and+wizards/) procedure.
 4. In the *Operations*column of the form’s listing, click the **Edit scripts and steps** icon.
 
-   ![form-listing-edit-icon.png](/cms_trial/assets/19954848-3265-4bde-903f-dd99208f1be1.png)
+   Image — asset pipeline pending  
+   form-listing-edit-icon.png
 5. To add a new step, click the plus sign icon.  
    A new set of scripts appears for the new step.
 6. Configure each script type by clicking the **Save** button after modifying each script.
 7. To add another step, click the plus sign icon again and configure the three script types for the step.
 
-   ![wizard-config-add-step.png](/cms_trial/assets/acf786e6-6238-439c-b071-057c07927e58.png)
+   Image — asset pipeline pending  
+   wizard-config-add-step.png
 
    You can add as many steps as you need for your wizard, and you can also share values between wizard screens.
 
@@ -98,17 +104,20 @@ The button-based approach works by creating an initial container form with butto
    2. **Description** (optional): Provide a short description about the new form.
    3. Turn the **Buttons** toggle on as illustrated in the screenshot below:
 
-      ![form-config-enable-buttons.png](/cms_trial/assets/1075f2a0-0488-4b75-af0d-43edf9641c64.png)
+      Image — asset pipeline pending  
+      form-config-enable-buttons.png
    4. Select the Jira projects where this form should appear.
    5. Select the Issue types where this form should appear.
    6. Select which side of the issue screen the form should appear on: the right or left column.
 4. Click **Save**.  
    The form appears on the *Forms and Wizards*configuration page*.* As shown in the screenshot below, the buttons are enabled for this form:
 
-   ![form-listing-buttons-enabled.png](/cms_trial/assets/f621c856-0521-41a3-bcb8-5a5dc4580f17.png)
+   Image — asset pipeline pending  
+   form-listing-buttons-enabled.png
 5. To configure the buttons for your form, click the **Edit scripts and steps** icon in the *Operations* column. This opens the *Buttons*page where you add and manage the buttons' configurations.
 
-   ![PSJC-forms-buttons.png](/cms_trial/assets/976504a5-8d59-4098-b7fe-2e6447271ba9.png)
+   Image — asset pipeline pending  
+   PSJC-forms-buttons.png
 6. Click **Add button**.
 7. Provide a name for the new button and save it. Optionally, you can provide a description.
 8. To configure the new button:
@@ -124,7 +133,8 @@ Each button's visibility (enabled, disabled, or hidden) is controlled by its own
 3. Repeat steps 6 - 8 to add as many buttons as you need. Each button requires its own complete configuration with Condition, Screen, and Action scripts.
 4. To change the order in which the buttons appear in the Jira issue, use the arrows in the *Order* column.
 
-   ![config-buttons-order.png](/cms_trial/assets/b453dcba-89a8-42a9-b5eb-82fbf321265b.png)
+   Image — asset pipeline pending  
+   config-buttons-order.png
 5. When ready with all button configurations, click **Back** to return to the *Forms and Wizards* page.
 
 ---
@@ -135,6 +145,6 @@ Based on your configuration's **Display mode** setting, your forms, wizards, a
 
 | **Implementation** | **Example** |
 | --- | --- |
-| Right column single-form | - To display the form contents, click the **Power Scripts - Power Actions** link as shown in the screenshot below: right-column-config-menu.png The form opens to display the available actions:  right-column-config-form.png |
-| Right-column wizard | - A wizard configured to appear in the right-side panel of the Jira issue opens the same way as a single-form: right-column-wizard-step1.png - Once the form is open, follow the wizard’s prompts to complete the action. |
-| Left-side buttons configuration | - To display the contents of a form in the left-side panel (main body) of the Jira issue, click **Apps** icon, then select the **Power Scripts - Actions Panel** option:  left-side-config-menu.png The form opens to display the available actions. In this case, it reveals a set of buttons, each one leading to another form or wizard. left-side-config-buttons.png |
+| Right column single-form | - To display the form contents, click the **Power Scripts - Power Actions** link as shown in the screenshot below:  Image — asset pipeline pending right-column-config-menu.png  The form opens to display the available actions:   Image — asset pipeline pending right-column-config-form.png |
+| Right-column wizard | - A wizard configured to appear in the right-side panel of the Jira issue opens the same way as a single-form:  Image — asset pipeline pending right-column-wizard-step1.png - Once the form is open, follow the wizard’s prompts to complete the action. |
+| Left-side buttons configuration | - To display the contents of a form in the left-side panel (main body) of the Jira issue, click **Apps** icon, then select the **Power Scripts - Actions Panel** option:   Image — asset pipeline pending left-side-config-menu.png  The form opens to display the available actions. In this case, it reveals a set of buttons, each one leading to another form or wizard.  Image — asset pipeline pending left-side-config-buttons.png |

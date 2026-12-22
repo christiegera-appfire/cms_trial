@@ -4,7 +4,8 @@
 
 Dashboard Hub’s **Assets Custom Charts** gadget lets you create customized charts, pivot tables, and tables using data from [Atlassian Assets](https://www.atlassian.com/platform/platform-apps/assets) (CMDB). Query your asset objects with Assets Query Language (AQL), then aggregate and visualize the results, for example, chart laptop counts by service status, track software license expiry dates by vendor, or compare asset status distributions across office locations.
 
-![Asset Custom Charts showing assets per status in a pie chart and table view.](/cms_trial/assets/f175aead-5195-4bf9-96ab-dab8f72f7cae.jpg)
+Image — asset pipeline pending  
+Asset Custom Charts showing assets per status in a pie chart and table view.
 
 Knowledge of AQL is required to write your queries. For example, to retrieve software licenses expiring in the next 90 days, use
 
@@ -39,7 +40,8 @@ This section explains how to add and configure the gadget.
 6. **AQL query**: Enter an AQL query to define which Assets objects to include.
 7. **View type**: Select a view type to best visualize data. You can select any of the following visual formats to represent the resulting data of the AQL query: table, pivot table, pie chart, bar chart, line chart, and area chart.
 
-   ![Asset Custom Charts configuration options.](/cms_trial/assets/50cba73f-cedd-4ef8-ba00-2d0d8c6032e6.png)
+   Image — asset pipeline pending  
+   Asset Custom Charts configuration options.
 8. (Optional) Depending on the view type you select, choose how to group the data. See the options in the next section for more information.
 9. A preview of the chart displays in the configuration page. When you are ready, click **Add** to save the configuration and add the gadget to your dashboard.
 
@@ -51,7 +53,8 @@ You can resize or reposition any gadget in a dashboard to prioritize specific da
 
 Display the results of your AQL query as a table with selectable columns.
 
-![Assets Custom Charts showing a table view.](/cms_trial/assets/3070f1f7-dde8-4eaa-8d83-cb250ba0ae85.jpg)
+Image — asset pipeline pending  
+Assets Custom Charts showing a table view.
 
 **Example:** List all active services and their key details.
 
@@ -63,7 +66,8 @@ Or
 
 `objectType in ("Software Services", "Applications", "Business services", "Capabilities")`
 
-![Example of the Services schema tree in Assets.](/cms_trial/assets/4d994263-ba82-4013-b96c-4b097226ad38.jpg)
+Image — asset pipeline pending  
+Example of the Services schema tree in Assets.
 
 If you select a table view type, there are additional options to consider:
 
@@ -100,7 +104,8 @@ You can select a specific attribute or field to act as the basis for organizing 
 
 **Example**: Count hardware assets by customer. The resulting table shows one row per customer with the total count of assets in each.
 
-![An assets custom chart showing a 1D table for assets per customer.](/cms_trial/assets/55ee0aab-76fd-4263-b2af-f8434a657c9f.jpg)
+Image — asset pipeline pending  
+An assets custom chart showing a 1D table for assets per customer.
 
 1D pivot table options:
 
@@ -114,7 +119,8 @@ The 2D Pivot Table view introduces a second dimension (2D) to expand on the capa
 
 **Example**: Cross-tabulate asset statuses by location. The resulting table shows asset statuses as rows, office locations as columns, and the count of assets at each intersection.
 
-![The Asset Custom Charts gadget showing a 2D pivot table for the status of assets per location.](/cms_trial/assets/f403dc8c-bc05-4433-a036-ce4deb499098.jpg)
+Image — asset pipeline pending  
+The Asset Custom Charts gadget showing a 2D pivot table for the status of assets per location.
 
 2D pivot table options:
 
@@ -146,13 +152,15 @@ A line chart represents the results of your AQL query as a series of data points
 
 This is a line chart with multiple lines, which is useful to comparing time-series data or trends. **Example**: Compare asset creation trends across the different service statuses.
 
-![The Assets Custom Chart showing a multi-line chart for crated objects by status.](/cms_trial/assets/61603691-6c49-4916-acb2-2b5283f49d0d.jpg)
+Image — asset pipeline pending  
+The Assets Custom Chart showing a multi-line chart for crated objects by status.
 
 ### Tile chart
 
 This visual representation presents the information in a set of tiles for a dashboard-style overview. You can display the result of your AQL and apply aggregations to show total asset counts by status at a glance.
 
-![Asset Custom Charts gadget showing a tile chart for service status by location.](/cms_trial/assets/58ba659a-c4ec-49e4-8f1a-2ad7ba654da9.jpg)
+Image — asset pipeline pending  
+Asset Custom Charts gadget showing a tile chart for service status by location.
 
 ### Bar chart
 
@@ -164,7 +172,8 @@ A bar chart represents the results of your AQL query as a series of rectangular 
 We can perform more complex comparisons of the information returned by our AQL query with specific grouping.  
 **Example**: Compare asset types across departments.
 
-![Asset Custom Charts gadget showing a bar chart for assets types across departments.](/cms_trial/assets/c3aae7cd-0fbc-40f3-9974-3f981c48b191.png)
+Image — asset pipeline pending  
+Asset Custom Charts gadget showing a bar chart for assets types across departments.
 
 ### Stacked bar chart
 
@@ -172,21 +181,24 @@ Similar to the **Grouped bar chart**, but the combined results of the groups are
 
 If you need to display the number of assets created per customer and service status, you could use a normalized stacked bar chart, grouped by customer and service status:
 
-![Stacked bar chart showing assets created per customer and status.](/cms_trial/assets/3b500ebd-bd6b-4b1a-ad72-c07e97ced995.jpg)
+Image — asset pipeline pending  
+Stacked bar chart showing assets created per customer and status.
 
 ### Pie chart
 
 A pie chart is a visualization of your data in a circular graph, where each slice indicates the quantity of the result of your AQL. When a pie chart has several sections or slices, it’s difficult to compare one with another. To resolve this, the pie chart includes a table showing the value of each slice and the % it represents.   
 **Example**: Each slice could represent an asset type (Laptops, Phones, Servers, Printers), or the internal tiers we use to split the assets. The accompanying table shows values and percentages.
 
-![Assets Custom Charts gadget showing a pie chart for assets per tier.](/cms_trial/assets/f3e5ad41-0f89-45b3-9a87-bc0b57a506d2.jpg)
+Image — asset pipeline pending  
+Assets Custom Charts gadget showing a pie chart for assets per tier.
 
 ### Multi pie chart
 
 This chart adds one more dimension to the pie chart, so users can compare sets of information within a single chart. Add a new field to group by to display the values in the second ring.   
 **Example**: To compare asset creation dates by status, the inner ring shows the creation month; the outer ring shows the status breakdown within each month.
 
-![Assets Custom Charts gadget showing a multi-pie chart for assets created by month.](/cms_trial/assets/b784784a-48c7-4f04-991e-d2db611755e4.jpg)
+Image — asset pipeline pending  
+Assets Custom Charts gadget showing a multi-pie chart for assets created by month.
 
 ### Area chart
 
@@ -197,7 +209,8 @@ An area chart is a visualization that represents the results of your AQL query a
 A stacked area chart is a variation of the area chart in which the areas are stacked rather than overlaid. Each stack represents a category or group, and its height indicates the group's total value. It's useful for showing each group's relative contribution to the total and for tracking changes in the total over time. However, stacked area charts might not be suitable for displaying negative values, as they can become difficult to read.   
 **Example**: Show cumulative asset intake by type over time. Each stacked layer represents an asset type, showing both individual and total intake trends.
 
-![Stacked area chart from the Assets Custom Charts gadget.](/cms_trial/assets/69770cc1-40c6-4d2d-9c56-19806c1555dc.png)
+Image — asset pipeline pending  
+Stacked area chart from the Assets Custom Charts gadget.
 
 ---
 
@@ -207,7 +220,8 @@ Extra settings let you customize the order and colors of the chart segments.
 
 To modify the chart’s appearance, click **Charts extra settings**.
 
-![The Charts extra settings shown in the gadget configuration.](/cms_trial/assets/3e1341f2-aeb0-444b-b460-b7ef3504b077.png)
+Image — asset pipeline pending  
+The Charts extra settings shown in the gadget configuration.
 
 ### Hide segments
 

@@ -18,13 +18,17 @@ To configure the features, navigate to the macro’s setup mode. Only users with
 2. Edit the Confluence page.
 3. Edit the Advanced Table Viewer macro to open the setup mode.
 
-![Advanced Tables Advanced Table Viewer macro edit screen](/cms_trial/assets/23396cb4-d722-4fc1-87cc-f6c793eba31d.jpg)
+Image — asset pipeline pending  
+Advanced Tables Advanced Table Viewer macro edit screen
 
 1. The macro setup mode opens in full-screen view.
 
    - The left panel displays a preview of the data imported from the data source.
    - The right panel displays the available feature configurations.
-   - To enable or disable a feature, click the specific icon.![Advanced Tables Advanced Table Viewer macro setup screen](/cms_trial/assets/44eaa434-916a-4d7c-929a-dd662ced93b4.jpg)
+   - To enable or disable a feature, click the specific icon.
+
+   Image — asset pipeline pending  
+   Advanced Tables Advanced Table Viewer macro setup screen
 2. The feature configurations are available at the table and column level. Refer to the Table and column properties section.
 
 To configure the Advanced Table Viewer macro for CSV and Excel data sources, refer to:
@@ -51,14 +55,16 @@ To configure the Advanced Table Viewer macro for CSV and Excel data sources, ref
 
 To edit the Data Source in the setup mode, click **Edit Data Source** on the right panel. The *Data Source* dialog opens. For more information, refer to [Advanced Table Viewer macro](/cms_trial/space/TBL/1531117698/Advanced+Table+Viewer+macro/).
 
-![Advanced Tables Edit Data Source screen in Advanced Table Viewer](/cms_trial/assets/207b50cc-3961-476c-833d-3b8192bc55c4.jpg)
+Image — asset pipeline pending  
+Advanced Tables Edit Data Source screen in Advanced Table Viewer
 
 [Unmapped macro: refined-tab — no content to fall back on]
 
 - The column features apply specifically to the configured table columns.
 - The macro offers **Rename heading,** **column calculation,** and **group calculation**. To set up the column properties for a specific column, click *Edit column* (▢ ).
 
-  ![Advanced Tables Column properties screen in Advanced Table Viewer](/cms_trial/assets/9f7e9d6f-fa8b-4a37-8a48-fa4d8f1c07b4.jpg)
+  Image — asset pipeline pending  
+  Advanced Tables Column properties screen in Advanced Table Viewer
 
 | **Column properties** | **Description** | **Default value** | **Read more…** |
 | --- | --- | --- | --- |

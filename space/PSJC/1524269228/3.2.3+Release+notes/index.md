@@ -1,6 +1,7 @@
 # 3.2.3 Release notes
 
-![Release Notes.png](/cms_trial/assets/1df658a4-c83e-4a6d-9b73-6f4c5bd17508.png)
+Image — asset pipeline pending  
+Release Notes.png
 
 **Release date**: December 2, 2024
 

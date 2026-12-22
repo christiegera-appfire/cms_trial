@@ -14,7 +14,8 @@ Our team is thrilled to announce the latest release of the Dashboard Hub family 
 
 [Catalog of Custom Reports templates](/cms_trial/space/RDD/1568374878/Custom+Reports+templates/)! Accelerate your first steps in Custom Reports with our new global catalog of templates, **curated and maintained by Appfire**. Quickly access ready-to-use examples, from general use cases like **chart creation**, to integrations with **popular products** like **GitHub**, specialized templates for **Atlassian apps** (Jira, Confluence, Compass, etc.), and templates tailored for other **Appfire apps**. Read more details about the different templates here: [Custom Reports templates](/cms_trial/space/RDD/1568374878/Custom+Reports+templates/).
 
-![Dashboard Hub Release Notes 9 May 2025 report preview](/cms_trial/assets/bb856778-1dcb-40c8-9b0f-fcfd17e58e9b.png)
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 9 May 2025 report preview
 
 We have also improve how we communicate the errors when creating custom reports. Thanks to all customers and partners for sending your feedback, please, keep contacting us 🤟
 
@@ -24,7 +25,8 @@ Monitor your workflow more effectively by tracking how frequently issues transit
 
 Read more details of this new gadget here: [Status Transition Count](/cms_trial/space/RDD/1930461204/Status+Transition+Count/)
 
-![Dashboard Hub Status transistion count 2](/cms_trial/assets/bbd013ed-adab-4ee2-9d7c-17c466bf61a9.png)
+Image — asset pipeline pending  
+Dashboard Hub Status transistion count 2
 
 ## New gadget: Issues Status Entry by Date
 
@@ -32,13 +34,15 @@ Gain deeper insights into your workflow by tracking how many issues enter specif
 
 Read more details of this new gadget here: [Work Items Entering Status by Date](/cms_trial/space/RDD/1914273796/Work+Items+Entering+Status+by+Date/)
 
-![Dashboard Hub issues entering status by date](/cms_trial/assets/f6ff5def-bc01-422c-b78a-300ca6d9a7fd.png)
+Image — asset pipeline pending  
+Dashboard Hub issues entering status by date
 
 ## Restrict Datasource Sharing
 
 We’ve added new settings to help admins enhance datasource privacy. When enabled, users won’t be able to grant permissions to others, making all datasources private and accessible only by their creators. [Learn more about datasource permissions](/cms_trial/space/RDD/1899429890/Manage+permissions+on+datasources/).
 
-![Dashboard Hub restrict datasource sharing](/cms_trial/assets/f50a4910-e73d-46e5-bd9c-38b6c88005f1.png)
+Image — asset pipeline pending  
+Dashboard Hub restrict datasource sharing
 
 ---
 

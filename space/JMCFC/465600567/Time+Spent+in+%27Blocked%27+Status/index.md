@@ -28,7 +28,8 @@ You are viewing the documentation for **Jira Cloud**.
 8. Configure the field (Figure 1, right). Set the **Status(es) to aggregate** pulldown menu to `Blocked` (or select the status that represents an issue that cannot progress due to external issues).
 9. Click **Save**.
 
-![Jira Misc Custom Fields (JMCF) Cloud time blocked field configuration](/cms_trial/assets/30ae9ab9-837a-4b06-ad32-0e1b74cf9eb0.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud time blocked field configuration
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -48,4 +49,5 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog](/cms_trial/assets/d1b63137-b3b8-42d6-9e6b-144a4d4af073.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog

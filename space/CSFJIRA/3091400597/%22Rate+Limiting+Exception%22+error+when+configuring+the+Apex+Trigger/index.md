@@ -27,7 +27,8 @@ Check the Salesforce rate limit that is currently configured with the following 
    ```
 5. Expand the **DailyAsyncApexExecutions** section to check how many remaining executions are available today.
 
-![Salesforce DailyAsyncApexExecutions section displaying remaining execution limits.](/cms_trial/assets/6cfbe65a-a231-49b7-ac85-32ee23a99c65.png)
+Image — asset pipeline pending  
+Salesforce DailyAsyncApexExecutions section displaying remaining execution limits.
 
 ## Cause
 

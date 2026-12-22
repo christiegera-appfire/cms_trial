@@ -8,7 +8,8 @@ This gadget allows you to perform math calculations on column values **from any 
 
 Note that the maximum number of issues that the monday.com Formula Card gadget allows is fixed to 2500.
 
-![Dashboard Hub formula cards monday](/cms_trial/assets/7de0f23b-29ef-4c47-a376-6c6cedf5c986.png)
+Image — asset pipeline pending  
+Dashboard Hub formula cards monday
 
 ## Create variables
 
@@ -16,7 +17,8 @@ Variables store values that can be referenced later in the formula. They are use
 
 You can create up to 5 variables, and **query any column from any board in any workspace**. In addition, you can filter the items by selecting multiple values of those columns, then, aggregate the result with different functions in your fields.
 
-![Dashboard Hub formula cards monday variables](/cms_trial/assets/cf3dfe9a-c0ef-4ea5-890b-142d272138b2.png)
+Image — asset pipeline pending  
+Dashboard Hub formula cards monday variables
 
 ### Aggregations
 
@@ -36,14 +38,16 @@ Cards display the result of a formula expression in a nice-looking way. This mat
 
 To construct the relationship of these elements, formulas accept **mathematical operators** like **+** (plus), **-** (minus), **\*** (multiplication), **/** (division), and **( )** (parenthesis).
 
-![Dashboard Hub formula expression](/cms_trial/assets/e209c062-4014-4fbc-b8e2-5bc5fc693fad.png)
+Image — asset pipeline pending  
+Dashboard Hub formula expression
 
 To present the result, you can choose between two views:
 
 - **Icon Cards**: An icon displays any result of the formula.
 - **Donut Cards**: Percentages represent the result in a donut chart.
 
-![Dashboard Hub formula card types](/cms_trial/assets/c88b5676-780b-4173-b0f6-19a82322aa88.png)
+Image — asset pipeline pending  
+Dashboard Hub formula card types
 
 ### View type: Icon Card
 
@@ -53,7 +57,8 @@ The Icon Card requires:
 - A **prefix** and/or **suffix** (*optional*) to add units or extra information to the number.
 - An **icon** (*mandatory*) to give a visual clue of the provided number.
 
-![Dashboard Hub formula icon card](/cms_trial/assets/b663d550-fe82-4752-9aed-e44141471557.png)
+Image — asset pipeline pending  
+Dashboard Hub formula icon card
 
 ### View type: Donut Card
 
@@ -64,7 +69,8 @@ The Donut Card requires:
 - A **max value** (*mandatory*) to indicate the maximum value of the percentage and paint the donut chart accordingly. If the max value is 100 and the result of the formula is 50, then, half of the donut is painted in the selected color.
 - A **color** (*mandatory*) to paint the donut chart.
 
-![Dashboard Hub Formula Cards monday.com chart preview](/cms_trial/assets/b5a769e0-4541-4b7f-8c21-2a7dd4683dcf.png)
+Image — asset pipeline pending  
+Dashboard Hub Formula Cards monday.com chart preview
 
 ## Configuration
 
@@ -78,7 +84,8 @@ The **variables** for**:**
 
   - The **filter** for the board items. You can filter the items in the column using the filtering mechanism.
 
-![Dashboard Hub Formula Cards monday.com filter configuration](/cms_trial/assets/f8338816-757f-4fb3-977b-29642aa0a94c.png)
+Image — asset pipeline pending  
+Dashboard Hub Formula Cards monday.com filter configuration
 
 - The **Aggregations** to perform calculations -Count, Count (distinct), Sum, Min, Max, Mean, Median- over the results.
 - **View Types**

@@ -28,7 +28,11 @@ Watch this video for details on configuring the Table Plus to perform the most c
 
 ### Parameters set in the macro editor
 
-![Advanced Tables Table Plus macro auto total row settings](/cms_trial/assets/b1999305-75c0-404a-853b-787e9a4f3cf5.png)![Advanced Tables Table Plus macro numeric column settings for auto total row](/cms_trial/assets/3f778d7d-7a3b-46c3-95f7-835e96145887.png)
+Image — asset pipeline pending  
+Advanced Tables Table Plus macro auto total row settings
+
+Image — asset pipeline pending  
+Advanced Tables Table Plus macro numeric column settings for auto total row
 
 ## Wiki markup input (Old editor)
 
@@ -45,7 +49,8 @@ For a table built using the [CSV (Comma Separated Values) macro](/cms_trial/spac
 
 ## Example result
 
-![Advanced Tables auto total row example result](/cms_trial/assets/9a674188-58fa-4a93-80bc-605b8ceaddec.png)
+Image — asset pipeline pending  
+Advanced Tables auto total row example result
 
 ## Other examples
 

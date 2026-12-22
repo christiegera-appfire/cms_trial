@@ -14,11 +14,13 @@ You can now use JQL Search Extensions (JSE) custom functions directly in Jira ad
 
 Previously, JSE custom functions only worked on the **Extended Search** page. Using them in Jira advanced search resulted in an error.
 
-![JSE-custom-jql-function-error.png](/cms_trial/assets/c65418bf-80c6-48e6-ba08-70ed7bbf2529.png)
+Image — asset pipeline pending  
+JSE-custom-jql-function-error.png
 
 You can now enter JSE custom functions directly into Jira advanced search. The app translates these functions into native JQL, so you can search without leaving your Jira search.
 
-![JSE-jql-custom-function-success.png](/cms_trial/assets/5c965801-5a80-4272-8216-3dc4f44a302f.png)
+Image — asset pipeline pending  
+JSE-jql-custom-function-success.png
 
 JSE custom functions also work with other Appfire apps that use Jira advanced search, such as **Jira Misc Workflow Extensions (JMWE)** and **BigPicture**.
 

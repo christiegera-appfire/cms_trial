@@ -24,7 +24,8 @@ Comala Document Management now uses rolling releases, so your Confluence site au
 
 When an update introduces new app permissions, a banner appears in relevant areas of Comala Document Management, including Global Admin, Space Admin, the Workflow Builder, and Document Activity. The banner alerts users that additional permissions are required, lists only the permissions that haven't been approved, and identifies the affected functionality.
 
-![image-20261215-141114.png](/cms_trial/assets/29ba572a-cbfa-4d0f-9537-553fe3d8891d.png)
+Image — asset pipeline pending  
+image-20261215-141114.png
 
 You can dismiss the banner using the **x** in the top-right corner. It won't appear again for that user.
 

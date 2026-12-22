@@ -18,7 +18,9 @@ This article explains how to display the SLA panel on your customer portal.
 2. In the sidebar, click **Time to SLA**.
 3. Configure SLA visibility:
 
-   ![Time to SLA customer portal configuration with SLA visibility settings per request type](/cms_trial/assets/e8683175-c0aa-4e4b-8c50-e038e15112c4.png)
+   Image — asset pipeline pending  
+   Time to SLA customer portal configuration with SLA visibility settings per request type
+
    - To apply the same SLA visibility settings to all request types, tick the checkbox labeled **Define for all request types**, and select one of the following options from the dropdown:
 
      - **All SLAs**: Show all SLAs to customers.

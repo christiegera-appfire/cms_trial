@@ -34,7 +34,8 @@ Verify that your Jira project has a custom Assets object field, and that that fi
 
 **Note**: In this example, the ticket’s priority should be set when the ticket is created, so the **Create** Transition is selected. You should adjust this to your process needs.
 
-![JMWE for Jira Cloud transition editing interface for assetbased priority setting](/cms_trial/assets/4570f909-715e-457e-a38d-bebcb82bdcc7.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud transition editing interface for assetbased priority setting
 
 ### 3. Configure the post-function
 
@@ -83,7 +84,8 @@ The script for the **Value**, above, will depend on your instance configuration 
 
 **Additionally**, the script uses the value of ‘Critical’ to determine whether the ticket should be assigned a Priority of **Highest** or **Medium** (default values for the Priority field). You should replace these values as necessary based on your JSM configuration.
 
-![JMWE for Jira Cloud post function configuration for setting ticket priority](/cms_trial/assets/3d389007-fe81-4929-b6bc-c28c16720b07.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud post function configuration for setting ticket priority
 
 ### You’re done!
 

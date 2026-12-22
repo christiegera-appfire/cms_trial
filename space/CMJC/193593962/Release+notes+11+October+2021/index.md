@@ -8,13 +8,15 @@ We are excited to announce the first official release of **Configuration Manager
 
 - [Combine this app with Configuration Manager Cloud Migration Tool to migrate Jira Server projects and issues to the cloud](#FEATURES)
 
-![contentId-193593962](/cms_trial/assets/f2246a64-3911-484a-8842-175712a14d8a.png)
+Image — asset pipeline pending  
+contentId-193593962
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-![contentId-193593962](/cms_trial/assets/adaf05f4-7e82-4498-8823-4ce5c9276e9c.png)
+Image — asset pipeline pending  
+contentId-193593962
 
 #### FEATURES
 
@@ -52,6 +54,7 @@ Cloud Migration Tool is a free app, and you don’t need a license to use it, bu
 
 Check out the product [roadmap](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=CMT&title=Product%20roadmap%3A%20Server-to-cloud%20migration%20use%20case) for more information about additional use cases coming in the future like data center-to-cloud and cloud-to-cloud migrations as well as support for Jira Service Management configurations and more.
 
-![contentId-193593962](/cms_trial/assets/39028a1a-aa31-43f6-9e89-7c11592ddb03.png)
+Image — asset pipeline pending  
+contentId-193593962
 
 More improvements and bug fixes will be coming soon! Thanks! Please submit your suggestions for improvements to Appfire’s [**Support Portal**](https://apps.appf.re/support). We value your feedback!

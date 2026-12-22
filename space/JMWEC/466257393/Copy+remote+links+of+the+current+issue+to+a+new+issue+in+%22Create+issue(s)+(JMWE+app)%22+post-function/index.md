@@ -19,7 +19,8 @@ This article provides the code snippet to copy remote links ofthe current issue 
 
 No comment will be added to the current issue since the template returns nothing.
 
-![JMWE for Jira Cloud create issues post function with remote link copying settings](/cms_trial/assets/379f2c52-ca0e-4aa5-b915-df5845ee5c0e.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud create issues post function with remote link copying settings
 
 Publish the workflow to see the changes reflected on the new issue.
 

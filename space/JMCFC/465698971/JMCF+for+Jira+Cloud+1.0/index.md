@@ -33,4 +33,5 @@ This release includes four administration pages, providing a central location fo
 - [**Calculations**](/cms_trial/space/JMCFC/465633417/Calculations/) - A list of all ongoing calculations or recalculations of custom fields.
 - [**Error logs**](/cms_trial/space/JMCFC/465436864/Error+Logs/) - All error logs for JMCF custom fields.
 
-![Jira Misc Custom Fields (JMCF) Cloud custom fields management page](/cms_trial/assets/9e4e80c6-2587-48ca-a949-3a57b9c3151b.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud custom fields management page

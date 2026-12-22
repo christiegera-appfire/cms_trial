@@ -11,4 +11,5 @@ Only Jira administrators can access this page.
 
 1. Click the **wrench** icon at the top right and select**Performance** from the dropdown list. 
 
-   ![image-20250325-110605.png](/cms_trial/assets/fc5d2dda-731a-4b17-aee1-49e2d58de3a2.png)
+   Image — asset pipeline pending  
+   image-20250325-110605.png

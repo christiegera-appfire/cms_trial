@@ -35,7 +35,8 @@ You are viewing the documentation for **Jira Cloud**.
    3. For **Which Change?** select `Earliest`.
 9. Click **Save**.
 
-![contentId-465240183](/cms_trial/assets/6ca68cac-6527-4a25-a2c9-fbe9d57b5725.png)
+Image — asset pipeline pending  
+contentId-465240183
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -55,7 +56,8 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![contentId-465240183](/cms_trial/assets/4e116a2f-75ce-45a9-affa-454038599a96.png)
+Image — asset pipeline pending  
+contentId-465240183
 
 ## Play the Arcade
 

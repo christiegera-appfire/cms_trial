@@ -36,14 +36,16 @@ Copilot doesn't give you any extra access. If you can't do something manually, y
 
 Open a dashboard in Dashboard Hub, then click **Copilot** at the bottom-right of the page. The Copilot panel opens. You can drag it to move it, resize it, or select **Copilot** again to minimize it.
 
-![DH-copilot button.png](/cms_trial/assets/5f552f08-5035-4bec-8e1d-1eaa9a9fed65.png)
+Image — asset pipeline pending  
+DH-copilot button.png
 
 What you can do next depends on the dashboard:
 
 - **On a new blank dashboard**: You can configure a new dashboard, or add a gadget.
 - **On an existing dashboard**: You can configure a new gadget or get insights.
 
-![DH-copilot-blank.png](/cms_trial/assets/0613e484-4cad-41f2-8722-e1b6592137d0.png)
+Image — asset pipeline pending  
+DH-copilot-blank.png
 
 ## Build a new dashboard
 
@@ -53,10 +55,12 @@ Use this when you want Copilot to build a whole dashboard for you. Give the dash
 2. Click **Copilot** at the bottom-right of the dashboard, then select **Configure a new dashboard**.
 3. Describe what you want the dashboard to show. Include everything you want it to cover, because Copilot builds the dashboard from this one description. Copilot might ask more details such as project names, dates, or chart types.
 
-   ![DH-Copilot-building dashboard.png](/cms_trial/assets/f8a3190d-65b3-4918-8f70-a0c312f32e11.png)
+   Image — asset pipeline pending  
+   DH-Copilot-building dashboard.png
 4. Copilot adds gadgets to your dashboard. Review each configuration summary. To change one, click **Refine** in Copilot.
 
-   ![DH-copilot-complete.png](/cms_trial/assets/6a5691f3-1ce0-4670-a977-8d2b80998dd4.png)
+   Image — asset pipeline pending  
+   DH-copilot-complete.png
 5. Click **Save** to keep the dashboard.
 
 After Copilot build the dashboard, you can't ask it to change the whole dashboard. Instead, change gadgets one at a time, or add more gadgets with Copilot or with **Add gadget** at the top of the dashboard.
@@ -76,7 +80,8 @@ Copilot resolves one gadget per chat. Once it adds a gadget you need to conclude
 
 You can also get help in the configuration page of Jira, JSM, and Confluence gadgets. Copilot works from the dashboard. The Configuration Assistant works inside a gadget’s configuration page, so you can get AI help while you set up or change one gadget yourself. It’s available for Jira, JSM and Confluence gadgets.
 
-![DH-Assistant in config.png](/cms_trial/assets/477a9e09-83a6-496c-a39b-64e65814613d.png)
+Image — asset pipeline pending  
+DH-Assistant in config.png
 
 **To get help with gadget configuration:**
 
@@ -106,7 +111,8 @@ To get insights, select **Copilot**, then select **Get insights**.
 
 Insights cover all compatible gadgets on the dashboard. On dashboards with multiple slides, they cover the active slide only.
 
-![DH-AI-insights-insights.png](/cms_trial/assets/639f074a-be15-4d11-ae25-307a48812aea.png)
+Image — asset pipeline pending  
+DH-AI-insights-insights.png
 
 ### Read insights
 
@@ -125,7 +131,8 @@ Recommendations suggest next steps. Nothing changes unless you act on them. For 
 - One person is assigned almost half of the open issues. Consider sharing the work more evenly across the team.
 - With this many categories, the differences are hard to see. Try a different chart type or fewer categories.
 
-![DH-AI-insights-recommendations1.png](/cms_trial/assets/8067d6e3-1c73-41eb-b592-594bcad8adb5.png)
+Image — asset pipeline pending  
+DH-AI-insights-recommendations1.png
 
 Some recommendations include a filter, for example to narrow a date range or the work items shown. Select the filter link to apply it to your dashboard. The filter only changes your current view, not the underlying data.
 

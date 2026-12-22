@@ -4,7 +4,8 @@
 
 When viewing the connector's Visualforce page in Salesforce, you see this error message:
 
-![Insufficient Privileges error displayed on Connector for Salesforce and Jira (Cloud) Visualforce page.](/cms_trial/assets/4ee93cf9-95fc-4b92-aee0-a9cb0775daac.png)
+Image — asset pipeline pending  
+Insufficient Privileges error displayed on Connector for Salesforce and Jira (Cloud) Visualforce page.
 
 ## Environment
 
@@ -44,7 +45,9 @@ There are two reasons as to why this issue occurs:
 
    1. For Jira Cloud, add all the JCFS classes to the **Enabled Apex Classes** column.
 
-      ![Salesforce Apex Class Access settings with JCFS classes added for Jira Cloud in the connector.](/cms_trial/assets/4643eead-2d52-4e8c-ab3f-262431097828.png)
+      Image — asset pipeline pending  
+      Salesforce Apex Class Access settings with JCFS classes added for Jira Cloud in the connector.
    2. For Jira Server, add all the JSFS classes to the **Enabled Apex Classes** column.
 
-      ![Salesforce Apex Class Access settings with JSFS classes added for Jira Server in the connector.](/cms_trial/assets/33f27693-b7ef-4972-82e6-e8aa90ebdcce.png)
+      Image — asset pipeline pending  
+      Salesforce Apex Class Access settings with JSFS classes added for Jira Server in the connector.

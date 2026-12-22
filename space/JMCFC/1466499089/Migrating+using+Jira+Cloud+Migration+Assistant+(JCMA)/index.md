@@ -25,7 +25,8 @@ To begin the migration, follow these steps:
 
 ## Assess your apps
 
-![Jira Misc Custom Fields (JMCF) Cloud JCMA app assessment results](/cms_trial/assets/1df56687-af8d-469f-84c5-c8f39f02f85b.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud JCMA app assessment results
 
 During the [**Assess your apps**](https://support.atlassian.com/migration/docs/use-the-jira-cloud-migration-assistant-to-migrate/#1.-Assess-your-apps) [step](https://support.atlassian.com/migration/docs/use-the-jira-cloud-migration-assistant-to-migrate/#1.-Assess-your-apps), make sure that you have marked Jira Misc Custom Fields status as **Needed in cloud** (Figure 2, right). If a green check does not appear, you will need to upgrade to version 2.5.1 or later of JMCF [Data Center](https://marketplace.atlassian.com/apps/292/jira-misc-workflow-extensions-jmwe?tab=versions&hosting=datacenter) to migrate using JCMA.
 
@@ -37,7 +38,8 @@ When you have determined the migration status of all of your installed apps, cli
 
 During the[**Prepare your apps**](https://support.atlassian.com/migration/docs/use-the-jira-cloud-migration-assistant-to-migrate/#2.-Prepare-your-apps) [step](https://support.atlassian.com/migration/docs/use-the-jira-cloud-migration-assistant-to-migrate/#2.-Prepare-your-apps), the migration process will verify that **JMCF for Jira Cloud** is installed on the destination Jira Cloud instance. You must be an Administrator on **both** the source Data Center instance and the destination Cloud instance. Selecting your destination Cloud instance will require that you input the base URL of your Data Center instance, found under **System** → **System info**.
 
-![Jira Misc Custom Fields (JMCF) Cloud JCMA app preparation interface](/cms_trial/assets/641a114b-e51c-4a07-b72b-bd564cf529c1.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud JCMA app preparation interface
 
 Once you have verified that all required apps are installed on your destination Cloud instance, you can continue to prepare your migration by completing the **Assess and prepare your users** step and the **Review all email domains** step. When you are fully prepared to complete the migration, move to the next step.
 
@@ -55,13 +57,15 @@ You can download CSV reports for each of the issues; **it is highly recommended 
 
 When the JMCF migration is finished, you will see the status as Complete in the Apps section.
 
-![Jira Misc Custom Fields (JMCF) Cloud migration status indicator](/cms_trial/assets/aa82dd88-a2ab-4f13-b1e4-c895f8eea929.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud migration status indicator
 
 A message will display telling you whether the migration was successful, along with information about the total number of custom fields, how many were fully migrated, how many could not be migrated, and how many need attention.
 
 You are viewing the documentation for **Jira Cloud**.
 
-![Jira Misc Custom Fields (JMCF) Cloud migration assistant home page](/cms_trial/assets/a64b18d1-69e9-4800-9f1e-a1f0cc29cca6.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud migration assistant home page
 
 ## Check the completed migration
 
@@ -71,4 +75,5 @@ Click the **Take action** link in the notification box to proceed directly to th
 
 The Post Migration page will list custom fields that were migrated, and any that encountered warnings or errors during migration can be opened directly by clicking the **Edit** button to the right of the list. Additionally, you can filter the list using the **Migration name** and **From/To** fields at the top of the list. You can display only X based on the specific migration, or for any migrations that occurred between the selected dates.
 
-![Jira Misc Custom Fields (JMCF) Migration notification in the My custom fields page.](/cms_trial/assets/39cbe2ae-fb45-43fc-b1c0-1493813a94c4.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Migration notification in the My custom fields page.

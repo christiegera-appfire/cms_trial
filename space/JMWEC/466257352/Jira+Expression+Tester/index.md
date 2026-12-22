@@ -8,7 +8,8 @@ The expression tester is available through the *JIRA MISC WORKFLOW EXTENSIONS* s
 2. In the left-hand panel, under *JIRA MISC WORKFLOW EXTENSIONS*, click **Nunjucks and Jira expression tester**.
 3. Under **Type** select **Jira expression**.
 
-![JMWE for Jira Cloud Jira expression tester with expanded testing interface](/cms_trial/assets/193420f9-e96f-49d0-859f-c50f2d02ab1e.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Jira expression tester with expanded testing interface
 
 ## Using the Tester
 

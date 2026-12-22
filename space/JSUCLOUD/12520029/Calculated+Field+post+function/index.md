@@ -10,7 +10,8 @@ See [Workflow post functions](/cms_trial/space/JSUCLOUD/12518401/Workflow+post+f
 
 ## Configuration
 
-![Example configuration of the Calculated Fields post function.](/cms_trial/assets/ab17b2de-ca3f-4697-90f8-ddfc7852018c.png)
+Image — asset pipeline pending  
+Example configuration of the Calculated Fields post function.
 
 ### Precondition
 
@@ -34,7 +35,8 @@ Related issues for the Calculated Field post function can be identified by one o
 
 To define your formula, select the field on which the calculated value will be set, then enter your desired formula. You can select other fields, numbers, and mathematical expressions to calculate the formula. For example, you can select **Total story points** to display the sum of story points for all the issues in an epic. See [Calculated Field formulas](/cms_trial/space/JSUCLOUD/12519260/Calculated+Field+formulas/) for more information.
 
-![Example formula used in the procedure described on this page.](/cms_trial/assets/143a1bed-7ec0-4c0c-9812-5c5f7aff5d4d.png)
+Image — asset pipeline pending  
+Example formula used in the procedure described on this page.
 
 ## Related pages
 

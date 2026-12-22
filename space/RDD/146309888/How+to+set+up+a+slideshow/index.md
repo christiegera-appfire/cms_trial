@@ -16,13 +16,15 @@ To add slides to your dashboard panel, go to your **Dashboard settings** in the 
 4. If you need to remove an individual slide, click the **Delete** button.
 5. Click **Save**.
 
-![Dashboard Hub How to set up a slideshow Dashboard settings dialog](/cms_trial/assets/e757c4f0-ec4e-4e58-b879-67eafd84630d.png)
+Image — asset pipeline pending  
+Dashboard Hub How to set up a slideshow Dashboard settings dialog
 
 ### Reorder slides
 
 To reorder the slides in your dashboard, drag the slide you want to move to your preferred order in the slideshow.
 
-![Dashboard Hub slideshow reorder slides screen](/cms_trial/assets/f7af4d0a-2450-41af-a7f0-b457b0b55385.jpg)
+Image — asset pipeline pending  
+Dashboard Hub slideshow reorder slides screen
 
 ## Duplicate a slide
 

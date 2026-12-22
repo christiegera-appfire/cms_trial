@@ -2,7 +2,8 @@
 
 Sometimes you need to work with your dashboards in the evenings, and a white glowing dashboard is hard to look at after many hours in front of the screen. Rich Filters for Jira Dashboards lets you switch to Jira's dark theme, so every gadget, filter, and chart stays legible in the dark as in the light.
 
-![Rich Filters for Jira Dashboards dashboard displayed in dark theme mode.](/cms_trial/assets/b035599f-0a27-40b7-a1ea-3d2cd0b07535.png)
+Image — asset pipeline pending  
+Rich Filters for Jira Dashboards dashboard displayed in dark theme mode.
 
 ## Prerequisites
 
@@ -15,7 +16,8 @@ Rich filter gadgets don't have their own theme toggle; they simply follow the ap
 
 1. In Jira, click your profile avatar in the top-right corner.
 
-   ![Jira profile avatar menu in top-right corner for accessing dark theme settings.](/cms_trial/assets/63c06a22-580d-4c8c-8b3b-1c4f0f97afa9.png)
+   Image — asset pipeline pending  
+   Jira profile avatar menu in top-right corner for accessing dark theme settings.
 2. Click **Theme** and select **the Dark** option (or **Match browser** if you want it to follow your OS).
 3. Open any dashboard containing rich filter gadgets. They all pick up the new theme immediately.  
    If you present dashboards on a shared screen or projector, try switching back and forth between light and dark to see which is easier to read for your room's lighting.
@@ -26,40 +28,49 @@ Below are examples of rich filter gadgets rendered in the dark theme.
 
 - **Rich Filter Controller gadget**: You can see filters (for example, *Assigned to me*, Status: *In Progress*, Priority: *High*) keep their assigned colors adjusted to the dark theme.
 
-  ![Rich Filter Controller gadget in a dark mode](/cms_trial/assets/7a4780d1-cd1a-46d5-bab1-39c2a5921beb.png)
+  Image — asset pipeline pending  
+  Rich Filter Controller gadget in a dark mode
 
 - **Rich Filter Results gadget**: displays an issue list with issue-type icons, priority header colors, status tags, and row highlighting, all of which have been adapted to the dark theme.
 
-  ![Rich Filter Results gadget in a dark theme](/cms_trial/assets/280d7e98-65e7-4ebf-86d7-7f6c4612daab.png)
+  Image — asset pipeline pending  
+  Rich Filter Results gadget in a dark theme
 
 - **Rich Filter Issue Activity Stream gadget**: displays a chronological feed of recent activity (comments, status changes, etc.), with readable timestamps and activity icons in the dark theme.
 
-  ![Rich Filter Issue Activity Stream gadget](/cms_trial/assets/be87be94-c5c9-4f5f-8ef6-2d1b794480d3.png)
+  Image — asset pipeline pending  
+  Rich Filter Issue Activity Stream gadget
 - **Rich Filter Smart Counter gadget** - displays issues resolved by teams, with each team labeled in a selected color.
 
-  ![Rich Filter Smart Counter gadget displaying team issues with color-labeled team names.](/cms_trial/assets/8970d575-29cd-4e2a-9437-df80f41ff080.png)
+  Image — asset pipeline pending  
+  Rich Filter Smart Counter gadget displaying team issues with color-labeled team names.
 
 - **Rich Filter Simple Gauges gadget** - displays gauges representing custom ratios as percentage-based visual indicators, each gauge labeled in a selected color.
 
-  ![Rich Filter Simple Gauges gadget with percentage-based visual indicators labeled by color.](/cms_trial/assets/5617adee-a8bf-4e06-8776-c237001ba585.png)
+  Image — asset pipeline pending  
+  Rich Filter Simple Gauges gadget with percentage-based visual indicators labeled by color.
 
 - **Rich Filter Two Dimensional Statistics gadget**: clustered bar chart of Story Points by Assignee, displaying color-labeled Priorities.
 
-  ![Rich Filter Two Dimensional Statistics clustered bar chart showing Story Points by Assignee with Priorities.](/cms_trial/assets/d8e2a12b-51bd-43f7-826b-cd6144b32d5d.png)
+  Image — asset pipeline pending  
+  Rich Filter Two Dimensional Statistics clustered bar chart showing Story Points by Assignee with Priorities.
 
 - **Rich Filter Flexi Charts gadget**: *Donut chart* of Story Points by Priority displays different priority levels that are easily distinguishable with color adjusted to the dark theme.
 
-  ![Rich filter Flexi Charts gadget in a dark theme](/cms_trial/assets/484fe9d6-485e-4cdd-8181-dcadf5b73bf9.png)
+  Image — asset pipeline pending  
+  Rich filter Flexi Charts gadget in a dark theme
 
 - **Rich Filter Time Series Chart gadget**: *Time series* presenting cumulative trend of average resolution time. The trend lines and thresholds stay readable and match the same dark theme.
 
-  ![Rich Filter Time Series Chart showing cumulative trend of average resolution time with dark theme styling.](/cms_trial/assets/5d830cb7-cbfd-481d-8951-06151341ede8.png)
+  Image — asset pipeline pending  
+  Rich Filter Time Series Chart showing cumulative trend of average resolution time with dark theme styling.
 
 ## Rich filters configuration
 
 When you need to configure your rich filter, the dark theme is
 
-![Rich filters configuration](/cms_trial/assets/4ec83b06-0f86-4209-94a6-31471f05f459.png)
+Image — asset pipeline pending  
+Rich filters configuration
 
 ## Rich filter features referenced in this article
 

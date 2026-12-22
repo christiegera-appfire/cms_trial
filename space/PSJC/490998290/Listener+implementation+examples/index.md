@@ -13,17 +13,20 @@ addComment(key, currentUser(), "Your description is " + length(description) + " 
 
 This script adds a comment to the current issue that includes the length of its description.
 
-![PSJC-example-listener.png](/cms_trial/assets/48e6d264-7200-4150-922b-a482f583a510.png)
+Image — asset pipeline pending  
+PSJC-example-listener.png
 
 1. Navigate to **Power Scripts** > **Configurations** > **Automations** > **Listeners** and set up a listener that uses the saved script and the **Issue Created** event.
 
-![PSJC-listeners.png](/cms_trial/assets/dbb7eb0c-5bc8-4c11-a205-bd8f793ff8d1.png)
+Image — asset pipeline pending  
+PSJC-listeners.png
 
 To concentrate on testing just this listener, you can disable all other listeners in your Jira.
 
 1. Navigate to your test project and test the script. Each time an issue is created, the comment should appear in the issue.
 
-![contentId-490998290](/cms_trial/assets/6cd73c2e-2456-4819-8c11-44bad3c705d6.png)
+Image — asset pipeline pending  
+contentId-490998290
 
 ---
 
@@ -52,12 +55,15 @@ This script checks if the **Description** field has been changed in the TEST pro
 
 Remember to replace 'TEST' with the name of your specific project.
 
-![contentId-490998290](/cms_trial/assets/2146cfa5-78fb-4347-8321-280fb201f95c.png)
+Image — asset pipeline pending  
+contentId-490998290
 
 1. Navigate to **Power Scripts** > **Configurations** > **Automations** > **Listeners** and set up a listener that uses the saved script and the **Issue Updated** event.
 
-![PSJC-listeners.png](/cms_trial/assets/dbb7eb0c-5bc8-4c11-a205-bd8f793ff8d1.png)
+Image — asset pipeline pending  
+PSJC-listeners.png
 
 1. Navigate to your test project and test the script. Each time an issue's description is updated, a comment will appear detailing the old and new size of the description field.
 
-![contentId-490998290](/cms_trial/assets/2656ad1a-2640-48a2-a78f-a0726c5f9fb0.png)
+Image — asset pipeline pending  
+contentId-490998290

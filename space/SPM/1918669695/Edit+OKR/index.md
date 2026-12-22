@@ -38,4 +38,11 @@ NOTE You cannot add/change the parent and edit OKR details of a [closed OKR](/cm
 
 **Examples**:
 
-![A dropdown for the Teams field.](/cms_trial/assets/9b33c933-b74a-492d-b2a2-5bb865819e0e.png)![Date picker on the OKR Details page.](/cms_trial/assets/d519eec5-42fb-4c32-a03d-d9396ae5acbd.png)![Description text field on the OKR Details side panel.](/cms_trial/assets/4272b0e5-766d-47ba-8e03-a78039f75e38.png)
+Image — asset pipeline pending  
+A dropdown for the Teams field.
+
+Image — asset pipeline pending  
+Date picker on the OKR Details page.
+
+Image — asset pipeline pending  
+Description text field on the OKR Details side panel.

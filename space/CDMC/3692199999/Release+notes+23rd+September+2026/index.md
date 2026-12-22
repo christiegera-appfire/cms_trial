@@ -21,7 +21,8 @@ This release expands what you can configure for approvals in a workflow:
 - Automatically reset approvals when a page is updated after approval.
 - Use clearer approval labels in the workflow builder.
 
-![Edit approval page showing the new advanced approval configuration options.](/cms_trial/assets/879a7eac-7634-4f05-90a5-419c26cd1d1f.png)
+Image — asset pipeline pending  
+Edit approval page showing the new advanced approval configuration options.
 
 ### Workflow engine improvements
 

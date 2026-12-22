@@ -13,16 +13,20 @@ Time to SLA offers five types of reports to monitor SLAs and measure success in 
 1. [**Executive report**](/cms_trial/space/TTSC/3404431363/Executive+reports/) **–** provides a high-level overview of SLA performance using completed SLA data. This helps teams review SLA trends, compare performance across groups, and share clear SLA insights with stakeholders.
 2. [**Summary report**](/cms_trial/space/TTSC/36044860/Summary+report/) **–** lets you see the most important information about your SLAs in the most concise way possible.
 
-   ![Time to SLA team performance report with SLA success metrics](/cms_trial/assets/00e701c2-8113-45d3-b2e4-f2e62593c2de.png)
+   Image — asset pipeline pending  
+   Time to SLA team performance report with SLA success metrics
 3. [**Detail report**](/cms_trial/space/TTSC/36143159/Detail+report/) **–** provides a more in-depth look into your SLAs.
 
-   ![Time to SLA team performance report table with assignee results](/cms_trial/assets/08e58987-b9e6-44a0-8f1f-04f2efa97e9f.png)
+   Image — asset pipeline pending  
+   Time to SLA team performance report table with assignee results
 4. [**Duration report**](/cms_trial/space/TTSC/36077648/Durations+report/) **–** enables you to create bar, stacked bar, and line chart reports for a selected time period and content.
 
-   ![Time to SLA team performance dashboard with SLA performance charts](/cms_trial/assets/64214ef9-5b63-49ac-abb5-8fedc64fc2cd.png)
+   Image — asset pipeline pending  
+   Time to SLA team performance dashboard with SLA performance charts
 5. [**Status report**](/cms_trial/space/TTSC/44761089/Status+report/) **–** lets you create bar, stacked bar, and line chart reports for a selected time period and content.
 
-   ![Time to SLA team performance report filters and chart results](/cms_trial/assets/61150e7a-a2db-4fff-b866-fd9ec595d5cb.png)
+   Image — asset pipeline pending  
+   Time to SLA team performance report filters and chart results
 
 When the filter used to specify the scope of the report returns a relatively large number of results, it might take a while to prepare the report. That’s where [background reports](/cms_trial/space/TTSC/36241436/Background+reports/) enter the scene: Time to SLA lets you create reports that are running asynchronously in the background while you go about your business.
 

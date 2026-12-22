@@ -2,10 +2,12 @@
 
 1. Revoke your current Connection to Salesforce.
 
-   ![Revoke Connection button in Connector for Salesforce and Jira (Cloud) settings for Salesforce URL migration.](/cms_trial/assets/5a73901f-9f5d-47ff-a906-c01f2d42b8d8.png)
+   Image — asset pipeline pending  
+   Revoke Connection button in Connector for Salesforce and Jira (Cloud) settings for Salesforce URL migration.
 2. Reauthorize the Connection.
 
-   ![Reauthorize Connection interface in Connector for Salesforce and Jira (Cloud) after Salesforce URL change.](/cms_trial/assets/186545c3-d490-4ae9-967f-bb92c33039ab.png)
+   Image — asset pipeline pending  
+   Reauthorize Connection interface in Connector for Salesforce and Jira (Cloud) after Salesforce URL change.
 
 Your configuration and bindings will be maintained. Please ensure that the Instance URL is pointing to your new Salesforce URL.
 

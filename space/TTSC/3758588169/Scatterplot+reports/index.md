@@ -4,7 +4,8 @@ Scatterplot reports help you understand how long work items take to complete and
 
 Averages can hide the work items that cause the most trouble. By displaying individual completed work items or SLA cycles as points on an interactive chart, Scatterplot reports help you understand typical performance, identify outliers, and track changes over time.
 
-![SLA-based report example.](/cms_trial/assets/b291898e-6ec5-475f-8352-ee98eddeef87.png)
+Image — asset pipeline pending  
+SLA-based report example.
 
 Use Scatterplot reports to:
 
@@ -24,7 +25,8 @@ Scatterplot reports support two types of analysis:
 
 Both report types display individual results as points on an interactive chart. You can explore trends, investigate outliers, and compare performance across different work item fields.
 
-![Side-by-side comparison of a Workflow-based scatterplot measuring cycle time and an SLA-based scatterplot measuring cycle time as a percentage of the SLA target.](/cms_trial/assets/e92f5e3f-0d81-4ac9-a97d-f9d3e09c3f5e.png)
+Image — asset pipeline pending  
+Side-by-side comparison of a Workflow-based scatterplot measuring cycle time and an SLA-based scatterplot measuring cycle time as a percentage of the SLA target.
 
 **Not sure which report type to choose?**
 
@@ -38,7 +40,8 @@ Use a Workflow-based report to understand how your process performs and an SLA-b
 
 **How to use the report:** Create a Workflow-based report from *In Progress* to *Done* for bugs completed over the last 90 days. Review the 85th percentile line.
 
-![Scatterplot with median, 85th, and 95th percentile lines illustrating how historical cycle times can inform service level expectations (SLEs).](/cms_trial/assets/e1ab5180-361e-4bdd-888c-0ba3cfa4a944.png)
+Image — asset pipeline pending  
+Scatterplot with median, 85th, and 95th percentile lines illustrating how historical cycle times can inform service level expectations (SLEs).
 
 **Outcome:** If the 85th percentile is six days, you can establish a data-based expectation that similar bugs are likely to be completed within six days of starting, with approximately 85% probability.
 
@@ -56,7 +59,8 @@ Use a Workflow-based report to understand how your process performs and an SLA-b
 
 **How to use the report:** Set the reporting period to include the months before and after the change. Compare the height and spread of the points on either side of the change date.
 
-![Scatterplot comparing cycle times before and after introducing a work-in-progress limit, showing shorter and more predictable delivery times after the change.](/cms_trial/assets/69815dbc-966d-4115-a765-16f9ca05f86e.png)
+Image — asset pipeline pending  
+Scatterplot comparing cycle times before and after introducing a work-in-progress limit, showing shorter and more predictable delivery times after the change.
 
 **Outcome:** Lower, more tightly grouped points after the change may indicate shorter and more predictable cycle times.
 
@@ -70,7 +74,8 @@ Use a Workflow-based report to understand how your process performs and an SLA-b
 
 **Outcome:** If most SLA cycles are completed between 85% and 100% of their target time, your team may have limited capacity to absorb unexpected delays. If most cycles are completed below 40%, there may be an opportunity to review the target. Use these insights to inform discussions about SLA targets, staffing, and workload.
 
-![SLA-based scatterplot highlighting completed SLA cycles below, close to, and above the 100 percent SLA target line.](/cms_trial/assets/13f5a1ff-7084-4c70-b15a-6b29b53ae6a3.png)
+Image — asset pipeline pending  
+SLA-based scatterplot highlighting completed SLA cycles below, close to, and above the 100 percent SLA target line.
 
 ### Investigate an increase in SLA breaches
 

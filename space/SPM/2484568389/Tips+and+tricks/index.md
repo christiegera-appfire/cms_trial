@@ -1,6 +1,7 @@
 # Tips and tricks
 
-![A decorative image featuring a big cauldron that overflows with a magic mixture.](/cms_trial/assets/c96bd58f-4625-49c5-a695-c55af1117fd3.png)
+Image — asset pipeline pending  
+A decorative image featuring a big cauldron that overflows with a magic mixture.
 
 Maximize your BigPicture productivity, regardless of your experience level. These smart shortcuts, tips, and notable features will help you work efficiently in the Gantt, Scope, Reports, and Resources modules.
 
@@ -16,7 +17,8 @@ You can use one of the pre-defined built-in template structures or choose a Jir
 
 You can find the task structure configuration page in the box settings.
 
-![Task structure page in the box configuration.](/cms_trial/assets/c8ba5812-f583-4aca-8493-da6cd33a5d72.png)
+Image — asset pipeline pending  
+Task structure page in the box configuration.
 
 To further customize your project structure, you can use [basic tasks](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Basic%20tasks&linkCreation=true&fromPageId=2484568389) as parents to group child tasks that belong to, for example, a Waterfall project phase. Basic tasks are an excellent grouping element and can aggregate data on their children.
 
@@ -26,7 +28,8 @@ The Gantt and Scope modules feature a hierarchical task list (WBS) alongside col
 
 Add as many columns as you need and aggregate data on them to help you track your project. Then, save your setup as a [column view](/cms_trial/space/SPM/1918404907/Column+views/). You can create many different column views, star them to keep them at the top of the list, and then switch between them on the fly.
 
-![Column view dropdown.](/cms_trial/assets/ef92cce1-299c-47ac-af7a-b2f11eb448d9.png)
+Image — asset pipeline pending  
+Column view dropdown.
 
 ### Schedule tasks using different modes
 
@@ -34,7 +37,8 @@ Add as many columns as you need and aggregate data on them to help you track you
 
 For example, in the auto bottom-up mode, the children determine the duration of the parent task on the Gantt timeline. If you change the start date of the earliest child (a task that starts first) or the end date of the latest child (a task that finishes last), the parent’s end/start dates will adjust accordingly.
 
-![A context menu listing all available task scheduling modes.](/cms_trial/assets/41104719-7604-404e-bae7-ad1ee65cef61.png)
+Image — asset pipeline pending  
+A context menu listing all available task scheduling modes.
 
 Task period mode, especially when coupled with [strong dependencies](/cms_trial/space/SPM/1918701700/Strong+dependencies/), impacts how your tasks behave. Therefore, knowing what scheduling modes you apply to your respective tasks is important.
 
@@ -44,7 +48,8 @@ A timebox in BigPicture represents any consecutive work timeframe, such as a Spr
 
 Such an option lets you happily marry Classic and Agile projects, allowing you to visualize and manage them on the Agile board and the Gantt chart.
 
-![Timeboxes enabled on the Gantt chart.](/cms_trial/assets/eba03670-6d1d-4d31-bd88-f019034d207f.png)
+Image — asset pipeline pending  
+Timeboxes enabled on the Gantt chart.
 
 ### Enhance taskbar visibility with colors
 
@@ -52,7 +57,8 @@ On the Gantt chart, by default, [taskbar colors](/cms_trial/space/SPM/1918636160
 
 Right-click on the task or milestone (on the WBS side) or taskbar (on the Gantt timeline side) and pick the color from the color palette. Confirm when the app asks you whether you want to set colors on the timeline to manual.
 
-![A set of colorful taskbars on the Gntt chart.](/cms_trial/assets/6a22d8c2-921b-40fe-bc60-1c454f7e994a.png)
+Image — asset pipeline pending  
+A set of colorful taskbars on the Gntt chart.
 
 If you’re a visual person, such custom color coding might help you recognize and track respective project elementsmore quickly. For example, you can assign a color to MoSCoW-based priority tasks or color a group of tasks according to some theme.
 
@@ -60,7 +66,8 @@ If you’re a visual person, such custom color coding might help you recognize 
 
 You can comfortably navigate from one point to another on the Gantt timeline using a mouse (or touchpad). Click and hold the mouse left-click button to drag the entire timeline and drop it on the date range you want.
 
-![A video showing how a Gantt timeline can be dragged in all four directions.](/cms_trial/assets/d61d6f2c-297b-46e7-bae6-8aceaea4a1c3.mp4)
+Image — asset pipeline pending  
+A video showing how a Gantt timeline can be dragged in all four directions.
 
 To move the timeline only sideways, hold Shift and use the mouse scroll wheel to scroll left or right along the timeline. (This shortcut works on the WBS side, too.)
 
@@ -90,7 +97,8 @@ The [Detail View panel](/cms_trial/space/SPM/1918503360/Detail+view+panel/) lets
 
 The panel shows the same data as a Jira work item details page. If you have Skills and WBS [widgets](/cms_trial/space/SPM/1918832064/Widgets/) enabled, you’ll also see them in the Detail View.
 
-![Detail view panel in BigPicture Cloud.](/cms_trial/assets/0ed10571-9433-4545-8c21-3c68d80a4a75.png)
+Image — asset pipeline pending  
+Detail view panel in BigPicture Cloud.
 
 ## Reports module
 
@@ -102,7 +110,8 @@ The Task report provides comprehensive data related to your project tasks. You c
 
 You can also filter the report using JQL statements, allowing the results to be as detailed as you need. For example, you might want to focus your report on high-priority tasks assigned to a specific person or team.
 
-![Task report configuration modal.](/cms_trial/assets/0a26bebd-0e68-46b3-9790-d72129b7cdc3.png)
+Image — asset pipeline pending  
+Task report configuration modal.
 
 ## Resources module
 
@@ -116,7 +125,8 @@ A Holiday plan covers holidays and days off observed in your country and organiz
 
 Keeping those two plans up to date will make your assignments more accurate. You'll know who is off and when, and you’ll also see how many more hours (or story points) someone can still take on in a given period.
 
-![An overview of the default workload plan in the App Administration.](/cms_trial/assets/97b4a088-eec3-48ea-84db-b5d43cd40cd4.png)
+Image — asset pipeline pending  
+An overview of the default workload plan in the App Administration.
 
 ### Add an absence on the fly
 
@@ -124,13 +134,15 @@ Jira and App Admins can [manage absences](/cms_trial/space/SPM/1918633840/Manage
 
 In the Resources module, right-click the tile with the person’s name and click **Add absence** on the context menu. The next screen lets you provide details for an absence, including the type of absence dates, and leave a comment (optional). You can also select a half-day.
 
-![Add absence contex menu on the resource's tile.](/cms_trial/assets/99fd45b9-e246-4548-9e58-75464f1515d9.png)
+Image — asset pipeline pending  
+Add absence contex menu on the resource's tile.
 
 Alternatively, click the workload or capacity bar in the resource’s swimlane on a specific day or week and select the **Add absence** modal. On the next screen, you'll notice that the absence dates are already defined.
 
 For this method, you’ll need to adjust the time period and aggregation to make the timeline display the proper period. This will help you ensure you can click the bar on the exact date the resource will be away.
 
-![Add absence contex menu on the resource's workload bar.](/cms_trial/assets/38842d12-a34e-4c79-bea6-c5c925d71b3d.png)
+Image — asset pipeline pending  
+Add absence contex menu on the resource's workload bar.
 
 ### Find a perfect assignee with just one click
 
@@ -138,7 +150,8 @@ You can find the perfect person to assign to a task based on their skills and c
 
 The app matches individual resources or teams (depending on the view) with tasks based on their workload, holiday plans, skills, and tasks you have defined and assigned earlier.
 
-![Find the perfect match option on the task details.](/cms_trial/assets/4e023b7e-76b1-41ae-b9da-6a8aae960582.png)
+Image — asset pipeline pending  
+Find the perfect match option on the task details.
 
 ### Quickly look up the detailed resource workload and capacity
 
@@ -146,13 +159,15 @@ The [color-coded capacity bars](/cms_trial/space/SPM/1918636529/Workload%2C+capa
 
 First, switch to the more granular timeline aggregation, for example, weekly or daily.Next, click the capacity or workload bar in the resource’s swimlane to open the [Workload details modal](/cms_trial/space/SPM/1918864229/Workload+details/). It will provide a detailed breakdown of the person’s or team’s workload for a selected period.
 
-![Workload details modal.](/cms_trial/assets/1a476f20-7aa0-4f3a-99b1-3880412dc6df.png)
+Image — asset pipeline pending  
+Workload details modal.
 
 To display capacity details, click the capacity bar for a specific day, week, or other period, as defined by the selected aggregation set. The Capacity details modal displays information on whether a given day is a working or non-working day (if the daily aggregation is set), and the Workload plan details the resources assigned to.
 
 Make sure you have **Capacity** enabled under the **View** options.
 
-![Capacity details modal.](/cms_trial/assets/9b177faa-cdc8-4b25-95aa-4c99161907b5.png)
+Image — asset pipeline pending  
+Capacity details modal.
 
 ### Edit and assign tasks
 
@@ -164,7 +179,8 @@ In addition, you can [edit most of those details inline](/cms_trial/space/SPM/19
 
 For example, you can re-assign the task and change its dates, estimates, [workload contouring](/cms_trial/space/SPM/1918767273/Workload+contouring/), and status. Click the field you want to edit and change values as you see fit. To fit more details on the screen, expand the modal or manually stretch it.
 
-![Task details modal.](/cms_trial/assets/817e0020-ba82-41e4-96d1-7ba3eadb40f0.png)
+Image — asset pipeline pending  
+Task details modal.
 
 ### Aggregate data by timeboxes
 
@@ -172,4 +188,5 @@ If you work in Agile and have already defined [timeboxes](/cms_trial/space/SPM/1
 
 Make sure you have **Timeboxes** enabled under the **View** options.
 
-![tTimeboxes enabled o nthe resources grid.](/cms_trial/assets/d4d6823f-93ba-455c-b803-dca28d20a072.png)
+Image — asset pipeline pending  
+tTimeboxes enabled o nthe resources grid.

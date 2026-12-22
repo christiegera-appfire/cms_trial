@@ -6,7 +6,7 @@
 
 |  |  |
 | --- | --- |
-| [**Get started**](/cms_trial/space/PP/1144061974/Planning+Poker+for+Jira+Cloud/) Planning-poker_light.png | [**Role-based guides**](/cms_trial/space/PP/1144061984/Planning+Poker+for+Jira+Data+Center/) Collaboration_light.png |
+| [**Get started**](/cms_trial/space/PP/1144061974/Planning+Poker+for+Jira+Cloud/)  Image — asset pipeline pending Planning-poker\_light.png | [**Role-based guides**](/cms_trial/space/PP/1144061984/Planning+Poker+for+Jira+Data+Center/)  Image — asset pipeline pending Collaboration\_light.png |
 
 ---
 

@@ -10,13 +10,15 @@ Box admins can configure the Story point conversion ratio. See the [Workload-rel
 
 When you enable this mode, the capacities are converted from time units to story points. The story point estimation is evenly distributed over the duration period: For example, BPV-12 was estimated as 7 SP for the duration of 2d, so the result is 7/2=3.5 SP/d.
 
-![story-points.png](/cms_trial/assets/e8cd7c1f-1c2d-4950-8578-20a9771f9029.png)
+Image — asset pipeline pending  
+story-points.png
 
 ## Warnings
 
 You can enable Warnings to help you with identifying tasks without the Story Point estimate. If the Task has no Story Points the warning will be triggered.
 
-![story-points-warning.png](/cms_trial/assets/e462a801-ba8c-453e-b565-6555881494a9.png)
+Image — asset pipeline pending  
+story-points-warning.png
 
 ## Show overall assignment in Story points mode
 

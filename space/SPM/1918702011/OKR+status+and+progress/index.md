@@ -31,7 +31,8 @@ The process for updating the progress of Strategic themes, Objectives, and Key R
 
 The OKR status reflects an OKR's success at a given point in time. There are four statuses you can assign when you update the OKR status:
 
-![OKR statues you can assign when updating an OKR.](/cms_trial/assets/26a39c1a-8df7-4ce5-9712-b1fd125fab3b.png)
+Image — asset pipeline pending  
+OKR statues you can assign when updating an OKR.
 
 - Not started
 - On track
@@ -50,7 +51,8 @@ When you close an OKR, you can assign it a status to better reflect the reason f
 - Rescheduled
 - Cancelled
 
-![Statuses you can assign when closing an OKR.](/cms_trial/assets/8ad71d22-8535-41b5-9467-77af85f0599d.png)
+Image — asset pipeline pending  
+Statuses you can assign when closing an OKR.
 
 ## Track OKR status and progress
 

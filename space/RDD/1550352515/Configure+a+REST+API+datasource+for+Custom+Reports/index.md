@@ -12,7 +12,8 @@ Adding a datasource through an API is a little different to the process you use 
    3. Select an authorization type and add the corresponding required detials. [Basic Auth](/cms_trial/space/RDD/1545601193/Authentication+types+in+Custom+Reports+datasources/) is recommended for this example. See [Authentication types in Custom Reports datasources](/cms_trial/space/RDD/1545601193/Authentication+types+in+Custom+Reports+datasources/) to learn more.
 3. Click **Add** to create the datasource.
 
-![Dashboard Hub REST API datasource configuration form](/cms_trial/assets/4cf84473-b049-4ab7-aa32-0705f90e5601.png)
+Image — asset pipeline pending  
+Dashboard Hub REST API datasource configuration form
 
 ### How to add a Custom Report gadget
 
@@ -25,7 +26,8 @@ Adding a datasource through an API is a little different to the process you use 
 
 Download the JSON descriptor here:
 
-![contentId-1550352515](/cms_trial/assets/dcd3ee80-aa3d-48e5-921d-2b389abfe25a.json5)
+Image — asset pipeline pending  
+contentId-1550352515
 
 Jira issues example. Descriptor to list Jira issues in a table:
 
@@ -68,4 +70,5 @@ Jira issues example. Descriptor to list Jira issues in a table:
    - `fields.status.name`: maps to the issue status name.
 5. Save the report configuration.
 
-![Dashboard Hub Configure a REST API datasource for Custom Reports Jira list issues editor](/cms_trial/assets/b6824bdd-823a-43a6-8cf6-95d23008ed44.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Configure a REST API datasource for Custom Reports Jira list issues editor

@@ -16,7 +16,8 @@
 
 ---
 
-![contentId-79462407](/cms_trial/assets/4268b0e9-5556-4a4a-b024-fcfe83183b2f.png)
+Image — asset pipeline pending  
+contentId-79462407
 
 ## Configuration Manager for Jira (CMJ) Cloud helps Jira administrators deploy and manage configurations across Jira Cloud environments
 
@@ -27,7 +28,8 @@ Managing Jira configurations manually can lead to inconsistencies, broken workfl
 - Repeatable and auditable change management processes
 - Support for complex Jira environments and enterprise use cases
 
-![contentId-79462407](/cms_trial/assets/11687ab4-630e-4a49-9d49-6d9272b01dca.png)
+Image — asset pipeline pending  
+contentId-79462407
 
 ## Get Started
 
@@ -36,7 +38,8 @@ Managing Jira configurations manually can lead to inconsistencies, broken workfl
 - [Licensing](/cms_trial/space/CMJC/194150417/Licensing/)
 - [Differences between CMJ Server/Data Center and CMJ Cloud](/cms_trial/space/CMJC/681903694/Differences+between+CMJ+Data+Center+and+CMJ+Cloud/)
 
-![contentId-79462407](/cms_trial/assets/707a64ef-4204-4811-85cc-864e5a8e7e68.png)
+Image — asset pipeline pending  
+contentId-79462407
 
 ## Using CMJ Cloud
 
@@ -45,7 +48,8 @@ Managing Jira configurations manually can lead to inconsistencies, broken workfl
 - [Manage deployments](/cms_trial/space/CMJC/193659992/Manage+snapshot+deployments/)
 - [Supported configuration elements](/cms_trial/space/CMJC/193855959/Supported+configuration+elements/)
 
-![contentId-79462407](/cms_trial/assets/f425c1da-023c-478f-8885-f9931292b00b.png)
+Image — asset pipeline pending  
+contentId-79462407
 
 ## Help and Support
 

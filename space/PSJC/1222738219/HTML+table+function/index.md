@@ -46,4 +46,5 @@ return htmlTable(headings, data); //see raw output
 
 **Output:**
 
-![Power Scripts for Jira Cloud HTML table function icon](/cms_trial/assets/4d9171e5-220b-469a-993f-ae9c5de10e8e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud HTML table function icon

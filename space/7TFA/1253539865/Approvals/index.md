@@ -20,7 +20,8 @@ The Approval page is accessible only to configured Approval Managers or Global A
 
 Upon clicking the Approval page, managers will see that the page is categorized into the following sections: Pending Approval, Unsubmitted, and Archived. Expanding each section will allow you to view the weekly timesheets of each of your team members that fall into each category.
 
-![Approval_Manager_Overview.png](/cms_trial/assets/e30b4aba-4404-4d10-b654-08bdcaf3e6aa.png)
+Image — asset pipeline pending  
+Approval\_Manager\_Overview.png
 
 ### Pending Approval
 
@@ -42,7 +43,8 @@ For more information on the Pending Approval process, please see [Approving a S
 
 #### Approval Process Flowchart
 
-![Approval_Process_Flowchart.png](/cms_trial/assets/96397ab2-edb0-40c1-97b2-47cd59679c3f.png)
+Image — asset pipeline pending  
+Approval\_Process\_Flowchart.png
 
 ### Unsubmitted
 
@@ -149,19 +151,22 @@ Only a user who has been added by a 7pace Timetracker administrator to the role 
 
 2. In the left-hand column, expand the year and click the week in which you want to view timesheets that have been submitted for approval.
 
-![Pending_Approval_Step_1.png](/cms_trial/assets/39468334-0365-45a9-ab76-5ca1ca10686c.png)
+Image — asset pipeline pending  
+Pending\_Approval\_Step\_1.png
 
 In the week depicted above, this is what you will see if you are a 7pace Timetracker administrator or a user who has been assigned as a [Global Approval Manager](/cms_trial/space/7TFA/1253540033/General+Settings/). You will see timesheets awaiting the approval of others, in addition to timesheets awaiting your approval. Timesheets who have not been submitted but not assigned to a specific approval manager will be displayed here as well.
 
 3. In the second column, select the team member whose timesheet you want to approve.
 
-![Pending_Approval_Step_2.png](/cms_trial/assets/478f9a80-efa9-4b9a-b169-4de733b39d36.png)
+Image — asset pipeline pending  
+Pending\_Approval\_Step\_2.png
 
 When you select the team member, their timesheet details display on the far right, third column of the page.
 
 4. Click the < by the red arrow, above.
 
-![Pending_Approval_Step_3.png](/cms_trial/assets/88b808fb-b82e-44c8-8a42-62165c081add.png)
+Image — asset pipeline pending  
+Pending\_Approval\_Step\_3.png
 
 This creates more real estate on the page.
 
@@ -200,29 +205,34 @@ In the Unsubmitted section, a manager can close unsubmitted timesheets, which m
 
 3. Select the week in which you want to close the timesheet.
 
-![Close_Unsubmitted_Timesheet_Step_1.png](/cms_trial/assets/be37c752-3adb-4612-ad3b-804aff4d5b47.png)
+Image — asset pipeline pending  
+Close\_Unsubmitted\_Timesheet\_Step\_1.png
 
 4. In the second column, select the team member whose timesheet you want to close.
 
 When you select a team member, their timesheet details display in the far-right, third column:
 
-![Close_Unsubmitted_Timesheet_Step_2.png](/cms_trial/assets/5a2520ac-95d9-41d0-a4b7-849f8774e3cb.png)
+Image — asset pipeline pending  
+Close\_Unsubmitted\_Timesheet\_Step\_2.png
 
 5. If you want to close the timesheet for multiple team members, in the second column, click the checkbox for each team member whose timesheet you want to close. To select all team members, click the top checkbox by the Close Selected label.
 
 6. Click **Close Selected** or **Close Timesheet**.
 
-![Close_Unsubmitted_Timesheet_Step_3.png](/cms_trial/assets/6db0de09-5c86-4494-b20b-b9faba590454.png)
+Image — asset pipeline pending  
+Close\_Unsubmitted\_Timesheet\_Step\_3.png
 
 7. If you want to close all unsubmitted timesheets within a specific year, in the first column, select the year and click **Close All Weeks**.
 
-![Close_Unsubmitted_Timesheet_Step_4.png](/cms_trial/assets/58450cd5-b7e1-4d1c-98d0-a70cfd616f68.png)
+Image — asset pipeline pending  
+Close\_Unsubmitted\_Timesheet\_Step\_4.png
 
 8. On the confirmation dialog box, click **Close all**.
 
 9. In the Lock Additional Weeks dialog box (which will display if you haven't [configured automatic locking in Settings](/cms_trial/space/7TFA/1253540033/General+Settings/)), click **Lock** if you want to lock all weeks that don't have pending or unsubmitted timesheets remaining (or Cancel to leave the weeks unlocked).
 
-![Close_Unsubmitted_Timesheet_Step_5.png](/cms_trial/assets/0fbc4e93-e71e-4651-acba-87dfabd36f4c.png)
+Image — asset pipeline pending  
+Close\_Unsubmitted\_Timesheet\_Step\_5.png
 
 The closed timesheet moves to the Archived section with the Closed flag and by whom it was closed. On the Monthly and Timesheet pages, the team member whose timesheet was closed will see The week is closed as well as Disabled due to approval status for that week.
 
@@ -232,7 +242,8 @@ The closed timesheet moves to the Archived section with the Closed flag and b
 
 2. In the first column, expand the appropriate year and then select the week that corresponds to the timesheet you want to re-open from the list of displayed weeks.
 
-![Reopen_Timesheet_Step_1.png](/cms_trial/assets/c01432d7-90b3-47a4-ab05-f4e926277ef6.png)
+Image — asset pipeline pending  
+Reopen\_Timesheet\_Step\_1.png
 
 If you are looking at the current week, you will see team members whose timesheets have been approved.
 
@@ -240,21 +251,25 @@ If you look at past weeks, you could see a combination of team members' timeshee
 
 3. Click a team member's name.
 
-![Reopen_Timesheet_Step_2.png](/cms_trial/assets/5a2122f5-4a70-4185-ba7f-9f385bc17701.png)
+Image — asset pipeline pending  
+Reopen\_Timesheet\_Step\_2.png
 
 The details panel displays for the specific timesheet, including whether the timesheet was Approved or Closed and by whom.
 
 4. Select one or multiple team members' timesheets and click Re-open Timesheet or Re-open Selected (this will be grayed out unless you click one or multiple checkboxes).
 
-![Reopen_Timesheet_Step_3.png](/cms_trial/assets/2a123f24-cbf2-4ee2-8120-0a4f15cb6255.png)
+Image — asset pipeline pending  
+Reopen\_Timesheet\_Step\_3.png
 
 If you are trying to open a timesheet from a week that has been locked for editing, you will see the Locked icon (▢ ) next to the week. The Reopen Selected and Reopen Timesheet buttons will be disabled. You will first have to unlock the week to reopen the timesheet.
 
-![Reopen_Timesheet_Step_4.png](/cms_trial/assets/e05f8fd4-2375-4e28-95fc-2a90767d9aaf.png)
+Image — asset pipeline pending  
+Reopen\_Timesheet\_Step\_4.png
 
 Once you click either Reopen Selected or Reopen Timesheet, the following confirmation dialog box displays:
 
-![Reopen_Timesheet_Step_5.png](/cms_trial/assets/6f06e314-c54d-4ab1-a44a-533d761ac192.png)
+Image — asset pipeline pending  
+Reopen\_Timesheet\_Step\_5.png
 
 5. Click "Reopen".
 
@@ -278,37 +293,43 @@ If you wish to [reopen a timesheet that has been closed](/cms_trial/space/7TFA/1
 
 2. In the first column, expand the appropriate year.
 
-![Lock_&_Unlock_Week_Step_1.png](/cms_trial/assets/082f9155-9faa-4705-a90a-407d70352883.png)
+Image — asset pipeline pending  
+Lock\_&\_Unlock\_Week\_Step\_1.png
 
 Unlocked weeks will have a key icon next to them.
 
 3. Hover over this icon.
 
-![Lock_&_Unlock_Week_Step_2.png](/cms_trial/assets/8696454f-a333-45c3-a34b-162a27ee2dca.png)
+Image — asset pipeline pending  
+Lock\_&\_Unlock\_Week\_Step\_2.png
 
 The icon turns gray and displays the tooltip Click to lock week.
 
 4. Click the icon.
 
-![Lock_&_Unlock_Week_Step_3.png](/cms_trial/assets/4388fcd5-e5e9-4df9-8599-d446f2d50e92.png)
+Image — asset pipeline pending  
+Lock\_&\_Unlock\_Week\_Step\_3.png
 
 If the week can't be locked, the following message will display: This week cannot be locked. Please ensure that there are no pending or unsubmitted timesheets and try again.
 
 If it can be locked, the page will refresh and the locked icon will display.
 
-![Lock_&_Unlock_Week_Step_4.png](/cms_trial/assets/dea350e6-dcbf-4b52-b9c8-6c8bdfedb99e.png)
+Image — asset pipeline pending  
+Lock\_&\_Unlock\_Week\_Step\_4.png
 
 Once locked, team members will then Week is disabled due to approval status on their Timesheet page for that week or on the Monthly calendar within that week. No further edits can be made.
 
 5. Hover over the lock icon.
 
-![Lock_&_Unlock_Week_Step_5.png](/cms_trial/assets/37c9a73f-7ce7-4323-b68a-46fb2254957e.png)
+Image — asset pipeline pending  
+Lock\_&\_Unlock\_Week\_Step\_5.png
 
 The unlock icon displays.
 
 6. Click the unlock icon.
 
-![Lock_&_Unlock_Week_Step_6.png](/cms_trial/assets/e01d60a5-7411-4c31-97f1-98529dc13db9.png)
+Image — asset pipeline pending  
+Lock\_&\_Unlock\_Week\_Step\_6.png
 
 The week is unlocked.
 

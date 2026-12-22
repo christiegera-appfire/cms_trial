@@ -2,7 +2,8 @@
 
 When you add this post function to a transition and trigger it, the add-on clears the selected field(s) of the target issues.
 
-![Clear fields post function configuration screen](/cms_trial/assets/fe9d148a-555c-42c4-9c54-c2ee19fe36b5.png)
+Image — asset pipeline pending  
+Clear fields post function configuration screen
 
 **To add the 'Clear fields' post function to a transition:**
 

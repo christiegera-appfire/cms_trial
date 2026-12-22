@@ -112,4 +112,5 @@ What you need to remember is that the custom fields and issue fields may be acce
 
 As you can easily imagine, the result of the transition execution of the issue will look like:
 
-![Power Scripts for Jira Cloud template execution interface](/cms_trial/assets/a5464c6d-1c28-4f96-a395-4576455957a6.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud template execution interface

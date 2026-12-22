@@ -17,7 +17,8 @@ To comply with Salesforce's OAuth security requirements, make sure you’ve inst
 3. Find **Salesforce & Jira Cloud Connector** in the list and click **Install**.  
    If you don’t see the **Install** button, the app is already installed, and you’re all set.
 
-   ![Salesforce AppExchange listing page showing Salesforce and Jira Cloud Connector with Install button.](/cms_trial/assets/bc4a0630-e616-4d42-b956-9cf6e2439f2a.png)
+   Image — asset pipeline pending  
+   Salesforce AppExchange listing page showing Salesforce and Jira Cloud Connector with Install button.
 4. Follow the instructions provided by the Salesforce UI to complete the approval.
 
 ---

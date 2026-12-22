@@ -4,7 +4,8 @@ The SIL Scheduler allows you to run scripts at specific time intervals or at var
 
 You can access the SIL™ Scheduler page from **Administration → Manage Apps → Power Apps Config → Advanced → Scheduler**.
 
-![Power Scripts for Jira Cloud schedule settings interface](/cms_trial/assets/06228788-941c-407b-827f-abec89a7b836.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud schedule settings interface
 
 ## Scheduler Page Columns
 
@@ -31,7 +32,8 @@ Each scheduled job has the following properties:
 - **Run script as** - if specified, the script will run as if by this user
 - **Does this job repeat?** - if you use a Jira interval, you can define whether the job should repeat at the specified interval
 
-![Power Scripts for Jira Cloud scheduler job configuration](/cms_trial/assets/21c62543-4d29-4809-b861-05f0892c7fed.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud scheduler job configuration
 
 To schedule a CRON job, change the type to "CRON" and enter a valid schedule (Quarts CRON expression).
 
@@ -41,7 +43,8 @@ The Quarts Cron expressions also considers the seconds, unlike the traditional C
 
 **Traditional Cron**: Min Hour Day Month Day of Week
 
-![Power Scripts for Jira Cloud scheduler timing configuration](/cms_trial/assets/dca2d75d-47d0-4e83-bce6-e6db0dcd02da.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud scheduler timing configuration
 
 ### Info
 
@@ -54,7 +57,8 @@ After saving the added job, a new entry is added to the table on the Administrat
 
 Just click on the edit icon, you will be able to reschedule or change any of the parameters you defined the job with:
 
-![Power Scripts for Jira Cloud SIL template editor interface](/cms_trial/assets/770ebef1-6cc0-4eed-8722-1a2b19edca43.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL template editor interface
 
 ### Deleting Scheduled Jobs
 
@@ -97,7 +101,8 @@ With arguments a single script can be configured to work in different ways. For 
 
 In the example configuration below, we can see that the project keys TEST, DEV, and SUPPORT are being passed the script.
 
-![Power Scripts for Jira Cloud SIL executions monitoring interface](/cms_trial/assets/eaf1b799-d460-417d-bc2c-781b6dc675ee.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL executions monitoring interface
 
 The arguments can be accessed in the script by using the **argv variable**. The argv variable is a standard array variable that is used throughout the application. Read more about using the argv variable [here](/cms_trial/space/PSJC/756252819/Arguments+(argv+variable)/).
 

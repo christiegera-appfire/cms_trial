@@ -14,7 +14,8 @@ Anyone with [basic permission](/cms_trial/space/SPM/1918765815/OKR+module+permis
 
 To open the side panel, click the **Name** column (anywhere but the inline edit icon). The selected OKR panel appears on the right side of the screen.
 
-![OKR Details side panel](/cms_trial/assets/49e6d2b3-782c-4379-b897-6680212410ec.png)
+Image — asset pipeline pending  
+OKR Details side panel
 
 The side panel consists of the following:
 
@@ -29,7 +30,8 @@ The side panel’s body displays OKR details, progress chart, and activities (up
 
 ### OKR key, status, summary (name), and description
 
-![okr-side-panel1.png](/cms_trial/assets/06e4d7c0-39c3-4cd1-8751-f2ed72674c28.png)
+Image — asset pipeline pending  
+okr-side-panel1.png
 
 1. Key and status. Click the OKR key to open the *OKR Details* page.
 2. Summary (name) and description. View and edit the OKR summary and description inline. You cannot change the summary and description of a closed OKR.
@@ -47,7 +49,8 @@ You can access a similar set of options by clicking **More actions** (**…**) n
 
 ### Progress chart
 
-![okr-side-panel2.png](/cms_trial/assets/064a8a6a-842d-4da8-84e7-7d5b731028a9.png)
+Image — asset pipeline pending  
+okr-side-panel2.png
 
 1. Progress chart
 
@@ -63,7 +66,8 @@ If the OKR is in manual mode, it displays the mode type instead.
 
 ### Details
 
-![Details section in the OKR Details side panel.](/cms_trial/assets/0f8a003a-f8d0-4d6a-9af7-a4f72df321fb.png)
+Image — asset pipeline pending  
+Details section in the OKR Details side panel.
 
 The **Details** section displays all [OKR attributes](/cms_trial/space/SPM/2324726185/OKR+attributes/) for the selected OKR, including [custom fields](/cms_trial/space/SPM/3247341685/OKR+custom+fields/).
 
@@ -81,4 +85,5 @@ In this section, you can:
 - Pin activities.
 - Edit and delete activities.
 
-![Activities section on the OKR Details side panel.](/cms_trial/assets/bee073af-2e14-44fc-88c6-0ffa09987c5e.png)
+Image — asset pipeline pending  
+Activities section on the OKR Details side panel.

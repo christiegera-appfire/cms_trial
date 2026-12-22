@@ -6,11 +6,13 @@ Every system has its limits. At 7pace, there are limits on the number of API req
 
 Incremental refresh is a great way to decrease the load on the API. Instead of repeatedly polling the entire history of data, *the data created, changed, or deleted during a specified period is requested (refreshed) from the API*. Whereas, the data created, changed, or deleted *before*this specified period stays stored in the dataset and is no longer requested from the API. Data older than a specified archived period is removed from the dataset altogether. The archived period is usually set to years, while the refreshed period is set to days or single months (more on this later).
 
-![Incremental_Refresh.png](/cms_trial/assets/046446ff-966a-40be-920d-d2857c8666c0.png)
+Image — asset pipeline pending  
+Incremental\_Refresh.png
 
 How to set this up with 7pace Reporting API? Use the **EditedTimestamp** attribute of worklogs and only query data where **EditedTimestamp** was changed within a specified period. The **EditedTimestamp** attribute is updated whenever a worklog is created, updated, or deleted. Make sure you use API of version 3.3 or higher and utilize endpoints ending with `WithDeleted` so that you get deleted worklogs in responses.
 
-![Edited_Timestamp.png](/cms_trial/assets/2b6fc261-624c-4b67-90ee-6aaa72e402d0.png)
+Image — asset pipeline pending  
+Edited\_Timestamp.png
 
 Incremental refresh can be implemented manually, e.g., via using two reports (one for historical data, one for fresh data). The easiest way, though, is to use native Power BI functionality. We recommend reading the [official Microsoft documentation](https://docs.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-overview) first.
 
@@ -42,21 +44,28 @@ Once the data source is connected, you must set the **RangeStart** and **RangeEn
 
 1. Edit the query, e.g. via the context menu:
 
-   ![Edit_Query.png](/cms_trial/assets/5a9659af-8607-412e-a2c5-885b0b45c22a.png)
+   Image — asset pipeline pending  
+   Edit\_Query.png
 2. Add **RangeStart** and **RangeEnd** parameters using the [official Microsoft configuration guide](https://docs.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-configure). The parameters must be in the Date/Time format, otherwise, the incremental refresh will not work. For the initial values, we set **RangeStart** in the past (i.e. years) and **RangeEnd** to the current date.
 3. Next, choose a field with **RangeStart**and **RangeEnd** as ranges when obtaining data from the API. The field must contain a date and time. It is recommended to use the **EditedTimestamp**of a work log; even if a user creates a work log in the future or changes an old record, **EditedTimestamp** will contain the system date of the time when the change took place.  
    OData source, however, stores timestamps in DateTimeZone format, so you must create a function that transforms **DateTimeZone** to **DateTime**. Therefore, create a blank query, call it `DateKey`, and paste the following code to the body:  
    `= (x as datetime) => DateTimeZone.From(x)`  
    The result looks like this:
 
-   ![DateKey.png](/cms_trial/assets/92481513-9b08-4f38-aa09-f9001f267466.png)
+   Image — asset pipeline pending  
+   DateKey.png
 4. As the final step, apply the filtering by **RangeStart**and **RangeEnd** to the field of our choice from the previous step with the `DateKey` conversion function applied to it. An easy way to do this is to first filter the field with some random value:
 
-   ![Range_Start_End.gif](/cms_trial/assets/db3835b9-008e-4a59-9a94-01892b3c9f27.gif)
+   Image — asset pipeline pending  
+   Range\_Start\_End.gif
 
    Next, update the transformation step so it works with the **RangeStart** and **RangeEnd**parameters with the `DateKey`function applied.
 
-   ![Filtered_Rows.png](/cms_trial/assets/5eaf6260-df9f-46c2-83bc-45a5f0b1b925.png)![Date_Timezone.gif](/cms_trial/assets/08dc2e2a-85dc-4c3c-a4b2-a53d3a30cbd6.gif)
+   Image — asset pipeline pending  
+   Filtered\_Rows.png
+
+   Image — asset pipeline pending  
+   Date\_Timezone.gif
 
 Make sure the interval is closed on one side (that is, `>=`) and open on the other side (that is, `<`), otherwise, the data in the report can get duplicated.
 
@@ -82,16 +91,20 @@ One option to verify this is to use a tool for capturing and debugging network t
 
 1. In the Power Query editor, choose **Tools** > **Start Diagnostics**.
 
-   ![Start_Diagnostics.png](/cms_trial/assets/8777c8ea-8f1d-4d1b-a007-d75a02686b15.png)
+   Image — asset pipeline pending  
+   Start\_Diagnostics.png
 2. Refresh the query.
 
-   ![Refresh_Preview.png](/cms_trial/assets/76c2d938-8642-4135-9251-e558dd28fefc.png)
+   Image — asset pipeline pending  
+   Refresh\_Preview.png
 3. In **Tools**, select **Stop Diagnostics** and check the **Detailed results** of the **Query** section.
 
-   ![Diagnostics_Detailed_Result.png](/cms_trial/assets/2b0ddf68-d25c-47a9-9086-089cd973221b.png)
+   Image — asset pipeline pending  
+   Diagnostics\_Detailed\_Result.png
 4. Filter only those rows that have the **Data Source Query**column filled in and check the requests. In the example below, the query folding works correctly and **EditedTimestamp** filter is used in the API call directly.
 
-   ![Data_Source_Query.png](/cms_trial/assets/08a5427f-5996-46cf-a690-0649af26b154.png)
+   Image — asset pipeline pending  
+   Data\_Source\_Query.png
 
 **Troubleshooting - start with a base URL**
 
@@ -115,7 +128,8 @@ in
 
 After making sure that Power BI is calling the correct API queries, go ahead and set up incremental refresh of the data source.
 
-![Incremental_Refresh_Setup.png](/cms_trial/assets/e6b79674-f27c-48fd-a033-57eed644efd9.png)
+Image — asset pipeline pending  
+Incremental\_Refresh\_Setup.png
 
  The setting of incremental refresh attributes can vary per organization, depending on how much past data is needed for your reports (months or years), if you process deleted worklogs or not, and, the frequency of your reporting.
 
@@ -129,7 +143,8 @@ An example of the setting can be:
 
 If the refresh period is kept short, the response becomes faster; though the API returns less data.
 
-![Incremental_Refresh_Real_Time_Data.png](/cms_trial/assets/a720c04c-3662-46c1-aa76-a9cdcf174e80.png)
+Image — asset pipeline pending  
+Incremental\_Refresh\_Real\_Time\_Data.png
 
 The warning about query folding does not necessarily mean that the query folding will not actually work. It just means that Power BI was not able to verify the query. If Power BI called the URLs with the correct filters, as described in the previous section, and if a refresh can be scheduled after the dataset is published as a Power BI service (see below), the warning sign can be ignored.
 
@@ -141,15 +156,21 @@ Yes, if somebody updates a worklog older than your refresh period, you will get 
 
 With the incremental refresh set, the dataset to a Power BI service must be published. If any changes occurs in the Power BI Desktop afterwards, the data model must be published again for the changes to take place in the service. Click **Publish**.
 
-![Publish.png](/cms_trial/assets/4d3f2141-1442-46fa-b449-aa41a5982488.png)
+Image — asset pipeline pending  
+Publish.png
 
 In Power BI cloud, navigate to our dataset and refresh the data manually for the first time. You may need to enter credentials (this is described at the bottom of the article).
 
-![Refresh.png](/cms_trial/assets/823a6137-75f4-45b1-abc5-bb764bd91b19.png)
+Image — asset pipeline pending  
+Refresh.png
 
 After the first refresh is done, you can schedule a regular refresh of the dataset.
 
-![Schedule_Refresh.png](/cms_trial/assets/28dd7676-e907-45e9-88da-70561e355922.png)![Gateway_Connection.png](/cms_trial/assets/50e1b319-174c-4e5f-b316-abb4c503cbd0.png)
+Image — asset pipeline pending  
+Schedule\_Refresh.png
+
+Image — asset pipeline pending  
+Gateway\_Connection.png
 
 #### Troubleshooting
 
@@ -165,7 +186,8 @@ When experimenting with the incremental refresh ourselves, there can be several 
 
 It is recommended to verify the refresh status of the PowerBI service once the process is completed.
 
-![Dataset_Details.png](/cms_trial/assets/96f95d17-5744-49cf-af1e-b482def3e990.png)
+Image — asset pipeline pending  
+Dataset\_Details.png
 
 #### Template
 
@@ -177,7 +199,8 @@ Currently, Excel does not support incremental refresh.
 
 It is recommended to set up a service in Power BI (see above) and then using the result as a data source in Excel to save API calls.
 
-![Incremental_Refresh_in_Excel.png](/cms_trial/assets/c2dd03ea-6576-405f-be63-d94b77b67be6.png)
+Image — asset pipeline pending  
+Incremental\_Refresh\_in\_Excel.png
 
 ## Incremental refresh in other tools
 

@@ -10,7 +10,8 @@ Timetracker uses the date format in your settings from DevOps Server/Services. I
 
 Click Preferences:
 
-![Change_Date_Timezone.png](/cms_trial/assets/ea948733-d737-4233-bdf0-4a993b01427f.png)
+Image — asset pipeline pending  
+Change\_Date\_Timezone.png
 
 Changing your settings here should likewise change the formatting in 7pace Timetracker for you.
 

@@ -19,13 +19,15 @@ The SIL Manager serves as the central development environment where you'll spend
 - To access the SIL Manager, navigate to **Administration** > **Apps** > **Manage apps** > **Power Scripts** > **SIL Manager**.  
   Upon opening the SIL Manager, the script editor loads by default, providing immediate access to your development workspace.
 
-![Power Scripts for Jira Cloud SIL Manager settings configuration](/cms_trial/assets/cdc8ef39-7c2b-436d-a5d6-5abece2fb6d8.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud SIL Manager settings configuration
 
 - To start using the SIL manager, create a new file or open an existing script from the file tree.
 - You can use the **Quick Start** button to help you create your first script.   
     
   Once you open or create a file, the interface transforms into a full-featured editor where you can write and refine your scripts.
 
-![Power Scripts for Jira Cloud panels configuration interface](/cms_trial/assets/067a959e-b30b-468b-9283-fbc03680292d.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud panels configuration interface
 
 **Technical Credits**: The SIL Manager editor is built on [the Ace editor](http://ace.c9.io/) framework.

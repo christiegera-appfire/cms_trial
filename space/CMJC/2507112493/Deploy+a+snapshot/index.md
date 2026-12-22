@@ -33,21 +33,25 @@ Before deploying a snapshot:
 2. Click **New deployment**.
 3. Under the *Choose what to deploy* section, the **Snapshot** option will be selected by default.
 
-   ![Screenshot 2025-11-07 at 10.06.34.png](/cms_trial/assets/37319039-a1e4-4937-960d-5de30abb8bc8.png)
+   Image — asset pipeline pending  
+   Screenshot 2025-11-07 at 10.06.34.png
 4. Name your deployment and choose which Jira Cloud site you want to deploy to.
 5. Choose the snapshot you want to deploy from the drop-down list and click **Next**.
 
-   ![Select-snapshot.png](/cms_trial/assets/3bd54cbc-78b8-468f-b12d-fa9a4a2d690f.png)
+   Image — asset pipeline pending  
+   Select-snapshot.png
 6. Next, in the **Analyze**phase, review the report of the changes introduced to the destination Jira Cloud. CMJ shows you the project configurations, configuration elements, and users deployed to the destination.
 
-   ![Screenshot 2025-11-07 at 10.23.12.png](/cms_trial/assets/838944c5-e85a-4f5c-bad8-1c1150800a9e.png)
+   Image — asset pipeline pending  
+   Screenshot 2025-11-07 at 10.23.12.png
 
    CMJ Cloud also detects and shows warnings and errors. Remember that warnings won't block deployments, but errors will.
 7. After resolving the errors using the [inline](/cms_trial/space/CMJC/759529597/Inline+transformations/) or [bulk](/cms_trial/space/CMJC/1851621940/Bulk+transformations/) transformations, rerun the analysis to check for new conflicts.
 8. If the new analysis detects no errors, click **Deploy** to run the deployment.
 9. After the deployment is completed successfully, review a summary of the results in the Deployment summary table (see the screenshot below).
 
-   ![Screenshot 2025-11-07 at 10.41.52.png](/cms_trial/assets/b0c372cd-7010-4074-aa7c-c2dba25f0a99.png)
+   Image — asset pipeline pending  
+   Screenshot 2025-11-07 at 10.41.52.png
 10. Navigate to the destination Jira Cloud site to browse your new or updated projects, custom fields, workflows, etc.
 
 ---

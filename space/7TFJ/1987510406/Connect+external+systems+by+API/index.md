@@ -1,6 +1,7 @@
 # Connect external systems by API
 
-![TryItButton (2).png](/cms_trial/assets/cc8bfbf9-b65e-487f-87cb-596c707a4cf1.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 ## About this API
 
@@ -51,16 +52,19 @@ The API requires JWT Bearer Token authentication. Use the following steps to cre
 1. In the left hand panel of your Jira instance, click **7pace Timetracker**.
 2. Click **Settings** > **API Tokens**.
 
-   ![Timetracker settings with API Tokens selected.](/cms_trial/assets/b9c2aad9-65f6-4490-bcc3-46e4b9cc604e.png)
+   Image — asset pipeline pending  
+   Timetracker settings with API Tokens selected.
 3. Click **+ Create token**.
 4. Name the token and set an expiration date.
 
-   ![Create an API token dialog with calendar displayed.](/cms_trial/assets/f6ae6b85-2f2e-42b8-a9fa-5fcdc61c9c3c.png)
+   Image — asset pipeline pending  
+   Create an API token dialog with calendar displayed.
 5. Click **Create**.
 6. Copy the API token and save it.  
    ⚠️ An API token can’t be recovered after completing this step.
 
-   ![Copy API token and save dialog.](/cms_trial/assets/3209275f-d049-4ba0-b014-1690b0dcba8d.png)
+   Image — asset pipeline pending  
+   Copy API token and save dialog.
 
 ## Authentication
 

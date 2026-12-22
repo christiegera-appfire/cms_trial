@@ -10,7 +10,8 @@ Interested in learning more? [Schedule a demo with us!](https://calendly.com/vla
 
 Check out how you can [lock worklogs](/cms_trial/space/7TFJ/2183954434/Lock+time+periods/) in 7pace Timetracker for reliable reporting.
 
-![7pace logo image](/cms_trial/assets/fc9143f4-da7c-4b66-a98f-aff9b8b25aa0.png)
+Image — asset pipeline pending  
+7pace logo image
 
 [Unmapped macro: appanvil-karma-designer — no content to fall back on]
 

@@ -34,10 +34,12 @@ To add the Document Metadata Get macro:
 
 1. On a draft page, type `/document metadata get`.
 
-   ![Comala Document Metadata Get macro output on a page](/cms_trial/assets/deb5471d-6de7-4df9-bce5-775b3f71c6db.png)
+   Image — asset pipeline pending  
+   Comala Document Metadata Get macro output on a page
 2. Choose the **Document Metadata Get** macro. Click to edit and enter the **Metadata Name**.
 
-   ![Document Metadata Get macro with the name of the metadata to get.](/cms_trial/assets/d4eac37b-ea98-4fc6-aa2c-a17228ba337c.png)
+   Image — asset pipeline pending  
+   Document Metadata Get macro with the name of the metadata to get.
 
 Make sure to enter a valid metadata name. The metadata name must exactly match a name set on the page. If the name does not match any existing metadata, the macro will not display a value.
 

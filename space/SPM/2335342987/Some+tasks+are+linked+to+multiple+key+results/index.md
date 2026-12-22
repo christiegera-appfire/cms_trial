@@ -4,7 +4,8 @@
 
 You enabled the [**Objective & key result**](/cms_trial/space/SPM/1918863661/OKRs+as+task+structure+builders/) [structure builder](/cms_trial/space/SPM/1918863661/OKRs+as+task+structure+builders/) and when you go to the Gantt or Scope module, you see the following warning message:
 
-![warning-linked-issues-to-okr.png](/cms_trial/assets/b389e1d2-dfdf-47bf-9354-d4a223ff7f5b.png)
+Image — asset pipeline pending  
+warning-linked-issues-to-okr.png
 
 The warning tells you that you [linked a work item](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Link%20issues%20to%20Key%20Results&linkCreation=true&fromPageId=2335342987) to several different key results.
 
@@ -35,7 +36,8 @@ Your view will now display the following information in the respective OKR colum
 - **Strategic Theme**: The name of the key result’s strategic theme. Click the link to open the modal with the strategic theme’s details. If the work item is linked to multiple key results under different strategic themes, click the number on the column to see the list of those strategic themes.
 - **OKR Type**: The key result type.
 
-![Strategic themes, objectives, key results, and okr type columns with data in the Gantt module.](/cms_trial/assets/7ea18b0c-f3f9-4459-8a96-41b14243ff77.png)
+Image — asset pipeline pending  
+Strategic themes, objectives, key results, and okr type columns with data in the Gantt module.
 
 Visit the [Track OKRs across modules](/cms_trial/space/SPM/1918835163/Track+OKRs+across+modules/) page to learn how you can further utilize the OKR columns in the Gantt and Scope modules.
 

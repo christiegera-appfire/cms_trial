@@ -18,7 +18,8 @@ If you use incoming webhooks in your automation rules, we strongly recommend rev
 
 We’ve updated our SLA Notification configuration to support this transition to include a **Automation Webhook Secret** section. From now on, when creating a notification that will trigger a Jira automation rule, you must provide this information.
 
-![Time to SLA release notes February 2025 showing updated SLA interface](/cms_trial/assets/cd259663-aa8b-4325-99f1-497f4f698320.png)
+Image — asset pipeline pending  
+Time to SLA release notes February 2025 showing updated SLA interface
 
 For more information, refer to the [documentation](/cms_trial/space/TTSC/1464075666/Use+SLA+actions+with+Jira+automation/).
 

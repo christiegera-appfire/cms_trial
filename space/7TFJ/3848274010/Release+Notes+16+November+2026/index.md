@@ -6,7 +6,8 @@ Our team is thrilled to announce the latest release of 7pace Timetracker for Jir
 
 ## Model Context Protocol (MCP) Integration
 
-![7pace-mcp.png](/cms_trial/assets/fd94bf85-843d-4275-9d0a-c861b4ed38ca.png)
+Image — asset pipeline pending  
+7pace-mcp.png
 
 We are excited to introduce the **Model Context Protocol (MCP) integration** for 7pace Timetracker for Jira. This integration connects your favorite AI coding assistants - such as **Cursor** and **Claude Desktop** - directly to 7pace Timetracker, allowing them to intelligently propose and record time entries based on your actual development activity.
 

@@ -2,7 +2,8 @@
 
 If you can see this message, there is a communication problem with the connected integration instance.
 
-![contentId-1918700384](/cms_trial/assets/6bb24219-7b1f-4e12-9737-6dce8354893f.png)
+Image — asset pipeline pending  
+contentId-1918700384
 
 As a result, tasks from this platform will not be displayed to prevent them from being modified locally.  
 The above situation may be due to the following:

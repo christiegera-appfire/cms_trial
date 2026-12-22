@@ -19,7 +19,8 @@ This article explains how to copy remote Confluence links ofthe current issue to
 
 No comment will be added to the current issue since the template returns nothing.
 
-![JMWE for Jira Cloud create issues post function with Confluence link copying settings](/cms_trial/assets/9c566c11-bc39-4ca3-aaaa-428d3cd576aa.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud create issues post function with Confluence link copying settings
 
 Publish the workflow to see the changes reflected on the new issue.
 

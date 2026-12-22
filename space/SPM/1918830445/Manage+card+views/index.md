@@ -17,8 +17,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Board / Risks** > **Card views**. Screenshot of the Card views page in the App Administration. | For a box type (all boxes of a given type), you can configure:   - Inheritance mode - Default card views |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Board / Risks** > **Card views**. Screenshot of the Card views page in the box configuration. Alternatively, to access this page, you can click the **Manage card views** button in the **Card view** drop-down of the Board/Risks module. See the video below. | For a particular box, you can configure:   - Card views |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Board / Risks** > **Card views**.  Image — asset pipeline pending Screenshot of the Card views page in the App Administration. | For a box type (all boxes of a given type), you can configure:   - Inheritance mode - Default card views |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Board / Risks** > **Card views**.  Image — asset pipeline pending Screenshot of the Card views page in the box configuration.  Alternatively, to access this page, you can click the **Manage card views** button in the **Card view** drop-down of the Board/Risks module. See the video below. | For a particular box, you can configure:   - Card views |
 
 ## Inheritance mode
 
@@ -38,8 +38,10 @@ Changes to the default card views apply to newly created boxes only.
 
 You can set the default views when the inheritance mode is set to **own** or **own with inherited**. The default card views are automatically set up when you create a new box.
 
-![Screenshot of the default card views in the Risks module (box type configuration).](/cms_trial/assets/fd54eaec-75a0-4996-9bf2-c2f1fe65a164.png)
+Image — asset pipeline pending  
+Screenshot of the default card views in the Risks module (box type configuration).
 
 Expand the **Current view** drop-down menu to see the default card views in the Risks or Board module.
 
-![Screenshot of the Current view drop-down in the Risks module.](/cms_trial/assets/4d04f2bf-272e-4ecc-9c5e-3b1a2fd00aee.png)
+Image — asset pipeline pending  
+Screenshot of the Current view drop-down in the Risks module.

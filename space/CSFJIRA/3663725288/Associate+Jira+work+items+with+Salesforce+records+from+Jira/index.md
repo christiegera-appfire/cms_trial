@@ -16,22 +16,29 @@ Make sure you have:
 1. Search work items by *Summary* keywords or the work item key.  
     Results are limited to work items in the bound space with no associations. If multiple items match, the most recently updated ones appear first.
 
-   ![Search results showing Jira work items available for association.](/cms_trial/assets/61a09be4-6ff4-4aa5-a737-0f65d08205f0.png)
+   Image — asset pipeline pending  
+   Search results showing Jira work items available for association.
 2. Click **Associate** next to the selected work item.  
    The *Associate work item to Salesforce record* window opens.
 3. Click **Associate** to associate the work item withan existing Salesforce record.  
    You can also click **Create Salesforce record** to create a new record.
 
-   ![Dialog showing options to associate a Jira work item with an existing or new Salesforce record.](/cms_trial/assets/6bb180c5-a3ca-45cd-aecc-1417f396381e.png)
+   Image — asset pipeline pending  
+   Dialog showing options to associate a Jira work item with an existing or new Salesforce record.
 
    The *Associate Salesforce record* window opens.
 
-   ![Associate Salesforce record](/cms_trial/assets/fd1fde33-23e2-4942-b287-c1e42a5fe42a.png)![Dialog showing options to associate a Jira work item with an existing or new Salesforce record.](/cms_trial/assets/6bb180c5-a3ca-45cd-aecc-1417f396381e.png)
+   Image — asset pipeline pending  
+   Associate Salesforce record
+
+   Image — asset pipeline pending  
+   Dialog showing options to associate a Jira work item with an existing or new Salesforce record.
 4. From the **Object type** dropdown, select the Salesforce Object type. For example, a Case.  
    The available Salesforce Object types depend on how the [mapping configuration is set up](/cms_trial/space/CSFJIRA/3664152459/Configure+entity+and+field+mappings+from+templates/).
 5. In the **Salesforce record** field, start typing the name of the Salesforce record you want to associate the Jira work item with, and select it from the results.
 
-   ![Salesforce record dropdown](/cms_trial/assets/148da8fc-c53a-46fe-9bf0-a925bc06179f.png)
+   Image — asset pipeline pending  
+   Salesforce record dropdown
 6. Configure your association with the following options:
 
    - **View only** - Manual and automatic synchronization are disabled.
@@ -48,11 +55,13 @@ Make sure you have:
    The *Subject*, *Description,* and *Priority* fields are already synchronized, displaying the same information in Jira and in Salesforce.
 9. You can click the Salesforce link to open the associated Salesforce record.
 
-   ![Jira work item displaying its associated Salesforce record.](/cms_trial/assets/28f426f1-7f1e-47dc-b658-69bdb28fdb0f.png)
+   Image — asset pipeline pending  
+   Jira work item displaying its associated Salesforce record.
 
    The Salesforce case record is updated, and you can see Jira work item details displayed under the **Jira Issues** component.
 
-   ![Salesforce record displaying associated Jira work item details in the Jira Issues component.](/cms_trial/assets/166d6efa-7849-4742-bb4f-052e6a651241.png)
+   Image — asset pipeline pending  
+   Salesforce record displaying associated Jira work item details in the Jira Issues component.
 
 ## Next
 

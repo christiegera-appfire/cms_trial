@@ -75,7 +75,8 @@ You can choose to completely hide or partially show restricted OKRs.
 
 In both cases, the progress of such OKRs will contribute to the completion of the parent OKR, while partial visibility lets you ensure that the progress of all top-level elements is coherent.
 
-![Screenshot of the OKR module permissions tab under BigPicture Security.](/cms_trial/assets/e002ffa2-73b6-4d06-b986-09e8764798fd.png)
+Image — asset pipeline pending  
+Screenshot of the OKR module permissions tab under BigPicture Security.
 
 ## Restrictions inheritance
 
@@ -93,7 +94,8 @@ Based on this setup, you can:
 - Restrict only **Key Result1** and/or **Key Result2** (if the Strategic theme or Objective is not restricted).
 - Restrict only the **Objective** (if the Strategic theme is not restricted). This action will also cause Key Result1 and Key Result2 to be restricted.
 
-  ![A hierarchy of restricted OKRs.](/cms_trial/assets/10097a5d-d270-4278-b7dc-b009da083e8d.png)
+  Image — asset pipeline pending  
+  A hierarchy of restricted OKRs.
 - Restrict the **Strategic theme**. This action will also cause Objective, Key Result1, and Key Result2 to be restricted.
 
 ## Required permissions
@@ -112,27 +114,32 @@ OKR restrictions can be allowed and applied only by individuals with the require
 
 - If you want to restrict an existing OKR, go to its [**OKR detail page**](/cms_trial/space/SPM/1918536390/OKR+details+page/) and click the **padlock icon**.
 
-  ![Restrict OKR modal with all three restriction options listed in the dropdown.](/cms_trial/assets/afdd3e79-fe41-49e0-8f68-3cf0fb4994b7.png)
+  Image — asset pipeline pending  
+  Restrict OKR modal with all three restriction options listed in the dropdown.
 - If you want to restrict a new OKR, open the new OKR creation screen and click the **Restrict** button.
 
-  ![Restrict OKR modal with all three restriction options listed in the dropdown.](/cms_trial/assets/e3085e0f-871f-461d-a567-78dc1f8cdcc0.png)
+  Image — asset pipeline pending  
+  Restrict OKR modal with all three restriction options listed in the dropdown.
 
 1. A **Restrict OKR** modal displays. Select the restriction type:
 
    1. **Anyone can view and edit** (default state). This option does not introduce any restrictions.
    2. **Anyone can view, specific people or teams can edit**. This option allows all users and teams to view an OKR, but only selected users and teams can edit it.
 
-      ![restrict-okr-anyone-view-selected-edit.png](/cms_trial/assets/d5e57243-a8e4-4e57-8048-e207f12eb759.png)
+      Image — asset pipeline pending  
+      restrict-okr-anyone-view-selected-edit.png
    3. **Only specific people or teams can view or edit**. This option allows only selected users and/or teams to view and edit an OKR. Select users/teams and grant them either a **View** or an Edit permission.
 
-      ![Only specific people or teams can view or edit option.](/cms_trial/assets/ada1e3cc-a839-4425-9c63-2d25d94fbad0.png)
+      Image — asset pipeline pending  
+      Only specific people or teams can view or edit option.
 2. **Save** to finish the process.
 
 The restricted OKR is now marked with the **closed padlock icon**, indicating that it is restricted to some users.
 
 If you restrict a parent OKR and open the restriction settings for a child OKR, a modal will display a message informing you that the parent OKR is already restricted. To change the child OKR’s restrictions, edit the restriction settings of the parent OKR.
 
-![okr-restrictions-inherited.png](/cms_trial/assets/bf28eef2-dc3d-4b3e-a145-35944083089b.png)
+Image — asset pipeline pending  
+okr-restrictions-inherited.png
 
 ## Permissions precedence
 

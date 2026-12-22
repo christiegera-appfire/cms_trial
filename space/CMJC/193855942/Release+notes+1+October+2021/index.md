@@ -8,13 +8,15 @@ We are excited to announce the release of **Configuration Manager for Jira Cloud
 
 - [Migrate projects and issues from Jira Server/Data Center to Jira Cloud](#FEATURES)
 
-![contentId-193855942](/cms_trial/assets/6b460640-1db6-4360-b361-cc88b83e05dd.png)
+Image — asset pipeline pending  
+contentId-193855942
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-![contentId-193855942](/cms_trial/assets/93ab25f7-dcd4-4380-9018-f09238bc2e90.png)
+Image — asset pipeline pending  
+contentId-193855942
 
 #### FEATURES
 

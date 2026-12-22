@@ -20,7 +20,8 @@ Display a Jira issue table for demo purposes, showing the relevant information f
 
 See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) for a video walkthrough on how to customize your report.
 
-![Dashboard Hub Jira issue list table for an example project](/cms_trial/assets/be573396-a77c-4a7a-b3d0-71aaad929a7a.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira issue list table for an example project
 
 See also:
 

@@ -38,7 +38,8 @@ Try using a simple script to test that the configuration is set up correctly and
 
 If this does not work, the first thing to check is that the mail configuration is set up correctly. Check that the "Send mail via" option has a "sender" option selected. See this screenshot from the documentation:
 
-![Power Scripts for Jira Cloud new script creation interface](/cms_trial/assets/99f5a2f8-3e27-45ff-8588-930705880341.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud new script creation interface
 
 The most common error in configuration is that **Null sender** (the default option) is selected. It is suggested to select **Container sender** as this uses the least amount of system resources. For more information, see this Power Scripts documentation on [mail configuration](/cms_trial/space/PSJC/490996015/Outgoing+Mail+configuration/).
 

@@ -39,7 +39,8 @@ Consider the workflow shown in **Figure 1**, right. This workflow is based on th
 
 In this configuration, the **Resolved** status is categorized as Done, but it is an unconfirmed resolution. A workflow could be configured this way to differentiate between an issue that the support team considers fixed but reporting requirements make it necessary or preferable to track closed issues separately. Additionally, an automation could be configured to close Resolved issues (and *only* Resolved issues) after several days of inactivity. Lastly, it enables the **Fix Rejected** transition, which is an integral part of this Recipe!
 
-![JMWE for Jira Cloud workflow diagram for escalating issues after fix rejection](/cms_trial/assets/c071d4a0-2c4d-4d9f-8800-3054d77913d0.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud workflow diagram for escalating issues after fix rejection
 
 ## 1. Create a *Transition Count* custom field for “Rejected Count”
 
@@ -60,7 +61,8 @@ Before updating your workflow, you need to add a custom field to your Jira insta
    2. **To Status** - Select `Reopened`.
    3. Click **Save**.
 
-![JMWE for Jira Cloud custom field configuration panel for fix rejection escalation](/cms_trial/assets/c542f7b8-4c70-4447-8e85-cc556bec4ab0.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud custom field configuration panel for fix rejection escalation
 
 ## 2. (Option 1) Create a custom field for “Escalation”
 
@@ -89,7 +91,8 @@ In this section you will create a custom field that represents the escalated sta
       2. For a **Select List**, create any options needed and click **Add**.
 8. Click **Create**.
 
-![JMWE for Jira Cloud escalated field display in issue view](/cms_trial/assets/79c137c4-aebc-4bdd-b93f-9ba3b32ad110.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud escalated field display in issue view
 
 ## 3. Open the workflow
 
@@ -121,4 +124,5 @@ The last step of this Recipe is to add a [Set issue field(s)](/cms_trial/space/J
    9. **Delayed execution** - Configure as needed.
 4. Click **Add**.
 
-![JMWE for Jira Cloud postfunction configuration dialog for fix rejection workflow](/cms_trial/assets/2ffbe57d-2017-44fd-a16d-1d2ad36b692b.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud postfunction configuration dialog for fix rejection workflow

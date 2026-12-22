@@ -4,7 +4,8 @@
 
 With the **Reports module**, you can generate various reports to provide you with the data necessary for the project management process.
 
-![Screenshot of the Reports module in BigPicture.](/cms_trial/assets/d7009682-a4bb-4b14-8fc3-b2c644f1b427.png)
+Image — asset pipeline pending  
+Screenshot of the Reports module in BigPicture.
 
 See the video to learn more.
 

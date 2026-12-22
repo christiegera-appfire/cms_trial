@@ -20,7 +20,8 @@ If the **Allow time to be edited by role other than user** toggle button is turn
 
 If an admin enables the Activity Types feature in **Settings > Activity Types**, the **7pace Timetracker** tab displays time tracked to work items assigned an activity category under the **Activities** section on the work item form.
 
-![Settings page showing Activities.](/cms_trial/assets/c16936e0-190b-407a-9c64-69c1e08c2879.png)
+Image — asset pipeline pending  
+Settings page showing Activities.
 
 ## Work item in 7pace Timetracker
 
@@ -68,7 +69,8 @@ You can assign budgets to work items from the *7pace Timetracker* tab of the wor
 
 After installing 7pace Timetracker, and clicking a work item in ADO, the **Start Tracking** and **Add Time** buttons display (see the screenshot below) on the resulting work item *Details* tab.
 
-![Azure DevOps work item showing the Start Tracking and Add Time buttons.](/cms_trial/assets/20576ef8-b261-4024-a771-fa2acb01f663.png)
+Image — asset pipeline pending  
+Azure DevOps work item showing the Start Tracking and Add Time buttons.
 
 Click **Start Tracking** to track a work item in real-time. If the 7pace Timetracker desktop app for Windows or Mac is downloaded and paired from the *Apps* page, tracking commences on that app and also initiates tracking on the 7pace Timetracker web app (found at the top of every 7pace Timetracker page) for that work item.
 
@@ -84,6 +86,7 @@ If a work item is in a closed or done status and **Prevent Time Entry Against Cl
 
 From the *7pace Timetracker* menu, click **Start Tracking** to start time tracking throughout the app. You’ll see the results in the integrated web app, work item form, and the downloadable Windows or Mac apps.
 
-![Work item context menu showing the Start Tracking and Add Time commands.](/cms_trial/assets/23d5fc8e-d7ec-4667-b3fa-9391c15ed8b6.png)
+Image — asset pipeline pending  
+Work item context menu showing the Start Tracking and Add Time commands.
 
 Click **Add Time** to open the *Add time* dialog. The person selector defaults to the current user, and the ability to select someone other than yourself is based on permissions. The date defaults to the current date but can be edited, and the activity type is set to the default value. This value can also be edited.

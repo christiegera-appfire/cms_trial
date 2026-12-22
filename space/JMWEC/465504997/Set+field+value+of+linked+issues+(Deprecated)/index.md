@@ -41,7 +41,8 @@ A workflow post-function that sets the value(s) of a selected field of all issue
 10. Click on `Add` to add the post-function to the transition.
 11. After adding, move the post-function to the appropriate position according to [Placing post-functions in a transition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Adding%20post%20functions%20to%20transitions&linkCreation=true&fromPageId=465504997) document.
 
-![JMWE for Jira Cloud workflow transition function for setting linked issue field values](/cms_trial/assets/d4d6eb4a-c5c9-433b-900d-f30b3587160c.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud workflow transition function for setting linked issue field values
 
 When you add this post-function to a transition and trigger the transition, the add-on sets the specified value(s) on the selected field of all issues linked to the current issue through the selected link type. The value can be provided either as text (with optional [**Nunjucks**](http://mozilla.github.io/nunjucks/templating.html)annotations) or as a JSON value.
 

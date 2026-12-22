@@ -83,7 +83,8 @@ You are viewing the documentation for **Jira Cloud**.
 9. Optionally, you can test the results of the script by entering an issue ID in the **Test with issue** field and clicking **Test**.
 10. Click **Save**.
 
-![Jira Misc Custom Fields (JMCF) Cloud projected due date field configuration](/cms_trial/assets/0a230649-c623-405b-b916-0ecca1b7a930.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud projected due date field configuration
 
 ### 2. Configure Custom Field Context (Optional)
 
@@ -103,4 +104,5 @@ When a custom field is created, it is added to the selected screens, but it is a
    2. To update the existing context, click **Edit context** or **Edit Configuration**.
    3. For specific steps on modifying contexts, see this page: <https://support.atlassian.com/jira-cloud-administration/docs/edit-a-custom-field-context/>
 
-![Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog](/cms_trial/assets/b75fa62f-ab07-42fa-b432-dcae29285357.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud custom field context modification dialog

@@ -46,7 +46,8 @@ To recap: Click **Filters** to open the filter bar and select values to narrow y
 
 To apply a filter, in the dashboard top bar, click **Filters** to open the filterbar. You can also use filters in dashboards embedded in Confluence pages with a dashboard macro. The filters are available whether you are the dashboard owner or viewing a shared dashboard.
 
-![Dashboard top bar with the Filters button highlighted.](/cms_trial/assets/c5ebf1d6-71ed-44e8-8972-ea2f81ac4542.png)
+Image — asset pipeline pending  
+Dashboard top bar with the Filters button highlighted.
 
 ### Default filters
 
@@ -55,7 +56,8 @@ You can also use the free text, **Contains text** field to filter results for te
 
 The **Contains text** option only returns matches for the **Summary** and **Key** fields.
 
-![The default Adaptive Filters bar in Dashboard Hub.](/cms_trial/assets/747060aa-b4c6-48f5-ab7b-40ef2de61b17.png)
+Image — asset pipeline pending  
+The default Adaptive Filters bar in Dashboard Hub.
 
 ### Select the values to display
 
@@ -63,15 +65,18 @@ To apply a filter, select a value from the field drop-down list, for example, a 
 
 The **Filters** button displays the number of filters currently applied to the dashboard. In the example below, two filters are applied. To clear all filters, click **Clear**.
 
-![Dashboard with two selected filters in Dashboard Hub.](/cms_trial/assets/10ac552d-dad1-4aef-ae09-bffff78b41b2.png)
+Image — asset pipeline pending  
+Dashboard with two selected filters in Dashboard Hub.
 
 ### Manage filtered gadgets
 
 The selected filters apply to all relevant Jira gadgets in the dashboard. To manage the filters for each gadget, hover over the gadget name to display the filter toggle, then turn the filter on or off. When a filter is on, the filtered status is displayed. If you disable it, the content of that gadget won’t be affected by the selected dashboard filters.
 
-![Example gadget displaying the Filter toggle.](/cms_trial/assets/168a3b74-5a54-406f-8486-c020b1585943.png)
+Image — asset pipeline pending  
+Example gadget displaying the Filter toggle.
 
-![Example gadget displaying the Filtered status.](/cms_trial/assets/b0ac0b18-14a6-488c-8db7-bb7920a954e1.png)
+Image — asset pipeline pending  
+Example gadget displaying the Filtered status.
 
 ## How to customize the filter bar
 
@@ -81,7 +86,8 @@ Dashboard editors can customize which filters are available or restrict filterin
 
 1. Click **Customize filters**. The current filters display at the top of the *Customize dashboard filters* page. Dashboard editors can remove any of the default filters and add fields from 26 built-in Jira fields and supported custom fields.
 
-![Customize dashboard filters page with three selected fields.](/cms_trial/assets/65f8e16a-c160-4b04-9d30-7be7252bb604.png)
+Image — asset pipeline pending  
+Customize dashboard filters page with three selected fields.
 
 1. Select the required fields from the selection list. You can add up to 10 filters in the filter bar.
 2. To remove a selected field, click the corresponding **X**. To remove all selected filters at once, click **Clear all**.
@@ -250,4 +256,5 @@ Admins can disable the filter bar for externally shared dashboards.
 
 Once disabled, the filter bar does not appear on any dashboard shared via a public link or through the customer portal. This setting applies globally and can’t be overridden at the individual dashboard level. Dashboards shared internally are not affected. See [Global Settings](/cms_trial/space/RDD/146309685/Global+Access+Restrictions/) to learn more about global access restrictions.
 
-![Dashboard Hub Adaptive Filters restriction in Global Settings.](/cms_trial/assets/279ef0b8-d2d2-4331-a6ef-908222972efb.png)
+Image — asset pipeline pending  
+Dashboard Hub Adaptive Filters restriction in Global Settings.

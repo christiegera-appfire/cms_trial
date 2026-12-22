@@ -42,7 +42,8 @@ A workflow post-function that triggers a transition on all issues linked to the
 
 When you add this post-function to a transition and trigger the transition, the add-on will trigger the specified transition on each issue linked to the current issue through the selected link type, assuming that transition is valid for the linked issue's current status, and it is available to the current or the specified user.
 
-![JMWE for Jira Cloud linked issue transition configuration for workflow automation](/cms_trial/assets/e7366955-13fa-482b-b6a4-a46fcb1ec73a.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud linked issue transition configuration for workflow automation
 
 ## Transition(s)
 

@@ -19,7 +19,8 @@ Display a Jira issue table with the add-ons installed and their license status.
 
 See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) for a video walkthrough of how to customize your report.
 
-![Dashboard Hub Jira licenses information custom report preview](/cms_trial/assets/7acb828c-3722-4ce0-80d8-90a6c112cb70.png)
+Image — asset pipeline pending  
+Dashboard Hub Jira licenses information custom report preview
 
 See also:
 

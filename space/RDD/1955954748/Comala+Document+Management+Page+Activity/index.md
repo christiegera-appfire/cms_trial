@@ -29,7 +29,8 @@ To connect Confluence data to Dashboard Hub, you need to configure a REST API da
    - **Password**: Paste the Atlassian API token you generated earlier.
 4. Click **Add**.
 
-   ![Dashboard Hub Custom Report page for Comala Document Management activity](/cms_trial/assets/943e176c-7434-485d-8c65-f18a1cb0f2d8.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Custom Report page for Comala Document Management activity
 
 After the datasource is created, configure the report to use this datasource.
 
@@ -46,7 +47,8 @@ After the datasource is created, configure the report to use this datasource.
    - Under **Datasources**, select the Confluence Custom Reports datasource you created earlier.
 5. Under **Variables**, enter the contentId of the Confluence page you want to display workflow activity for. The page must have a valid Comala workflow configured. A report preview displays.
 
-   ![An example CDM Page Activity report.](/cms_trial/assets/1a303f55-9533-43bb-8de4-b827cab24ac1.png)
+   Image — asset pipeline pending  
+   An example CDM Page Activity report.
 6. (Optional) To customize the layout, fields, SVG styling, or data processing logic, click **Open Editor** and adjust the report configuration as needed. You can load nested API calls to gather complex information
 7. When the report is ready, click **Add**.
 

@@ -14,7 +14,8 @@ To add comments to OKR updates, you need [editing permissions](/cms_trial/space/
 
 In the advanced permission setup, admins can additionally allow or disallow individual user roles to comment.
 
-![The activity section ](/cms_trial/assets/8e83674f-f6b6-4413-8703-531b4d5d0c45.png)
+Image — asset pipeline pending  
+The activity section
 
 The **Activity** section on the [*OKR details*](/cms_trial/space/SPM/1918536390/OKR+details+page/) page and [OKR Details side panel](/cms_trial/space/SPM/1918865686/OKR+Details+side+panel/) displays a chronological list of updates and comments made to the currently viewed OKR.
 
@@ -42,10 +43,15 @@ To delete, edit, or reply to a comment:
    2. **Edit** to edit your own comment/reply.
    3. **Delete** to delete your own comment/reply.
 
-![An activity with a comment.](/cms_trial/assets/551e09bc-5e39-424d-b2ec-07f72dae4063.png)![A comment from another user under an activity.](/cms_trial/assets/e5650e07-b480-466d-99ee-420e1d3ef5fd.png)
+Image — asset pipeline pending  
+An activity with a comment.
+
+Image — asset pipeline pending  
+A comment from another user under an activity.
 
 ## Email notifications on comments
 
 When a comment is posted, all relevant users will get an email notification. Each user can choose which notifications they want to receive. To adjust your preferences, go to [**Settings**](/cms_trial/space/SPM/1918832829/OKR+Notifications/) [>](/cms_trial/space/SPM/1918832829/OKR+Notifications/) [**Notifications**](/cms_trial/space/SPM/1918832829/OKR+Notifications/).
 
-![Screenshot of the Notifications settings in the OKR module.](/cms_trial/assets/db9f3d7b-9f29-4831-9d24-266a27279292.png)
+Image — asset pipeline pending  
+Screenshot of the Notifications settings in the OKR module.

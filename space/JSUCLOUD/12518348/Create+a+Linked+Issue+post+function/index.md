@@ -14,7 +14,8 @@ Follow the interactive demo setup below for an example of how to configure the C
 
 ## Configuration
 
-![contentId-12518348](/cms_trial/assets/39cfa399-cb36-4b25-a908-0b631bbd0965.png)
+Image — asset pipeline pending  
+contentId-12518348
 
 [Infinite Loop Detection](/cms_trial/space/JSUCLOUD/256770940/Infinite+loop+detection/): An infinite loop can occur when executing the Create a Linked Issue post function. An infinite loop results in an endless cycle of issue creation and follow-up transitions following the triggering of the origin issue. When a loop is detected, JSU will stop the execution and log an execution failure.
 
@@ -70,7 +71,8 @@ Define the issue type of the new issue. The issue type you select here must be a
 
 Perform As User is a configuration option in JSU post functions. It lets you choose the user who acts on the post function when it runs. When choosing a user account to run a post function, the specified user account must have the appropriate permissions to perform the actions, such as creating an issue or adding a comment.
 
-![The Perform as User options for JSU post functions.](/cms_trial/assets/c05cec1b-93f4-4c92-9248-e9e7df71ba36.png)
+Image — asset pipeline pending  
+The Perform as User options for JSU post functions.
 
 If JSU can’t impersonate the specified user, it executes the rule using the JSU Add-on user. This is displayed in the Execution Log as a success and includes a warning.
 
@@ -84,7 +86,8 @@ If you don't specify a different option, the transition on the related issue is 
 
 When the JSU Add-On User makes changes to issues, you can see the changes in the *Activity* section of the issue:
 
-![Jira issue history showing an automation was run as the JSU add-on user.](/cms_trial/assets/fd0be499-77d3-40b7-b614-4e9400e1db4e.png)
+Image — asset pipeline pending  
+Jira issue history showing an automation was run as the JSU add-on user.
 
 ### **Initiating User**
 
@@ -121,16 +124,19 @@ In JSU, you can define configurations to modify fields on the origin and new iss
 - **Origin issue**: Issue that triggered the post function
 - **New issue**: Issue to be created by the post function, which was triggered on the origin issue
 
-![Diagram illustrating the outcomes of the post function when applied to a new issue and the origin issue.](/cms_trial/assets/ee46f6ac-ea47-474a-a775-8a493b97889b.png)
+Image — asset pipeline pending  
+Diagram illustrating the outcomes of the post function when applied to a new issue and the origin issue.
 
 To add a sub-function:
 
 1. Select **+ Add Configuration** to view the available operations.
 
-   ![The Add Configuration button under the Sub-Functions section of the the Create a Linked Issue post function.](/cms_trial/assets/e0d0f67e-4634-430e-8114-2c7e5fd6cae5.png)
+   Image — asset pipeline pending  
+   The Add Configuration button under the Sub-Functions section of the the Create a Linked Issue post function.
 2. Select **Add** for the required operation.
 
-   ![List of operations for the Create a Linked Issue sub-functions.](/cms_trial/assets/a07d91e8-318e-4ec2-9834-68e9f0ce624b.png)
+   Image — asset pipeline pending  
+   List of operations for the Create a Linked Issue sub-functions.
 
    The following operations are available:
 
@@ -146,7 +152,8 @@ You can configure any number of configurations; they are executed sequentially.
 - You can rearrange the configurations by dragging the line using the handle on the left.
 - You can also disable a configuration by unchecking the toggle next to the Delete button. Your operation will remain on your configuration but will be ignored.
 
-![Screenshot of the subfunctions as described on this page.](/cms_trial/assets/00751d56-f58f-4a83-b8ae-82aa22f1c521.png)
+Image — asset pipeline pending  
+Screenshot of the subfunctions as described on this page.
 
 ## Related pages
 

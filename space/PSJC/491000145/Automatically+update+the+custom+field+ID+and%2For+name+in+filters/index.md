@@ -15,10 +15,12 @@ When replacing an old custom field with a new custom field (for a variety of rea
 
 1. Log in as a Jira administrator and navigate to **Administration > Add-ons > Power Plugins Configuration** > **SIL Manager**. Right-click the **silprograms** folder in the left panel of SIL Manager, click the **New** button.
 
-   ![Power Scripts for Jira Cloud field update script configuration dialog](/cms_trial/assets/c26e4226-b392-4265-b729-d671fba91a61.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud field update script configuration dialog
 2. Select **New > File** option and type your new script file name. Remember to add the **.sil** extension. Save the name by checking the input box,  put this SIL™ code into the right panel.
 
-   ![Power Scripts for Jira Cloud custom field mapping interface](/cms_trial/assets/c2fecd85-868e-4a98-9caa-ad2178c7c862.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud custom field mapping interface
 
    **updateFilters.sil**
 
@@ -120,8 +122,10 @@ When replacing an old custom field with a new custom field (for a variety of rea
 3. Update the required information on lines 24-28.
 4. Click**Check**  to validate the syntax and **Save** your file.
 
-   ![Power Scripts for Jira Cloud filter update automation results](/cms_trial/assets/685d72f8-a767-41c9-85fc-67c73d1411a4.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud filter update automation results
 5. Run the script by clicking the green run button
 6. Check the output in the console
 
-   ![Power Scripts for Jira Cloud custom field ID replacement configuration](/cms_trial/assets/354f6a62-4c0d-4d71-8ecb-db79ce1b111c.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud custom field ID replacement configuration

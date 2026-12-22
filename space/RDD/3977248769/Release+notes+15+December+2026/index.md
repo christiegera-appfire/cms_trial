@@ -29,7 +29,8 @@ See [AI Copilot and Insights](https://support.appfire.com/space/RDD/3860365399/A
 
 Dashboard Hub Insights is now enabled by default in the subscription configuration, so you can receive insights alongside your scheduled dashboard snapshots without manually enabling the feature. Admins can change this setting in Global Settings.
 
-![Subscriptions AI settings.png](/cms_trial/assets/c8203f81-849c-4a5a-a3a0-a73ca7ca402e.png)
+Image — asset pipeline pending  
+Subscriptions AI settings.png
 
 ### Default sorting in Jira Custom Chart tables
 

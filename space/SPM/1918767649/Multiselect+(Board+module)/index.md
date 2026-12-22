@@ -2,7 +2,8 @@
 
 You can streamline your work by selecting and moving multiple tasks. To select multiple tasks in the Backlog and the Board, press and hold the Command key on a Mac or Control key on Windows, then click the tasks. To select multiple tasks listed together, click the first task, press and hold the shift key and click the last task. All tasks in between are included in the selection.
 
-![contentId-1918767649](/cms_trial/assets/bac40351-2949-44a5-a158-8e32e455c2eb.png)
+Image — asset pipeline pending  
+contentId-1918767649
 
 ## Select and unselect tasks
 
@@ -12,7 +13,7 @@ You can multi-select tasks in the Backlog or the Board. Selecting tasks in both 
 | --- | --- |
 | Selecting more than one task is possible with (selected tasks are highlighted in blue): |
 | cmd or ctrl + left mouse button | select tasks one by one |
-| shift + left mouse button | select a range of tasks in backlog image-20250325-140939.png select a range of cards planned for Boxes contentId-1918767649 |
+| shift + left mouse button | select a range of tasks in backlog  Image — asset pipeline pending image-20250325-140939.png  select a range of cards planned for Boxes  Image — asset pipeline pending contentId-1918767649 |
 | Unselecting tasks is possible with: |
 | ESC | unselect all selected tasks |
 | click out of zone | unselect all selected tasks |

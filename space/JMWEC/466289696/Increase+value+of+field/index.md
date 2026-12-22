@@ -8,7 +8,8 @@ When you add this post function to a transition and trigger the transition on an
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![Increase Value of Field post function configuration screen](/cms_trial/assets/f1f42592-0275-41e1-a155-f86c25bdbf75.png)
+Image — asset pipeline pending  
+Increase Value of Field post function configuration screen
 
 ## Options
 

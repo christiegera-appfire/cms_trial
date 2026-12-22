@@ -39,7 +39,8 @@ Replace:
 - `10064` and `val 1` in line #11 with the id and value of a customfield that you want to set in the new issue. Add other fields as needed (check [this](https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issues/#api-rest-api-3-issue-post-example))
 - `XXXXXXXXXX` in line #16 with your API token - check [this](https://developer.atlassian.com/cloud/jira/service-desk/basic-auth-for-rest-apis/).
 
-![JMWE for Jira Cloud configuration for creating issues in different Jira Cloud instances](/cms_trial/assets/b4ad20d4-0945-4d71-8774-2496689e7be3.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud configuration for creating issues in different Jira Cloud instances
 
 ### References
 

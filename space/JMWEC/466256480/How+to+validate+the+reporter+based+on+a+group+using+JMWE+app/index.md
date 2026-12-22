@@ -28,4 +28,5 @@ The most efficient method of finding a group’s id number is to open the group 
 3. Publish the workflow.
 4. Create the issue. The above code will validate if the user who creates the issue belongs to the specific group name “All Active Users”. If not, it throws the following error message.
 
-   ![JMWE for Jira Cloud groupbased validation configuration for reporter validation](/cms_trial/assets/56125bc2-97b1-41a2-829c-17d3b39f8f95.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud groupbased validation configuration for reporter validation

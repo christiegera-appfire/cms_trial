@@ -6,11 +6,13 @@ You can share the view by sending an automatically generated URL link.
 
 The shareable link expires 360 days after its last use. If the link is frequently used and remains valid, there is no need to manually regenerate it every 360 days.
 
-![Screenshot of the Share view option in the Gantt module.](/cms_trial/assets/c2232c8a-cad8-46c4-a420-35ef997e75e5.png)
+Image — asset pipeline pending  
+Screenshot of the Share view option in the Gantt module.
 
 When a user opens a shared link, they will see a modal where they can decide whether they want to adjust their view based on the settings of the shared view or keep their view settings.
 
-![Shared view settings modal.](/cms_trial/assets/8482bb65-4dda-48da-96fa-c2a5b4091c74.png)
+Image — asset pipeline pending  
+Shared view settings modal.
 
 Note that the security settings are always respected and not shared, which can affect the recipient’s shared view.
 
@@ -36,7 +38,7 @@ The **Share view** feature of the app lets you share selected features across di
 | [Risk management module](/cms_trial/space/SPM/1918798201/Risk+management+module+(new+module)/) | Unavailable |
 | [Financials module](/cms_trial/space/SPM/1918633194/Financials+management/) | Unavailable coming soon |
 | [OKR module](/cms_trial/space/SPM/1918405440/Objectives+%26+Key+Results+(OKR+module)/) | The OKR module has a separate [share view](/cms_trial/space/SPM/1918408436/Share+view+(OKR+module)/) option. |
-| [Strategic areas](/cms_trial/space/SPM/2325217590/Strategic+Areas/) | The shared view is provided as is. If it is filtered, the user is notified. An infobar sating List is limited by filters. To display all existing initiatives remove filters. |
+| [Strategic areas](/cms_trial/space/SPM/2325217590/Strategic+Areas/) | The shared view is provided as is. If it is filtered, the user is notified.  Image — asset pipeline pending An infobar sating List is limited by filters. To display all existing initiatives remove filters. |
 
 ## Limitations
 
@@ -54,7 +56,9 @@ The **Share view** feature of the app lets you share selected features across di
 1. Enable the [WBS widget](/cms_trial/space/SPM/1918767142/WBS+widget/).
 2. Use the **Show on Gantt** link.
 
-   ![Screenshot of the WBS on a work item page in Jira.](/cms_trial/assets/1b2da4d6-9f78-424b-bf1a-e26dbbb0c079.png)
+   Image — asset pipeline pending  
+   Screenshot of the WBS on a work item page in Jira.
 3. You are redirected to the Gantt view, where a given issue is highlighted.
 
-   ![Screenshot of a Jira work item highlighted in the Gantt module.](/cms_trial/assets/162b492d-a877-488f-bc54-4b5684d1a77e.png)
+   Image — asset pipeline pending  
+   Screenshot of a Jira work item highlighted in the Gantt module.

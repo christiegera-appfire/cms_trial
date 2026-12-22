@@ -2,7 +2,8 @@
 
  This version, released on June 23, 2025, includes the following changes:
 
-![runsOnAtlassian.png](/cms_trial/assets/67568995-23e7-4faf-9f50-904c70daf4a2.png)
+Image — asset pipeline pending  
+runsOnAtlassian.png
 
 JMCF for Jira Cloud now [**Runs on Atlassian**](https://www.atlassian.com/trust/marketplace?source=app-listing-badge)! Forge apps that are certified as **Runs on Atlassian** meet advanced standards for security and data management, including data residency compliance and hosting of the app within Atlassian systems.
 

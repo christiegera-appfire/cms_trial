@@ -2,7 +2,8 @@
 
 This 7pace report is similar to 7pace Billable Hours, but the bars are not rendered based on a 7pace custom field toggle value.
 
-![Dashboard Hub 7pace Barchart custom report preview](/cms_trial/assets/d2c5b4ef-c602-43aa-8a5b-cce9ae67e426.png)
+Image — asset pipeline pending  
+Dashboard Hub 7pace Barchart custom report preview
 
 ## Prerequisites
 
@@ -29,7 +30,8 @@ To connect 7pace data with relevant data in your Jira instance, you need to conf
    4. **Token**: Paste the 7pace API token into the *Token* field. This token is a prerequisite. If you haven’t created it yet, follow the steps in the [7pace API documentation](https://appfire.atlassian.net/wiki/x/hgB3dg).
 4. Click **Add**.
 
-   ![Dashboard Hub Custom Report datasource configuration for 7pace](/cms_trial/assets/cd55763f-75fd-4c50-ab22-a0702f10bddc.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Custom Report datasource configuration for 7pace
 
 ## How to use the 7pace Barchart report
 

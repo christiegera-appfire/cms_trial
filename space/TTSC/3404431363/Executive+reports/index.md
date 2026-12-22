@@ -19,7 +19,8 @@ Watch the video below to learn how to create an Executive report and get a quick
 1. Go to **Reports**.
 2. Click **Executive**. The *Create new report* screen opens.
 
-   ![Executive reports New report creation page.](/cms_trial/assets/6a19c2ae-cdb5-4bb9-8392-c99d478829f3.png)
+   Image — asset pipeline pending  
+   Executive reports New report creation page.
 3. Enter a descriptive name. This helps you identify the report later on the **Executive reports** page.
 4. Select which date the report should use when calculating the period. The selected date field and date range determine which completed SLA cycles are included in the report. Available options include:
 
@@ -38,7 +39,8 @@ Watch the video below to learn how to create an Executive report and get a quick
 
 Executive reports support both system fields and custom fields as filters. For number and date fields, the filter uses a range. Enter values in the **From** and **To** fields to include results that fall within that range.
 
-![Filter by dialog showing available report filters.](/cms_trial/assets/f7d2d2aa-704c-4a7d-abb0-fe2dc0c63e06.png)
+Image — asset pipeline pending  
+Filter by dialog showing available report filters.
 
 Filter logic works as follows:
 
@@ -67,7 +69,8 @@ Report generation may take a few moments, depending on the report scope. Larger 
 
 After the report is generated, it appears on the **Executive reports** page. For more information about the report, see [Executive report table overview](/cms_trial/space/TTSC/3423928348/Executive+report+table+overview/).
 
-![Executive reports list of SLA Breaches per app - Last 30 days.](/cms_trial/assets/e3d45757-cadc-4364-acb5-c5eaaf177522.png)
+Image — asset pipeline pending  
+Executive reports list of SLA Breaches per app - Last 30 days.
 
 ### Share an Executive report
 

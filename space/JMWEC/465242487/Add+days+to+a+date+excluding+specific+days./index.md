@@ -33,7 +33,8 @@ Replace :
 
 In the above template, we are considering Friday (line #7) and Saturday (line #9) as non-working days. Modify them as per your use case (refer to [this page](/cms_trial/space/JMWEC/466323491/date+filter/))
 
-![JMWE for Jira Cloud date calculation settings for excluding specific days from date operations](/cms_trial/assets/611e2436-296d-4ef2-af0f-791687b5be3d.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud date calculation settings for excluding specific days from date operations
 
 Publish the workflow to see the changes reflected on the target issue.
 

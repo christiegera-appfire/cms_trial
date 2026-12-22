@@ -8,7 +8,8 @@ You can use this gadget in Dashboard Hub and native Jira dashboards.
 
 This gadget integrates with [BigPicture Advanced](https://support.appfire.com/space/SPM/3451617346). Make sure you have BigPicture Advanced installed and access to the OKR module.
 
-![The BigPicture OKRs gadget in Dashboard Hub showing a stacked bar chart grouped by Team](/cms_trial/assets/35dc1983-94e4-438d-9a8d-ac8849338f15.png)
+Image — asset pipeline pending  
+The BigPicture OKRs gadget in Dashboard Hub showing a stacked bar chart grouped by Team
 
 ## Example use cases
 
@@ -75,7 +76,8 @@ This section explains how to add and configure the gadget.
 5. **Datasource**: Select a BigPicture OKRs datasource. To learn more about datasource types, see [Datasources](/cms_trial/space/RDD/2116682228/Datasources/).
 6. **Select OKRs**: Use the OKR selector to choose which Objectives to include. Select Objectives or apply a date range. Key results are included automatically with their parent objective.
 
-   ![The BigPicture OKRs configuration page showing the objective selector](/cms_trial/assets/f0eadc9c-e026-4d7f-a16f-23d029abb5a3.png)
+   Image — asset pipeline pending  
+   The BigPicture OKRs configuration page showing the objective selector
 
 Only selected objectives are automatically updated in the dashboard.
 
@@ -136,7 +138,8 @@ A pie chart shows each segment’s share of the total, with an accompanying tabl
 
 **Example:** Show the proportion of OKRs by status.
 
-![Pie chart showing OKRs grouped by status.](/cms_trial/assets/ac5effda-bfcb-46c7-a35f-3101b0c4257d.png)
+Image — asset pipeline pending  
+Pie chart showing OKRs grouped by status.
 
 ### Bar charts (bar, grouped, stacked)
 
@@ -144,7 +147,8 @@ Bar charts compare values across categories. Use grouped or stacked variants to 
 
 **Example:** Compare the number of OKRs per team, split by status.
 
-![Stacked bar chart comparing the number of OKRs by team, grouped by status.](/cms_trial/assets/7d2f3a93-018d-44d4-a673-4a7f9ce38d47.png)
+Image — asset pipeline pending  
+Stacked bar chart comparing the number of OKRs by team, grouped by status.
 
 ### Line and multi-line charts
 

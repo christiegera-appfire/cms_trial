@@ -18,7 +18,8 @@ We've added new filters to help you quickly identify and resolve invalid binding
 
 Use **Show only invalid bindings** on the Bindings page to find bindings that contain invalid configuration. Within a binding, use **Show only invalid mappings** to locate affected entity and field mappings.
 
-![image-20261027-094056.png](/cms_trial/assets/c26b8df2-3683-4e7b-8636-01d02e1e4755.png)
+Image — asset pipeline pending  
+image-20261027-094056.png
 
 This is especially useful when Jira or Salesforce configuration changes, or after migrating from Jira Data Center to Jira Cloud.
 

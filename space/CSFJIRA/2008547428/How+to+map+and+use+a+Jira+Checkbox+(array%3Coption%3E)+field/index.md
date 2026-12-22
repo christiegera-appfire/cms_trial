@@ -11,11 +11,13 @@ When connecting Jira Checkbox fields with Salesforce, you have two options:
 
 Jira Checkbox field is an `array<option>` type for the Connector.
 
-![Jira Checkbox field type labeled as array option type for Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/29902221-bb45-46e5-90fd-d41267e2e70b.png)
+Image — asset pipeline pending  
+Jira Checkbox field type labeled as array option type for Connector for Salesforce and Jira (Cloud).
 
 Here are the values of a sample Checkbox:
 
-![Sample Jira Checkbox field values displayed as a list or table.](/cms_trial/assets/d19999ac-ea48-42d4-b4d8-3a18d7c9cff8.png)
+Image — asset pipeline pending  
+Sample Jira Checkbox field values displayed as a list or table.
 
 You can synchronize Jira Checkbox fields (`array<option>` type) with these Salesforce field types:
 
@@ -34,11 +36,13 @@ One easy way to understand how the field behaves is to push the field to Salesfo
 
 **Jira:**
 
-![Jira Checkbox field mapping format for Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/f989f5e3-3227-43d6-ba8b-ff759c649abe.png)
+Image — asset pipeline pending  
+Jira Checkbox field mapping format for Connector for Salesforce and Jira (Cloud).
 
 **Salesforce:**
 
-![Salesforce Checkbox field mapping format for Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/46ed065d-eef3-42b3-aa8b-4e9974c57778.png)
+Image — asset pipeline pending  
+Salesforce Checkbox field mapping format for Connector for Salesforce and Jira (Cloud).
 
 ### Using value mapping
 
@@ -48,14 +52,17 @@ You can translate values between Jira and Salesforce using the value mapping fea
 
 Map Jira value "1" to appear as checkbox "one" in Salesforce
 
-![Connector for Salesforce and Jira (Cloud) field mapping example converting Jira value 1 to Salesforce checkbox one.](/cms_trial/assets/db486b4d-c69e-4d0a-af04-c1b133bda86d.png)
+Image — asset pipeline pending  
+Connector for Salesforce and Jira (Cloud) field mapping example converting Jira value 1 to Salesforce checkbox one.
 
 As observed, the values sent to Salesforce receive a semicolon (;). If those values are mapped in that manner, the checkbox will receive the values one and two.
 
 **Mapping**
 
-![Connector for Salesforce and Jira mapping configuration showing Jira checkbox field options.](/cms_trial/assets/156dcfa5-47ea-4f1f-b8f3-541a3eb833cd.png)
+Image — asset pipeline pending  
+Connector for Salesforce and Jira mapping configuration showing Jira checkbox field options.
 
 Jira Field
 
-![Jira checkbox field display showing available options.](/cms_trial/assets/97101342-4687-4dcc-bb88-040adf463260.png)
+Image — asset pipeline pending  
+Jira checkbox field display showing available options.

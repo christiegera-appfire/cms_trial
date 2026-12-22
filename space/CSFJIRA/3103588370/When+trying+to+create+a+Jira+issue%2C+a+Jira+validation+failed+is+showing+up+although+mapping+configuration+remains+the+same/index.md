@@ -4,7 +4,8 @@
 
 The Connector starts throwing Jira validation failed errors even though you haven't changed your mapping configurations.
 
-![Jira validation failed error message in Connector for Salesforce and Jira.](/cms_trial/assets/82f406bb-f4f6-4ac9-a67c-e41919c53df7.jpeg)
+Image — asset pipeline pending  
+Jira validation failed error message in Connector for Salesforce and Jira.
 
 ## Solution
 
@@ -16,7 +17,8 @@ The most common cause is a change to a field's configuration (like a renamed fie
    2. Select any field, click **Menu** (▢) → **Edit details**.
    3. Replace the ID in the URL with the ID of your custom field.
 
-      ![Custom field ID displayed in URL bar for Jira field configuration.](/cms_trial/assets/aa1fe805-aa09-4fbc-acd0-f9a45f526be0.png)
+      Image — asset pipeline pending  
+      Custom field ID displayed in URL bar for Jira field configuration.
 2. Once you identify the field, verify if there are any modifications to the field.
 3. Refresh the mapping.
 

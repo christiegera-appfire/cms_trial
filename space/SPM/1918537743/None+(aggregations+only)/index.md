@@ -10,7 +10,8 @@ Boxes with **none** scope definition show the aggregated status and time-trackin
 
 The **Scope definition** tab is hidden (can't be accessed in Box configuration > Tasks).
 
-![image-20240213-135243.png](/cms_trial/assets/5440090e-9ad5-492c-9607-fd8a04120b88.png)
+Image — asset pipeline pending  
+image-20240213-135243.png
 
 Box configuration refers to the settings of a single, individual box. They are dependent on the box type settings. See the [Scope types](/cms_trial/space/SPM/1918766536/Scope+types/) page for more information.
 
@@ -26,7 +27,8 @@ Boxes with **none** scope definition show the aggregated status and time-trackin
 
 The **Work items from Jira** tab is hidden (can't be accessed in Box configuration > Tasks).
 
-![image-20240213-135243.png](/cms_trial/assets/5440090e-9ad5-492c-9607-fd8a04120b88.png)
+Image — asset pipeline pending  
+image-20240213-135243.png
 
 Box configuration refers to the settings of a single, individual box. They are dependent on the box type settings. See the [Scope types](/cms_trial/space/SPM/1918766536/Scope+types/) page for more information.
 

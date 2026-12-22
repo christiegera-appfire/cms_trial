@@ -12,7 +12,8 @@ Please reach out to Appfire support if you have any questions or experience any 
 
 A workflow validator which ensures that the current issue's linked issues have a status value matching the status values you’ve configured.
 
-![JMWE for Jira Cloud linked issues status validator configuration with status checking](/cms_trial/assets/305db11c-f0a3-4bfc-84b0-ae9984d247b0.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud linked issues status validator configuration with status checking
 
 When you add this validator to a transition and trigger the transition, the extension validates the specified condition against the **Status** of the linked issue(s) (existing and ones added during the transition). If the condition is not met, the transition fails, and an error message.
 

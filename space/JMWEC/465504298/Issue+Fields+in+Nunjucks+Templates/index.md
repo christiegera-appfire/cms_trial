@@ -18,4 +18,5 @@ After the desired field has been configured, several sets of shortcut buttons ar
 
 **Please note**: the shortcut button are only the *most common fields* used in templates. Other fields are available!
 
-![JMWE for Jira Cloud Nunjucks template editor with issue field integration](/cms_trial/assets/1839034d-6d14-4826-90a6-b5fcd790a20e.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Nunjucks template editor with issue field integration

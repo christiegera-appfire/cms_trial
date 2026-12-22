@@ -22,13 +22,15 @@ Salesforce AgentExchange displays a standard pricing notice saying: *You must pa
 2. Click **Get it Now** to install the package in the production environment or click **Try It** to install the package in your sandbox.   
    For Sanbox instructions, see [Install the Salesforce package in Salesforce](/cms_trial/space/CSFJIRA/1758232704/Install+the+Salesforce+package+in+Salesforce/).
 
-   ![AgentExchange](/cms_trial/assets/0ab4e02c-78a5-4e13-846f-b9687ad2f955.png)
+   Image — asset pipeline pending  
+   AgentExchange
 3. Log in and click **Install in Production**.
 4. Review the terms and conditions, then click **Confirm and Install** to move to the*Package Installation Landing* page.
 5. Select one of the three installation options, and click **Install**.   
    In most cases, **Install for All Users** is the best option.
 
-   ![Install for All Users ](/cms_trial/assets/f545754a-cb5e-4030-aaa1-2402935dc921.png)
+   Image — asset pipeline pending  
+   Install for All Users
 
 - **Install for Admins Only** option limits permissions to admin users:
 

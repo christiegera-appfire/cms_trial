@@ -4,7 +4,8 @@
 
 When trying to sync the Salesforce record, an error is thrown "insufficient access right to object ID [..]"
 
-![Insufficient access error message during Salesforce record sync in Connector.](/cms_trial/assets/eb466cc0-0c48-4630-aee4-451d8c4c2b5e.png)
+Image — asset pipeline pending  
+Insufficient access error message during Salesforce record sync in Connector.
 
 ## Answer
 
@@ -17,4 +18,5 @@ In Salesforce, it is recommended to make sure that the integration user is allow
 3. If you are unable to search for the profile from Step 2, use this [Salesforce guide](https://www.salesforcetutorial.com/object-permissions/) alternatively.
 4. Click **Edit** and grant **Modify All** permission to the profile.
 
-   ![Salesforce profile settings dialog showing Modify All permission option.](/cms_trial/assets/f2f702d4-a1d2-42c4-9e8b-3b4584b4b67c.png)
+   Image — asset pipeline pending  
+   Salesforce profile settings dialog showing Modify All permission option.

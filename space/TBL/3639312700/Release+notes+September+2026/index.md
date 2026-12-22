@@ -23,7 +23,8 @@ For the Sum-up type Sum and Count, under Edit column calculation, you can add a 
 1. To configure column visibility in macro setup mode, enable **Manage columns**.
 2. Under **Columns**, you can select or clear the checkbox and click **Save**. For more information, refer to [Manage column visibility with Advanced Table Viewer macro](/cms_trial/space/TBL/3637706822/Manage+column+visibility+with+Advanced+Table+Viewer+macro/).
 
-   ![ATV_deselect columns copy.png](/cms_trial/assets/fa0a8c1c-f7e4-490b-92bf-b6bb024926a1.png)
+   Image — asset pipeline pending  
+   ATV\_deselect columns copy.png
 
 #### Manage calculated columns
 
@@ -31,26 +32,31 @@ The macro now lets you create new calculated columns using values from other col
 
 - To add and configure a new calculated column, either click **Add calculated column** under **Calculated columns**, or click **+** at the end of the column headers in the left panel.
 
-  ![image-20260916-134118.png](/cms_trial/assets/1ba44db2-7999-4040-b21e-e925aa3f787f.png)
+  Image — asset pipeline pending  
+  image-20260916-134118.png
 
 - The *Add calculated column* dialog lets you calculate and derive a new column using the **Builder** or **Formula** tab. For more information, refer to [Manage calculated columns with Advanced Table Viewer macro](/cms_trial/space/TBL/3643965558/Manage+calculated+columns+with+Advanced+Table+Viewer+macro/).
 
   - **Builder**: The **Builder** tab provides a user-friendly interface to configure simple mathematical operations without writing custom syntax.
 
-    ![ATV_calculated column_total cost.png](/cms_trial/assets/5f5629f2-8709-4fcb-b012-db5094a2aeae.png)
+    Image — asset pipeline pending  
+    ATV\_calculated column\_total cost.png
 
 - - **Formula**: The **Formula** tab lets you write custom formulas using a formula editor.
 
-    ![ATV_calculated column_Formula.png](/cms_trial/assets/4a99168c-1b7e-46f6-af56-b0012a3f225e.png)
+    Image — asset pipeline pending  
+    ATV\_calculated column\_Formula.png
   - After you add calculated columns, you can manage them under **Calculated columns** in the right panel.
 
-    ![image-20260916-135247.png](/cms_trial/assets/d37b3bec-6015-4c16-af32-93905e2d4a9b.png)
+    Image — asset pipeline pending  
+    image-20260916-135247.png
 
 ## Conditional column calculation
 
 - For the Sum-up types **Sum** and **Count**, under **Edit column calculation**, you can now add a condition to include only rows matching that condition. For more information, refer to [Column calculation with Advanced Table Viewer macro](/cms_trial/space/TBL/1540654683/Column+calculation+with+Advanced+Table+Viewer+macro/).
 
-  ![image-20260916-135810.png](/cms_trial/assets/0c05f81e-b570-4c81-a8a9-26cb385ae370.png)
+  Image — asset pipeline pending  
+  image-20260916-135810.png
 
 ## Native Table Enhancer macro
 
@@ -61,7 +67,8 @@ The macro now lets you create new calculated columns using values from other col
 1. To configure column visibility in macro setup mode, enable **Manage columns**.
 2. Under **Columns**, you can select or clear the checkbox and click **Save**. For more information, refer to [Manage column visibility with Native Table Enhancer macro](/cms_trial/space/TBL/3639115855/Manage+column+visibility+with+Native+Table+Enhancer+%5BBeta%5D+macro/).
 
-   ![Native Table_column visibility_deselect columns copy.png](/cms_trial/assets/5d2e9528-48bb-41f4-a84c-f37140ff7c65.png)
+   Image — asset pipeline pending  
+   Native Table\_column visibility\_deselect columns copy.png
 
 #### Manage calculated columns
 
@@ -69,23 +76,28 @@ The macro now lets you create new calculated columns using values from other col
 
 - To add and configure a new calculated column, either click **Add calculated column** under **Calculated columns**, or click **+** at the end of the column headers in the left panel.
 
-  ![NTE_Add calculated column.png](/cms_trial/assets/2b1ea710-051e-4316-bff1-ab43497342e0.png)
+  Image — asset pipeline pending  
+  NTE\_Add calculated column.png
 - The *Add calculated column* dialog lets you calculate and derive a new column using the **Builder** or **Formula** tab. For more information, refer to [Manage calculated columns with Native Table Enhancer macro](/cms_trial/space/TBL/3676897293/Manage+calculated+columns+with+Native+Table+Enhancer+%5BBeta%5D+macro/).
 - **Builder**: The **Builder** tab provides a user-friendly interface to configure simple mathematical operations without writing custom syntax.
 
-  ![NTE_Builder tab.png](/cms_trial/assets/0a82ba04-89c0-48e2-8e6e-1c218984ab52.png)
+  Image — asset pipeline pending  
+  NTE\_Builder tab.png
 - **Formula**: The **Formula** tab lets you write custom formulas using a formula editor.
 
-  ![NTE_calculated column_Formula.png](/cms_trial/assets/da862c0e-ae0d-4065-bc6e-b79652786136.png)
+  Image — asset pipeline pending  
+  NTE\_calculated column\_Formula.png
 - After you add calculated columns, you can manage them in the right panel.
 
-  ![NTE_manage calculated columns.png](/cms_trial/assets/a3bc2632-f1a7-4a78-a821-b88047c7d6f9.png)
+  Image — asset pipeline pending  
+  NTE\_manage calculated columns.png
 
 ### Conditional column calculation
 
 - For the Sum-up types **Sum** and **Count**, under **Edit column calculation**, you can now add a condition to include only rows matching that condition. For more information, refer to [Column calculation with Advanced Table Viewer macro](/cms_trial/space/TBL/1540654683/Column+calculation+with+Advanced+Table+Viewer+macro/).
 
-  ![NTE_conditional sum.png](/cms_trial/assets/1f7ff238-7579-4649-9288-99f2c294c0e9.png)
+  Image — asset pipeline pending  
+  NTE\_conditional sum.png
 
 ---
 

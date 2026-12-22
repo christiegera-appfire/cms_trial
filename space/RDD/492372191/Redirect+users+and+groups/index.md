@@ -2,7 +2,8 @@
 
 Define rules to filter which dashboard or wiki page is shown to either all users or a specific set of users and/or groups.
 
-![Dashboard Hub Confluence redirect users rule](/cms_trial/assets/88e78442-f764-40e6-997c-489a4895a6e4.png)
+Image — asset pipeline pending  
+Dashboard Hub Confluence redirect users rule
 
 ## Benefits of redirecting users in Confluence
 

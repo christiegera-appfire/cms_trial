@@ -45,13 +45,13 @@ To test our new rule, we try to move a work item with subtasks to Released. Note
 |  |
 | --- |
 | **Step 1: Edit the workflow for your Team-managed space** |
-| From **Space settings** click **Work types** → **Story** → **Edit workflow**. Edit your workflow to add a JSU Automation |
+| From **Space settings** click **Work types** → **Story** → **Edit workflow**.  Image — asset pipeline pending Edit your workflow to add a JSU Automation |
 | **Step 2: Select the transition that you want to trigger the post function** |
-| In the workflow editor, select the transition into the *Done* status (point 1, Figure 2). Click **Add Rule** (point 2, Figure 2). Add a JSU Automation rule to your workflow transition |
+| In the workflow editor, select the transition into the *Done* status (point 1, Figure 2). Click **Add Rule** (point 2, Figure 2).  Image — asset pipeline pending Add a JSU Automation rule to your workflow transition |
 | **Step 3: Select JSU post function** ***Linked Transition.*** |
-| From the list, select **Linked Transition (JSU)**. Click **Select**. Select the JSU Cloud post function Linked Transition (JSU) |
+| From the list, select **Linked Transition (JSU)**. Click **Select**.  Image — asset pipeline pending Select the JSU Cloud post function Linked Transition (JSU) |
 | **Step 4: Configure the post function** |
-| The automation should transition all sub-tasks to the *Done* status when their parent work item is transitioned.   1. Select **Parent/Subtask** then select *The subtask(s) of a parent.* 2. Select the workflow for your sub-tasks and the transition into *Done*. 3. Click **Add**.  Configure your JSU Cloud post function |
+| The automation should transition all sub-tasks to the *Done* status when their parent work item is transitioned.   1. Select **Parent/Subtask** then select *The subtask(s) of a parent.* 2. Select the workflow for your sub-tasks and the transition into *Done*. 3. Click **Add**.   Image — asset pipeline pending Configure your JSU Cloud post function |
 | **Step 5: Update your workflow** |
 | Click **Update workflow** to save your changes. |
 

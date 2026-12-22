@@ -25,7 +25,8 @@ Enhance focus and security by restricting access, only allowing viewing and edit
 
 Learn more about the [Advanced permissions in dashboards](/cms_trial/space/RDD/146309693/Dashboard+permissions/).
 
-![Dashboard Hub Enterprise Ready 1](/cms_trial/assets/7c974368-6d86-42dd-8c78-339bc1ed4979.jpeg)
+Image — asset pipeline pending  
+Dashboard Hub Enterprise Ready 1
 
 ## Global access restrictions
 

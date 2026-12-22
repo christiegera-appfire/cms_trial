@@ -30,7 +30,8 @@ This preparation helps you successfully establish and test your LDAP connection.
 1. In your Jira Cloud instance, go to **Settings** > **Marketplace Apps** > **Power Scripts** > **Configurations**.
 2. Click **Integrations** > **LDAP**.
 
-   ![Power Scripts for Jira Cloud LDAP configuration interface](/cms_trial/assets/41263f4b-65c1-4127-a59a-018c0192b727.png)
+   Image — asset pipeline pending  
+   Power Scripts for Jira Cloud LDAP configuration interface
 3. Click **Add LDAP** and provide the required information:
 
    1. Type a unique name for your LDAP configuration.

@@ -8,7 +8,8 @@ In the **hierarchy and timeline modes**, the column views configuration lets you
 - Duplicate a view
 - Delete existing views
 
-![Screenshot of the Timeline column views page. ](/cms_trial/assets/0db0c966-b54c-478a-99a6-13190c885613.png)
+Image — asset pipeline pending  
+Screenshot of the Timeline column views page.
 
 ## Available fields
 

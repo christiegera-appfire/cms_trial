@@ -4,7 +4,8 @@
 
 The **change history**tab displays the **history of scheduling changes for that task.** Changes that affect the start date, end date, and duration of the task are logged. It does not matter if the change was made in the Gantt module, elsewhere in BitPicture, or in Jira/Trello.
 
-![contentId-1918503025](/cms_trial/assets/c0111445-8ff5-431e-bfe5-bcd0a57a6fce.png)
+Image — asset pipeline pending  
+contentId-1918503025
 
 ---
 
@@ -15,7 +16,8 @@ You can also open the panel directly from the task details view.
 1. Click on a task on the Gantt timeline.
 2. Click "**See changes**".
 
-   ![image-20250314-121707.png](/cms_trial/assets/c0db992c-1c8f-4800-a4ac-b2d91377b842.png)
+   Image — asset pipeline pending  
+   image-20250314-121707.png
 
 ## Recorded information
 
@@ -25,11 +27,11 @@ You can also open the panel directly from the task details view.
 
 | **Item** | **Description** |
 | --- | --- |
-| Expand arrow | contentId-1918503025 In the expanded state you can see the **archival data of the task** contentId-1918503025 |
-| Change reason | The following changes are recorded:   - New start/end date was set - Task was moved - Task was converted to a milestone - Task structure was changed - Dependency was added - Scheduling mode was changed  contentId-1918503025 |
-| Change Author | contentId-1918503025 |
-| Date of change | When the modification took place contentId-1918503025 |
-| Number of changes | contentId-1918503025 When you move a parent task, all its children are also moved. All changes are logged: contentId-1918503025 **Changes affecting other Boxes -** a task can be in multiple Boxes. When you move a task, it is moved in all Boxes it is in. The change log reflects that. contentId-1918503025 |
+| Expand arrow | Image — asset pipeline pending contentId-1918503025  In the expanded state you can see the **archival data of the task**  Image — asset pipeline pending contentId-1918503025 |
+| Change reason | The following changes are recorded:   - New start/end date was set - Task was moved - Task was converted to a milestone - Task structure was changed - Dependency was added - Scheduling mode was changed   Image — asset pipeline pending contentId-1918503025 |
+| Change Author | Image — asset pipeline pending contentId-1918503025 |
+| Date of change | When the modification took place  Image — asset pipeline pending contentId-1918503025 |
+| Number of changes | Image — asset pipeline pending contentId-1918503025  When you move a parent task, all its children are also moved. All changes are logged:  Image — asset pipeline pending contentId-1918503025  **Changes affecting other Boxes -** a task can be in multiple Boxes. When you move a task, it is moved in all Boxes it is in. The change log reflects that.  Image — asset pipeline pending contentId-1918503025 |
 
 ## Filters
 
@@ -44,26 +46,31 @@ The following fields are checked:
 - Summary
 - Issue key
 
-![contentId-1918503025](/cms_trial/assets/61077786-a92a-4669-9946-a994235f0fe4.png)
+Image — asset pipeline pending  
+contentId-1918503025
 
  The search results include:
 
 - Changes made directly to a task.
 
-  ![image-20250314-121816.png](/cms_trial/assets/0deb3b1f-b154-4f73-9e03-36db9528b759.png)
+  Image — asset pipeline pending  
+  image-20250314-121816.png
 - Changes that are a result of other task modifications (such as a move of a parent in the structure).
 
-  ![image-20250314-121854.png](/cms_trial/assets/2e026119-97be-417d-9426-70a8d5280079.png)
+  Image — asset pipeline pending  
+  image-20250314-121854.png
 
   Results that do not match the search are hidden.
 
-  ![image-20250314-121926.png](/cms_trial/assets/d2893e9e-0895-49ac-baca-9c8d34370eb5.png)
+  Image — asset pipeline pending  
+  image-20250314-121926.png
 
 ### Date range
 
 Narrow down the list based on when a change took place:
 
-![contentId-1918503025](/cms_trial/assets/618bf3f6-6f57-4f21-b7bc-ffb0c05a1eca.png)
+Image — asset pipeline pending  
+contentId-1918503025
 
 ## Snipe to task
 
@@ -73,11 +80,13 @@ For more information, check [the Filters page](https://appfire.atlassian.net/wik
 
 Use the **refresh** button to reload the info in the tab.
 
-![contentId-1918503025](/cms_trial/assets/b19e6f14-baa4-488e-95fc-4bf079a5a6df.png)
+Image — asset pipeline pending  
+contentId-1918503025
 
  Any new changes are marked as 'new'.
 
-![contentId-1918503025](/cms_trial/assets/69722d62-3120-4230-a714-629ea5df1697.png)
+Image — asset pipeline pending  
+contentId-1918503025
 
 ---
 

@@ -10,7 +10,8 @@ Read [Building an effective on-call schedule](https://www.atlassian.com/incident
 
 This gadget displays the final schedule of the on-call schedule, which takes into account the rotations and overrides defined for that schedule.
 
-![Dashboard Hub On call schedule](/cms_trial/assets/4ff26d0d-754d-40d8-a170-24b91bbb28c4.png)
+Image — asset pipeline pending  
+Dashboard Hub On call schedule
 
 ## Configuration
 

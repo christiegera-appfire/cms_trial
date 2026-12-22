@@ -10,7 +10,8 @@ The structure of boxes in the Timeline mode is visualized in a [column view](/cm
 
 Additionally, the boxes are represented as bars and scheduled on the timeline (the section on the right is similar to the Gantt chart). The sub-boxes are in a top-down scheduling mode, meaning they cannot exceed their parent's period.
 
-![Timeline mode, Overview module.](/cms_trial/assets/2091475c-18f8-4286-b1b1-26073ae96074.png)
+Image — asset pipeline pending  
+Timeline mode, Overview module.
 
 ## Actions in the Timeline mode
 
@@ -75,11 +76,13 @@ Use the search and filter functionalities to narrow down the scope of visible bo
 
 - When the parent boxes do not fit the applied filter or search criteria, they are faded (only on the box hierarchy side).
 
-![Timeline mode, overview module with the search applied.](/cms_trial/assets/0d33e848-227a-496f-aa7e-87deddd866fe.png)
+Image — asset pipeline pending  
+Timeline mode, overview module with the search applied.
 
 - If it is the child boxes that do not fit the filter or search criteria, the children will not be displayed (only on the box hierarchy side).
 
-![Timeline mode, overview module with the search applied.](/cms_trial/assets/959229d2-8efa-4563-883b-6eb3d1665818.png)
+Image — asset pipeline pending  
+Timeline mode, overview module with the search applied.
 
 [**Read more**](/cms_trial/space/SPM/1918505078/Favorite+%2F+Filter+by+(Overview+module)/)
 
@@ -116,7 +119,8 @@ Under the **View** options, you can adjust the layout of the column view and box
 
 Navigate through all your boxes using the mini-map. Click the map to adjust the main timeline.
 
-![Screenshot shows the timeline view of the Overview module. The arrow points toward the mini map icon at bottom right. ](/cms_trial/assets/65e1287d-1ae7-4bf8-a91b-2fafd0fe02bc.png)
+Image — asset pipeline pending  
+Screenshot shows the timeline view of the Overview module. The arrow points toward the mini map icon at bottom right.
 
 #### Change the granularity level and add details
 
@@ -131,7 +135,8 @@ The timeline navigation buttons let you adjust the timeline granularity level. A
 
 The current date is always marked with a marker, even if you have **Markers** unchecked.
 
-![Overview timeline buttons, zoom in, zoom out, today, scale to fit, more actions.](/cms_trial/assets/0e68f024-52b1-458b-95ab-67f3f0761acb.png)
+Image — asset pipeline pending  
+Overview timeline buttons, zoom in, zoom out, today, scale to fit, more actions.
 
 ## Timeline mode (new navigation)
 
@@ -143,7 +148,8 @@ The structure of boxes in the Timeline mode is visualized in a [column view](/cm
 
 Additionally, the boxes are represented as bars and scheduled on the timeline (the section on the right is similar to the Gantt chart). The sub-boxes are in a top-down scheduling mode, meaning they cannot exceed their parent's period.
 
-![Screenshot of the Timeline mode in the Overview module.](/cms_trial/assets/21509c3b-3948-425b-bdae-552a4f2c76ae.png)
+Image — asset pipeline pending  
+Screenshot of the Timeline mode in the Overview module.
 
 ## Actions in the Timeline mode
 
@@ -204,7 +210,8 @@ Alternatively, **right-click** a box (on a timeline or in the box hierarchy) to 
 
 Open the [box switcher](/cms_trial/space/SPM/1918667414/Navigate+between+boxes+(box+switcher)/) and click the **star icon** next to the box name to mark it as a favorite. It will help you find the marked box easily later. The list of favorite boxes is local and not shared among other users.
 
-![Screenshot of marking a box as favorite in the Overview module.](/cms_trial/assets/8d0d8adf-3600-43a3-beb9-c56ae1b654d2.png)
+Image — asset pipeline pending  
+Screenshot of marking a box as favorite in the Overview module.
 
 ### Filter the box hierarchy
 
@@ -212,10 +219,12 @@ Use the search and filter features to narrow the visible boxes.
 
 - When the parent boxes do not fit the applied filter or search criteria, they are faded (only on the box hierarchy side).
 
-  ![Screenshot of using the search box in the Overview module.](/cms_trial/assets/2c9b72b7-57e4-42ab-b2f2-beaa9e28b692.png)
+  Image — asset pipeline pending  
+  Screenshot of using the search box in the Overview module.
 - If it is the child boxes that do not fit the filter or search criteria, the children will not be displayed (only on the box hierarchy side).
 
-  ![Screenshot of searching by a box name in the Overview module.](/cms_trial/assets/f1beab3f-3ed4-418d-8511-08cbd11aa075.png)
+  Image — asset pipeline pending  
+  Screenshot of searching by a box name in the Overview module.
 
 [**Read more**](/cms_trial/space/SPM/1918505078/Favorite+%2F+Filter+by+(Overview+module)/)
 
@@ -246,7 +255,8 @@ Under **View** > **Layout**, you can adjust the layout of the column view and bo
   - **Period warnings** (when enabled, the discrepancy in the period between child and parent boxes is indicated in yellow on the timeline)
   - **Show archived boxes**
 
-![Screenshot of the Layout options in the Overview module.](/cms_trial/assets/dc7f7e11-53a0-480c-804a-e32c5f6226eb.png)
+Image — asset pipeline pending  
+Screenshot of the Layout options in the Overview module.
 
 ### Navigate and fine-tune the timeline
 
@@ -254,7 +264,8 @@ Under **View** > **Layout**, you can adjust the layout of the column view and bo
 
 Navigate through all your boxes using the mini-map. Click the map to adjust the main timeline.
 
-![Screenshot of the minimap in the Overview module.](/cms_trial/assets/27c21b6b-a64d-4289-ad89-fd8ad7a1731c.png)
+Image — asset pipeline pending  
+Screenshot of the minimap in the Overview module.
 
 #### Change the granularity level and add details
 
@@ -269,4 +280,5 @@ The timeline navigation buttons let you adjust the timeline granularity level. A
 
 The current date is always marked with a marker, even if you have **Markers** unchecked.
 
-![Screenshot of the Show on timeline options in the Overview module.](/cms_trial/assets/4979cd2a-d503-4b1e-8e13-3e8591f08da1.png)
+Image — asset pipeline pending  
+Screenshot of the Show on timeline options in the Overview module.

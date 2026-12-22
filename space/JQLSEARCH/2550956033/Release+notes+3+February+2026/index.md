@@ -21,7 +21,8 @@ To preserve system performance, the `linkedIssuesOfQueryRecursive()` function is
 Jira Administrators can now control access to the AI natural language search in JQL Search Extensions for Jira Cloud. This helps organizations review or maintain compliance with their AI policies.  
 To turn the AI Search feature on or off, click **Admin tools** on the *Extended Search* page, then select the **AI Search** checkbox as required. AI Search is available to users by default.
 
-![JSE-Admin-tools-checkbox.png](/cms_trial/assets/d0e8607b-bb5e-4142-96f0-ef50420f3e48.png)
+Image — asset pipeline pending  
+JSE-Admin-tools-checkbox.png
 
 ---
 

@@ -4,13 +4,15 @@
 
 Use the **clean labels action** in a workflow trigger to remove all the Confluence labels from the page or blog post with the applied workflow.
 
-![Comala cleanlabels trigger action applied to page only](/cms_trial/assets/e1c50349-284d-41c9-863a-55d730f59033.png)
+Image — asset pipeline pending  
+Comala cleanlabels trigger action applied to page only
 
 Additionally, you can configure this action to remove all labels only from **direct child pages** of a document with the applied workflow.
 
 When the **Clean only from child pages** configuration is **True**, all labels are removed from the **immediate children** of the page, but not from the parent page itself or any further level of child pages.
 
-![Comala cleanlabels trigger action applied to immediate child pages only](/cms_trial/assets/e99f06d9-b6a9-4522-b335-4cd7d59b57c5.png)
+Image — asset pipeline pending  
+Comala cleanlabels trigger action applied to immediate child pages only
 
 When the workflow trigger event occurs, it checks that any required conditions are met, and if they are, the `"clean-labels"` action removes all Confluence labels.
 

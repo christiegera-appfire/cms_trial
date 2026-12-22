@@ -26,13 +26,15 @@ When manually repositioning **a task in the task structure**, **task fields are
 
 You **cannot** manually move tasks in portfolio boxes (non-scope boxes). To move or reorder tasks, go to the sub-box level where a task is located.
 
-![Screen Recording 2022-03-30 at 06.54.13.mov](/cms_trial/assets/63f3c066-c0b9-4c52-898d-a97b921d67d6.mov)
+Image — asset pipeline pending  
+Screen Recording 2022-03-30 at 06.54.13.mov
 
 ### Built-in
 
 Built-in structure builders' values are applied to all nested tasks (regardless of the indentation level). In the example below, the 'epic link' has been used as a structure builder.
 
-![image-20240313-150254.png](/cms_trial/assets/7da717d9-bc8b-4d1c-b272-a75e43d1113a.png)
+Image — asset pipeline pending  
+image-20240313-150254.png
 
 ### Link-based
 
@@ -49,14 +51,17 @@ Use the arrows in the dialog, which appears when you click a task, to structure 
 
 See the example from the Gantt module.
 
-![Screenshot of indenting and outdenting tasks in the Gantt module.](/cms_trial/assets/b81ff139-a1e7-4187-896b-e240754b737b.png)
+Image — asset pipeline pending  
+Screenshot of indenting and outdenting tasks in the Gantt module.
 
 See the example from the Scope module.
 
-![Screenshot of manually moving tasks in the Scope module.](/cms_trial/assets/ac030786-bed8-481b-be89-aca88d4730f7.png)
+Image — asset pipeline pending  
+Screenshot of manually moving tasks in the Scope module.
 
 ## Active structure builder conflicts
 
 When a [structure builder](/cms_trial/space/SPM/1918536846/Automatic+task+structure+(structure+builders)/) is enabled, the app will block an operation if it leads to a conflict, and you will see a warning.
 
-![Screenshot of active structure builder conflict. ](/cms_trial/assets/cbf36891-940b-4e93-93ae-484a3c21561b.png)
+Image — asset pipeline pending  
+Screenshot of active structure builder conflict.

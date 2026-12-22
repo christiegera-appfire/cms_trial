@@ -10,7 +10,7 @@ This release of **JMWE for Jira Cloud** cover the migration to Atlassian Forge.
 
 ## Transition to Forge
 
-**JMWE for Jira Cloud** has moved to Atlassian Forge! The overall functionality and experience within JMWE remains the same, with a few small differences. See [JMWE is moving to Atlassian Forge](/cms_trial/space/JMWEC/3708780578/JMWE+is+moving+to+Atlassian+Forge/) for details on what’s changed.
+**JMWE for Jira Cloud** has moved to Atlassian Forge! The overall functionality and experience within JMWE remains the same, with a few small differences. See [JMWE is moving to Atlassian Forge](/cms_trial/space/JMWEC/3708780578/JMWE+on+Atlassian+Forge/) for details on what’s changed.
 
 **Connect End of Support**:
 
@@ -23,7 +23,7 @@ The new version will automatically roll out to customers over the next few days 
 
 ### Upgrade to Forge manually
 
-**Please review** the page [JMWE is moving to Atlassian Forge](/cms_trial/space/JMWEC/3708780578/JMWE+is+moving+to+Atlassian+Forge/) before starting a manual upgrade. There are changes to JMWE on Forge and steps you may need to complete before and after the upgrade!
+**Please review** the page [JMWE is moving to Atlassian Forge](/cms_trial/space/JMWEC/3708780578/JMWE+on+Atlassian+Forge/) before starting a manual upgrade. There are changes to JMWE on Forge and steps you may need to complete before and after the upgrade!
 
 You can also upgrade manually if you want. To upgrade the app to the Forge version, you need Jira administrative privileges.
 

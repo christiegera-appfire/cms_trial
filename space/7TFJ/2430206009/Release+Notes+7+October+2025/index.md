@@ -14,7 +14,8 @@ Tired of searching for the same item for every daily meeting? The system will ma
 
 Calendar integrations have been improved with smart suggestions. When you connect a calendar, 7pace Timetracker will now automatically suggest work items to which a new worklog will be linked when converting a calendar entry into a worklog. These suggestions are based on matching event titles, Jira item keys included in titles or descriptions, and recurring items that were included in previous worklogs.
 
-![7pace Timetracker for Jira release note screenshot for October 2025 update](/cms_trial/assets/6f1a6be9-99ef-499a-b720-abc242a7b59d.png)
+Image — asset pipeline pending  
+7pace Timetracker for Jira release note screenshot for October 2025 update
 
 ## Additional filters on 'Show items' option
 

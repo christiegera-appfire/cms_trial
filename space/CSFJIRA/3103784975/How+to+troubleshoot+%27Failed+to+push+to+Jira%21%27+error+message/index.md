@@ -4,7 +4,8 @@
 
 *Failed to push to Jira* error message prompts when pushing updates manually from Salesforce to Jira.
 
-![Failed to push to Jira error message displayed when syncing updates from Salesforce.](/cms_trial/assets/e8d43823-2357-4fa8-a5f7-1b22d6c46bf0.png)
+Image — asset pipeline pending  
+Failed to push to Jira error message displayed when syncing updates from Salesforce.
 
 ## Environment
 
@@ -45,7 +46,8 @@ The mapped fields are compatible with one another. However, the value 'Child 1' 
 2. Locate **Status** field mapping
 3. Make the sync direction pointing to Salesforce only (*Outbound sync*) as shown as the picture below:
 
-   ![Sync direction settings configured for outbound sync from Salesforce to Jira only.](/cms_trial/assets/7a62c5de-e01f-4420-afdc-d9045b2d9e94.png)
+   Image — asset pipeline pending  
+   Sync direction settings configured for outbound sync from Salesforce to Jira only.
 "Field 'customfield\_10112' cannot be set. It is not on the appropriate screen, or unknown."
 
 1. Find the custom field mentioned in the error message:
@@ -66,7 +68,8 @@ The mapped fields are compatible with one another. However, the value 'Child 1' 
    3. Locate the Issue type and expand it.
    4. Click on the screen on the **Edit issue** operation.
 
-      ![Edit issue operation button or option in Connector for Salesforce and Jira interface.](/cms_trial/assets/f1a9cb56-dc27-4b4c-903a-b881f1ebf64a.png)
+      Image — asset pipeline pending  
+      Edit issue operation button or option in Connector for Salesforce and Jira interface.
    5. Add the field that you have located in the previous step.
 "Option id 'null' is not valid"
 

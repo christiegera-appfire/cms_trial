@@ -1,8 +1,8 @@
-# Release Notes 10 December 2026
+# Release Notes 17 December 2026
 
-**Release date**: December 10, 2026
+**Release date**: December 17, 2026
 
-Our team is the latest release of 7pace Timetracker for Jira.
+Our team is thrilled to announce the latest release of 7pace Timetracker for Jira.
 
 ## New features
 
@@ -30,7 +30,7 @@ Reopened submissions no longer display pending reviews for managers who approved
 
 ### Updated work item labels
 
-Updated the **Add Time** dialog picker label from **Issue** to **Work item**.
+We updated the **Add Time** dialog picker label from **Issue** to **Work item**.
 
 ### Standardized status label capitalization
 

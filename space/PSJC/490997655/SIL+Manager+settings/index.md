@@ -4,7 +4,8 @@ Configure the SIL Manager to match your development preferences and workflow. Th
 
 You access the SIL Manager settings from the **File** menu on the main menu bar.
 
-![Power Scripts for Jira Cloud panel configuration dialog](/cms_trial/assets/16b9a654-14e5-4a92-b03b-2df940bdc1a2.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud panel configuration dialog
 
 Use these settings to configure the SIL Manager according to your preferences:
 

@@ -9,7 +9,9 @@ First, enter the **Edit mode**, then:
 1. Click the plus (**Create new dashboard**) button.
 2. From the dropdown menu, select:
 
-   ![A dropdown under the Create new dashboard button.](/cms_trial/assets/ccd04d22-a63d-47a1-b43c-121030175ce6.png)
+   Image — asset pipeline pending  
+   A dropdown under the Create new dashboard button.
+
    1. **Empty** - to create a brand new dashboard.
 
       1. A blank dashboard displays. Name it and add reports.
@@ -25,7 +27,8 @@ To save your dashboard as a template, enter the **Edit mode**, then:
 
 1. Click **More actions** (**…**) next to the report name and select **Save as template**.
 
-![A dropdown menu for a dashboard.](/cms_trial/assets/403a4077-e6fe-4d79-93e4-224dff3ff815.png)
+Image — asset pipeline pending  
+A dropdown menu for a dashboard.
 
 1. The **Save as template** modal displays. On the modal, add a name.
 2. Click **Create**.

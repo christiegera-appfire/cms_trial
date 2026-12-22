@@ -24,13 +24,15 @@ As is shown in the example, we start with the example JSON that will be used to 
 
 Use the Find/Replace feature of the SIL Manager to add an escape character before every quote.
 
-![Power Scripts for Jira Cloud JSON accuracy validation demonstration](/cms_trial/assets/711a9f31-58d1-4c3a-8f4c-13a4e083e87f.gif)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JSON accuracy validation demonstration
 
 ## Step 2 - Place Quotes Around Each Line
 
 Surround each line with quotes and place a plus sign at the end. Place a semicolon at the end.
 
-![Power Scripts for Jira Cloud JSON value replacement demonstration](/cms_trial/assets/674ff38a-bbc1-4068-9f41-220e2f299668.gif)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JSON value replacement demonstration
 
 ## Step 3 - Set the Formatted JSON to a String Variable
 
@@ -44,13 +46,15 @@ Set the entire code block to a string variable so that it can be passed into the
 
 The output should match the original JSON from the beginning.
 
-![Power Scripts for Jira Cloud postfunction configuration interface](/cms_trial/assets/04d48c12-440c-45f5-9e9a-a7cb16ad4716.gif)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud postfunction configuration interface
 
 ## Step 5 - Change Desired Hard-Coded Values to Accept Variables
 
 Add a variable and use plus signs to concatenate it to the existing string values. Again, the output should match the original JSON from the beginning.
 
-![Power Scripts for Jira Cloud WSJF scripted field configuration](/cms_trial/assets/2b2d78b9-b2e4-4e54-b418-261e99f65827.gif)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud WSJF scripted field configuration
 
 ## The Final Script
 

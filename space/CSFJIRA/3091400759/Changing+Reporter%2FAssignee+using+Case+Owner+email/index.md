@@ -14,7 +14,8 @@ To change a Jira issue's Assignee or Reporter, you are required to set the value
 4. Insert the **Field Label** and **Field Name** value. Then, choose the **Text** option. Click **Next** to proceed.
 5. Click the **Insert Field** button and design your field. Click **Insert** and press **Next** until you reach last page.
 
-   ![Salesforce Insert Field dialog for creating a custom field for case owner email mapping.](/cms_trial/assets/f53ee637-f2ce-4090-af25-e5b3d2dd9607.png)
+   Image — asset pipeline pending  
+   Salesforce Insert Field dialog for creating a custom field for case owner email mapping.
 6. Click **Save** to complete your custom field configuration. Confirm that the email address is now populated in the Salesforce Record.
 
 ## Configuration in Jira
@@ -22,7 +23,8 @@ To change a Jira issue's Assignee or Reporter, you are required to set the value
 1. Create a **Short Text** [custom field](https://support.atlassian.com/jira-cloud-administration/docs/create-a-custom-field/) (link for custom field in Jira. In this example it is named "Jira User".
 2. Go to **Apps > Salesforce > Bindings >** select **Mappings** on an issue type and map the Jira field with the Salesforce field created.
 
-   ![Connector for Salesforce and Jira (Cloud) Bindings Mappings configuration matching Salesforce fields.](/cms_trial/assets/9dc6518a-e70e-4de4-86f6-7eea2cc88cbb.png)
+   Image — asset pipeline pending  
+   Connector for Salesforce and Jira (Cloud) Bindings Mappings configuration matching Salesforce fields.
 3. Save the configuration and confirm that the email address is populated in Jira when the data is pulled from Salesforce.
 
 ## Configuration in Jira Automation
@@ -55,7 +57,8 @@ To change a Jira issue's Assignee or Reporter, you are required to set the value
 12. Set the **HTTP Method** to **GET** and tick the **Delay execution** option.
 13. The configuration up to this point will look like the following:
 
-    ![Jira automation configuration for changing reporter or assignee using case owner email.](/cms_trial/assets/0b055cb2-0463-4caf-a9bc-6f3d3b64c42b.png)
+    Image — asset pipeline pending  
+    Jira automation configuration for changing reporter or assignee using case owner email.
 
     Click **Validate your web request configuration** and validate an issue from your project. The expected result is "HTTP 200 OK."
 14. Add the last component > **New Action > Edit Issue**.

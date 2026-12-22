@@ -1,6 +1,7 @@
 # Data security and availability
 
-![TryItButton (2).png](/cms_trial/assets/d3929411-c589-4ff1-8312-c66ee3257da7.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 Time added by users (called time entries or worklogs) is stored in the 7pace database. For proper integration, the app needs access to data from your Jira account.
 
@@ -30,7 +31,8 @@ All data related to your account (time entries, users, related Jira information)
 
 7pace Timetracker integrates with Jira, combining its roles and permissions with those defined in Jira. This means that a user’s 7pace role is automatically assigned based on their corresponding Jira role, whether they are a user or an Administrator.
 
-![jiramonday-permissionsgrid.png](/cms_trial/assets/b2380041-461c-4671-a2d7-4bc27edeecd0.png)
+Image — asset pipeline pending  
+jiramonday-permissionsgrid.png
 
 **Note**: Jira Administrator users are automatically assigned to the **7pace Admin** role. Jira Users can be automatically added to the **7pace Team** role using the toggle in Role Management. Only users with permissions to browse projects and edit their own worklogs will be granted this role automatically.
 

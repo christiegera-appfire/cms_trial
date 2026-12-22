@@ -25,7 +25,8 @@ Comments restricted to a Jira project role are excluded entirely, ensuring that 
 3. Look for *Jira Cloud for Salesforce* and click **Configure**.
 4. On the*Configuration* screen, scroll to the*Comment configuration* section.
 
-   ![ Comment configuration section](/cms_trial/assets/a78a195e-9688-4d64-bc3e-eca6c52bc183.png)
+   Image — asset pipeline pending  
+    Comment configuration section
 5. For **Comment Privacy** settings, select which Jira comments are visible in Salesforce based on their privacy:
 
    - Show All
@@ -35,7 +36,8 @@ The privacy setting is applied first and takes precedence over any hashtag filte
 
 1. To filter which Jira comments appear in Salesforce under the Jira Comments component, click the **Edit**  (▢ ) icon next to the **Jira comment tag filter** and enter the hashtags you want to filter by, and click **Save**.
 
-![Jira comment filter settings with hashtag input field in Connector for Salesforce and Jira.](/cms_trial/assets/aa66fb6a-bb9d-4484-bae1-c9ea845cfca8.png)
+Image — asset pipeline pending  
+Jira comment filter settings with hashtag input field in Connector for Salesforce and Jira.
 
 1. To filter which Salesforce comments appear in Salesforce under the Jira Comments component, click the **Edit**  (▢ ) icon next to the **Salesforce comment tag filter** and enter the hashtags you want to filter by, and click **Save**.
 
@@ -45,7 +47,8 @@ Tags must be preceded by `#` and separated by a space. Hashtags in Salesforce ar
 
 Filtered comments appear in the **Jira Comments** component based on what hashtags were configured by the administrator (see above).
 
-![Jira Comments component in Salesforce displaying filtered comments by hashtag.](/cms_trial/assets/3c55e4a1-7149-4bdd-b3e3-eb328a1d313e.png)
+Image — asset pipeline pending  
+Jira Comments component in Salesforce displaying filtered comments by hashtag.
 
 You can also filter the comments visibility in Jira in the Salesforce Comments tab. For details, see [Filter Salesforce comments in Jira work items](/cms_trial/space/CSFJIRA/1873380322/Filter+Salesforce+comments+in+Jira+work+items/).
 

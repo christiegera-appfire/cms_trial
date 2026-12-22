@@ -6,7 +6,8 @@ IT Service Management teams frequently handle corporate assets to provide a smoo
 
 This gadget lets ITSM teams gain visibility on the corporate assets and their information. The list of gadgets is presented in a table with all the objects' information, in a given object schema.
 
-![Dashboard Hub Assets information](/cms_trial/assets/b89fa9b0-5022-42d0-a34b-cb937a9982b6.png)
+Image — asset pipeline pending  
+Dashboard Hub Assets information
 
 ## Configuration
 

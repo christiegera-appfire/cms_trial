@@ -48,16 +48,20 @@ Strategic Areas are visible only for Strategic themes with at least one child OK
 
 - Homepage:
 
-  ![Screenshot of the Homepage with the Strategic Areas tile highlighted.](/cms_trial/assets/3e734c24-8b82-4a80-ba4e-6901a0636826.png)
+  Image — asset pipeline pending  
+  Screenshot of the Homepage with the Strategic Areas tile highlighted.
 - [Context menu](/cms_trial/space/SPM/1918407031/Navigation+and+interface+(OKR+module)/) - open a context menu for a Strategic theme, its sub-theme, or any Objective that belongs to that ST:
 
-  ![Screenshot of accessing the Strategic Areas from the Strategic theme in the OKR module.](/cms_trial/assets/062b1c76-3489-423f-89dc-8a8dbaa19bac.png)
+  Image — asset pipeline pending  
+  Screenshot of accessing the Strategic Areas from the Strategic theme in the OKR module.
 - [OKR details side panel](/cms_trial/space/SPM/1918865686/OKR+Details+side+panel/) - open the OKR details side panel for a Strategic theme, its sub-theme, or any Objective that belongs to that ST:
 
-  ![Screenshot of accessing the Strategic Areas from the objective detail's panel in the OKR module.](/cms_trial/assets/64d0a9d9-bd27-4c85-a35c-37d063f16630.png)
+  Image — asset pipeline pending  
+  Screenshot of accessing the Strategic Areas from the objective detail's panel in the OKR module.
 - [OKR details page](/cms_trial/space/SPM/1918536390/OKR+details+page/) - open the details page for a Strategic theme, sub-theme, or sub-objective that belongs to that Strategic theme:
 
-  ![Screenshot of accessing Strategic Areas from the OKR details page.](/cms_trial/assets/bbbce63b-4604-47b2-b603-b6e7f28ced13.png)
+  Image — asset pipeline pending  
+  Screenshot of accessing Strategic Areas from the OKR details page.
 
 1. The Strategic Areas Overview is displayed. If several Strategic themes have been created in your organization, they will appear on the list.
 2. Select the Strategic theme you want to open a Strategic Area for:
@@ -67,13 +71,15 @@ Strategic Areas are visible only for Strategic themes with at least one child OK
 
 The Strategic Areas switcher looks and works like the box switcher. However, Strategic Areas are not boxes. For the same reason, switching directly from a Strategic Area to any module is impossible.
 
-![Video of switching between the strategic areas. ](/cms_trial/assets/00f4c31f-29a0-4be3-86b6-47dfbfe15d88.mp4)
+Image — asset pipeline pending  
+Video of switching between the strategic areas.
 
 ## Strategic Area Overview
 
 The Strategic Area Overview displays the Strategic themes created in all boxes in your organization (STs without at least one OKR child are not displayed).
 
-![sa-list.png](/cms_trial/assets/06103ed1-1d2b-4e27-b4cb-e1e35aa92318.png)
+Image — asset pipeline pending  
+sa-list.png
 
 ## Strategic Areas
 
@@ -87,16 +93,19 @@ The Strategic Area is readonly. If you want to make any changes in your budget o
 - OKRs must be added to the Strategic theme to appear in the Strategic Areas Overview.
 - If no boxes are linked to any KR under a Strategic theme, you will see a splash screen on the **Initiatives** tab asking you to go back to the OKR module to link relevant boxes.
 
-  ![Screenshot of the Initiatives tab in Strategic Areas with the splashscreen.](/cms_trial/assets/3b6ebbe4-575a-4771-817d-0b7649a1526d.png)
+  Image — asset pipeline pending  
+  Screenshot of the Initiatives tab in Strategic Areas with the splashscreen.
 - If the financial data is not configured for any of the linked boxes, you will not see any data on the **Initiatives** tab.
 
-  ![Screenshot of the Initiatives tab in Strategic Areas when Financials not configured.](/cms_trial/assets/7d199849-c0cf-4168-b04e-2bcb4cfe0a42.png)
+  Image — asset pipeline pending  
+  Screenshot of the Initiatives tab in Strategic Areas when Financials not configured.
 
 ### OKRs
 
 The OKRs tab shows the entire OKR hierarchy connected to the selected Strategic theme, but without the linked work items and linked boxes.
 
-![Screenshot of Strategic Areas and OKRs tab.](/cms_trial/assets/c166d029-b1e0-4363-8491-d8291afec04a.png)
+Image — asset pipeline pending  
+Screenshot of Strategic Areas and OKRs tab.
 
 A The left pane visualizes the Strategic themes and OKRs by status.
 
@@ -111,7 +120,8 @@ B The central pane displays the Strategic theme and its entire hierarchy of sub-
 
 The Initiatives tab shows aggregated financial data from the boxes you linked to the KRs that belong to a selected Strategic theme.
 
-![Screenshot of Strategic Areas and the Initiatives tab.](/cms_trial/assets/e0050035-5cb6-4f48-adb2-d6b7e0ab6873.png)
+Image — asset pipeline pending  
+Screenshot of Strategic Areas and the Initiatives tab.
 
 A The top-left pane shows budget, total cost, actual cost, and the remaining cost for all linked boxes.
 
@@ -130,13 +140,14 @@ Once you are inside Strategic Areas for a selected Strategic theme, you can narr
 - Period
 - OKR Owner
 
-![Screenshot of filtering options available in Strategic Areas.](/cms_trial/assets/c3cbba7b-b9f5-4577-9114-d2d6e32099d1.png)
+Image — asset pipeline pending  
+Screenshot of filtering options available in Strategic Areas.
 
 Strategic Areas filters do not affect the Initiatives tab directly. They filter data on the OKRs tab only, so the data on the Initiative tab depends on which OKRs are visible (per period, per owner, or both).
 
 In the example below, only one Key Result matches the period in the Period filter (the remaining OKRs are faded). Since this KR has no boxes linked to it, there is no data to show on the Initiatives tab.
 
-| Screenshot of filtering the OKRs tab in Strategic Areas. | arrow.jpg | Screenshot of the Initiatives tab in Strategic Areas. |
+| Image — asset pipeline pending Screenshot of filtering the OKRs tab in Strategic Areas. | Image — asset pipeline pending arrow.jpg | Image — asset pipeline pending Screenshot of the Initiatives tab in Strategic Areas. |
 | --- | --- | --- |
 
 ## Share view
@@ -149,7 +160,8 @@ Visit the [Share view](/cms_trial/space/SPM/1918504353/Share+view/) page to lear
 
 Use the Strategic Area switcher at the top to open a strategic area for another Strategic theme. Click **Strategic Areas** at the top or on the Strategic Areas switcher to return to the main screen.
 
-![Screenshot of switching to another Strategic Area using the switcher.](/cms_trial/assets/5816f97e-8e55-4869-8c30-d7c071d70faa.png)
+Image — asset pipeline pending  
+Screenshot of switching to another Strategic Area using the switcher.
 
 ## Navigate back from the Strategic Area
 
@@ -162,10 +174,12 @@ To return to the OKR module:
 
 Alternatively, click the OKR key to open its [details page](/cms_trial/space/SPM/1918536390/OKR+details+page/) in the OKR module.
 
-![Video of returning to the OKR module from Strategic Areas.](/cms_trial/assets/27bfabd8-b3e3-4dcf-a4b3-54bcfa8ca265.mp4)
+Image — asset pipeline pending  
+Video of returning to the OKR module from Strategic Areas.
 
 ### Go to Homepage
 
 1. Click the **Back to home** button.
 
-![Video of returning to the Homepage from Strategic Areas.](/cms_trial/assets/0331129a-f430-4d02-958b-3992d1aefd06.mp4)
+Image — asset pipeline pending  
+Video of returning to the Homepage from Strategic Areas.

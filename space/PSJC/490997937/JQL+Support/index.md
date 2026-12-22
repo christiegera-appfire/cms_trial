@@ -8,11 +8,13 @@ Integration on Cloud is based on keywords, each of which encompasses specific se
 
 By default, auto-synchronization of keywords is disabled. It is recommended to enable auto-synchronization if you want to harness the true power of this feature. Details can be found on the [Keyword Syncing page](/cms_trial/space/PSJC/490997967/Keyword+Syncing/).
 
-![Power Scripts for Jira Cloud JQL support interface](/cms_trial/assets/8b584392-ac6d-44eb-85fd-884400062b5c.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL support interface
 
 Enabling auto-synchronization is not the only required step. For JQL searches to be accurate, you need to synchronize the collections or issues you want to query at least one time. You can complete the synchronization by adding projects and project categories for the entire Jira instance.
 
-![Power Scripts for Jira Cloud JQL project addition dialog](/cms_trial/assets/33c82ff8-4e29-4227-b9c4-88724bb7a04e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL project addition dialog
 
 The synchronization process can take a long time, depending on the number of enabled JQL keywords and the number of issues.
 
@@ -22,7 +24,8 @@ Power Scripts offers you either predefined keywords or custom ones. For optimal 
 
 The standard keywords can be enabled on a category basis. For example, you can’t control individual keywords; instead, you need to enable the entire category.
 
-![Power Scripts for Jira Cloud standard JQL keywords interface](/cms_trial/assets/f24d8837-c725-40da-9b20-f5277aaa95f7.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud standard JQL keywords interface
 
 For a complete list of standard predefined JQL keywords, refer to the [Standard JQL keywords](/cms_trial/space/PSJC/512229945/Standard+JQL+Keywords/) page.
 

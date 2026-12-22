@@ -22,7 +22,8 @@ The **Organize tasks** action is irreversible. Once done, you can change the org
 
 The Organize tasks feature is the same for the Gantt and Scope modules.
 
-![image-20241004-084229.png](/cms_trial/assets/20dd3f66-ff1b-416d-8640-274814740946.png)
+Image — asset pipeline pending  
+image-20241004-084229.png
 
 ### More sorting options
 
@@ -32,7 +33,8 @@ You can use both built-in and integration-specific fields. The field type is in
 
 Changing task details does not automatically affect the order.
 
-![image-20241004-084625.png](/cms_trial/assets/25396e91-1ed7-4e06-9e52-9d118e2d8685.png)
+Image — asset pipeline pending  
+image-20241004-084625.png
 
 ### Column view
 
@@ -44,7 +46,8 @@ The task order set by a specific column stays the same after deleting the column
 
 You can also organize just sub-tasks within a specific task. Right-click a parent task, choose “Organize children A-Z” / “Organize children Z-A”, and children organization method:
 
-![Screenshot 2024-02-08 at 10.59.51.png](/cms_trial/assets/a4adb7b5-ee70-4838-b30f-441c2bce33b8.png)
+Image — asset pipeline pending  
+Screenshot 2024-02-08 at 10.59.51.png
 
 Using the **Organize children** option overwrites the **Organize tasks** action for sub-tasks of a specific task.
 
@@ -74,14 +77,16 @@ It's not possible to apply the BigPicture task order to Jira.
 
 See the video.
 
-![2024-10-04_10-49-48.mp4](/cms_trial/assets/76e3b532-2aee-4d8f-85b5-d9f2595afed9.mp4)
+Image — asset pipeline pending  
+2024-10-04\_10-49-48.mp4
 
 ## Constraints
 
 - When tasks are grouped, the **Organize tasks** and **Restore Jira task order** features are unavailable.
 - The **Organize tasks** feature is **not** available for portfolio boxes (none-scope boxes).
 
-![gantt-module-portfolio-data-menu.png](/cms_trial/assets/b0e3677f-3531-4a94-a562-7977f533d449.png)
+Image — asset pipeline pending  
+gantt-module-portfolio-data-menu.png
 
 ## Default task order (new navigation)
 
@@ -105,7 +110,8 @@ The **Default tasks order** action is irreversible. Once done, you can change th
 
 The **Default task order** feature is the same for the Gantt and Scope modules.
 
-![Default task order option expanded in the Gantt module.](/cms_trial/assets/174606ac-1701-4d2a-ac1b-af79f907ab0e.png)
+Image — asset pipeline pending  
+Default task order option expanded in the Gantt module.
 
 ### More sorting options
 
@@ -115,7 +121,8 @@ You can use both built-in and integration-specific fields. The field type is in
 
 Changing task details does not automatically affect the order.
 
-![Default task order option expanded. The columns are highlighted.](/cms_trial/assets/56e9ea96-4c82-467f-9874-fc84cebebe7b.png)
+Image — asset pipeline pending  
+Default task order option expanded. The columns are highlighted.
 
 ### Column view
 
@@ -127,7 +134,8 @@ The task order set by a specific column stays the same after deleting the column
 
 You can also organize just sub-tasks within a specific task. Right-click a parent task, choose “Organize children A-Z” / “Organize children Z-A”, and children organization method:
 
-![Organize children A-Z and Z-A options on the dropdown.](/cms_trial/assets/4e0c6808-14de-46b9-a184-7f05ad132f92.png)
+Image — asset pipeline pending  
+Organize children A-Z and Z-A options on the dropdown.
 
 Using the **Organize children** option overwrites the **Organize tasks** action for sub-tasks of a specific task.
 

@@ -15,13 +15,15 @@ Here are some of the main features of the hierarchies:
 - The hierarchy feature is designed for company-managed projects. Team-managed projects are not supported yet.
 - The levels available in a hierarchy are determined by Jira issue type hierarchy. Jira Standard plan only allows three predefined hierarchy levels (Epic, Story, and Subtask), while Jira Premium and Enterprise plans allow additional/custom hierarchy levels. For details, see [Understanding Jira Hierarchy](https://community.atlassian.com/forums/App-Central-articles/Understanding-Jira-Hierarchy-Complete-Guide-in-2025/ba-p/2947722).
 
-![image-20261023-112645.png](/cms_trial/assets/fb3050e0-34fd-476c-a60f-950817179ab3.png)
+Image — asset pipeline pending  
+image-20261023-112645.png
 
 ## Hierarchies key attributes
 
 You can add new hierarchies and view existing hierarchies under **Lists** *>* **Hierarchies**in your rich filter configuration.
 
-![image-20260925-084914.png](/cms_trial/assets/3a219e70-342f-4b99-80ba-3782d0a13378.png)
+Image — asset pipeline pending  
+image-20260925-084914.png
 
 The **key attributes** of hierarchies are:
 
@@ -45,7 +47,8 @@ You can add up to 100 hierarchies in each rich filter.
 1. Click the **Create hierarchy** button at the top-right of the page.   
    The **Create a hierarchy** dialog opens.
 
-   ![contentId-3122593825](/cms_trial/assets/482726b4-1a7c-4f5a-a6cc-c0ac1d1eb55d.png)
+   Image — asset pipeline pending  
+   contentId-3122593825
 2. Type a **Name** and select a color.
 3. Under **Hierarchy structure**, customize any level names as needed.
 4. Under **Include levels**, select the level range for the hierarchy, and under **JQL**, type any additional filtering or sorting query, as needed.
@@ -55,26 +58,30 @@ You can reorder your customized view list by drag and drop.
 
 1. Click **Create**.
 
-![Create hierarchy](/cms_trial/assets/78a3368f-59e6-4a4d-9850-1bf4b5c90885.png)
+Image — asset pipeline pending  
+Create hierarchy
 
 ### **View or edit a hierarchy**
 
 - Click the **Edit** (▢) icon on the hierarchy row to view or edit its configuration.
 
-  ![edit.png](/cms_trial/assets/e7bef54a-ba18-4fdd-a6a6-16224edc5e79.png)
+  Image — asset pipeline pending  
+  edit.png
 
 ### **Reorder the hierarchies**
 
 - Hold the pointer over the hierarchy **Grid** (▢) icon, then drag up or down to the new position.  
   The order you set here determines the default order in which hierarchies appear in the *Rich Filter Results* gadget.
 
-  ![2026-07-06_14-22-15.png](/cms_trial/assets/1896bb4b-7db6-4367-98db-0b9ef3eaae3d.png)
+  Image — asset pipeline pending  
+  2026-07-06\_14-22-15.png
 
 ### **Delete a hierarchy**
 
 - Click the **Delete** (▢) icon on the hierarchy row.
 
-  ![Delete.png](/cms_trial/assets/7d4583c1-8e35-46e5-b16a-ae302820f668.png)
+  Image — asset pipeline pending  
+  Delete.png
 
 ## See also
 

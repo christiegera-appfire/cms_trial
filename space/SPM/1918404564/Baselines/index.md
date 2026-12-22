@@ -12,7 +12,8 @@ There can only be one current baseline for a specific task, but you can create u
 
 You can create and delete Baselines for all the tasks in the box's scope or for selected tasks only.
 
-![Baseline drop-down menu](/cms_trial/assets/1db8f648-3518-4152-9cd4-42228993b3dd.png)
+Image — asset pipeline pending  
+Baseline drop-down menu
 
 ## Viewing Baselines
 
@@ -22,7 +23,8 @@ To display Baselines on the timeline, go to **View** → **Show** → **Baseline
 
 You can store tasks' Baselines as a Date Picker or Date Time Picker field type. As you can connect with different tools, we recommend using the 'Baseline Start date' and 'Baseline End date' **built-in** fields to show the baselines from all connected platforms in a single column.
 
-![Adding a Baseline column](/cms_trial/assets/7fb0c996-ab18-4a16-8773-5e44095c077c.png)
+Image — asset pipeline pending  
+Adding a Baseline column
 
 ## Creating and Deleting Task Baselines
 
@@ -38,14 +40,17 @@ Once your schedule is ready, you can create a Baseline schedule or, in other wor
 
 To create Baselines, go to **Data** → **Baselines** → **Create** or **Delete**.
 
-![Baseline drop-down-menu](/cms_trial/assets/bb90d3b8-8ec7-46fc-adc9-ebb72c54b3e6.png)
+Image — asset pipeline pending  
+Baseline drop-down-menu
 
 ### All items
 
-![Baselines drop-down menu, create option](/cms_trial/assets/bb90d3b8-8ec7-46fc-adc9-ebb72c54b3e6.png)
+Image — asset pipeline pending  
+Baselines drop-down menu, create option
 
 ### Single item
 
 To create or delete a Baseline for selected tasks only, right-click on the task or use the vertical menu that appears when you select the task. Remember to enable Baselines afterward.
 
-![Baselines colors](/cms_trial/assets/6abd63d6-b6c7-4984-85cc-66cff42bc6b0.png)
+Image — asset pipeline pending  
+Baselines colors

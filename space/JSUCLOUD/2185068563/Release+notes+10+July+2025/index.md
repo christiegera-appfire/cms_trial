@@ -12,7 +12,8 @@ Our team is pleased to announce the latest release of JSU Automation Suite for J
 
 If you want to add multiple conditions or validators of the same type, you can now use the duplicate feature in our rule builders for quicker rule setup. The duplicate is added under the original, and then you can update any of the settings. To create a duplicate, click the **Duplicate** icon in the configuration panel.
 
-![Screenshot of a duplicated validator in the rule builder.](/cms_trial/assets/65b1bb81-730f-4984-871e-15a146e8bb8d.png)
+Image — asset pipeline pending  
+Screenshot of a duplicated validator in the rule builder.
 
 ---
 

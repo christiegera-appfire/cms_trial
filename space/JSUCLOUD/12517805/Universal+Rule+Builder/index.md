@@ -10,7 +10,8 @@ The instructions on this page describe the current beta interface and may differ
 
 ## A new editor experience
 
-![admin-AddRule.png](/cms_trial/assets/99945761-08f9-457a-947f-7c01f37debe1.png)
+Image — asset pipeline pending  
+admin-AddRule.png
 
 JSU’s **Universal Rule Builder** is a faster and simpler way to build and visualize automation rules for your Jira workflows. You can build simple or complex rules - Actions (post functions), Conditions, and Validators - from a common interface, eliminating the need to navigate through Jira multiple times to add your desired workflow changes with JSU. The Universal Rule Builder lets you review your complete rule summary in a IF-THEN format, edit the included configurations, and change their order before saving the rule, so you can quickly configure and fine-tune the rules you want from the start.
 
@@ -32,7 +33,8 @@ You can access the Universal Rule Builder through the Jira workflow editor; when
 
 We recommend that you build and test your rules in a test project.
 
-![Resized.mp4](/cms_trial/assets/b48c1897-0b20-42f0-ad19-d7c4db9b9e69.mp4)
+Image — asset pipeline pending  
+Resized.mp4
 
 ---
 
@@ -48,6 +50,7 @@ Overall, the logic of your rule is displayed on the left - each component (a Con
 - When adding a component, the right panel will display the list of available components (**Point 3**, **Figure 2**, below)
 - When you select a component to add, or select an existing component, the right panel displays the configuration options for that component
 
-![admin-RuleOverview.png](/cms_trial/assets/da2e19e2-4711-49f1-a346-5d2077b4278e.png)
+Image — asset pipeline pending  
+admin-RuleOverview.png
 
 To help you get started, several [use cases](/cms_trial/space/JSUCLOUD/12518487/Use+cases/) are available to build common automations.

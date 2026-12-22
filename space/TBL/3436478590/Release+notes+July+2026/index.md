@@ -34,7 +34,8 @@ Administrators can disable the **Enable Ask Rovo** toggle at any time in the Glo
 - Type custom prompts to start analyzing your data instantly.
 - For more information, refer to [Analyze Advanced Table Viewer data with Atlassian Rovo](/cms_trial/space/TBL/3429499007/Analyze+Advanced+Table+Viewer+data+with+Atlassian+Rovo/).
 
-  ![ATV Data Analyst interface.png](/cms_trial/assets/44ccc69b-3289-4e69-ab1b-a162753f195d.png)
+  Image — asset pipeline pending  
+  ATV Data Analyst interface.png
 
 ---
 

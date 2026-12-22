@@ -4,7 +4,8 @@
 
 You can migrate your Comala Document Management app data from a hosted instance using the [Atlassian Confluence Cloud Migration Assistant (CCMA)](https://marketplace.atlassian.com/apps/1219672/confluence-cloud-migration-assistant?hosting=datacenter&tab=overview)
 
-![contentId-2193130034](/cms_trial/assets/b3ea7a92-2c34-4be2-8734-3bc36a9bea2c.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 When creating a migration plan, the **Migration Assistant** lets you connect to your destination cloud and choose what to migrate
 
@@ -29,13 +30,15 @@ You can migrate your instance when you have assessed your apps and prepared them
 
 - Choose **Migrate your data.**
 
-![contentId-2193130034](/cms_trial/assets/46ba01e7-226e-4a0f-b020-4ad6b27bd346.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 If you have saved a migration plan or there are existing migration plans, you can choose the **Create new migration** option in the **Migration dashboard**.
 
 The migration assistant takes you through the following steps:
 
-![contentId-2193130034](/cms_trial/assets/b3ea7a92-2c34-4be2-8734-3bc36a9bea2c.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 ### **1. Connect to Cloud**
 
@@ -47,7 +50,8 @@ You must be signed in as the **Site Administrator** for the Atlassian cloud site
 
 Choose your migration options - what to migrate (spaces, pages, attachments, users, groups, and vendor apps).
 
-![contentId-2193130034](/cms_trial/assets/adfcad7f-5ba3-4727-bbc9-4b29db3b4147.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 You can choose one or more spaces to migrate and plan one or more migrations. The details of each migration plan are stored in a migration dashboard.
 
@@ -57,11 +61,13 @@ The migration assistant automatically runs a **Check for errors** for each of yo
 
 This includes specific **App vendor checks**.
 
-![contentId-2193130034](/cms_trial/assets/343992e2-9c1b-4226-af29-0757704be59b.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 **App vendor checks** are run for the apps marked as **Needed in Cloud**. Warnings can be viewed and, if necessary, resolved before proceeding with the migration.
 
-![contentId-2193130034](/cms_trial/assets/b1298f37-871d-4d91-a3f1-55004b5b6a5c.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 These include the following app vendor checks for the Comala Document Management app:
 
@@ -71,7 +77,8 @@ These include the following app vendor checks for the Comala Document Management
 
 Provides relevant information to assess the usage of your workflows before migration.
 
-![contentId-2193130034](/cms_trial/assets/9e85d356-fb24-4a6d-a674-9e56ed31b1b1.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 A space or global workflow with cloud-incompatible elements is migrated to the cloud, with these elements either adapted to cloud functionality or removed. It is recommended to review these workflows in Confluence Cloud and the changes or updates that might be required.
 
@@ -81,7 +88,8 @@ The Comala Document Management app vendors' checks do not prevent a migration, b
 
 However, if a blocking error is returned during any **Pre-migration checks**, you cannot proceed with the migration until it is resolved.
 
-![contentId-2193130034](/cms_trial/assets/85eaafd7-a62a-4a40-9576-5a0b0e25e785.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 When migrating spaces with both global and space workflows, space-scope workflows are now prefixed with a "**~**" in the cloud. This keeps them ordered after global workflows in the app space settings in the cloud, preserving the workflow order from the hosted instance.
 
@@ -95,17 +103,20 @@ With no blocking errors, you can
 - Choose **Run now** to start your migration, or
 - **Save** it to the **Migrations dashboard** to run it later
 
-![contentId-2193130034](/cms_trial/assets/aeb7de0d-c0c6-4c9f-b001-3c0d9afadc81.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 When the migration is successful, you can view your Confluence Cloud site using the link.
 
-![contentId-2193130034](/cms_trial/assets/0b861d1e-11db-4629-a48e-8e462951746f.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 App migration is a parallel multi-transfer process to support process visibility and speed.
 
 The Migrations Dashboard lets you monitor migration progress, view the migration status, and view the migration details for all current migrations.
 
-![contentId-2193130034](/cms_trial/assets/50400e89-657c-4e8d-8b67-4b8c381ee992.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 If the migration fails, check the CCMA logs, re-run the migration, or [create a support package](/cms_trial/space/CDMC/2193130141/Support+and+troubleshooting+for+migration/) and attach it to a [support request](http://appf.re/support).
 
@@ -121,7 +132,8 @@ To access the migration logs,
 
 Go to **Confluence Global Administration** > **Comala Document Management** > **Migration logs**
 
-![contentId-2193130034](/cms_trial/assets/e1dcf418-342a-4472-83f6-3494e25d7410.png)
+Image — asset pipeline pending  
+contentId-2193130034
 
 **Usage:**
 

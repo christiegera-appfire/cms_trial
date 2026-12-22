@@ -9,7 +9,8 @@ The Team Dependencies report is in the form of a matrix and presents the names
 - are assigned to a given program or project,
 - have at least one incoming or outgoing dependency (the source and target tasks cannot be in Done status).
 
-![team-dependencies.png](/cms_trial/assets/a9a4b163-95ca-4bbd-b815-8fde32cc28a2.png)
+Image — asset pipeline pending  
+team-dependencies.png
 
 The intersection of the matrix's rows and columns shows the number of cross-team dependencies in the entire project (including iterations).
 
@@ -26,23 +27,27 @@ If there are no cross-team dependencies between boxes, the report will present n
 
 When you click the report field, you will see detailed information about each dependency (grouped by inbound and outbound dependencies).
 
-![team-dependencies-team.png](/cms_trial/assets/119ee317-a789-4fb3-ba58-454122085bc5.png)
+Image — asset pipeline pending  
+team-dependencies-team.png
 
 The report presents soft dependencies (S) and strong dependencies (SE, EE, ES, SS).
 
 The digits between the team names indicate the number of dependencies.
 
-![team-dependencies-end-to-start.png](/cms_trial/assets/9bfaabc2-a245-4c05-bea4-a641f8554282.png)
+Image — asset pipeline pending  
+team-dependencies-end-to-start.png
 
 Task status is abbreviated to **T** (To Do) and **I** (In Progress).
 
-![to-do-status.png](/cms_trial/assets/0716effb-1ad2-462c-9d28-4c9b82e932a2.png)
+Image — asset pipeline pending  
+to-do-status.png
 
 ## Report configuration
 
 In the report configuration, you can edit the report name and hide dependencies that connect tasks assigned to members within the same team.
 
-![Team dependencies report configuration modal.](/cms_trial/assets/85bc79b2-5128-458d-978a-430b9f679bca.png)
+Image — asset pipeline pending  
+Team dependencies report configuration modal.
 
 ## Export
 
@@ -50,7 +55,8 @@ Requires [BigTemplate](https://appfire.atlassian.net/wiki/spaces/BTc) app.
 
 You can export information about an individual cell in the XLSX format.
 
-![team-dependencies-export.png](/cms_trial/assets/cba0edb5-df6c-42c0-9d3d-2eaebc0a1bfb.png)
+Image — asset pipeline pending  
+team-dependencies-export.png
 
 The file is a flat list (items are grouped by team). The following information on both the source and target tasks of a dependency:
 
@@ -60,4 +66,5 @@ The file is a flat list (items are grouped by team). The following information o
 - summary
 - dependency type
 
-![team-name-excel.png](/cms_trial/assets/f5f12aa6-75a8-4ca6-8c6e-c7b90107874d.png)
+Image — asset pipeline pending  
+team-name-excel.png

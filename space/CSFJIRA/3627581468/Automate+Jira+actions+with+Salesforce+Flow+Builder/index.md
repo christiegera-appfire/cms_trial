@@ -27,14 +27,17 @@ Make sure you:
 1. In Salesforce, open the **Setup** menu.
 2. Search for **Flows** in the **Quick Find** box, and click **New Flow** to open the Flow Builder.
 
-   ![New Flow option](/cms_trial/assets/4a41c5c5-4080-40b3-9582-92d84e27a99d.png)
+   Image — asset pipeline pending  
+   New Flow option
 3. In the *New Automation* window, select **Record-Triggered Flow**.  
    To use **Push updates to Jira** in a schedule-triggered flow, select **Schedule-Triggered Flow** instead. See [Use Push updates to Jira in a schedule-triggered flow](/cms_trial/space/CSFJIRA/3627581468/Automate+Jira+actions+with+Salesforce+Flow+Builder/) for the differences.
 
-   ![New Automation window showing the Record-Triggered Flow option.](/cms_trial/assets/9f925125-a9ba-4f9c-ad55-083f38df0933.png)
+   Image — asset pipeline pending  
+   New Automation window showing the Record-Triggered Flow option.
 4. Under *Configure Start,*select the Salesforce object type whose records you want to trigger the flow (for example, Case).
 
-   ![Configure Start section showing where to select the Salesforce object that triggers the flow.](/cms_trial/assets/ffc3dc00-9d32-4d86-a5f3-1b6d708d6c8c.png)
+   Image — asset pipeline pending  
+   Configure Start section showing where to select the Salesforce object that triggers the flow.
 5. Select the event that will trigger the flow. For example, **A record is created**.
 
    - **A record is created**
@@ -42,10 +45,12 @@ Make sure you:
    - **A record is created or updated**
    - **A record is deleted**
 
-     ![Trigger configuration showing the available record-trigger options.](/cms_trial/assets/f8819841-7bc4-4413-8a9d-8c74a5730eef.png)
+     Image — asset pipeline pending  
+     Trigger configuration showing the available record-trigger options.
 6. Click the **Add element** (▢) icon, then select **Action**.
 
-   ![Flow Builder showing how to add an Action element to the flow.](/cms_trial/assets/d9b966f0-95a1-40ff-989b-8f09eea6c4a1.png)
+   Image — asset pipeline pending  
+   Flow Builder showing how to add an Action element to the flow.
 7. Select the Connector action you want to use:
 
    1. **Create Jira work item**  
@@ -53,7 +58,8 @@ Make sure you:
    2. **Push updates to Jira**  
       Pushes changes from the Salesforce record to Jira work items that are already associated with it. The update is sent through the connection you select and follows the synchronization rules configured for that connection. The connection must have **Allow Automatic Pull** enabled, and the association must have **Auto-Pull** on.
 
-      ![Select the Connector action](/cms_trial/assets/2b9b91c1-2d8e-46f5-b8ea-66e03e28e324.png)
+      Image — asset pipeline pending  
+      Select the Connector action
 8. Type the **Label** name for the element, for example, `Bug flow`.  
    The **API name** field fills out automatically.
 9. Fill in the fields for the selected action
@@ -66,15 +72,18 @@ Make sure you:
    - **Jira space** -The Jira space the new work item should be created in.
    - **Work item type** - The type of work item you want to create automatically (for example, bug, task, or story). Make sure that you have mapped the entities for the selected work item type in Jira. In this example, you need a mapping for the Bug Jira work item type and a Case object type. To learn more, see [Configure entity, field and value mappings](/cms_trial/space/CSFJIRA/1854180614/Configure+entity%2C+field%2C+and+value+mappings/).
 
-     ![Configure Create Jira work item section showing the required action fields.](/cms_trial/assets/1eebf68b-a2fa-44b7-a4f2-2a3f9a26f9f2.png)
+     Image — asset pipeline pending  
+     Configure Create Jira work item section showing the required action fields.
 
      If you selected **Push updates to Jira**, you don't need a Jira space or work item type. The connector pushes record changes to applicable Jira work items already associated with the Salesforce record on the selected connection.
 
-     ![Push updates to Jira](/cms_trial/assets/a7989ba7-f51c-4dc9-a775-b1843bff992d.png)
+     Image — asset pipeline pending  
+     Push updates to Jira
 10. Type the **Flow Label name**, for example, `Create a Jira bug on a Case` or `Push Case updates to Jira`.   
     The Flow API name fills out automatically.
 
-![Flow settings showing the Flow Label field and automatically generated Flow API name.](/cms_trial/assets/e005ff2c-b04d-4ac7-b7f3-08ae59f9c210.png)
+Image — asset pipeline pending  
+Flow settings showing the Flow Label field and automatically generated Flow API name.
 
 1. Click **Activate**.  
    When the flow runs:
@@ -107,7 +116,8 @@ In that case, you must provide these values:
 - **Object API name** – the object the record belongs to, for example, Case.
 - **Select a connection** -The Jira connection you want to use for the automation.
 
-  ![image-20261001-081350.png](/cms_trial/assets/1caa876f-d5b6-4ad8-aae9-033635fa2072.png)
+  Image — asset pipeline pending  
+  image-20261001-081350.png
 
 When the flow runs with valid values, the action enqueues the push. The sync changes can take a moment to appear in Jira.
 

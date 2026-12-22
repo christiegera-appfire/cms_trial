@@ -17,7 +17,8 @@ The lines in the chart:
 
 Not to mention that ideally, your team’s green line should be below the blue line. Meaning that they are on track to finish everything online before the end of the sprint.
 
-![Dashboard Hub Sprint Burndown monday.com chart preview](/cms_trial/assets/96f737b2-1497-4667-ae53-48b4d552fb97.png)
+Image — asset pipeline pending  
+Dashboard Hub Sprint Burndown monday.com chart preview
 
 ## Configuration
 

@@ -12,6 +12,7 @@ If there is a large number of apps running consistently then there may be some c
 
 The settings and others could dramatically reduce the number of times a script is executed.
 
-![Power Scripts for Jira Cloud boomerang issue scheduler configuration](/cms_trial/assets/8d8209e2-a636-4de7-a66e-0805f86aa6eb.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud boomerang issue scheduler configuration
 
 **See More**

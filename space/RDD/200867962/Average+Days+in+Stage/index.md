@@ -8,7 +8,8 @@ This gadget works with monday.com Sales CRM, but also with monday.com Work Manag
 
 This gadget displays the average number of days that deals remain in each stage and compares it to the previous period.
 
-![Dashboard Hub Average days in Stage](/cms_trial/assets/866551e2-28f9-4e23-89ad-091cd803f4f1.png)
+Image — asset pipeline pending  
+Dashboard Hub Average days in Stage
 
 ## Configuration
 
@@ -18,7 +19,8 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 - The **workspace** and the **board** where the deals are located. The workspace has to be from monday.com *sales CRM*, and the board *Deals*.
 - The **filter** for the board items. You can filter the items of the Deals board using the filter feature; the selected values will be the ones displayed in the chart.
 
-![Dashboard Hub Average Days in Stage filter configuration](/cms_trial/assets/02208b2d-78ad-4be6-939e-ccff3e16234a.png)
+Image — asset pipeline pending  
+Dashboard Hub Average Days in Stage filter configuration
 
 - The **Filter by deal date**: Select the period of time during which the deals to be displayed occurred.
 - Finally, indicate if you want to use the current settings for all the compatible gadgets in the dashboard. This option eases the pain of configuring one by one the rest of the gadgets with the same default configuration

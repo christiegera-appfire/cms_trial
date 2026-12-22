@@ -49,7 +49,8 @@ There are two strategies:
 
 ## Enable timeboxes on the Gantt chart
 
-![additional-information-gantt-timeline.png](/cms_trial/assets/1375a794-5e01-4fb6-95bc-ac4a0d6bd8e6.png)
+Image — asset pipeline pending  
+additional-information-gantt-timeline.png
 
 1. [Configure timeboxes](/cms_trial/space/SPM/1918766987/Timeboxes/) for your project.
 2. Click **More actions** (**…**) in the upper-right corner of the Gantt timeline to open the context menu.
@@ -57,4 +58,5 @@ There are two strategies:
 
 In the example below, you can see the Program Increment, which is the higher-level (parent) timebox to Iteration timeboxes.
 
-![Timeboxes o nthe Gantt timeline.](/cms_trial/assets/203f9a76-0076-464a-afce-10058decf4da.png)
+Image — asset pipeline pending  
+Timeboxes o nthe Gantt timeline.

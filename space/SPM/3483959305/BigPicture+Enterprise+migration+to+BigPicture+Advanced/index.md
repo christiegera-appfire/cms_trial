@@ -25,7 +25,8 @@ The migration flow for clients with an active BigPicture Enterprise license is d
 
 1. Follow the steps provided by Atlassian (<https://support.atlassian.com/organization-administration/docs/installing-and-managing-app-access/#Upgrade-app-edition>) and start a free trial for the Advanced plan.
 
-![Connected app in Jira.png](/cms_trial/assets/01d2a513-226a-4908-9263-ddd916da72c2.png)
+Image — asset pipeline pending  
+Connected app in Jira.png
 
 Customers on an **annual billing cycle** will have to contact a **Customer Advocate** to upgrade. This is a requirement on Atlassian’s side.
 
@@ -33,10 +34,12 @@ Customers on an **annual billing cycle** will have to contact a **Customer Advoc
 
    1. The **logo on the Home page** will change from yellow to blue (change visible to all users).
 
-      ![BigPicture homepage.png](/cms_trial/assets/05d151c9-3157-40f7-8687-5dbe4291fd4e.png)
+      Image — asset pipeline pending  
+      BigPicture homepage.png
    2. The app plan under the **License tab** in App Configuration shows you are on the advanced plan (visible only to a Jira admin).
 
-      ![Screenshot 2026-04-14 at 15.38.08.png](/cms_trial/assets/35b56dc5-698a-4f42-870e-730fbb7f586c.png)
+      Image — asset pipeline pending  
+      Screenshot 2026-04-14 at 15.38.08.png
 2. All your data and settings remain unchanged. You will see no changes in the app's configuration, data, or structure.
 
 1. After verifying your data, you’re free to **uninstall BigPicture Enterprise** from your Jira instance.

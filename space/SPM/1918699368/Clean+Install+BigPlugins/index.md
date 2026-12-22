@@ -10,7 +10,7 @@ Simply follow the procedure below.
 
 |  |  |
 | --- | --- |
-| **Applies to:** | contentId-1918699368contentId-1918699368contentId-1918699368contentId-1918699368 |
+| **Applies to:** | Image — asset pipeline pending contentId-1918699368  Image — asset pipeline pending contentId-1918699368  Image — asset pipeline pending contentId-1918699368  Image — asset pipeline pending contentId-1918699368 |
 
 ## The Procedure
 

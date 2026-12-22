@@ -19,7 +19,8 @@ For the selected period of time, where:
 
 In the right part of the gadget, the grand totals of created and resolved requests for all the projects in the specified period of time.
 
-![Dashboard Hub sla by project](/cms_trial/assets/30f439fb-7505-477b-9e8c-13d18edda9e3.png)
+Image — asset pipeline pending  
+Dashboard Hub sla by project
 
 The donut chart represents the % of total requests either met or breached for all the projects. A project could indicate 100% met with 0 requests and other indicate 100% met with 50 requests. The percentage in the chart will be calculated based on the total number of requests across all projects.
 

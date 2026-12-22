@@ -34,7 +34,8 @@ This mode lets you synchronize only the Parent value of your Jira cascading sele
 - You are not able to synchronize bi-directionally in this mode.
 - You are not able to update based on the Child value of your Jira cascading select list.
 
-![Limitation - Jira cascading field parent cannot update based on Salesforce dependent field child](/cms_trial/assets/b7c6457d-c801-4815-a38e-93359f40dd52.png)
+Image — asset pipeline pending  
+Limitation - Jira cascading field parent cannot update based on Salesforce dependent field child
 
 ### Jira Child  - Salesforce Picklist (Legacy)
 
@@ -45,7 +46,8 @@ This mode lets you synchronize only the Child value of your Jira cascading selec
 - The synchronization only works in one direction, from Jira to Salesforce.
 - You are **not** able to update based on the Parent value of your Jira cascading select list.
 
-![Limitation - Jira cascading field child cannot update based on Salesforce dependent field parent](/cms_trial/assets/52cc46f4-95c7-4ce2-a8b6-c69644a2adbd.png)
+Image — asset pipeline pending  
+Limitation - Jira cascading field child cannot update based on Salesforce dependent field parent
 
 ### Merged
 
@@ -55,7 +57,8 @@ Merge mode lets you synchronize a combination of the Parent and Child value of y
 - You are **not** able to update based on the Jira Cascading Child values.
 - The Jira value mapping format required for this mode is: `Parent Option;Child Option`.
 
-![Merged mode value mapping format showing Parent OptionChild Option syntax for Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/73ebec19-cdb7-416a-bfc3-e488ca9b94e1.png)
+Image — asset pipeline pending  
+Merged mode value mapping format showing Parent OptionChild Option syntax for Connector for Salesforce and Jira (Cloud).
 
 ### Cascading
 
@@ -66,7 +69,8 @@ You can define the Parent value of your Jira cascading select list to a Salesfo
 - You are able to synchronize bi-directionally in this mode.
 - You are required to choose the corresponding Salesforce child and parent fields to use this mode.
 
-![Cascading mode configuration showing parent and child field selection in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/d45e6328-1648-4ccf-b0d5-1aac70602a3b.png)
+Image — asset pipeline pending  
+Cascading mode configuration showing parent and child field selection in Connector for Salesforce and Jira (Cloud).
 
 Be aware that switching between synchronization modes will result in losing existing field value mappings. You will also be required to select a second (dependent) picklist when switching from either of the first 3 modes to the Cascading mode.
 
@@ -74,20 +78,25 @@ Be aware that switching between synchronization modes will result in losing exis
 
 1. Select a Jira cascading select list custom field in the field mapping.
 
-   ![Field mapping](/cms_trial/assets/0d5eb0b4-0064-40af-bdee-053f41357434.png)
+   Image — asset pipeline pending  
+   Field mapping
 2. Select the appropriate synchronization mode that fits your use case.
 
-   ![Sync mode](/cms_trial/assets/517d5c7c-0dac-4d4d-b1eb-ec8d99eada81.png)
+   Image — asset pipeline pending  
+   Sync mode
 3. Select the corresponding Salesforce field(s).  
    Depending on the Sync mode selected, you can either select only the Salesforce field or also the dependent field.
 
-   ![Field mapping dialog for selecting Salesforce dependent fields in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/9a5c2869-ea9f-4cf4-bcf6-aeaa5e0cde62.png)
+   Image — asset pipeline pending  
+   Field mapping dialog for selecting Salesforce dependent fields in Connector for Salesforce and Jira (Cloud).
 4. Click **Add field mapping** to add the newly created field mapping.
 5. For the field mapping you just created, click **Menu** (▢) > **Configure**.
 
-   ![Menu options for configuring a cascading field mapping in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/7ba5813f-503d-463f-b372-8ada9a6b1790.png)
+   Image — asset pipeline pending  
+   Menu options for configuring a cascading field mapping in Connector for Salesforce and Jira (Cloud).
 6. Add the **Parent** or **Child** values for both Jira and Salesforce and click **Add**.
 
-   ![Cascading field mapping dialog with Parent and Child value fields in Connector for Salesforce and Jira.](/cms_trial/assets/1b803e18-d6eb-4987-a455-b116dba4130f.png)
+   Image — asset pipeline pending  
+   Cascading field mapping dialog with Parent and Child value fields in Connector for Salesforce and Jira.
 7. Click **Configure** when you are done.
 8. Click **Save** to apply your changes.

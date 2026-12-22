@@ -42,7 +42,8 @@ The Advanced Table Viewer macro allows you to import data from external sources 
 
 Insert the Advanced Table Viewer macro, and configure and import CSV data as tables in the confluence page. Refer to the page [Advanced Table Viewer macro - cloud](/cms_trial/space/TBL/1531117698/Advanced+Table+Viewer+macro/).
 
-![Advanced Tables Advanced Table Viewer columns selected in release notes](/cms_trial/assets/bf4e3530-193c-407f-9c1a-721e3c244b34.jpg)
+Image — asset pipeline pending  
+Advanced Tables Advanced Table Viewer columns selected in release notes
 
 ### Work with your table data and create customizable views
 
@@ -52,13 +53,15 @@ Advanced Table Viewer macro enables you to work with your data directly on the C
 
 - The macro enables you to efficiently organize table data by sorting rows based on column values; click a column header to switch between ascending and descending order. For more information, refer to [Sorting with Advanced Table Viewer macro [Beta]](/cms_trial/space/TBL/1540654640/Sorting+with+Advanced+Table+Viewer+macro/).
 
-  ![Advanced Tables Advanced Table Viewer sort feature animation](/cms_trial/assets/098cff9e-a722-4ac4-97ed-bbb1c12d3999.gif)
+  Image — asset pipeline pending  
+  Advanced Tables Advanced Table Viewer sort feature animation
 
 **Sum-up**
 
 - The Sum-up feature automatically calculates and displays the sum (Sum) or average (Avg) for numeric columns, which you can change using the *Edit column* dialog or by clicking the column's Sum-up value. For more information, refer to [Summarize numeric column values with Advanced Table Viewer macro [Beta]](/cms_trial/space/TBL/1540654683/Column+calculation+with+Advanced+Table+Viewer+macro/).
 
-  ![Advanced Tables Advanced Table Viewer sum up feature animation](/cms_trial/assets/fb726d26-74a9-4c30-be96-28a9b042f948.gif)
+  Image — asset pipeline pending  
+  Advanced Tables Advanced Table Viewer sum up feature animation
 
 The macro formatting features are available in both the **Edit** and **View** modes on the Confluence page.
 

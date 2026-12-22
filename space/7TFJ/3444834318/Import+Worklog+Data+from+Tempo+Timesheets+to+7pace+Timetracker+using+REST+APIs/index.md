@@ -1,6 +1,7 @@
 # Import Worklog Data from Tempo Timesheets to 7pace Timetracker using REST APIs
 
-![image for instruction.png](/cms_trial/assets/83fb9f3d-f955-473a-9929-0b9a362069e0.png)
+Image — asset pipeline pending  
+image for instruction.png
 
 This guide explains how to perform a one-time historical import of your worklog data from **Tempo Timesheets** (Jira Cloud) into **7pace Timetracker** using the REST APIs of both platforms.
 
@@ -37,7 +38,8 @@ Assign the user a role in “Permission Roles,” as shown in the screenshot bel
 
 Caution: The UI for adding the user to the group is not intuitive. You may need to enter the full email address to display the Jira user's full name.
 
-![image for instruction.png](/cms_trial/assets/83fb9f3d-f955-473a-9929-0b9a362069e0.png)
+Image — asset pipeline pending  
+image for instruction.png
 
 #### More granular permissions
 

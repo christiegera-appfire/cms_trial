@@ -15,14 +15,16 @@ For example, when Salesforce agents receive a Case caused by a known bug, they 
 
 1. In a Salesforce record, click **Associate**.
 
-   ![Associate button in Salesforce record for linking Jira Issues via Connector.](/cms_trial/assets/73806f68-8c12-4a12-8dea-1231e0d74f1b.png)
+   Image — asset pipeline pending  
+   Associate button in Salesforce record for linking Jira Issues via Connector.
 
    The **Associate Jira Issue** pop-up window appears.
 2. Search for your Jira issue by entering the **Issue Key** or **Issue Summary** in the search box.
 3. If there are multiple matches, the most recently created issues will appear first.  
    Only issues belonging to Projects bound to the authorized Connection will be searchable.
 
-   ![Search results showing recently created Jira issues to associate in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/32824cc5-3214-4b24-85df-38a4d4830502.png)
+   Image — asset pipeline pending  
+   Search results showing recently created Jira issues to associate in Connector for Salesforce and Jira (Cloud).
 4. You may choose to toggle the following options:  
    **View Only** - Manual and automatic synchronization will be disabled.  
    **Auto Pull** - Changes to the associated Jira issue will be pulled automatically to this record.  
@@ -32,18 +34,21 @@ Some combinations are not possible and cannot be selected. Refer to the help pro
 
 1. You can also choose what to do after the Jira issue is associated by choosing from the following options:
 
-![Dropdown menu with options for what to do after associating a Jira issue.](/cms_trial/assets/249e5d4e-c836-4ea0-a085-808fa054566e.png)
+Image — asset pipeline pending  
+Dropdown menu with options for what to do after associating a Jira issue.
 
 1. When you are satisfied with your configuration, click **Associate**.
 2. Upon successful association, the *Issue associated successfully* message is shown.
 
-![Success message confirming Jira issue association completed.](/cms_trial/assets/1786ecc1-7f29-47aa-b461-ca5e0d2d03ee.png)
+Image — asset pipeline pending  
+Success message confirming Jira issue association completed.
 
 ### Jira Issues Display in Lightning
 
 JIRA issues in Salesforce Lightning are listed as cards if the association is less than 5. Otherwise, they are shown as a table that aligns with the [Lightning Design System](https://www.lightningdesignsystem.com/).
 
-![Jira issues displayed as cards in Salesforce Lightning when fewer than five associated.](/cms_trial/assets/7b7a3a23-f0d4-4cb1-889d-de32fe5fb4ce.png)
+Image — asset pipeline pending  
+Jira issues displayed as cards in Salesforce Lightning when fewer than five associated.
 
 - Each Jira issue can be associated with a maximum of 1000 Salesforce records~~.~~
 - You can display up to 50 Jira associations using the Salesforce NextGen Lighting Component.

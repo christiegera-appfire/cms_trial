@@ -39,7 +39,11 @@
 
 The Nunjucks script in **Step 7**, above, filters out any linked work item that is not in a Space starting with “SUPPORT”. This ensures that only work items from a specific space will have their Assignee added as a Watcher to the work item that triggers the action. Update this filter as needed for your workflow.
 
-![Select the Issue Link Added event for your JMWE Cloud Event-based action](/cms_trial/assets/f17946ee-0057-4c9b-87ce-a7fe864d89d1.png)![Configure a Nunjucks condition for your JMWE Cloud Event-based action](/cms_trial/assets/8284adbe-efe1-484e-ab6a-9f68a3a3f4d1.png)
+Image — asset pipeline pending  
+Select the Issue Link Added event for your JMWE Cloud Event-based action
+
+Image — asset pipeline pending  
+Configure a Nunjucks condition for your JMWE Cloud Event-based action
 
 ## 2. Add the *Set issue fields* post function
 
@@ -53,7 +57,8 @@ The Nunjucks script in **Step 7**, above, filters out any linked work item that 
 7. Click **Update**.
 8. Click **Save**.
 
-![Configure the Set issue fields post function for your JMWE Cloud Event-based action](/cms_trial/assets/4586438b-610a-4066-9287-bf19a7ef008e.png)
+Image — asset pipeline pending  
+Configure the Set issue fields post function for your JMWE Cloud Event-based action
 
 ## Save and Test the Action
 

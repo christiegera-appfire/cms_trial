@@ -20,20 +20,25 @@ Salesforce AgentExchange displays a standard pricing notice saying: *You must pa
 1. Go to Salesforce AgentExchange and open the [Connector for Salesforce and Jira (Cloud) package](https://appexchange.salesforce.com/listingDetail?listingId=a0N3000000E7xufEAB).
 2. Click **Try It** to install the package in the Salesforce sandbox environment.
 
-   ![ AgentExchange](/cms_trial/assets/56834806-40d8-488a-9dde-9e6411208ede.png)
+   Image — asset pipeline pending  
+    AgentExchange
 3. For the *Choose a trial type* step,select **Try in your sandbox**.
 4. Check your data in the *Share your contact info* step and click **Continue to Installation**.
 
-   ![start your trial](/cms_trial/assets/647827fb-91be-4eac-b0da-d1a545023b78.png)
+   Image — asset pipeline pending  
+   start your trial
 5. Click **Log In & Install**.
 6. In the *Salesforce login* window, click **Use Custom Domain**.
-7. ![Use Custom Domain](/cms_trial/assets/8805c1d5-31c3-4064-bc21-f7eab2e43ed6.png)
+7. Image — asset pipeline pending  
+   Use Custom Domain
 
    For **Custom Domain**,enter your sandbox URL and click **Continue**.
 8. Select one of the three installation options, and click **Install**.   
    In most cases, **Install for All Users** is the best option.
 
-   ![Install for All Users ](/cms_trial/assets/f08703a4-9d0b-4657-a426-a2272a3e4812.png)
+   Image — asset pipeline pending  
+   Install for All Users
+
    - **Install for Admins Only** option limits permissions to admin users:
 
      - Only Salesforce Admins can be used as integration users to [set up a connection to Salesforce](/cms_trial/space/CSFJIRA/1873379599/Set+up+a+connection+to+Salesforce+(Jira+Cloud)/).

@@ -18,7 +18,8 @@ This updated filter shows all the approvals where you are assigned—whether you
 
 We’ve added a new filter, **My Pending Approvals,** right next to **My Assigned Approvals**. This filter shows only the approvals for which you are assigned as a reviewer but haven’t approved or rejected the document yet.
 
-![Comala release notes May 2025 document report feature](/cms_trial/assets/e5c74e8d-87c8-4615-abba-b73669609998.png)
+Image — asset pipeline pending  
+Comala release notes May 2025 document report feature
 
 ---
 

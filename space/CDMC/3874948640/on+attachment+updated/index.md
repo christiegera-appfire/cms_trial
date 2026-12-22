@@ -6,7 +6,8 @@ The `on-attachment-updated` trigger event runs when a new version of an existing
 
 You can add the **File Name** condition to restrict the trigger to specific attachments.
 
-![image-20261124-122431.png](/cms_trial/assets/67e5909b-c014-4eac-919a-0cb8fd845b6a.png)
+Image — asset pipeline pending  
+image-20261124-122431.png
 
 ## Example: `on-attachment-updated` event
 

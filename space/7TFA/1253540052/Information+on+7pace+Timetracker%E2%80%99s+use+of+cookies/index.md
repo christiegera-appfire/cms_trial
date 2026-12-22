@@ -94,7 +94,8 @@ Marketing cookies are used to track visitors across websites. The intention is t
 
 ### **Question - 7pace Timetracker asked me to enable cookies. What does this mean?**
 
-![Enable_Cookies.png](/cms_trial/assets/d4bb41c4-d986-4ace-8f09-83decf9d39ea.png)
+Image — asset pipeline pending  
+Enable\_Cookies.png
 
 #### Answer
 
@@ -118,29 +119,34 @@ Please read below on how to enable cookies for your specific browser and enjoy 7
 
 In "Settings", open "cookies" using this URL: chrome://settings/content/cookies?search=cookies. Check that the "Allow sites to save and read cookie data" feature is turned on. Go to the "Allow" section and click "Add".
 
-![Enable_Cookies_Chrome_Settings.png](/cms_trial/assets/7d10dfe2-aa66-4627-bc44-0f066629328a.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Chrome\_Settings.png
 
 Copy and paste this [\*.][timehub.7pace.com](http://timehub.7pace.com/) into the site edit field and "add "[dev.azure.com](http://dev.azure.com/)" and select "allow all 3rd party cookies" and click save.
 
-![Enable_Cookies_Third_Party.png](/cms_trial/assets/63510abd-ce5d-45ef-8a4c-d20d444bdb62.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Third\_Party.png
 
 #### **Firefox**
 
 Open the security settings using this URL: about:preferences#privacy. Check that the "Accept cookies and site data from websites" feature is turned on. Click on "Exceptions..." button inside the Cookies and Site Data section. Copy and paste <https://timehub.7pace.com> as the "Address of website" field and click "Allow". "Save Changes".
 
-![Enable_Cookies_Firefox_Settings.png](/cms_trial/assets/18648f4f-2867-4637-80c4-bec071860853.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Firefox\_Settings.png
 
 #### **Internet Explorer 11**
 
 Open the settings menu by clicking on the gear wheel icon at the top-right corner of the browser. Then click "Internet options". Choose "Privacy" tab and click "Sites" button in the Settings section. Copy and paste <http://7pace.com> as the "Address of website" field and click "Allow". Then click OK. Restart the browser.
 
-![Enable_Cookies_Internet_Explorer_Settings.png](/cms_trial/assets/e9952824-e8a9-4ef7-b353-c571c0ef178c.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Internet\_Explorer\_Settings.png
 
 #### **Edge**
 
 Open the settings menu by clicking on the "..." button at the top-right corner of the browser. Then choose "Settings". Scroll down to "Advanced settings" section and click on the "View advanced settings" button. Scroll down to "Cookies" section and choose "Don't block cookies" in the dropdown box.
 
-![Enable_Cookies_Edge_Settings.png](/cms_trial/assets/3432a61a-2dcf-40dd-8fa4-2da19d92ea93.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Edge\_Settings.png
 
 #### **Safari**
 
@@ -148,11 +154,13 @@ The default in Safari is to only accept cookies from sites you visit. When you u
 
 For **7pace Timetracker for DevOps Services** cloud-based version, configure your browser "Security" settings to always accept cookies. Or open https://\*.timehub.7pace.com.
 
-![Enable_Cookies_Safari_Settings.png](/cms_trial/assets/d952ef33-e0aa-430d-bb29-640bbb203f86.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Safari\_Settings.png
 
 For **7pace Timetracker for DevOps Server** on-premise version, please add the domain name found in the Timetracker Configuration Tool, highlighted below, to trusted domains:
 
-![Enable_Cookies_Safari_Settings_Config.png](/cms_trial/assets/d2198ecb-08f8-4da3-ac97-c97a5522f174.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Safari\_Settings\_Config.png
 
 The two questions, below, refer to older versions of 7pace Timetracker.
 
@@ -162,7 +170,8 @@ Note: this answer is valid only if you are using our on-premise versions below 7
 
 I'm getting a 400 error or message that cookies need to be enabled when trying to use 7pace Timetracker. What can I do to fix this?
 
-![Enable_Cookies_400_Error.png](/cms_trial/assets/bed0a8d3-57fa-4121-855c-c509f5e0f050.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_400\_Error.png
 
 #### Answer
 
@@ -185,4 +194,5 @@ So, you have two options:
 
 If you are using the on-prem version of 7pace Timetracker with http protocol, you still won't be able to use secured cookies with SameSite, therefore, you will have to use https for DevOps Server and 7pace Timetracker or [disable SameSite cookies](https://www.chromium.org/updates/same-site/test-debug).
 
-![Enable_Cookies_Update_Version.png](/cms_trial/assets/ba013247-a325-47c3-a1ab-629e161034a8.png)
+Image — asset pipeline pending  
+Enable\_Cookies\_Update\_Version.png

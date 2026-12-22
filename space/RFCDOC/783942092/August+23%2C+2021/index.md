@@ -8,7 +8,8 @@ Defined in the gadget's configuration form, the working query is an *additiona
 
 This powerful feature allows you to configure each gadget to be precisely tailored to the intended use, while keeping the benefit of interactive and coherent dashboards.
 
-![Rich Filter Simple Counter gadget configuration panel with working query settings in Rich Filters for Jira Dashboards.](/cms_trial/assets/10b9519b-d8ad-4a58-91ae-f2c89a8af829.png)
+Image — asset pipeline pending  
+Rich Filter Simple Counter gadget configuration panel with working query settings in Rich Filters for Jira Dashboards.
 
 ## Totals in Rich Filter Results Views
 
@@ -16,4 +17,5 @@ The [views](/cms_trial/space/RFCDOC/783941729/Configure+views/) displayed by the
 
 This feature provides an easy and convenient way to access aggregated issue data directly in the Rich Filter Results gadgets.
 
-![Rich Filter Results gadget with totals row showing aggregated issue data at the bottom of the table.](/cms_trial/assets/c4bb7c6e-a3aa-4cae-bd5c-4575e30a7ee5.png)
+Image — asset pipeline pending  
+Rich Filter Results gadget with totals row showing aggregated issue data at the bottom of the table.

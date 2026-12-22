@@ -2,7 +2,8 @@
 
 ## Reminders
 
-![7pace-reminders.png](/cms_trial/assets/83eb50b3-98c3-4819-8f28-f5fba5b6bf07.png)
+Image — asset pipeline pending  
+7pace-reminders.png
 
 **7pace Timetracker** can send email notifications to team members about upcoming worklog submission deadlines. This helps ensure timely and accurate worklogs. Enabling notifications requires the following:
 
@@ -39,7 +40,8 @@ Updating this setting to a less restrictive value should enable notifications to
 
 ## Notifications
 
-![7pace-notifications.png](/cms_trial/assets/36667f41-d30d-4237-9aa1-d17b472ddb9c.png)
+Image — asset pipeline pending  
+7pace-notifications.png
 
 You can set up daily email notifications:
 

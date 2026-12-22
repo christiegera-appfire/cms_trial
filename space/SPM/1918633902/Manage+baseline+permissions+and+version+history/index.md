@@ -1,6 +1,7 @@
 # Manage baseline permissions and version history
 
-![Baseline settings](/cms_trial/assets/dacf713a-3d64-47c9-9795-ec137ebfca98.png)
+Image — asset pipeline pending  
+Baseline settings
 
 ## Baseline permissions
 
@@ -14,7 +15,8 @@ Baseline settings cannot be customized per user.
 
 ## Version history
 
-![Baseline permissions](/cms_trial/assets/a8924ad3-7713-4594-85e9-f04d872eb58a.png)
+Image — asset pipeline pending  
+Baseline permissions
 
 **Save to version history** saves the current set of baselines for all the tasks (each start and end date). A version also holds information on whether a task has a baseline. Upon saving a version, you can choose its name and color.
 

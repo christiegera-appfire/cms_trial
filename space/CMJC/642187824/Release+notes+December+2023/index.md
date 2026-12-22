@@ -9,13 +9,18 @@ We are happy to announce the release of **Configuration Manager for Jira Cloud 2
 - [Options for sharing deployment data with Appfire's support team](#FEATURES)
 - [Bug fixes](#RESOLVED)
 
-![contentId-642187824](/cms_trial/assets/722080ab-2582-42f1-80b6-04a18a761858.png)
+Image — asset pipeline pending  
+contentId-642187824
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-![contentId-642187824](/cms_trial/assets/eb45dc2a-79ed-418d-9d6d-f200ca02a65f.png)![contentId-642187824](/cms_trial/assets/f05b0308-58f7-4692-8e9f-d62d52f49c15.png)
+Image — asset pipeline pending  
+contentId-642187824
+
+Image — asset pipeline pending  
+contentId-642187824
 
 #### FEATURES
 
@@ -54,7 +59,8 @@ The choices for deployment data sharing include:
 
 [For more information and instructions, visit the documentation.](/cms_trial/space/CMJC/642220408/Share+deployment+data+with+the+support+team/)
 
-![contentId-642187824](/cms_trial/assets/c3fff922-4140-42b5-a453-49762060ebce.PNG)
+Image — asset pipeline pending  
+contentId-642187824
 
 ---
 

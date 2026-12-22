@@ -8,7 +8,8 @@ This is particularly useful when you manage assets across multiple locations or 
 
 To use a calendar from Assets, establish a relationship between three components:
 
-![image-20261209-141257.png](/cms_trial/assets/fc3559df-cc1f-4663-84f6-a59ef6176948.png)
+Image — asset pipeline pending  
+image-20261209-141257.png
 
 - **Asset object** – The asset associated with a Jira work item, such as a server or data center.
 - **Referenced Assets object** – An object that identifies which calendar applies to the asset.

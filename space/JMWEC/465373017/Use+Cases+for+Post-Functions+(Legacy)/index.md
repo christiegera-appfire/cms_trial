@@ -597,7 +597,8 @@ Steps
 
 The message will be displayed as shown below in the issue view.
 
-![JMWE for Jira Cloud project analysis interface showing workflow and issue management](/cms_trial/assets/65f552a0-dd5b-4b04-a0e9-c507e1904fdd.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud project analysis interface showing workflow and issue management
 
 ## [Email issue](/cms_trial/space/JMWEC/466322658/Email+issue(s)/)
 

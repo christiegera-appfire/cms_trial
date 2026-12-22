@@ -47,41 +47,52 @@ In this 12-step walkthrough, you will configure the Advanced Table Viewer macro 
 
 1. **Insert the macro**: Type `/Advanced Table Viewer` in the Confluence page editor and press **Enter**.
 
-   ![Insert ATV macro.png](/cms_trial/assets/55724c6c-6bff-4089-8e5a-6bb3e1dff1a3.png)
+   Image — asset pipeline pending  
+   Insert ATV macro.png
 2. **Connect Data Source:** On the initial macro setup screen, click **Connect Data Source**.
 
-   ![Connect Data Source.png](/cms_trial/assets/e3a96329-f049-4f76-98d6-fd4f7add2e37.png)
+   Image — asset pipeline pending  
+   Connect Data Source.png
 3. **Select Data Connector:** From the *Select data connector* dropdown, select **Excel**.
 
-   ![Select data connector as Excel.png](/cms_trial/assets/36eded93-001d-46c0-ab34-6724e9a67585.png)
+   Image — asset pipeline pending  
+   Select data connector as Excel.png
 4. **Upload sample Excel file:** Click **Browse** and select `Employee_Directory.xlsx` from your computer, and upload it.
 
-   ![Browse and select Excel file.png](/cms_trial/assets/6d60b826-c9e2-492b-b77e-b25e5eb91528.png)
+   Image — asset pipeline pending  
+   Browse and select Excel file.png
 5. **Save the changes**:The macro will automatically display the first sheet name (`Employees`) and its columns. Click **Save** to enter setup mode.
 
-   ![ATV_macro displays sheet name and columns.png](/cms_trial/assets/60361c00-0e4e-49bf-91b2-1fa12794588f.png)
+   Image — asset pipeline pending  
+   ATV\_macro displays sheet name and columns.png
 
 #### 🔸 **Macro setup mode: Customize filters, grouping, and calculations**
 
 1. **Enable and set column filter**: In the right panel, enable **Column filtering** (▢ ) and then enable **Column filters**.For the **Status** column, select the *dropdown* filter.
 
-   ![ATV_macro_Column filters.png](/cms_trial/assets/078167db-b5f5-4e5d-b835-14cbef47e3f0.png)
+   Image — asset pipeline pending  
+   ATV\_macro\_Column filters.png
 2. **Enable Column Grouping:**  In the right panel, enable **Grouping**.
 3. **Group by Department**: Hover over the **Department** column header and click the grouping icon you see on the **Department** column header to group by this column.
 
-   ![ATV_grouping.png](/cms_trial/assets/15cd7ae6-1047-4656-9f74-2bbb63ca9860.png)
+   Image — asset pipeline pending  
+   ATV\_grouping.png
 4. **Configure group calculation:** In the **Salary ($)** column header, click **Edit Column** (▢ ) and select **Edit group calculation**.
 
-   ![ATV_Edit group calculation.png](/cms_trial/assets/2b5347ad-7ccd-4cd5-93db-701918ee559e.png)
+   Image — asset pipeline pending  
+   ATV\_Edit group calculation.png
 5. **Select** **Sum-up type**: Select the **Sum** checkbox and click **Save**.
 
-   ![Edit group calculation_Sum.png](/cms_trial/assets/eed1cc46-1da8-4ba7-9e64-951a7378cfbf.png)
+   Image — asset pipeline pending  
+   Edit group calculation\_Sum.png
 6. **Save the macro**: The macro displays the Sum of salaries at each department level. To save the macro configuration, click **Save**.
 
-   ![ATV_Department column grouped.png](/cms_trial/assets/04d23c86-9a80-420f-880a-4eb7c4be0930.png)
+   Image — asset pipeline pending  
+   ATV\_Department column grouped.png
 7. **Publish**: Click **Publish (**or **Update)** to save the page.
 
-   ![ATV_page view mode.png](/cms_trial/assets/f2e2cce1-2cc4-4778-a5d0-a42a67980fab.png)
+   Image — asset pipeline pending  
+   ATV\_page view mode.png
 
 #### ✅ Outcome: Publish and analyze table data
 

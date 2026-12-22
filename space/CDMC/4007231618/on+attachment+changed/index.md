@@ -8,7 +8,8 @@ The event fires once for each affected attachment, including when multiple attac
 
 You can add the [**File Name**](/cms_trial/space/CDMC/3862626334/File+name/) condition to restrict the trigger to specific attachments.
 
-![image-20261210-102809.png](/cms_trial/assets/dd4d384f-b3b9-4013-9c8f-fa217f27960a.png)
+Image — asset pipeline pending  
+image-20261210-102809.png
 
 ## Example: `on-attachment-changed` event
 

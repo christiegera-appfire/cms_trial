@@ -16,9 +16,11 @@ We've refreshed the getting started experience on the Salesforce side. It now op
 
 We've also reorganized the stepper into stages. Each stage includes a short description and a direct link to learn more or take an action.
 
-![Getting started screen](/cms_trial/assets/f82065c7-aee8-4963-9c2b-64d34a4bb580.png)
+Image — asset pipeline pending  
+Getting started screen
 
-![Getting started stages](/cms_trial/assets/d52b0840-0d7c-4fd6-8dca-615467d3cf30.png)
+Image — asset pipeline pending  
+Getting started stages
 
 ---
 

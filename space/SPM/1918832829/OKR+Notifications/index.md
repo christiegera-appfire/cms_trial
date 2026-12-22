@@ -18,7 +18,8 @@ To customize options in the **Comments & discussions** section, individual users
 
 ## Set up email notifications
 
-![Screenshot of the Notification settings in the OKR module.](/cms_trial/assets/43d75c93-f51d-4c62-b4a2-06587e2c0321.png)
+Image — asset pipeline pending  
+Screenshot of the Notification settings in the OKR module.
 
 ### OKR email reminder
 
@@ -28,7 +29,8 @@ Note that the time zone for the email reminders is set to **UTC** (Coordinated U
 2. Select recipients, email reminder frequency, day, and time.
 3. Optional: Send yourself a test email to see what the OKR email reminder looks like.
 
-![An example of the OKR email reminder.](/cms_trial/assets/a2b7d12b-4cb9-4b8d-83d0-236983e36599.png)
+Image — asset pipeline pending  
+An example of the OKR email reminder.
 
 The email contains the following information about the OKRs:
 
@@ -40,11 +42,13 @@ The email contains the following information about the OKRs:
 
 Every user can customize email updates on comments, even if they do not have the required global permissions to make changes on the **Settings** pages.
 
-![Email notification settings as seen by the non-permitted user to make global changes.](/cms_trial/assets/a0e5157c-9479-41fb-8e3e-5f656fedc787.png)
+Image — asset pipeline pending  
+Email notification settings as seen by the non-permitted user to make global changes.
 
 1. On the **Settings** > **Notifications** page, switch on the **Comments & discussion** option.
 2. Check the options on the list to customize your notifications.
 
 Based on the options you selected, your email can look like the one below:
 
-![Email on OKR update.](/cms_trial/assets/2eff16d3-6125-426f-8ea6-076340ea076e.png)
+Image — asset pipeline pending  
+Email on OKR update.

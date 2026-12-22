@@ -16,19 +16,23 @@ Version: 3.1.0
 
 ### Table Plus macro
 
-![Table Plus macro configuration](/cms_trial/assets/5e790115-3876-4c30-977d-4979d121c235.jpg)
+Image — asset pipeline pending  
+Table Plus macro configuration
 
 ### CSV (Comma Separated Values) macro
 
-![CSV macro configuration](/cms_trial/assets/eb71d62f-e804-4d44-9855-1cf5685e747f.jpg)
+Image — asset pipeline pending  
+CSV macro configuration
 
 ### JSON macro
 
-![JSON Table macro configuration](/cms_trial/assets/6d23464b-a5a2-47bf-83c4-f67feb613e04.jpg)
+Image — asset pipeline pending  
+JSON Table macro configuration
 
 ### Attachment Table macro
 
-![Attachment Table macro configuration](/cms_trial/assets/cbc648b9-903b-43e4-9863-604109d1918e.jpg)
+Image — asset pipeline pending  
+Attachment Table macro configuration
 
 ---
 

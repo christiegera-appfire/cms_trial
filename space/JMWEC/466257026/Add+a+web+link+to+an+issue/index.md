@@ -19,7 +19,8 @@ This article provides the code snippet to add a web link to an issue, using [Bui
 
 With this, the URL "[https://appfire.atlassian.net/wiki/spaces/JMWEC/](https://appfire.atlassian.net/wiki/spaces/JMWEC)" will be linked to the current issue, with the title "JMWE for Jira Cloud" - modify them as per your use case.
 
-![JMWE for Jira Cloud interface for adding web links to issues with input fields and options](/cms_trial/assets/443429c8-5875-44a0-9ab4-270c2ebb4297.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud interface for adding web links to issues with input fields and options
 
 If this post-function is added on the create transition, select the checkbox *“Delay the execution of this post-function”* under *“Delayed execution”* and select a delay of 3 seconds.
 

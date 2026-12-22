@@ -8,7 +8,8 @@ It’s also helpful for identifying bottlenecks in the workflow that may be caus
 
 You can also measure the Lead Time. Refer to [Lead Time](/cms_trial/space/RDD/195952856/Lead+Time/) for more information.
 
-![Dashboard Hub Cycle time](/cms_trial/assets/b0c808a0-ab3d-4f01-bbd9-da0193019a76.png)
+Image — asset pipeline pending  
+Dashboard Hub Cycle time
 
 ---
 
@@ -25,9 +26,11 @@ In this section you can select what element of work do you want to measure the c
 
 Issues move through a workflow made up of *statuses* and *transitions*. Cycle time indicates the **time spent working on an issue**, beginning when the issue moves to In Progress in progress, and ending where it moves to the Done done Status Category):
 
-![Jira workflow configuration showing statuses mapped to the In Progress status category.](/cms_trial/assets/d661c609-1b17-4cf9-b2f1-d724d758cf95.png)
+Image — asset pipeline pending  
+Jira workflow configuration showing statuses mapped to the In Progress status category.
 
-![Jira workflow configuration showing statuses mapped to the Done status category.](/cms_trial/assets/d507fc2e-d594-421f-9d1c-36b155c1bdb3.png)
+Image — asset pipeline pending  
+Jira workflow configuration showing statuses mapped to the Done status category.
 
 ## Goal
 
@@ -39,13 +42,15 @@ You can set a time to beat as your metric goal. If you're doing better or worse,
 - 🟡 Yellow circle: Cycle time is within the range 100% to 150% of your goal.
 - 🔴 Red circle: Cycle time is within the range 150% to 200% (or higher) of your goal.
 
-![Cycle time goal indicator showing green, yellow, and red performance rings.](/cms_trial/assets/9d7deb38-4beb-40e8-b721-b307a142c7f9.jpg)
+Image — asset pipeline pending  
+Cycle time goal indicator showing green, yellow, and red performance rings.
 
 ### List individual elements
 
 Select this option to list the different elements individually to display their times. The following example displays all the projects in the bottom part of the gadget:
 
-![Dashboard Hub Cycle time](/cms_trial/assets/b0c808a0-ab3d-4f01-bbd9-da0193019a76.png)
+Image — asset pipeline pending  
+Dashboard Hub Cycle time
 
 If you choose **Filters/Custom JQL** you won’t be able to display the elements individually to avoid really large lists that hinder performance.
 

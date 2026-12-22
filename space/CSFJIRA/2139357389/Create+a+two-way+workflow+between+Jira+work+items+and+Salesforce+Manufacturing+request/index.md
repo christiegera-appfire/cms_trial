@@ -42,10 +42,12 @@ In this scenario, we will be using the Case object type.
 3. Click **New** to add a new Record Type: **Supply Chain**.  
    Apply a proper page layout to the record type you created.
 
-   ![Salesforce Manufacturing request record type creation form for two-way Connector for Salesforce and Jira (Cloud) workflow.](/cms_trial/assets/b70eadc2-ee22-4d11-9a33-61d2912ab8ef.png)
+   Image — asset pipeline pending  
+   Salesforce Manufacturing request record type creation form for two-way Connector for Salesforce and Jira (Cloud) workflow.
 4. Having two **Record Types** allows you to create cases with different page layouts, similar to *Work Item Types* in Jira.
 
-   ![Legal Case and Supply Chain record type options in Salesforce for Connector for Salesforce and Jira.](/cms_trial/assets/15d391a3-6f2c-43a9-8e00-3ec8074761fb.png)
+   Image — asset pipeline pending  
+   Legal Case and Supply Chain record type options in Salesforce for Connector for Salesforce and Jira.
 5. To create custom Case fields in Salesforce, navigate to **Setup** > **Object Manager** > **Case** > **Fields & Relationships**.
 6. Click **New** and create:
 
@@ -57,11 +59,13 @@ In this scenario, we will be using the Case object type.
    - **Item Request #2 Amount** (*Picklist Multi-Select* field)
 7. Click **Field Dependencies** to create a dependencyfor **Item Family** and **Item Request #1**. This will allow **Item Request #1** field to display different values depending on the value selected for the **Item Family** field.
 
-   ![edit field dependency page showing an example Item Family and Item Request.](/cms_trial/assets/df7bf7cf-2724-4a92-9023-60c77919f665.png)
+   Image — asset pipeline pending  
+   edit field dependency page showing an example Item Family and Item Request.
 
    The **Supply Chain** record type now has custom fields for the Manufacturing Team, such as: **Item Request #1** and **Item Request #1 Amount**.
 
-![Supply Chain record type form with custom fields for Manufacturing Team in Salesforce.](/cms_trial/assets/49e4a225-efe9-4bec-9182-efe2d2003a96.png)
+Image — asset pipeline pending  
+Supply Chain record type form with custom fields for Manufacturing Team in Salesforce.
 
 ### 2. Set up Jira
 
@@ -90,7 +94,8 @@ Create custom fields in Jira that correspond to the custom fields you've already
    4. Jira **Item Request #2** field with the **ItemFamily** and the dependent **Item Request #2** field
    5. Jira **Item Request #2 Amount** field with the **Item Request #2 Amount** field
 
-      ![Binding](/cms_trial/assets/309300d1-15ff-42fd-872e-d15a3f7f727e.png)
+      Image — asset pipeline pending  
+      Binding
 
 ### 4. Associate Jira task with Salesforce records
 

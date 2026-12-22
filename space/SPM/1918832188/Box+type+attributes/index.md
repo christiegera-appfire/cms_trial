@@ -19,7 +19,8 @@ To access this page:
 
 1. Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **General** > **Basics**.
 
-![Screenshot of the Basics page in the box type configuration.](/cms_trial/assets/790d1108-5bf5-42f8-82f6-30bef3bd708d.png)
+Image — asset pipeline pending  
+Screenshot of the Basics page in the box type configuration.
 
 ## Basic box type attributes
 
@@ -45,7 +46,8 @@ Changing a box type name updates all existing boxes of that type.
 
 In the example below, you can see the drop-down used for selecting a box type (during creation of a new box):
 
-![Screenshot of creating a new box in the Overview module.](/cms_trial/assets/8a9ad923-f499-4559-9439-7a8c2d64b25f.png)
+Image — asset pipeline pending  
+Screenshot of creating a new box in the Overview module.
 
 ### Icon and color
 
@@ -57,7 +59,8 @@ The **Type** column will always display the color selected for a box type.
 
 The **Icon** and its color can always be changed for an individual box. They don't have to follow the box type convention.
 
-![Screenshot of the Box Type column in the Overview module.](/cms_trial/assets/bf675b07-d28b-4ff8-a777-bd1dd1ccc152.png)
+Image — asset pipeline pending  
+Screenshot of the Box Type column in the Overview module.
 
 When you create a new Program box, color, and icon are automatically recommended, but you can change them.
 
@@ -85,4 +88,5 @@ To use a box type in the Home (root) box, add **Main** as a parent type.
 
 Changes made to parent types assigned to a box type apply to all boxes of that type (both existing and newly created). However, the existing hierarchy won't be altered (a box will remain under a parent *A* even if you can't nest it anymore under a different *A* type box).
 
-![Screenshot of the validation error in the Home box.](/cms_trial/assets/16e15005-5b15-416e-973a-fb56ff9c6964.png)
+Image — asset pipeline pending  
+Screenshot of the validation error in the Home box.

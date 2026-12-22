@@ -30,16 +30,19 @@ To connect monday.com data with relevant data in your Jira instance, you need to
 2. Click **Add Gadget**.
 3. Select **Custom Reports** in the left sidebar, then select the **Monday formula cards** gadget from the available reports.
 
-   ![Dashboard Hub Dashboard Hub Monday formula cards CR](/cms_trial/assets/f1bd12e9-0187-48ba-bd73-52c90c86000e.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Dashboard Hub Monday formula cards CR
 4. On the gadget configuration page, the name is added by default.
 5. Under **Datasources**, select the monday.com API datasource you created earlier.
 6. Under **Variables**, enter the monday.com board ID for the data you want to display. A preview of the report appears similar to the following:
 
-   ![Dashboard Hub Dashboard Hub monday formula cards example CR](/cms_trial/assets/d9b9a220-b7ba-4318-bcab-62fba5408b2d.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Dashboard Hub monday formula cards example CR
 7. (optional)To customize the report, click **Open Editor**.
 
    1. In the *Report Descriptor Editor*, make the required changes to the JSON file. Use the JSONpath aggregate data to render custom values, for example, count items, calculate averages, or display different values. You can preview the changes in the editor. See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) to learn more about modifying report JSON files.
 
-      ![Dashboard Hub monday.com formula cards custom report example](/cms_trial/assets/cfc2dc4f-cd56-455c-97a1-8b9ded902102.png)
+      Image — asset pipeline pending  
+      Dashboard Hub monday.com formula cards custom report example
 8. (optional) To save the customized report as a template to reuse at any time, click **Save as Template**. Provide a title for the template, then click **Save Template**.
 9. When the report is ready to use, click **Add**.

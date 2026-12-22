@@ -6,11 +6,13 @@ When you add this post function to a transition and trigger the transition, a m
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![Display Message post function configuration screen](/cms_trial/assets/a7af0d20-b1c3-4b8b-a9c8-7100bf2ad1fc.png)
+Image — asset pipeline pending  
+Display Message post function configuration screen
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 
-![JMWE error message displayed on a Jira issue for administrators.](/cms_trial/assets/598010ec-f740-4545-aaff-57a4f326eedb.png)
+Image — asset pipeline pending  
+JMWE error message displayed on a Jira issue for administrators.
 
 ## Options
 

@@ -10,7 +10,8 @@ From the Project menu, navigate to the *Priorities* tab.
 2. Click the **Select prioritization template** drop-down and choose a template you want to delete.
 3. In the *Edit template* section, click [actionmenu icon] in the top right corner and click **Delete**.
 
-![Foxly edit template section with action menu expanded showing the Delete option](/cms_trial/assets/eee1af8d-766d-460a-8a96-dccfdd4f1f88.png)
+Image — asset pipeline pending  
+Foxly edit template section with action menu expanded showing the Delete option
 
 **If the template isn’t used in any project,** you will see this dialogue and confirm the Deletion of the template.
 

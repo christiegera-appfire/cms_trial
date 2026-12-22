@@ -6,7 +6,8 @@ When you add this post function to a transition and trigger the transition, the
 
 [Unmapped macro: 47fa61b6-fe1c-40c9-b236-623cdbc35833/4d8fa66b-88bf-4899-a37e-5926131c46ac/static/multiexcerpt-fast-include-block-macro — no content to fall back on]
 
-![Comment issues post function configuration screen](/cms_trial/assets/3c898ecc-3c0c-4ba2-b4a4-e122a31c0e2a.png)
+Image — asset pipeline pending  
+Comment issues post function configuration screen
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. This message is only displayed if the current user is a Jira administrator.
 

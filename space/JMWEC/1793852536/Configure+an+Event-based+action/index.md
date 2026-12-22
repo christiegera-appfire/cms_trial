@@ -22,7 +22,8 @@ To configure an Event-based action, set the following configurations:
 
    1. **Skip subsequent post-functions if a post-function encounters an error** - Check this box to stop the execution of the Event-based Action if any of it’s post-functions encounter an error.
 
-![The JMWE Cloud Event-based action editor](/cms_trial/assets/d1ab5469-a1e6-4d8a-b8a7-c9d28c6d3da8.png)
+Image — asset pipeline pending  
+The JMWE Cloud Event-based action editor
 
 **Please note**: for the **Ignore events caused by Jira Automation and other apps** setting:
 
@@ -47,7 +48,8 @@ For more information on using JQL queries, see [Using Jira Expressions](/cms_tri
 
 For more information on using Nunjucks, see [Using Nunjucks Templates](/cms_trial/space/JMWEC/465503811/Using+Nunjucks+Templates/).
 
-![JMWE for Jira Cloud event-based action configuration showing issue types list.](/cms_trial/assets/cc8ae767-19b8-46e0-b189-b370b625903a.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud event-based action configuration showing issue types list.
 
 ## Post functions
 

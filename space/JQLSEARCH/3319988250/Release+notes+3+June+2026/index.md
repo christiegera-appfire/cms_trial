@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of JQL Search Exte
 
 JQL Search Extensions (JSE) expanded function guides and examples help AI Search generate more accurate and consistent JQL syntax.
 
-![AI Search interface showing a natural-language query and the generated JQL search syntax.](/cms_trial/assets/369b50ad-d07b-484e-a41d-f3fd5213080c.png)
+Image — asset pipeline pending  
+AI Search interface showing a natural-language query and the generated JQL search syntax.
 
 ### **Use JQL Search Extensions AI Search with enhanced Natural Language Query**
 

@@ -14,4 +14,5 @@ This toggle applies to all fields.
 
 Even when mapped fields cannot be updated by BigPicture (because they haven't been added to the project's Jira screen scheme), you can still edit them in BigPicture. The bi-directional sync isn't required, as it's carried out when possible.
 
-![contentId-1918703088](/cms_trial/assets/59be9055-7a50-4ab7-90cf-0ea3742ea488.png)
+Image — asset pipeline pending  
+contentId-1918703088

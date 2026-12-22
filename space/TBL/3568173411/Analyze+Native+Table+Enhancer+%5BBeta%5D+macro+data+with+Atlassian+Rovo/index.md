@@ -30,23 +30,28 @@ Once you import the data, the **Ask Rovo** button appears embedded in the macro.
 
 If the **Enable Ask Rovo** toggle is disabled in Global configuration, the **Ask Rovo** button is disabled in the macro. Hovering over the button displays a tooltip prompting you to contact your Confluence Administrator.
 
-![When Ask Rovo button is disabled in Advanced Table Viewer macro, contact your administrator](/cms_trial/assets/bc6fd17a-e7b5-424c-b9f5-f459d1d8e8bd.png)
+Image — asset pipeline pending  
+When Ask Rovo button is disabled in Advanced Table Viewer macro, contact your administrator
 
 You can access **Ask Rovo** in the Confluence page view mode to analyze your Native Table Enhancer data.
 
 1. To open the **Advanced Table Data Analyst** agent chatwindow for the required macro, click the **Ask Rovo** ( ▢ ) button embedded in the macro interface. This shares the current table dataset context with Rovo for analysis.
 
-   ![Click Ask Rovo to share the current table dataset with Rovo for analysis](/cms_trial/assets/f5aa5e44-8b06-426b-ba92-2285a8ab6d47.png)
+   Image — asset pipeline pending  
+   Click Ask Rovo to share the current table dataset with Rovo for analysis
 
 If the shared dataset exceeds 1.5 MB, the **Ask Rovo** button is disabled and displays a tooltip prompting you to reduce or filter the dataset.
 
-![Ask Rovo button disabled because the dataset exceeds 1.5 MB](/cms_trial/assets/3b6b2ad7-0ac6-4a9d-967f-8df3904b4c5e.png)
+Image — asset pipeline pending  
+Ask Rovo button disabled because the dataset exceeds 1.5 MB
 
 ### Analyze the data
 
 - The **Advanced Table Data Analyst** chat window opens in the right panel, preloaded with the table data context and prompts, and ready to process your requests.
 
-  ![The Advanced Tables Data Analyst chat window opens in right panel](/cms_trial/assets/8b1d1ae4-ceb4-4b29-9ac5-7dd9366b106f.png)
+  Image — asset pipeline pending  
+  The Advanced Tables Data Analyst chat window opens in right panel
 - Type custom prompts into the chat to analyze your shared data and get quick insights from Rovo.
 
-  ![Type custom prompts into the chat to analyze your shared data](/cms_trial/assets/b2ae0b06-7fc6-4cb0-8a64-f0dd85202dcd.png)
+  Image — asset pipeline pending  
+  Type custom prompts into the chat to analyze your shared data

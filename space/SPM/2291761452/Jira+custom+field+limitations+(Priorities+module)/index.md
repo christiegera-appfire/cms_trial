@@ -10,17 +10,20 @@ With recent Atlassian API changes, you may encounter the following limitations i
 
 Limitation description If you add Jira custom fields to the view in the Priorities module, their values will appear empty. This happens because the custom fields aren’t included in the relevant Jira screen.
 
-![Screenshot of the Business Value column added to the view in the Priorities module. ](/cms_trial/assets/5e4383f5-29bb-4dd0-b608-f05012323699.png)
+Image — asset pipeline pending  
+Screenshot of the Business Value column added to the view in the Priorities module.
 
 ### Priority score can’t be calculated
 
 Limitation description If you’re using a [prioritization template with metrics linked to Jira fields](/cms_trial/space/SPM/1918506690/Create+new+prioritization+templates/), the priority score won’t be calculated unless those fields are added to appropriate Jira screens.
 
-![Screenshot of a situation when the priority score can't be calculated in the Priorities module.](/cms_trial/assets/6a4e0c25-b504-4186-80af-6daaab5c344d.png)
+Image — asset pipeline pending  
+Screenshot of a situation when the priority score can't be calculated in the Priorities module.
 
 In **Configuration**, you can check what prioritization template is in use and see if metrics are based on Jira fields.
 
-![Screenshot presenting metrics based on Jira fields in the Priorities module. ](/cms_trial/assets/73e78c69-1a99-4ff0-8f10-c4bdbdaae464.png)
+Image — asset pipeline pending  
+Screenshot presenting metrics based on Jira fields in the Priorities module.
 
 ### Solution
 

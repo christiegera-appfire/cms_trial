@@ -12,13 +12,19 @@ This gadget displays the timesheet of a list of projects (based on a PQL query) 
 - **Time spent:**The time spent is always based on the sum of all the time spent on the issues.
 - **Remaining:**The **Remaining** estimate is the **Original estimate** minus the **Time spent**.
 
-![Dashboard Hub Project Timesheet report configuration](/cms_trial/assets/2e9e0b30-73e0-4edc-a7dd-1be1f02a0117.png)![Dashboard Hub project timesheet](/cms_trial/assets/1cc9ae27-39da-484b-81f4-51a1a769a4bf.png)
+Image — asset pipeline pending  
+Dashboard Hub Project Timesheet report configuration
+
+Image — asset pipeline pending  
+Dashboard Hub project timesheet
 
 In Projectrak you need to create a field **Time Spent** of type Cumulative (Server/Data Center) or Formula (Cloud) and add it to the layout of your projects.
 
-![Dashboard Hub Time Spent](/cms_trial/assets/ca0cf97a-693c-48c7-991b-f497da28bf4f.png)
+Image — asset pipeline pending  
+Dashboard Hub Time Spent
 
-![Dashboard Hub Project Timesheet chart configuration](/cms_trial/assets/49ab1f04-1990-4fd2-9181-d6dac3b83be4.png)
+Image — asset pipeline pending  
+Dashboard Hub Project Timesheet chart configuration
 
 ## Configuration
 
@@ -38,7 +44,8 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
 ## Integrations
 
-- ![contentId-146311515](/cms_trial/assets/170f7f03-3d67-4945-87a4-838ee8cc3ebe.png)
+- Image — asset pipeline pending  
+  contentId-146311515
 
 Projectrak
 

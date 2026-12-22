@@ -22,7 +22,8 @@ If the Salesforce domain has not been published yet,  custom components are not
 1. In your Salesforce, load a record page.
 2. Click **Settings** > **Edit Page**.
 
-   ![Salesforce Settings menu with Edit Page option for Lightning Experience configuration.](/cms_trial/assets/df5193ac-7c64-46b6-9723-9f323001a494.png)
+   Image — asset pipeline pending  
+   Salesforce Settings menu with Edit Page option for Lightning Experience configuration.
 
    The Lightning App Builder loads.
 3. In the sidebar, scroll to the bottom to find the following two components:
@@ -30,15 +31,18 @@ If the Salesforce domain has not been published yet,  custom components are not
    - **Jira Comments**
    - **Jira Issues**
 
-     ![Lightning App Builder showing Jira Issues component in page layout editor.](/cms_trial/assets/b40129b0-3f61-4a72-9ef8-24ff12261ec3.png)
+     Image — asset pipeline pending  
+     Lightning App Builder showing Jira Issues component in page layout editor.
 4. Drag the components onto the desired location for your page layout.
 
-   ![drag components to the desired location for your page layout](/cms_trial/assets/bb8458a2-b424-434f-a171-8cd1a089ec48.gif)
+   Image — asset pipeline pending  
+   drag components to the desired location for your page layout
 5. After you've placed the components in the desired locations for your page layout, click **Activation...** to [set your Lightning page assignment](https://help.salesforce.com/articleView?id=lightning_app_builder_customize_lex_pages_activate.htm&type=0).
 6. When you're done setting the page assignment, click **Save**.
 7. Now, when you load a record page, you are able to see Jira issues associated with the record, along with their comments.
 
-   ![Jira issue and comments associated with Salesforce object](/cms_trial/assets/6f7d95e9-19a9-4a65-8e6d-2512fcd2b7d1.png)
+   Image — asset pipeline pending  
+   Jira issue and comments associated with Salesforce object
 
    When you create a new Jira issue or associate it with an existing one, the Jira comments section automatically reflects the changes.
 

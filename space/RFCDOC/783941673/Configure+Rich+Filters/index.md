@@ -11,7 +11,8 @@ Each Rich Filter has the following key attributes:
 - Administrators are users who are allowed to edit the configuration of the rich filter. The user who creates a rich filter is automatically set as that filter’s administrator. However, it is possible to allow other users to edit the rich filter by adding them to the administrator’s list.
 - The **Jira filter** is the base data source for every gadget that uses the rich filter.
 
-  ![Details view](/cms_trial/assets/865680f0-bfff-4712-bd98-88d1db26d7f6.png)
+  Image — asset pipeline pending  
+  Details view
 
 [Jira administrators](https://support.atlassian.com/jira-cloud-administration/docs/manage-global-permissions/) can edit the configuration of any Rich Filter independently of the administrators' list.
 

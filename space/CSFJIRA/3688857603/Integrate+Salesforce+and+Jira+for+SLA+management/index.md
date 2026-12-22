@@ -37,7 +37,8 @@ For this use case, we’ll use two SLAs: **Time to First Response** and **Time t
 | P2 - High | 2 hours |
 | P3 - Low | 6 hours |
 
-![SLA Time to first response](/cms_trial/assets/e6208ebe-69c1-4338-ad6e-735fd783a8c0.png)
+Image — asset pipeline pending  
+SLA Time to first response
 
 #### Time to Resolution
 
@@ -47,7 +48,8 @@ For this use case, we’ll use two SLAs: **Time to First Response** and **Time t
 | P2 - High | 16 hours |
 | P3 - Low | 72 hours |
 
-![SLA Time to Resolution](/cms_trial/assets/48b98983-8660-4e17-9c94-35de1c8a338a.png)
+Image — asset pipeline pending  
+SLA Time to Resolution
 
 Both SLAs start when the work item is created, pause while the status is **Waiting for customer**, and stop when you add a public comment (First Response) or set the resolution (Resolution).
 
@@ -61,18 +63,21 @@ Both SLAs start when the work item is created, pause while the status is **Waiti
 2. Save the case.
 3. On the case record, locate the **Jira Issues** panel and click **Associate/Create**.
 
-   ![Salesforce case record showing the Jira Issues panel and controls for associating or creating Jira issues.](/cms_trial/assets/a9db5ff9-09c2-4908-aa0b-7727d9fc0e50.png)
+   Image — asset pipeline pending  
+   Salesforce case record showing the Jira Issues panel and controls for associating or creating Jira issues.
 4. Click **Create Jira Issue**.
 5. Select your mapped Jira space and **Bug** as the issue type.   
    If you cannot select the Bug issue type, make sure your administrator has mapped the Case object type with Bug in Connector for Salesforce & Jira. For instructions, see [Configure entity and field mappings from templates](/cms_trial/space/CSFJIRA/3664152459/Configure+entity+and+field+mappings+from+templates/).
 6. For **Association Configuration**, enable **Auto pull** and **Auto push** to ensure updates sync across both platforms.
 7. Click **Create**.
 
-   ![Create Jira Issue](/cms_trial/assets/334175ef-5a5a-4b5c-9d08-2d8eefc442ca.png)
+   Image — asset pipeline pending  
+   Create Jira Issue
 8. Refresh the page to allow synchronization to create a new bug and pull SLA data from Jira.   
    The **Jira Issue** panel displays the newly created Jira bug, and the **Time to SLA for Jira** panel shows both **Time to first response** and **Time to resolution** SLAs, already ticking down against the priority-based targets set.
 
-![Jira Issue panel and Time to SLA for Jira panel](/cms_trial/assets/078b1a1c-3397-4a2b-988f-84bfccb02e53.png)
+Image — asset pipeline pending  
+Jira Issue panel and Time to SLA for Jira panel
 
 You can also go to Jira to see the new work item created. All updates will sync, and both teams can easily track the time remaining.
 

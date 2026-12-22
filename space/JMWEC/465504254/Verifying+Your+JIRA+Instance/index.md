@@ -21,7 +21,8 @@ Verify that the `atlassian-addons-admin` group has the **Jira Administrators*
 3. Click **Global permissions**in the left-hand panel.
 4. Check whether the `atlassian-addons-admin` group belongs to the **Jira Administrators** and **Browse users and groups**permissions (pictured, below).
 
-   ![JMWE for Jira Cloud instance verification interface showing validation status](/cms_trial/assets/402f4869-098d-436f-b5ff-b75e82a5e698.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud instance verification interface showing validation status
 5. If either of these checks fails, your Jira instance is not properly configured. [Uninstall](https://appfire.atlassian.net/wiki/spaces/MCFCS/pages/317751444) and then [reinstall JMWE](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Installing%20or%20Re-installing%20on%20Jira%20Cloud&linkCreation=true&fromPageId=465504254) and check again. If the checks still fail, contact [Atlassian Support](https://support.atlassian.com/contact) and provide details on these issues.
 
 [Unmapped macro: legacy-content — no content to fall back on]

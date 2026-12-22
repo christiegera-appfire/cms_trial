@@ -9,7 +9,8 @@ Only Jira administrators can access this page.
 1. Click the **wrench** icon at the top right and select**General** from the drop-down list.
 2. Next, go to **Dependencies** > **Strong dependencies**.
 
-   ![image-20250211-131519.png](/cms_trial/assets/e4cd8d40-52df-4418-b4d0-ffa7669c0784.png)
+   Image — asset pipeline pending  
+   image-20250211-131519.png
 
 ## Default dependency configuration
 
@@ -38,7 +39,8 @@ To activate the ASAP mode:
 2. Go to **Dependencies**
 3. Set the **'Default ASAP mode'** toggle to active
 
-![contentId-1918865340](/cms_trial/assets/b97a17a7-5585-4a07-afc3-8587780a258b.png)
+Image — asset pipeline pending  
+contentId-1918865340
 
 If you leave the ASAP mode disabled by default, you can still enable this mode for the individual dependencies. In the Gantt or Board module, click on the dependency you want to edit. On the Dependency details screen, toggle on the ASAP mode.
 
@@ -46,19 +48,43 @@ There are four possible ways to connect tasks:
 
 - end to start - the end date of a task dictates the ASAP start of a target task.
 
-See the example![contentId-1918865340](/cms_trial/assets/ffe7d9da-a919-4a91-9cfd-f2aac93fd8c6.png)![contentId-1918865340](/cms_trial/assets/8fc8dd8e-dd73-4b0c-a6a8-726e979b4150.png)
+See the example
+
+Image — asset pipeline pending  
+contentId-1918865340
+
+Image — asset pipeline pending  
+contentId-1918865340
 
 - start to end - the start date of a task dictates the ASAP end of another task.
 
-See the example![contentId-1918865340](/cms_trial/assets/502b3fca-2c1f-49b5-ae02-9be461ad89f4.png)![contentId-1918865340](/cms_trial/assets/5de45c32-2b2b-405a-a4a7-83a2db154358.png)
+See the example
+
+Image — asset pipeline pending  
+contentId-1918865340
+
+Image — asset pipeline pending  
+contentId-1918865340
 
 - end to end - the end date of a task dictates the ASAP end date of a target task.
 
-See the example![contentId-1918865340](/cms_trial/assets/12a07707-3034-40a3-9ac8-ad013a122273.png)![contentId-1918865340](/cms_trial/assets/f113756a-305d-4122-ae78-344996f8dd39.png)
+See the example
+
+Image — asset pipeline pending  
+contentId-1918865340
+
+Image — asset pipeline pending  
+contentId-1918865340
 
 - start to start - the start date of a task dictates the ASAP start date of a target task.
 
-See the example![contentId-1918865340](/cms_trial/assets/ede1b783-b8b8-410f-ba5a-0a039c4ec718.png)![contentId-1918865340](/cms_trial/assets/48f8abc6-65e1-4c0e-b244-e4699379f037.png)
+See the example
+
+Image — asset pipeline pending  
+contentId-1918865340
+
+Image — asset pipeline pending  
+contentId-1918865340
 
 The direction of the dependency is based on how you create a dependency (the direction of an arrow when connecting tasks).
 
@@ -66,7 +92,8 @@ In other words, dependency in ASAP mode always schedules the target task as soo
 
 To enable the ASAP mode, click on one of the dependencies:
 
-![contentId-1918865340](/cms_trial/assets/4ff5ee5f-a64d-4dfd-a754-a65aa522a81c.png)
+Image — asset pipeline pending  
+contentId-1918865340
 
 Creating a dependency can re-adjust the task period, but deleting a dependency will not move tasks on the timeline.
 
@@ -80,11 +107,16 @@ It is possible to add lag time to an ASAP mode dependency. The system will add a
 
 Non-working days are included in the calculation.
 
-![contentId-1918865340](/cms_trial/assets/e3491509-c50b-466e-93f6-e9c256d23b26.png)![contentId-1918865340](/cms_trial/assets/eb4a931c-5d9b-495f-b5a1-558c15562bfb.png)
+Image — asset pipeline pending  
+contentId-1918865340
+
+Image — asset pipeline pending  
+contentId-1918865340
 
 The Lag time is the minimum time between the tasks, but if you set a 3 day lag time and a task ends on Wednesday, effectively, the gap will last 4 days (Saturday is counted as the 3rd day, but it is not possible for the next task to start on Sunday).
 
-![contentId-1918865340](/cms_trial/assets/eb47526d-f785-4fba-b430-03722e277e63.png)
+Image — asset pipeline pending  
+contentId-1918865340
 
 ## ASAP "on" vs "off"
 
@@ -94,7 +126,8 @@ With ASAP mode **on,** there is only one position where a dependency can place a
 
 In the example below (no lag time), end date of PP-326 dictates the start date of PP-332. The target start date can't be manually overridden - it will always be the next possible day after the source end date.
 
-![contentId-1918865340](/cms_trial/assets/7c2bead2-e5f2-40d3-bb72-673a73ede43b.png)
+Image — asset pipeline pending  
+contentId-1918865340
 
 ### ASAP mode off
 
@@ -104,4 +137,5 @@ With ASAP mode is **"off"**, the date of the target task should be the same or l
 
 There is more than one possible start date for the PP-332 task (any date after August 6th will work).
 
-![contentId-1918865340](/cms_trial/assets/f405a01e-8176-4505-868d-ab70f9d67f54.png)
+Image — asset pipeline pending  
+contentId-1918865340

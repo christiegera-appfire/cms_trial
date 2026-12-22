@@ -6,4 +6,5 @@ Create powerful dashboards combining data from different Jira instances or monda
 
 Learn more about [hybrid dashboards](/cms_trial/space/RDD/146310618/Hybrid+hostings+dashboards/).
 
-![Dashboard Hub Data from different instances](/cms_trial/assets/6753bedf-e356-4128-81b9-10aa00e4b38c.png)
+Image — asset pipeline pending  
+Dashboard Hub Data from different instances

@@ -14,7 +14,8 @@ The following fix is included in this release summary:
 
 - Resolved an issue that caused a limit of 50 owners available in the Owner filter dropdown. Now, when a user selects the filter owner option, the list is refreshed and the full list of owners displays. 
 
-  ![Extended Search Filters page with the Owner dropdown highlighted in orange.](/cms_trial/assets/d59a197e-1f3c-4fa1-b89f-f34cc4a1f7a2.png)
+  Image — asset pipeline pending  
+  Extended Search Filters page with the Owner dropdown highlighted in orange.
 
 ---
 

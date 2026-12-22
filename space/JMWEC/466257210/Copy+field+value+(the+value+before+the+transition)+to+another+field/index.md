@@ -26,8 +26,10 @@ This is a workaround until <https://appfire.atlassian.net/browse/MWEC-1133> is r
 
    Replace `10062` with the id of the source field. The above condition checks that the field value is changed during the transition.
 
-![JMWE for Jira Cloud field value copying configuration showing pretransition value options](/cms_trial/assets/86900e2f-3b65-4083-8058-df33218d51b2.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud field value copying configuration showing pretransition value options
 
 Note: The post-function must be placed after the “Update change history for an issue and store the issue in the database” built-in post-function.
 
-![JMWE for Jira Cloud workflow setup for copying field values before transitions](/cms_trial/assets/4188b013-58b7-4eab-8b8a-3640feac0264.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud workflow setup for copying field values before transitions

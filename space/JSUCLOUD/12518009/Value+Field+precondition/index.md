@@ -28,7 +28,11 @@ The following matching rules apply:
 
 An Update Any Issue Field post function is added to the Create transition. A new comment should be created when the number of story points is exceeded, telling the user to break up the story.
 
-![Summary of the Update Any Issue Field post function as described on this page.](/cms_trial/assets/c698a0e4-380d-46c0-9b23-780d4758fe89.png)![Example of the Value Field preconditions set up for Original Estimate, Story Points, and Issue Type.](/cms_trial/assets/68c4d281-53a3-4a43-96e6-df1b08e3b12c.png)
+Image — asset pipeline pending  
+Summary of the Update Any Issue Field post function as described on this page.
+
+Image — asset pipeline pending  
+Example of the Value Field preconditions set up for Original Estimate, Story Points, and Issue Type.
 
 ## Supported fields types
 

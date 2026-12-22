@@ -6,7 +6,8 @@ Queues are where the service desk team will spend most of their time, where the 
 
 This gadget displays a specific queue with the important information for each request. Visualizing a queue helps to align your team’s goals and acts as a to do list.
 
-![Dashboard Hub Service Desk team's queue](/cms_trial/assets/57a29e43-d89d-4add-b14a-b77f45b91a2a.png)
+Image — asset pipeline pending  
+Dashboard Hub Service Desk team's queue
 
 ## Configuration
 

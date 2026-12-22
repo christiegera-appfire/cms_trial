@@ -12,7 +12,8 @@ JQL Search Extensions helps define a precise scope of an Advanced Roadmaps plan.
 
 It’s possible, for example, to have a plan with a subset of initiatives or epics and their children. You will typically create the [Extended Search](/cms_trial/space/JQLSEARCH/604209464/Extended+Search/) filter for the board and reuse it in the plan.
 
-![contentId-604209557](/cms_trial/assets/9de6c7d1-599e-4d96-ae59-9b721a7a6fc0.png)
+Image — asset pipeline pending  
+contentId-604209557
 
 **To use a filter in Advanced Roadmaps:**
 

@@ -35,4 +35,11 @@ When working with a Jira instance that includes a large number of screens, selec
 
 **Note**: Using the **Select All/Deselect All** checkbox at the top of the list will only select or deselect *visible screens when a filter is applied.*
 
-![admin-CreateCustomFieldWizard1.png](/cms_trial/assets/e3c1a9d2-1ac7-4790-b930-06653b59a03e.png)![Create Custom Field Wizard select projects and issue types](/cms_trial/assets/bf3f76b4-3ee8-4a43-875c-e1cbfbee5488.png)![Create Custom Field Wizard screen configuration](/cms_trial/assets/3a8333d6-0456-4624-b3ee-45339d94117c.png)
+Image — asset pipeline pending  
+admin-CreateCustomFieldWizard1.png
+
+Image — asset pipeline pending  
+Create Custom Field Wizard select projects and issue types
+
+Image — asset pipeline pending  
+Create Custom Field Wizard screen configuration

@@ -12,7 +12,14 @@ In the Overview module, two additional filters are available (in addition to the
 
 You can filter data using active columns.
 
-![The filtering option highlighted in the Overview module](/cms_trial/assets/c3ff76ad-8cda-4a57-9fc2-0d61b5d2131a.png)![The chosen filtering conditions are displayed](/cms_trial/assets/da571a58-8f45-47a7-a4c5-384ec6af3b91.png)![Available filtering option](/cms_trial/assets/1c29fc7d-3f6a-469a-bed9-aaa1a97d5755.png)
+Image — asset pipeline pending  
+The filtering option highlighted in the Overview module
+
+Image — asset pipeline pending  
+The chosen filtering conditions are displayed
+
+Image — asset pipeline pending  
+Available filtering option
 
 **Available column data types to filter**
 
@@ -45,9 +52,9 @@ The App allows users to add Boxes to their favorites, regardless of their securi
 
 | **App element** | **preview** |
 | --- | --- |
-| Overview module (hierarchy mode) | Favourite projects marked with stars in the Overview module |
-| Overview module (Kanban mode) | Favourite projects marked with stars in the Overview module |
-| Box switcher | Favourite boxes marked in the box switcher |
+| Overview module (hierarchy mode) | Image — asset pipeline pending Favourite projects marked with stars in the Overview module |
+| Overview module (Kanban mode) | Image — asset pipeline pending Favourite projects marked with stars in the Overview module |
+| Box switcher | Image — asset pipeline pending Favourite boxes marked in the box switcher |
 
 ## Favorite / Filter by - Overview module (new navigation)
 
@@ -61,7 +68,8 @@ In the Overview module, two additional filters are available (in addition to the
 
 You can filter data using active columns.
 
-![Screenshot of the Custom Filter option in the Overview module.](/cms_trial/assets/778d65ff-be72-4603-831d-5ff79b284289.png)
+Image — asset pipeline pending  
+Screenshot of the Custom Filter option in the Overview module.
 
 **Available column data types to filter**
 
@@ -94,6 +102,6 @@ The App allows users to add boxes to their favorites, regardless of their securi
 
 | **App element** | **Preview** |
 | --- | --- |
-| Overview module (hierarchy mode) | Screenshot of adding boxes to favorite in the Overview module. |
-| Overview module (Kanban mode) | Screenshot of adding boxes to favorite in the Kanban mode in the Overview module. |
-| Box switcher | Screenshot of adding boxes to favorite in the box switcher. |
+| Overview module (hierarchy mode) | Image — asset pipeline pending Screenshot of adding boxes to favorite in the Overview module. |
+| Overview module (Kanban mode) | Image — asset pipeline pending Screenshot of adding boxes to favorite in the Kanban mode in the Overview module. |
+| Box switcher | Image — asset pipeline pending Screenshot of adding boxes to favorite in the box switcher. |

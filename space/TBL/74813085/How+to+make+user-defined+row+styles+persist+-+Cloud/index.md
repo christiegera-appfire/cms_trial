@@ -19,14 +19,17 @@ This page provides an example to enforce user-defined styles for rows. For this 
 
 ### Parameters set in the macro editor
 
-![Advanced Tables Table Plus macro settings for row styles](/cms_trial/assets/8c85b1d9-7378-4edf-9584-f65ce079170c.png)
+Image — asset pipeline pending  
+Advanced Tables Table Plus macro settings for row styles
 
 ### Example result
 
 When the *Apply row style to individual cell* is off, certain styles for cell padding or borders are not applied due to the existing default Confluence styles as shown:
 
-![Advanced Tables table before userdefined row styles](/cms_trial/assets/802e2594-e6b1-48d0-a373-13a665e8ae66.png)
+Image — asset pipeline pending  
+Advanced Tables table before userdefined row styles
 
 When the *Apply row style to individual cell* is toggled on, the table is displayed with all the specified styles are applied after overriding the default Confluence styles as shown:
 
-![Advanced Tables table after userdefined row styles persist](/cms_trial/assets/4c439335-fe0e-469b-9475-b5b8cb690fcd.png)
+Image — asset pipeline pending  
+Advanced Tables table after userdefined row styles persist

@@ -6,4 +6,5 @@ The troubleshooting section includes steps to follow when you encounter an issue
 
 In addition to troubleshooting steps, the **Troubleshooting and Support** page includes an automated error-checking tool. This tool provides a simple count of the number of errors and warnings in the log files. It also scans the JMWE logs to look for common errors or warnings, and can often provide guidance to troubleshoot or resolve them.
 
-![JMWE for Jira Cloud troubleshooting and support interface with diagnostic tools](/cms_trial/assets/444f0983-74ea-475f-8292-44113ebdf6ee.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud troubleshooting and support interface with diagnostic tools

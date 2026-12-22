@@ -12,7 +12,8 @@ This section provides an overview of the warning messages that can appear in the
 
 The **Overdue tasks** and **Period warnings** can be enabled on the dropdown under the **View** options in the Gantt module.
 
-![View options in the gantt module where you can enable warnings.](/cms_trial/assets/93dcc73c-aa3e-447c-8e97-d78b53642cb3.png)
+Image — asset pipeline pending  
+View options in the gantt module where you can enable warnings.
 
 ### [Overdue tasks](/cms_trial/space/SPM/1918537803/Overdue+tasks/)
 
@@ -32,7 +33,8 @@ If you add predecessor relationships between tasks, you might encounter a depend
 
 The **Estimates**, **Assignment**, **and Workload contour** warnings can be enabled on the dropdown under the **View** options in the Resources module. They are generally referred to as task warnings.
 
-![View options in the resources module where you can enable warnings.](/cms_trial/assets/fcb96d19-9513-4b5a-815e-d629004bdfb3.png)
+Image — asset pipeline pending  
+View options in the resources module where you can enable warnings.
 
 ### [Task warnings](/cms_trial/space/SPM/1918538128/Task+warnings+(Resources+module)/)
 
@@ -44,7 +46,8 @@ Task warnings help you spot common issues and errors when working with tasks in 
 
 **Task warnings** can be enabled on the dropdown under the **View** options in the Board module.
 
-![View options in the board module where you can enable warnings.](/cms_trial/assets/32784da7-74db-4535-9ba6-de22a6fc41f1.png)
+Image — asset pipeline pending  
+View options in the board module where you can enable warnings.
 
 ### [Task warnings](/cms_trial/space/SPM/1918636230/Task+warnings+(Board+module)/)
 
@@ -62,7 +65,8 @@ This section provides an overview of the warning messages that can appear in the
 
 The **Overdue tasks** and **Parent task conflicts** can be enabled under the **Indicators** menu in the Gantt module.
 
-![Screenshot of the Overdue tasks and Parent task conflicts enabled in the Gantt module.](/cms_trial/assets/73832ec5-c3b1-4aa9-ae8f-23260dbfbf91.png)
+Image — asset pipeline pending  
+Screenshot of the Overdue tasks and Parent task conflicts enabled in the Gantt module.
 
 ### [Overdue tasks](/cms_trial/space/SPM/1918537803/Overdue+tasks/)
 
@@ -82,7 +86,8 @@ If you add predecessor relationships between tasks, you might encounter a depend
 
 The **Estimates**, **Assignment**, **and Workload contour** warnings can be enabled under the **View** menu in the Resources module. They are generally referred to as task warnings.
 
-![Screenshot of warnings enabled in the Resources module.](/cms_trial/assets/71ca355d-0f0c-4a10-8bed-fe2c2b29fff2.png)
+Image — asset pipeline pending  
+Screenshot of warnings enabled in the Resources module.
 
 ### [Task warnings](/cms_trial/space/SPM/1918538128/Task+warnings+(Resources+module)/)
 
@@ -94,7 +99,8 @@ Task warnings help you spot common issues and errors when working with tasks in 
 
 **Task warnings** can be enabled under the **View** menu in the Board module.
 
-![Screenshot of task warnings enabled in the Board module.](/cms_trial/assets/a4777a07-d483-48d7-9fa9-b80a517ba131.png)
+Image — asset pipeline pending  
+Screenshot of task warnings enabled in the Board module.
 
 ### [Task warnings](/cms_trial/space/SPM/1918636230/Task+warnings+(Board+module)/)
 

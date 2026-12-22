@@ -1,6 +1,7 @@
 # Calculations
 
-![contentId-465633417](/cms_trial/assets/2c61f09b-4107-45ef-b775-8c23da344d50.png)
+Image — asset pipeline pending  
+contentId-465633417
 
 The **Calculations** page (Figure 1, right) displays the list of JMCF custom fields and their calculation status; unlike the **My custom fields** page where each custom field is listed once, custom fields on the Calculations page are listed for *each context to which the field has been added*. This is because the custom field is calculated separately for each of its' contexts. Additionally, you must manually trigger a recalculation when adding a new context to a custom field; recalculations can be started by clicking the **Edit custom field config** link under the new context and clicking **Save**.
 

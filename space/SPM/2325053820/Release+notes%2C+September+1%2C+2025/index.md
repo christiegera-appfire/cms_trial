@@ -34,7 +34,8 @@ See an overview video below. Learn more on the [Strategic Areas](/cms_trial/spac
 
 You can expand and collapse sub-tasks on the task timeline.
 
-![Screenshot of the Expand and collapse levels option in the task timeline in the Gantt module.](/cms_trial/assets/955bd1ee-5514-4be2-9c3a-a41924c26070.png)
+Image — asset pipeline pending  
+Screenshot of the Expand and collapse levels option in the task timeline in the Gantt module.
 
 ### Right-click tasks without dates on the Gantt timeline
 
@@ -45,19 +46,22 @@ Right-click on the Gantt timeline to open the task details window for a task wit
 
 See the video below.
 
-![2025-09-01_13-35-40.mp4](/cms_trial/assets/58e30fd6-cf4e-4ae1-8dd8-7bb85a04c4ab.mp4)
+Image — asset pipeline pending  
+2025-09-01\_13-35-40.mp4
 
 ## Built-in Priority field
 
 An editable built-in **Priority** field has been added. You can now set priorities on basic tasks, giving you more control and clarity when managing work.
 
-![priority-built-in-field.png](/cms_trial/assets/14fd13a9-aceb-4ec4-82bb-31125059b79a.png)
+Image — asset pipeline pending  
+priority-built-in-field.png
 
 ## OKRs visibility in the Gantt module
 
 The **Objectives** and **Key Results** columns were redesigned. For work items linked to multiple objectives or key results, click the counter to see the full list.
 
-![image-20250901-115317.png](/cms_trial/assets/baa70bcc-cb10-4aa3-a1f0-929cccca5f29.png)
+Image — asset pipeline pending  
+image-20250901-115317.png
 
 ---
 

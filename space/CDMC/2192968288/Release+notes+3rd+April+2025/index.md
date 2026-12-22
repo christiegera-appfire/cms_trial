@@ -12,7 +12,8 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 Space administrators will now see a new button in **Space Settings** in instances where the *Comala Publishing* app is not installed. This button will directly link to the AtlassianMarketplace, allowing admins to install and explore the *Comala Publishing* appandstreamline their publishing workflows.
 
-![Comala release notes April 2025 feature update](/cms_trial/assets/25529c4a-c73b-408c-95ec-0ee018ffd35a.png)
+Image — asset pipeline pending  
+Comala release notes April 2025 feature update
 
 ---
 

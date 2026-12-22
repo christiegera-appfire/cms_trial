@@ -9,7 +9,8 @@ There is a '*User Is In Group'* condition in Jira that only allows you to verify
 
 You must specify the groups when configuring the check. For example:
 
-![Example of User in Groups precondition as described on this page.](/cms_trial/assets/49b031b8-6419-4da3-b973-8d05cb32878b.png)
+Image — asset pipeline pending  
+Example of User in Groups precondition as described on this page.
 
 ## Example
 

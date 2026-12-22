@@ -29,7 +29,8 @@ SLAs set in Time to SLA now appear on your Salesforce record pages, next to the 
 1. In Jira, go to **Apps > Connector for Salesforce and Jira > App settings > Integrations**, add your Time to SLA token, and create an integration.
 2. In Salesforce, add the **Time to SLA for Jira** component to a record page.
 
-![Time to SLA for Jira component ](/cms_trial/assets/0a3cfaca-5a30-42cb-89f6-a6c7d4fa229d.png)
+Image — asset pipeline pending  
+Time to SLA for Jira component
 
 **Learn more**:
 

@@ -1,6 +1,7 @@
 # JQL Search Extensions for Jira
 
-![contentId-604209157](/cms_trial/assets/763eedba-70e4-4ca8-8400-21e7a23ca8b6.png)
+Image — asset pipeline pending  
+contentId-604209157
 
 ## Discover a powerful new way to search Jira, generate reports, and automate workflows
 
@@ -10,7 +11,7 @@ Unleash the full power of JQL with 50+ JQL search extensions. Our professional i
 
 |  |  |
 | --- | --- |
-| **Get started**icon-feature-setup-purple-light.png Everything you need to get started with our Cloud app | **Functions and keywords reference** icon-feature-documentation-purple-light.png Complete list and examples of all the functions and keywords in our Cloud app |
+| **Get started** Image — asset pipeline pending icon-feature-setup-purple-light.png  Everything you need to get started with our Cloud app | **Functions and keywords reference**  Image — asset pipeline pending icon-feature-documentation-purple-light.png  Complete list and examples of all the functions and keywords in our Cloud app |
 
 ---
 
@@ -18,10 +19,10 @@ Unleash the full power of JQL with 50+ JQL search extensions. Our professional i
 
 |  |  |
 | --- | --- |
-| **Get started**icon-feature-setup-purple-light.png Everything you need to get started with our Cloud app | **Functions reference** icon-feature-documentation-purple-light.png Complete list and examples of all the functions in our Data Center app |
+| **Get started** Image — asset pipeline pending icon-feature-setup-purple-light.png  Everything you need to get started with our Cloud app | **Functions reference**  Image — asset pipeline pending icon-feature-documentation-purple-light.png  Complete list and examples of all the functions in our Data Center app |
 
 ---
 
 |  |  |
 | --- | --- |
-| Migrationsicon-feature-cloud-purple-light.png What you need to know if you use JQL Search Extension on Jira Server or Data Center, and you are migrating to Jira Cloud | Help and supporticon-feature-support-purple-light.png Answers to common questions and where to go for assistance with the app, migrations, and feature requests |
+| Migrations Image — asset pipeline pending icon-feature-cloud-purple-light.png  What you need to know if you use JQL Search Extension on Jira Server or Data Center, and you are migrating to Jira Cloud | Help and support Image — asset pipeline pending icon-feature-support-purple-light.png  Answers to common questions and where to go for assistance with the app, migrations, and feature requests |

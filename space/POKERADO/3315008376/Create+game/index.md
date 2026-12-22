@@ -2,7 +2,8 @@
 
 1. Click **+ Create game** in the main Planning Poker window to start a new estimation session. Use the table below to configure the game.
 
-![Create game dialog in Planning Poker for Azure DevOps showing configuration table with game settings.](/cms_trial/assets/2a8612a2-6d55-4519-b68b-4feb2d18064b.png)
+Image — asset pipeline pending  
+Create game dialog in Planning Poker for Azure DevOps showing configuration table with game settings.
 
 | **Field** | **Description** |
 | --- | --- |
@@ -31,4 +32,5 @@ Import items from an existing Azure DevOps query. If none exist, click **New Que
 
 Add items directly by ID or title using **+ Add items**, or select items in your ADO backlog, open the context menu, and choose **Estimate in Planning Poker**. Click **Clear** to reset your selection.
 
-![Work Items section showing options to add items by ID or title in Planning Poker for Azure DevOps.](/cms_trial/assets/4c6ccb4f-f8d9-4726-9a5a-4eda1ab5a5ae.png)
+Image — asset pipeline pending  
+Work Items section showing options to add items by ID or title in Planning Poker for Azure DevOps.

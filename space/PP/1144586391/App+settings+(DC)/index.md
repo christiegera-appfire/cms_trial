@@ -9,16 +9,19 @@ This page outlines the configuration options for Planning Poker for Jira. While 
 1. Click the Jira cog icon, then **Manage apps** > OTHER > **Planning Poker Configuration**.
 2. Find Planning Poker in the apps list, and click **Configure**.
 
-   ![contentId-1144586391](/cms_trial/assets/88d304f9-0910-403f-9c9f-2f9aa883f238.png)
+   Image — asset pipeline pending  
+   contentId-1144586391
 
 - **Enable permissions –**   
   Use this setting to restrict access to the app for specific user groups in Jira. Users outside those groups will see a "Sorry, you don't have permissions for Planning Poker" message upon trying to access it. Keep in mind that default Jira admin groups always have access.
 - **Allow users to change mobile URL –**   
   When using the mobile version of Planning Poker (as part of the Jira mobile app), users typically scan a QR code to join the game. However, in certain situations, the QR code URL may be incorrect due to the company's specific Jira configuration. Enabling this option allows users to change the mobile URL. When you click on the Mobile version button, an additional step appears to set the URL dynamically:
 
-![contentId-1144586391](/cms_trial/assets/c1ec71a1-e737-4356-9563-75b7c2df7106.png)
+Image — asset pipeline pending  
+contentId-1144586391
 
-![contentId-1144586391](/cms_trial/assets/eae2e3f2-a504-4250-b85f-c4dc90696286.png)
+Image — asset pipeline pending  
+contentId-1144586391
 
 - **Disable mobile version –**   
   Completely hide the mobile version of the app (useful if your team works solely on desktops).

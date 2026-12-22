@@ -4,7 +4,8 @@ The Reports module features five pre-configured interactive reports designed for
 
 Click the icon button next to any chart to switch its visualization type. You can choose between a pie chart, a column chart, or a hierarchical tree view.
 
-![Five built-in reports in the Reports module.](/cms_trial/assets/2988830d-625f-4d72-a904-7c369a3b6799.png)
+Image — asset pipeline pending  
+Five built-in reports in the Reports module.
 
 ## Status per assignee
 

@@ -31,7 +31,8 @@ Jira versions You need to have versions defined in Jira. You can’t create Jira
 
 The video presents how to create a version-based task structure.
 
-![Video presenting how to build task structure by versions.](/cms_trial/assets/e60fb0f5-4431-439c-804b-5b361d51da4b.mp4)
+Image — asset pipeline pending  
+Video presenting how to build task structure by versions.
 
 ## Expected outcomes
 
@@ -78,7 +79,8 @@ Jira versions You need to have versions defined in Jira. You can’t create Jira
 
 The video presents how to create a version-based task structure.
 
-![Video presenting how to build task structure by versions.](/cms_trial/assets/e60fb0f5-4431-439c-804b-5b361d51da4b.mp4)
+Image — asset pipeline pending  
+Video presenting how to build task structure by versions.
 
 ## Expected outcomes
 

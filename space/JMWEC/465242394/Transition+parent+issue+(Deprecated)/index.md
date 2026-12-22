@@ -36,7 +36,8 @@ A workflow post-function that triggers a transition on the *parent issue* of t
 5. Select `Transition parent issue` from the list of post-functions.
 6. Click on `Add`to add the post-function on the transition.
 
-   ![JMWE for Jira Cloud parent issue transition setup for subtask workflow management](/cms_trial/assets/5887e504-43ea-4579-811f-a7ee494e8bea.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud parent issue transition setup for subtask workflow management
 7. Specify transition(s) either in the table or as a result of the calculated Nunjucks template. See below for more information.
 8. Click on `Add` to add the post-function to the transition.
 9. After adding, move the post-function to the appropriate position according to [Placing post-functions in a transition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=jmwec&title=Adding%20post%20functions%20to%20transitions&linkCreation=true&fromPageId=465242394) document.

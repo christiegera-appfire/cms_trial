@@ -4,7 +4,8 @@
 
 You can adjust your timeline view by different time periods and aggregations. If the time period exceeds your screen resolution, the horizontal scroll bar will let you scroll your resource data (capacity, workload, etc.) along the timeline.
 
-![resources-time-aggregation.png](/cms_trial/assets/d9af42dc-22ef-4323-94c3-1bce9086416a.png)
+Image — asset pipeline pending  
+resources-time-aggregation.png
 
 ### Select the time period
 
@@ -33,7 +34,8 @@ Tasks with short durations (like 1 day) cannot be stretched on a timeline set to
 
 To set the timeline's beginning date, click the start date and select a date from the date picker. You can also click the **Today** button on the date picker to set today’s date as the beginning of the timeline.
 
-![resources-start-date.png](/cms_trial/assets/78402d9d-2f0d-4c44-bdae-3997b243836e.png)
+Image — asset pipeline pending  
+resources-start-date.png
 
 ## Navigate the timeline view
 
@@ -46,7 +48,7 @@ The **Today** button always adjusts the timeline to show the current date, and t
 |  |  |  |
 | --- | --- | --- |
 | **Time period** | **Aggregation** | **Action** |
-|  | contentId-1918702075 | contentId-1918702075 | contentId-1918702075 | contentId-1918702075 | contentId-1918702075 |
+|  | Image — asset pipeline pending contentId-1918702075 | Image — asset pipeline pending contentId-1918702075 | Image — asset pipeline pending contentId-1918702075 | Image — asset pipeline pending contentId-1918702075 | Image — asset pipeline pending contentId-1918702075 |
 | Year | Yearly | Previous year | Previous quarter | Today | Next quarter | Next year |
 | Quarterly | Previous year | Previous quarter | Today | Next quarter | Next year |
 | Monthly | Previous year | Previous month | Today | Next month | Next year |
@@ -73,13 +75,15 @@ The **Today** button always adjusts the timeline to show the current date, and t
 
 Right-click the **No timeboxes in this period** tab to see the **Move to closest timebox** button.
 
-![Move to the closest timebox button in the Resources module.](/cms_trial/assets/f821a7c6-ea60-400a-b105-279711966f5e.png)
+Image — asset pipeline pending  
+Move to the closest timebox button in the Resources module.
 
 ### Today’s date marker
 
 Additionally, when you click the **Today** button, a marker on your timeline will appear to mark the current day. The marker can activate only if the today’s date is within the time period and aggregation you selected.
 
-![resources-today-marker.png](/cms_trial/assets/93f6c481-ee74-428b-8a89-ba163a04944b.png)
+Image — asset pipeline pending  
+resources-today-marker.png
 
 ## Yearly timeline view
 

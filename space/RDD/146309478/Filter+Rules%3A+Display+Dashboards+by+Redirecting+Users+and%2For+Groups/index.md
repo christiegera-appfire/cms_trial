@@ -11,7 +11,8 @@ And this power comes with the great responsibility of providing Confluence users
 
 And still have all the features of Dashboard Hub: +70 gadgets, custom charts, 10 integrations, dashboard restrictions, slideshow, external share…
 
-![Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups dashboard preview](/cms_trial/assets/5f80e6b2-51ef-4c43-b403-387bddd587de.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups dashboard preview
 
 ## Create a dashboard
 
@@ -28,11 +29,13 @@ Only Confluence admins can create filter rules. Go to the Dashboard Hub configur
 
 The priority is used to determine the order the filter rules should be processed. The priority is only important if you define more than one filter rule. A lower value means a higher priority i.e., the rule with priority 1 has a higher priority than the rule with priority 2.
 
-![Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups filter configuration](/cms_trial/assets/1766bcc9-2846-44d6-b9ec-b3d1d0721fbd.png)
+Image — asset pipeline pending  
+Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups filter configuration
 
 When you click + Add Rule you’ll access the rule creation dialog
 
-![Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups filter configuration](/cms_trial/assets/3ac07c45-5d6e-4fc2-aa16-e5cb209f578f.png)
+Image — asset pipeline pending  
+Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups filter configuration
 
 ### Show content from
 
@@ -50,13 +53,15 @@ Only available for Server and Data Center users, due to Confluence Cloud API lim
 
 Enable **Show content always as dashboard** to render wiki pages as dashboards as well, without edit buttons, comments, etc. Thus, if you enable this option, when you display a wiki page as a dashboard, you won’t see the interaction buttons (e.g., edit, star, watch, restrictions, share…) nor comments, removing all unnecessary elements to see a clean dashboard.
 
-![Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups dashboard preview](/cms_trial/assets/5e3b41cf-14b1-4104-b342-4244c3492ad5.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups dashboard preview
 
 ### Show content to
 
 You can restrict **filter rules to all users or a specific set of users and/or groups**. Choose **All Users** if you want the rule to apply to all users, or choose to **Restrict to** and define the users and/or groups to which the rule should be applied.
 
-![Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups dashboard filter rules configuration](/cms_trial/assets/f9c34826-18d0-4e7d-acb7-edc0fc6b053a.png)
+Image — asset pipeline pending  
+Dashboard Hub Filter Rules Display Dashboards by Redirecting Users andor Groups dashboard filter rules configuration
 
 **Note:** A filter rule will be applied as long as the user meets at least one of the restrictions. If no filter rule matches or no filter rules are defined, the default dashboard of Confluence will be displayed.
 

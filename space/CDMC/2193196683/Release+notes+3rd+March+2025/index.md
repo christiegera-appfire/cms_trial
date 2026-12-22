@@ -12,7 +12,8 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 When one or more approvals are added to the final state, the **Approve** and **Reject** buttons are now displayed in the state dialog box
 
-![Comala page in final state with approval added](/cms_trial/assets/f4777955-8d1b-4d8a-bbaa-2f294a1ab0af.png)
+Image — asset pipeline pending  
+Comala page in final state with approval added
 
 In addition, the **Approve** and **Reject** buttons are always displayed, even if **approve** or **reject** transitions are not explicitly defined.
 

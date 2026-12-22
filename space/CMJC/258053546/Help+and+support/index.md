@@ -4,7 +4,8 @@
 
 This document informs you about the different channels to get help with the Configuration Manager for Jira Cloud-related questions, requests, and issues.
 
-![contentId-258053546](/cms_trial/assets/4946923f-f907-41f6-a066-675edb16a3c2.png)
+Image — asset pipeline pending  
+contentId-258053546
 
 ## Where to start
 

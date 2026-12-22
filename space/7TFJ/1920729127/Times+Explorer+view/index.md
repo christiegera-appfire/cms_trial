@@ -14,13 +14,15 @@ Video transcript:
 
 7pace Timetracker has a *Times Explorer* view for reporting and entering time. To access this view, click **Apps** > **7pace Timetracker**. Then, in the left-hand pane, select **Times Explorer**.
 
-![7pace Timetracker showing the Times Explorer option.](/cms_trial/assets/0fa4bcd8-ef03-4529-8243-6bde6a65559e.png)
+Image — asset pipeline pending  
+7pace Timetracker showing the Times Explorer option.
 
 ### Timetracker commands
 
 The *Times Explorer* view includes several commands for monitoring and reporting on worklogs.
 
-![The Times Explorer view showing the search field and the Time, Date, and Columns filters.](/cms_trial/assets/32c597e4-16d5-41f5-a047-6832ebadd4c1.png)
+Image — asset pipeline pending  
+The Times Explorer view showing the search field and the Time, Date, and Columns filters.
 
 The commands, from left to right, are:
 
@@ -42,7 +44,8 @@ The **Time filter** and **Date filter** work together. Selecting an option from 
 
 ## Filter
 
-![user-TimesExplorerFilter.png](/cms_trial/assets/697850da-072d-4be7-9498-d6198242eafe.png)
+Image — asset pipeline pending  
+user-TimesExplorerFilter.png
 
 In the Times Explorer, you can create filters to limit the worklogs that are displayed in the Times Explorer table. This includes:
 
@@ -68,7 +71,8 @@ Filter groups will always be evaluated as a unit before individual filters are a
 
 Combine Filters with **Views** to create customized reports you can run whenever necessary!
 
-![user-TimesExplorerGroupBy.png](/cms_trial/assets/fe0812a3-e3cf-4df2-8011-320af3d8dd3e.png)
+Image — asset pipeline pending  
+user-TimesExplorerGroupBy.png
 
 In addition to filtering worklogs, you can also group worklogs by any visible column in the Times Explorer table. When grouping, the field or fields you select become clickable tiles in the Times Explorer table that work like folders. Worklogs will be grouped in the order of fields selected in the **Group by** menu; use the handles beside the field (pictured right) to reorder the fields. Click **Add new group** to create a new group, and click the **X** beside a group to remove it.
 
@@ -76,11 +80,13 @@ In addition to filtering worklogs, you can also group worklogs by any visible co
 
 You can group the table rows by columns by selecting Group in the table header or by clicking the Group icon in a column header:
 
-![times-explorer-worklog-grouping.png](/cms_trial/assets/420b4e93-c22a-4bd1-9914-dd14a67c4682.png)
+Image — asset pipeline pending  
+times-explorer-worklog-grouping.png
 
 Grouping roll the rows into groups based on column. In this example
 
-![times-explorer.png](/cms_trial/assets/70b51991-1a7e-4d1e-a67a-9ca07a8e9c62.png)
+Image — asset pipeline pending  
+times-explorer.png
 
 ## Customize columns
 

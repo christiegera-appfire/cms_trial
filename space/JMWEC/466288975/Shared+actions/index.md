@@ -8,7 +8,8 @@ To access **Shared actions**:
 2. Click the **Settings** icon ⚙️ in the upper right corner and select **Apps**.
 3. Under *Jira MISC WORKFLOW EXTENSIONS* in the left-hand panel, click **Shared actions**.
 
-![Shared actions page in JMWE for Jira Cloud administration.](/cms_trial/assets/ce82d90e-9fba-498e-8510-c0ac4b3131a9.png)
+Image — asset pipeline pending  
+Shared actions page in JMWE for Jira Cloud administration.
 
 The Shared Actions page (Figure 1, right) lists all Shared Actions that have been created and includes the following:
 
@@ -33,7 +34,8 @@ The Shared Actions page (Figure 1, right) lists all Shared Actions that have bee
 
 **Note**: You can click the **Used in** and **Post-functions** badges to open the Shared Action Editor!
 
-![Modal window displaying summary of a Shared Action](/cms_trial/assets/913fa939-9b3b-45d6-95fa-6657e1b8b0fe.png)
+Image — asset pipeline pending  
+Modal window displaying summary of a Shared Action
 
 See the video to learn more.
 
@@ -54,7 +56,8 @@ Nearly every column in the table of actions includes tools for sorting the list 
 
 ## Configure a Shared Action
 
-![Shared Action Editor screen](/cms_trial/assets/9849e0ae-b24c-44b9-bb40-97c531417be6.png)
+Image — asset pipeline pending  
+Shared Action Editor screen
 
 When you create or edit a Shared Action, the Shared Action Editor will open (Figure 3, right). The Shared Action Editor uses the [JMWE Automation Rule Builder](/cms_trial/space/JMWEC/768573574/JMWE+Automation+Rule+Builder/), consisting of two side-by-side panels; the left panel has buttons for selecting each configuration category (e.g. **What** for the post-functions to be included in the Shared Action), and the right panel includes specific configuration options for the selected category.
 
@@ -132,11 +135,16 @@ It also switches the right-hand panel to a condensed list (Figure, right) of the
 Image — asset pipeline pending  
 admin-EventBasedActionPostFunctionsAdvancedView.png
 
-![Post function simple view in JMWE Shared actions panel.](/cms_trial/assets/c1dfa3d7-0a9b-4d18-ac58-12fa61b9639c.png)![Post function advanced view in JMWE Shared actions panel.](/cms_trial/assets/fb2df4ea-c03b-4947-b8e1-119781921cae.png)
+Image — asset pipeline pending  
+Post function simple view in JMWE Shared actions panel.
+
+Image — asset pipeline pending  
+Post function advanced view in JMWE Shared actions panel.
 
 ### Post-function errors
 
-![A list of Post-functions showing error icons](/cms_trial/assets/7b579f2d-41ee-48d5-86f0-73ffdbdc6f05.png)
+Image — asset pipeline pending  
+A list of Post-functions showing error icons
 
 When a Shared Action post-function encounters an error, an error icon will be displayed on the post-function tile (Figure 6, right). Hover over the icon to see additional details on the error. Click the error icon to open the [JMWE Logs](/cms_trial/space/JMWEC/466321741/JMWE+Logs/) Administration page; the logs will be filtered automatically for the post-function that encountered the error.
 

@@ -24,4 +24,5 @@ Teams can be automatically inherited from the upper-level boxes:
 1. Go to **Administration** > **Box types** > **select a box type by clicking on its name** > **Resources** > **Basic**.
 2. Enable the **Auto-inherited upper-level teams** toggle switch.
 
-![Screenshot of the Administration settings for a box type.](/cms_trial/assets/b0add608-cfb8-40b1-974b-9efa6de5cb35.png)
+Image — asset pipeline pending  
+Screenshot of the Administration settings for a box type.

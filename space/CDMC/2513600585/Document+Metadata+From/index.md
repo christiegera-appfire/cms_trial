@@ -18,7 +18,9 @@ To add the Document Metadata Set macro,
 
 1. On a draft page, type `/document metadata from`.
 
-   ![Document metadata from macro.](/cms_trial/assets/aff13361-1c31-4968-8274-90b0c451e7de.png)
+   Image — asset pipeline pending  
+   Document metadata from macro.
 2. Click the macro to edit the required values, and click **Insert**.
 
-![The Insert Metadata From window showing the Space, Page, and Value fields.](/cms_trial/assets/692b462e-aecb-4149-9883-8368b0bcc33e.png)
+Image — asset pipeline pending  
+The Insert Metadata From window showing the Space, Page, and Value fields.

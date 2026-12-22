@@ -13,7 +13,8 @@ To find out more about the type of value expected by this post function for diff
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. *This message is displayed only if the current user is a Jira administrator.*
 
-![Set Entity Property Value post function configuration screen](/cms_trial/assets/3f99985a-d395-4bf6-b9ec-74c547b11abf.png)
+Image — asset pipeline pending  
+Set Entity Property Value post function configuration screen
 
 ## Entity and Property name
 

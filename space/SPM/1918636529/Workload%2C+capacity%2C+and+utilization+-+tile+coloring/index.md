@@ -24,11 +24,13 @@ The tile colors indicate whether resources are over-allocated or under-allocated
 
 **Note**: yellow is **NOT** used to indicate approaching over-allocation.
 
-![Individuals, projects, skills - utilization coloring.png](/cms_trial/assets/86a8e87f-c3a5-429f-bcb9-68fd955be785.png)
+Image — asset pipeline pending  
+Individuals, projects, skills - utilization coloring.png
 
 **Example**: if a person has been assigned 7.8h of workload and their capacity is 8h, the grid cell is green
 
-![image-20240819-084728.png](/cms_trial/assets/597c898f-8ac0-4f7a-b68f-7b957b222142.png)
+Image — asset pipeline pending  
+image-20240819-084728.png
 
 ### Teams
 
@@ -36,11 +38,13 @@ The tile colors indicate whether resources are over-allocated or under-allocated
 - **yellow** - 80 to 101% utilization
 - **red** - 101% or higher utilization
 
-![Teams - utilization coloring.png](/cms_trial/assets/d1a1bfa9-dfd1-47e7-9bdc-b0f45f99118b.png)
+Image — asset pipeline pending  
+Teams - utilization coloring.png
 
 **Example**:
 
-![image-20240819-085900.png](/cms_trial/assets/c22a9aa4-d892-4cc8-a9ff-1441911a6c6e.png)
+Image — asset pipeline pending  
+image-20240819-085900.png
 
 ## Grouping
 

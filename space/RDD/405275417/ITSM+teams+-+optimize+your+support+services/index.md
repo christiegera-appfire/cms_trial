@@ -2,7 +2,8 @@
 
 Superpower your teams working with Jira Service Management to elevate customer experience. Empower any team member to create full-fledged dashboards, both for internal teams and stakeholders, that provide advanced insights.
 
-![Dashboard Hub ITSM teams optimize your support services template preview](/cms_trial/assets/91198fd5-098d-45e8-8a4f-6f92e7890f7c.png)
+Image — asset pipeline pending  
+Dashboard Hub ITSM teams optimize your support services template preview
 
 ## Benefits for IT Service Management teams
 

@@ -6,7 +6,8 @@ You can group individual users into teams, which enables effort-based planning. 
 
 You can create global teams and assign them to multiple Boxes. Once created, you can easily convert them to Box teams that can not be reassigned.
 
-![teams-main.png](/cms_trial/assets/511763b7-c61f-4a45-aa78-2d51e10e9b78.png)
+Image — asset pipeline pending  
+teams-main.png
 
 ### Team configuration
 
@@ -14,11 +15,13 @@ Your Teams are not created automatically unless you synchronize with Tempo or in
 
 The team configuration panel is located on the right.
 
-![teams-creation.png](/cms_trial/assets/9aaaf9a2-852a-435e-8c7f-6d2a6c068d26.png)
+Image — asset pipeline pending  
+teams-creation.png
 
 #### Details tab
 
-![teams-details.png](/cms_trial/assets/6bc2bff9-d050-4488-b07a-982c75734831.png)
+Image — asset pipeline pending  
+teams-details.png
 
 #### Team name
 
@@ -40,17 +43,20 @@ Link the team to its Jira Board to quickly switch between different views. Based
 
 #### Members tab
 
-![teams-members.png](/cms_trial/assets/78793757-2d66-4c11-a702-a108f2aeb067.png)
+Image — asset pipeline pending  
+teams-members.png
 
 #### Add team members
 
 Fill in the fields at the top and click the "+" button to add a team member.
 
-![team-members-adding.png](/cms_trial/assets/f865c74b-321a-4ddc-ba41-72654bcdc79d.png)
+Image — asset pipeline pending  
+team-members-adding.png
 
 #### Remove a team member
 
-![delete-member.png](/cms_trial/assets/0cb72345-fc72-4b19-9617-e9585424d64a.png)
+Image — asset pipeline pending  
+delete-member.png
 
 #### Membership period
 
@@ -62,7 +68,8 @@ Calculation of an individual resource's capacity takes into account the availabi
 
 Availability impacts capacity based on Workload plans and the number of non-working days. Currently, there is no validation of the availability across different teams, which means that total availability across different teams may exceed 100% (a warning icon appears).
 
-![member-warning.png](/cms_trial/assets/f2f756be-5bee-4fc6-a715-81129b331951.png)
+Image — asset pipeline pending  
+member-warning.png
 
 An individual's capacity in the Resources module is calculated dynamically and will change depending on the applied Team filter.
 
@@ -72,7 +79,8 @@ Click on a team member's name to select them:
 
 You see a list of entries:
 
-![member-memberships.png](/cms_trial/assets/c653b1f4-eeed-470d-abef-49b44841e128.png)
+Image — asset pipeline pending  
+member-memberships.png
 
 Fill in the fields at the top and click the "+" button to add a new membership period.
 
@@ -82,7 +90,8 @@ Use the delete button to remove entries from the list.
 
 This tab contains a list of Boxes a team is assigned to:
 
-![boxes-involved.png](/cms_trial/assets/f681ccf5-f740-4134-8edf-ee53a8d4617d.png)
+Image — asset pipeline pending  
+boxes-involved.png
 
 ### Synchronize with Tempo
 
@@ -107,7 +116,8 @@ The App allows you to remove teams that are synced with Tempo - you can remove t
 
 Inherited teams are marked with an arrow next to the team name.
 
-![inherited-team.png](/cms_trial/assets/7335fe05-0bcd-435a-ba49-4877f95b47b0.png)
+Image — asset pipeline pending  
+inherited-team.png
 
 ## **Global teams in timebox schedules**
 

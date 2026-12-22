@@ -16,7 +16,8 @@ The first time a user opens Dashboard Hub from a space, the app automatically cr
 
 To access Dashboard Hub from your project, go to **More > Dashboard Hub**.
 
-![Dashboard Hub Release notes 25 November 2025 dashboard preview](/cms_trial/assets/ade4b4a8-2662-4cff-9575-85e85319b729.png)
+Image — asset pipeline pending  
+Dashboard Hub Release notes 25 November 2025 dashboard preview
 
 ---
 

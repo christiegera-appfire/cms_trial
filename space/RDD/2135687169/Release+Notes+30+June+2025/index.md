@@ -12,13 +12,15 @@ Our team is thrilled to announce the latest release of the Dashboard Hub family 
 
 We’ve simplified how you create dashboards! The new creation flow helps users get started faster with a cleaner interface, fewer steps, and smarter defaults. Now, it easier than ever to build meaningful dashboards in just a few clicks.
 
-![Dashboard Hub Release Notes 30 June 2025 dashboard preview](/cms_trial/assets/3fe9f074-8e1e-4f54-b6cc-0baeb0048266.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 30 June 2025 dashboard preview
 
 ## BigPicture Global Template
 
 Configure all the metrics in your [BigPicture PPM Insights template](/cms_trial/space/RDD/1942979108/BigPicture+PPM+Insights+template/) in a single step!
 
-![Dashboard Hub Release Notes 30 June 2025 template preview](/cms_trial/assets/b5fac85b-f9d3-485b-b0b5-74ea778377c3.jpg)
+Image — asset pipeline pending  
+Dashboard Hub Release Notes 30 June 2025 template preview
 
 ## JCMA: Dataplane to Dashboard Hub
 

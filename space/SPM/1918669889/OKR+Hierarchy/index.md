@@ -12,17 +12,20 @@ Your current view depends on the active view. Open a dropdown to switch to the d
 
 You can expand the tree to view everything planned for that period. Use the buttons on the screen or your mouse/trackpad to zoom in and out.
 
-![contentId-1918669889](/cms_trial/assets/6413eb55-dc32-4c8b-b0f0-73facd0536f1.png)
+Image — asset pipeline pending  
+contentId-1918669889
 
 To see the contributing items of the top OKRs, click **Show** on the OKR card. The number of expandable elements will be shown. To collapse the structure, click **Hide**.
 
-![OKR cards.](/cms_trial/assets/31bfecf2-821f-48d0-a01b-29e6539620c3.png)
+Image — asset pipeline pending  
+OKR cards.
 
 ## Filter view
 
 You can [filter visible records](/cms_trial/space/SPM/1918637654/OKR+Filters%2C+search%2C+and+saved+views/) by **Owner**, **Team**, **Label**, **OKR Type**, **Progress**, **Collaborators**, and/or **Status**.
 
-![OKR filters expanded.](/cms_trial/assets/25e7f547-f748-4d43-957b-17a475d2b995.png)
+Image — asset pipeline pending  
+OKR filters expanded.
 
 ## **Export/Share the hierarchical view**
 

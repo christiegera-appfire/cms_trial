@@ -14,7 +14,8 @@ Our team is thrilled to announce the latest release of the Dashboard Hub family 
 
 To save time when managing multiple dashboards, you can now bulk delete dashboards. This new feature lets you sort your dashboards by creation date, last update date, or owner. You can then select multiple dashboards to delete instead of deleting dashboards one at a time. See our [documentation](/cms_trial/space/RDD/146310002/How+to+create%2C+edit%2C+clone%2C+delete%2C+and+export+your+dashboard/) to learn more about managing dashboards.
 
-![Dashboard Hub Manage Dashboards page showing bulk delete](/cms_trial/assets/f549716a-9d58-47e7-b78f-a6676a23f1b5.png)
+Image — asset pipeline pending  
+Dashboard Hub Manage Dashboards page showing bulk delete
 
 ---
 

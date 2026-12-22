@@ -59,13 +59,15 @@ The interactive tutorial presents how to create a portfolio box.
    2. Icon color (optional)
 7. Click **Create**.
 
-![create-box-inline.png](/cms_trial/assets/7baa26e1-ca11-4da1-abbd-676ef6b36ecc.png)
+Image — asset pipeline pending  
+create-box-inline.png
 
 ## Limitations
 
 - You **cannot create a sub-box** under a closed or archived parent box. The plus icon is grayed out.
 
-![image-20240130-092631.png](/cms_trial/assets/18e63e8b-fea6-4577-9f22-e477b0aae821.png)
+Image — asset pipeline pending  
+image-20240130-092631.png
 
 ## Create a portfolio box (new navigation)
 
@@ -108,10 +110,12 @@ Click to expand the guide
 6. Optionally, change the icon and the icon background color to improve identification within the box hierarchy.
 7. Click **Create**.
 
-![create-box-inline.png](/cms_trial/assets/7baa26e1-ca11-4da1-abbd-676ef6b36ecc.png)
+Image — asset pipeline pending  
+create-box-inline.png
 
 ## Limitations
 
 - You **cannot create a sub-box** under a closed or archived parent box. The plus icon is grayed out.
 
-![The plus button is grayed out under an archived box.](/cms_trial/assets/7aa77593-37af-49e4-8ca2-4e7b3f1fe9cf.png)
+Image — asset pipeline pending  
+The plus button is grayed out under an archived box.

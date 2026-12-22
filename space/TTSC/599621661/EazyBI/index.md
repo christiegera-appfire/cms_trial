@@ -26,7 +26,8 @@ After enabling the integration, you need to provide the Time to SLA (TTS) API to
 2. Provide the TTS API token. If you don't know how to create a TTS API token, refer to [this documentation](/cms_trial/space/TTSC/36209134/REST+APIs/).
 3. Click **Show available custom fields** after providing the token.
 
-   ![Time to SLA Add-ons tab in EazyBI with API token field and custom fields button](/cms_trial/assets/593ff3f7-08e6-4053-89af-9122f82de1e6.png)
+   Image — asset pipeline pending  
+   Time to SLA Add-ons tab in EazyBI with API token field and custom fields button
 
 EazyBI will then query SLA information and present the available options for selection.
 
@@ -41,7 +42,8 @@ After data import, a separate set of dimensions and measures will be created for
 - **SLA State** – Displays whether the SLA is *Running*, *Paused*, or *Completed*.
 - **SLA Breached** – Indicates if the SLA cycle was *Breached* or *Not breached*.
 
-![Time to SLA dimensions in EazyBI showing SLA State and SLA Breached fields](/cms_trial/assets/24a4730e-bff5-410f-b6fe-80da76a6cf50.png)
+Image — asset pipeline pending  
+Time to SLA dimensions in EazyBI showing SLA State and SLA Breached fields
 
 **Measures**
 
@@ -54,11 +56,13 @@ After data import, a separate set of dimensions and measures will be created for
 - **SLA - Met / Breached / Met % / Breached %** – Counts and percentages of met or breached SLAs.
 - **SLA - Average hours** – Average elapsed time for completed SLA cycles.
 
-![Time to SLA measures list in EazyBI showing SLA Issues, Elapsed hours, and other metrics](/cms_trial/assets/cd594642-a6a9-40dc-a946-51812510be3a.png)
+Image — asset pipeline pending  
+Time to SLA measures list in EazyBI showing SLA Issues, Elapsed hours, and other metrics
 
 The import process will also create a set of sample reports, which can be utilized to understand how SLA data can be utilized in EazyBI.
 
-![Time to SLA sample reports created in EazyBI after data import](/cms_trial/assets/0a0adf09-9db0-466f-b0d4-798df0a096bf.png)
+Image — asset pipeline pending  
+Time to SLA sample reports created in EazyBI after data import
 
 For a complete list of dimensions, measures, properties, and sample reports, refer to  
 [EazyBI's documentation](https://docs.eazybi.com/eazybi/data-import/data-from-jira-apps/time-to-sla#TimetoSLA-DataimportinCloud).

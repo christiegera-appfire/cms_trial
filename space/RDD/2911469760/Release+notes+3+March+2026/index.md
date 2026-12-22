@@ -17,7 +17,8 @@ The gadget combines two key metrics using the number of items created and resolv
 - **Current Period Accumulated Debt**: This shows how many work items created in the current period remain unresolved.
 - **Historical Debt**: This shows how many work items created in *previous* periods were resolved in the current one, highlighting the team’s effort in paying down existing backlog.
 
-![Dashboard Hub release notes screenshot for March 2026](/cms_trial/assets/031bd2fb-a904-426e-8202-37c01e86f7dc.png)
+Image — asset pipeline pending  
+Dashboard Hub release notes screenshot for March 2026
 
 See [Created vs Resolved Work Items](/cms_trial/space/RDD/2710011923/Created+vs+Resolved+Work+Items/) to learn more.
 
@@ -43,7 +44,8 @@ Updated the Time in Status gadget to preserve the selected Measure and Group Dat
 
 We added icons and improved tooltip information to the gadget configuration and the *Manage datasources* page to better distinguish the different datasource options and their permissions.
 
-![Dashboard Hub Dashboard Hub datasource selector improvements](/cms_trial/assets/db439c47-814a-4a66-9c9e-72d57115906c.png)
+Image — asset pipeline pending  
+Dashboard Hub Dashboard Hub datasource selector improvements
 
 ### Optimized gadget preview for extra settings
 

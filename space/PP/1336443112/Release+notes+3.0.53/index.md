@@ -16,9 +16,11 @@ Appfire is excited to introduce the following updates to Planning Poker for Jira
 
 To enhance the convenience of finding games faster, we’ve introduced a “Last used” filter on the dashboard. By default, the filter shows games from the last 90 days to ensure that users can easily locate and load the most recent games.
 
-![image-20241001-105930.png](/cms_trial/assets/9f11a2f0-6caf-47f5-a429-6d0a44aa265c.png)
+Image — asset pipeline pending  
+image-20241001-105930.png
 
-![contentId-1336443112](/cms_trial/assets/c14c77c4-6775-4773-b1e7-f813655ca35b.png)
+Image — asset pipeline pending  
+contentId-1336443112
 
 This feature helps you quickly access the games you need without having to scroll through older sessions, improving overall efficiency in game selection.
 

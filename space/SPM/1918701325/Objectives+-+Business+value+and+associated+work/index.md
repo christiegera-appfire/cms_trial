@@ -23,7 +23,8 @@ Only a user with the App admin security role can access and manage the box type 
 
 1. Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Objectives** > **Basics**.
 
-![Screenshot of the Basics configuration page for Objectives in App Administration.](/cms_trial/assets/8592cd9a-155b-4cf6-badd-19da010093c1.png)
+Image — asset pipeline pending  
+Screenshot of the Basics configuration page for Objectives in App Administration.
 
 ## Display business value fields
 
@@ -36,7 +37,8 @@ To enable the Business value fields:
 1. Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Objectives** > **Basics**.
 2. Enable the **Business Value for Main Objectives can be set** option.
 
-![Screenshot of the Basics configuration page for Objectives in App Administration.](/cms_trial/assets/03d87dde-7035-40d1-a646-7fe624293c2e.png)
+Image — asset pipeline pending  
+Screenshot of the Basics configuration page for Objectives in App Administration.
 
 When enabled, box editors can enter the **Actual Business Value (ABV)** and **Planned Business Value (PBV)** for each timebox.
 
@@ -47,7 +49,8 @@ The field values range from 0 to 10 and aren't synchronized with Jira.
 1. Enable the **Business Value for Team Objectives can be set** option.
 2. When enabled, box editors can enter the **Actual Business Value (ABV)** and **Planned Business Value (PBV)** for each team in the timebox.
 
-![objectives-business-values.png](/cms_trial/assets/a854921c-7151-48a5-8450-01488f4595ac.png)
+Image — asset pipeline pending  
+objectives-business-values.png
 
 ### Associated work
 
@@ -55,10 +58,11 @@ With the **Associated work** option, you can assign tasks to each box objective 
 
 By default, associated work is enabled in all box types.
 
-![Screenshot of the Associated work option in the box-type configuration.](/cms_trial/assets/b3ec7f8d-5be2-48c9-a26d-6f0294c1df02.png)
+Image — asset pipeline pending  
+Screenshot of the Associated work option in the box-type configuration.
 
 Settings are adjusted for all boxes of a given type (not for individual boxes).
 
 | **Associated work toggle enabled** | **Associated work toggle disabled** |
 | --- | --- |
-| When enabled, you can select associated work for an objective in the Objectives module. Screenshot of adding associated work to an objectives in the Objectives module. The associated work is displayed that way. Screenshot of associated work added to an objective in the Objectives module. | When disabled, the associated work data is still stored in the database. Data isn't lost and can be restored once the option is enabled again. |
+| When enabled, you can select associated work for an objective in the Objectives module.  Image — asset pipeline pending Screenshot of adding associated work to an objectives in the Objectives module.  The associated work is displayed that way.  Image — asset pipeline pending Screenshot of associated work added to an objective in the Objectives module. | When disabled, the associated work data is still stored in the database. Data isn't lost and can be restored once the option is enabled again. |

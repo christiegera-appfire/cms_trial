@@ -9,7 +9,8 @@ This gadget displays all the pending impediments or blockers of a sprint. For an
 
 Some users identify blockers using a workflow state *Blocker* and a column *Blocked*, with labels, or with a priority *Blocker*.
 
-![Dashboard Hub Sprint Blockers page example](/cms_trial/assets/29835faf-dd83-4684-91d0-91ec72d82df4.png)
+Image — asset pipeline pending  
+Dashboard Hub Sprint Blockers page example
 
 ## Configuration
 
@@ -20,7 +21,8 @@ Some users identify blockers using a workflow state *Blocker* and a column *Bloc
    2. The project and the board where the issues are located. By default, all the issues are displayed, no matter the active sprint they belong to, in case there are parallel sprints.
    3. Choose whether to use the current settings for all the compatible gadgets in the dashboard. This option avoids configuring the rest of the gadgets individually.
 
-      ![Dashboard Hub Sprint Blockers dashboard example](/cms_trial/assets/c4a112d6-b33c-4c47-966c-4262651499c8.png)
+      Image — asset pipeline pending  
+      Dashboard Hub Sprint Blockers dashboard example
 
 ## Dashboards
 

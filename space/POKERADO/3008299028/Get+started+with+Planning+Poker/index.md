@@ -10,7 +10,8 @@
 >
 > Planning Poker turns work item estimation into a live, consensus-based team activity, right inside Azure DevOps, no separate tool or spreadsheet.
 
-![Planning Poker for Azure DevOps team estimation session with live consensus-based voting interface.](/cms_trial/assets/a9e46c2c-152b-46e1-b4b0-25c877e32590.gif)
+Image — asset pipeline pending  
+Planning Poker for Azure DevOps team estimation session with live consensus-based voting interface.
 
 ## Before you begin
 
@@ -36,19 +37,22 @@ Before you start, confirm that:
 
    Click **Share game** to invite your team to vote.
 
-   ![Planning poker game screen](/cms_trial/assets/d36f68a2-5101-4dbe-8542-671c842e097b.png)
+   Image — asset pipeline pending  
+   Planning poker game screen
 5. 5
 
    Pick a card from your deck ([Fibonacci, T-shirt sizes, or whatever your team has configured](/cms_trial/space/POKERADO/3562700831/Configure+game+settings+and+card+decks/)) to vote for the first item.
 
-   ![Card selection screen in Planning Poker for Azure DevOps showing voting deck options.](/cms_trial/assets/d067b941-ff80-4c7f-b9b9-4ba4a32a08d4.png)
+   Image — asset pipeline pending  
+   Card selection screen in Planning Poker for Azure DevOps showing voting deck options.
 
    **Playing solo right now?** Open the game's participant link in a second browser window (or hand it to a teammate). The reveal step is more meaningful with a second vote to compare against.
 6. 6
 
    Click **Reveal** to see everyone's card side by side. If votes match, click **Accept** to save the estimate straight to the work item. If they don't match, discuss and vote again until you agree!
 
-   ![Reveal button in Planning Poker for Azure DevOps](/cms_trial/assets/13fb8c4e-2afc-4173-a0dd-cc0f8ba13f09.png)
+   Image — asset pipeline pending  
+   Reveal button in Planning Poker for Azure DevOps
 
    Repeat for each remaining item in the game. Once everything's estimated, the moderator can end the game.
 
@@ -64,4 +68,5 @@ Before you start, confirm that:
 
 Skip the full game next time. Estimate directly from a work item's detail view using the embedded Planning Poker section.
 
-![Embedded Planning Poker module on work item](/cms_trial/assets/4c9ef229-933d-4ea7-8a47-2ba4d9c09d50.png)
+Image — asset pipeline pending  
+Embedded Planning Poker module on work item

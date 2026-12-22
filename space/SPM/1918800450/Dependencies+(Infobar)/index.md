@@ -15,7 +15,8 @@ The Infobar sums up the dependencies in each category and displays the total on 
 - Connect two tasks that both are in the scope of the current box.
 - Connect one task that is in the scope of the current box and the other one that is in the scope of another box (for example, a cross-project dependency). Such a dependency is indicated with an out-of-view icon.
 
-![The Ganttm module's Infobar, dependency section.](/cms_trial/assets/2945a2e1-dbde-47b5-95d9-cfef632d91e7.png)
+Image — asset pipeline pending  
+The Ganttm module's Infobar, dependency section.
 
 ## Dependency details
 
@@ -39,7 +40,8 @@ The **search bar** lets you find a specific task (or tasks) whose dependencies y
 
 You can narrow down the search results to show only those dependencies of the selected tasks that have the ASAP mode enabled or disabled.
 
-![Search bar options in the Dependencies tab.](/cms_trial/assets/f83a92c3-abee-4dd5-8f95-b275675c64a6.png)
+Image — asset pipeline pending  
+Search bar options in the Dependencies tab.
 
 ### Focus on source/target task
 
@@ -85,7 +87,8 @@ The Infobar sums up the dependencies in each category and displays the total on 
 - Connect two tasks that both are in the scope of the current box.
 - Connect one task that is in the scope of the current box and the other one that is in the scope of another box (for example, a cross-project dependency). Such a dependency is indicated with an out-of-view icon.
 
-![gantt-dependencies-list.png](/cms_trial/assets/8945e854-0afa-48c3-a7ef-6b6397488054.png)
+Image — asset pipeline pending  
+gantt-dependencies-list.png
 
 ## Dependency details
 
@@ -109,7 +112,8 @@ The **search bar** lets you find a specific task (or tasks) whose dependencies y
 
 You can narrow down the search results to show only those dependencies of the selected tasks that have the ASAP mode enabled or disabled.
 
-![gantt-dependencies-actions.png](/cms_trial/assets/e3008d09-58ad-4b07-a0c1-b6e0a4c644e6.png)
+Image — asset pipeline pending  
+gantt-dependencies-actions.png
 
 ### Focus on source/target task
 
@@ -122,14 +126,16 @@ Only the tasks that belong to the scope of the current box can be focused.
 
 The video presents the **Focus on task** feature.
 
-![gantt-focus-on-source.png](/cms_trial/assets/a3e34095-c560-42e3-829e-0db82b8621f4.png)
+Image — asset pipeline pending  
+gantt-focus-on-source.png
 
 ### Edit dependency
 
 1. Click **More actions** (**…**) to open the context menu.
 2. From the dropdown, select **Edit**.
 
-![dependency-edit-details.png](/cms_trial/assets/0b16786f-7a41-4ed6-8bbe-4a4241effbaa.png)
+Image — asset pipeline pending  
+dependency-edit-details.png
 
 ### Delete dependency
 

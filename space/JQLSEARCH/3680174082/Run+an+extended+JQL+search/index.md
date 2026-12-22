@@ -15,7 +15,8 @@ In this example, you'll find work items with .PNG files attached to them.
 
 JSE returns issues that have a PNG file attached.
 
-![2026-09-23_16-51-04.jpeg](/cms_trial/assets/6411b4c6-97f9-4d48-af45-a3486eed2f21.jpeg)
+Image — asset pipeline pending  
+2026-09-23\_16-51-04.jpeg
 
 If the query doesn’t return any results, try an attachment extension you know exists in your Jira instance, such as pdf, jpg, or another type your team uses.
 
@@ -27,7 +28,8 @@ Once your first query works, try changing the file extension and run a second se
 
 `attachmentExtension = pdf`
 
-![2026-09-23_17-06-40.jpeg](/cms_trial/assets/b0b94658-4257-4727-a76d-ab6c4dc3fbea.jpeg)
+Image — asset pipeline pending  
+2026-09-23\_17-06-40.jpeg
 
 You've now used an extended JQL Search Extensions keyword to search Jira work item information that isn't available through standard JQL.
 

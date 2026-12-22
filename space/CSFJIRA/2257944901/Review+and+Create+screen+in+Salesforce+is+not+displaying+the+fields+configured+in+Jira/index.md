@@ -19,7 +19,8 @@ The field can be found on the screen by performing the following:
 2. Click the Menu icon▢on the top right corner of the *Create Issue* screen.
 3. Select **Find your field**and type the field name. After finding the field, you will see the following error:
 
-![Error message displayed when field is not found during diagnostics.](/cms_trial/assets/50eacaac-4a3b-451a-a41d-3a327bf501a9.png)
+Image — asset pipeline pending  
+Error message displayed when field is not found during diagnostics.
 
 ## Cause
 

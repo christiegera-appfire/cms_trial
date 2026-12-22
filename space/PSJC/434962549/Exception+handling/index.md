@@ -241,7 +241,8 @@ Here’s what happens if you test with `user.age = -5;`:
 3. The outer layer sees error code 400 and logs "Validation failed".
 4. As shown in the screenshot below, the function returns false.
 
-   ![This screenshot shows the validation error message and the thrown exception in SIL Manager Editor console.](/cms_trial/assets/82ea4047-f75c-46a2-a208-50a5d2bc14e9.png)
+   Image — asset pipeline pending  
+   This screenshot shows the validation error message and the thrown exception in SIL Manager Editor console.
 
 Think of it like checking your ID:
 

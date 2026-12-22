@@ -6,7 +6,8 @@ The Thread pool configuration (formerly known as asynchronous runner) is a compo
 
 To access the Thread Pool Configuration, click **Power Scripts** > **Settings** > **Thread pool**.
 
-![Power Scripts for Jira Cloud TLS SSL configuration interface](/cms_trial/assets/10591f2b-0b9c-450a-901e-c99665a5f45d.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud TLS SSL configuration interface
 
 ---
 

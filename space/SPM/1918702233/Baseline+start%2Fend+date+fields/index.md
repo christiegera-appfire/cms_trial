@@ -11,4 +11,5 @@ Disabling synchronization with Jira is possible by selecting the '--Not Synchron
 
 By default, the Baseline start/end date custom fields are selected. These fields are created during the App installation.
 
-![Screenshot of the Fields page, where you can define field mapping rules.](/cms_trial/assets/10709d4e-ad41-4944-b518-0ba0432a6d37.png)
+Image — asset pipeline pending  
+Screenshot of the Fields page, where you can define field mapping rules.

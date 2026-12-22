@@ -18,19 +18,23 @@ Introducing the Trigger a Jira Automation Rule feature, now available in Time to
 
 **Step 1: Create a Jira automation rule**
 
-![Time to SLA release notes November 2024 showing SLA gadget configuration](/cms_trial/assets/46d37615-dbe5-4291-b7b0-5318dc8b849f.png)
+Image — asset pipeline pending  
+Time to SLA release notes November 2024 showing SLA gadget configuration
 
 **Step 2: Create a TTS notification**
 
-![Time to SLA release notes November 2024 showing dashboard update](/cms_trial/assets/b4045fe6-a368-47c7-ae58-24a0fe912d63.png)
+Image — asset pipeline pending  
+Time to SLA release notes November 2024 showing dashboard update
 
 **Result:**
 
-![Time to SLA release notes November 2024 showing SLA report view](/cms_trial/assets/50832baf-f9fe-4e5c-b193-bcd92c6f4512.png)
+Image — asset pipeline pending  
+Time to SLA release notes November 2024 showing SLA report view
 
 - **Flexible actions with smart values:** Customize the actions in your automation rules with Time to SLA’s smart values, including SLA details like remaining duration, overdue time, elapsed percentage, and more.
 
-![Time to SLA release notes November 2024 showing SLA status table](/cms_trial/assets/bbd3618b-f4ba-4b02-a07e-951c379a1a20.png)
+Image — asset pipeline pending  
+Time to SLA release notes November 2024 showing SLA status table
 
 This feature lets you stay proactive and efficient in managing SLA events. Head over to SLA notifications and start automating your SLA workflows today!
 

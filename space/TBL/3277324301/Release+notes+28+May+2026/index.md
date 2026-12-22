@@ -25,25 +25,29 @@ Version: 7.4.0
 
 Use a JSON file from your computer as your data source.
 
-![Advanced Table Viewer_Import JSON data using Upload file option](/cms_trial/assets/e6d43f13-5cbf-4c11-ac72-787a173e4bb8.jpg)
+Image — asset pipeline pending  
+Advanced Table Viewer\_Import JSON data using Upload file option
 
 ### Attachment
 
 Use a JSON file attached to the current Confluence page as your data source.
 
-![Advanced Tables JSON attachment source with Row data path and columns](/cms_trial/assets/c8c0001d-8a83-456c-b792-477358b23e89.jpg)
+Image — asset pipeline pending  
+Advanced Tables JSON attachment source with Row data path and columns
 
 ### URL
 
 Use the URL of a JSON file as your data source.
 
-![Advanced Tables JSON URL source with Row data path and columns](/cms_trial/assets/c2bc45d8-1ffe-4a75-be52-bef3a6f74594.jpg)
+Image — asset pipeline pending  
+Advanced Tables JSON URL source with Row data path and columns
 
 ### **Insert JSON**
 
 Type or paste JSON code directly into the macro.
 
-![Advanced Tables Insert JSON source with Row data path and columns](/cms_trial/assets/1de9eac3-81d9-492f-afb0-af7a78a902e6.jpg)
+Image — asset pipeline pending  
+Advanced Tables Insert JSON source with Row data path and columns
 
 ---
 

@@ -16,9 +16,11 @@ This release of **JMWE for Jira Cloud** includes Dark Mode support and a new pos
 
 This new post function allows you to send a message to any channel and user (or group of users) in a connected Slack workspace. You can send plain text notifications using Nunjucks to dynamically write message content, or use the Slack [Block-kit API](https://api.slack.com/block-kit/building) to compose messages. **Please note**: the Slack app **Notifier by Appfire** is required when using this post function; this is a **free app** available on the [Slack Marketplace](https://slack.com/marketplace/A080NTPSM0E).
 
-![JMWE for Jira Cloud Slack integration icon for messaging and notifications](/cms_trial/assets/f311180d-ee61-479f-b3a3-5e1a6e540fa6.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud Slack integration icon for messaging and notifications
 
-![JMWE for Jira Cloud dark mode interface theme for improved user experience](/cms_trial/assets/e3fc1481-a0c1-4b4a-91a1-d52365f16ea3.png)
+Image — asset pipeline pending  
+JMWE for Jira Cloud dark mode interface theme for improved user experience
 
 ## UI Updates
 

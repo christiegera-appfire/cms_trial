@@ -36,13 +36,15 @@ This feature allows you to list and apply transformations to contexts with the h
 3. A new window will pop up where you can click the **Download map** button.  
    ℹ️ You will get a JSON file with the default mapping for all projects, configuration elements (including contexts), and users in the deployment scope.
 
-   ![DownloadMapButton.png](/cms_trial/assets/72e6c113-0dab-4c1b-b4ff-69ea5bbb2548.png)
+   Image — asset pipeline pending  
+   DownloadMapButton.png
 4. Modify the JSON file to contain transformations of contexts. Check the guidelines about customizing contexts in the next section. Also, check the general syntax and rules for [customizing mapping](/cms_trial/space/CMJC/759988316/Guidelines+to+customize+the+configuration+mapping/).
 5. Click **Bulk transformations** againto get the option to upload the JSON file with the changes.
 6. Either drag and drop the modified JSON file or use the **Click here to browse** button to upload it manually.
 7. Review the number of changed elements in the dialog. If there aren’t any problems with the elements, click **Confirm** to apply the transformations from the file.
 
-   ![video showing how to upload JSON file.](/cms_trial/assets/0956eda3-1049-44d8-8dbe-dbf1d285bbbb.mp4)
+   Image — asset pipeline pending  
+   video showing how to upload JSON file.
 
 After **confirmation**, the CMJ Cloud reanalyzes the configuration and applies the transformations from the file.
 

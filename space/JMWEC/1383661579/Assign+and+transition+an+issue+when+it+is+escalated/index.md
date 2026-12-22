@@ -58,7 +58,14 @@ You **MUST** update the `<your field id>` placeholder in the script above with t
 3. Take note of the custom field ID displayed in the examples (Figure 3, right). In this example, the field ID is `customfield_10071`.
 4. Enter your custom field ID in the script, replacing `<your field id>`.
 
-![Event-based Action event selection screen](/cms_trial/assets/17867f3f-c259-491b-a9f0-72c843ac42a2.png)![JMWE for Jira Cloud Nunjucks condition configuration for escalated issue assignment and transition](/cms_trial/assets/6ae2997e-b36d-452c-86a6-0022aee5a0e2.png)![JMWE for Jira Cloud custom field configuration for escalated issue assignment workflow](/cms_trial/assets/2cc0b8e0-92fc-43ff-9d72-ac28a20d46e3.png)
+Image — asset pipeline pending  
+Event-based Action event selection screen
+
+Image — asset pipeline pending  
+JMWE for Jira Cloud Nunjucks condition configuration for escalated issue assignment and transition
+
+Image — asset pipeline pending  
+JMWE for Jira Cloud custom field configuration for escalated issue assignment workflow
 
 ## 2. Add the *Assign issue(s)* post function
 
@@ -70,7 +77,8 @@ You **MUST** update the `<your field id>` placeholder in the script above with t
 6. Configure the remaining options as needed.
 7. Click **Save**.
 
-![Assign issue post function configuration screen](/cms_trial/assets/21a9b103-00aa-4aab-bfaf-1007e48b122e.png)
+Image — asset pipeline pending  
+Assign issue post function configuration screen
 
 ## 3. Add the *Transition issue(s)* post function
 
@@ -103,4 +111,5 @@ In the main Event-based Action editor, click **Save** to complete the configurat
 
 Your issues will now automatically move into your workflow when they required special attention!
 
-![Transition Issue post function configuration screen](/cms_trial/assets/d89e2d7f-ae57-4fe5-a03f-6c4f68a415c0.png)
+Image — asset pipeline pending  
+Transition Issue post function configuration screen

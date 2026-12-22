@@ -4,7 +4,8 @@
 
 You can use the **Assign** workflow trigger action to assign reviewers to an approval. You can use the action to assign a Confluence user and the members of a Confluence user group as reviewers.
 
-![Comala visual editor assign trigger action with user and group values added](/cms_trial/assets/8e6d02e6-f55a-49f0-a4f8-cbba7e1d7a53.png)
+Image — asset pipeline pending  
+Comala visual editor assign trigger action with user and group values added
 
 Approval assignees can be either a single Confluence user or all members of a Confluence group.
 
@@ -28,7 +29,8 @@ When the workflow event occurs, the trigger checks that any required conditions 
 
 An **Assign** workflow trigger action added using the visual editor is automatically displayed in the workflow code editor as an `“assign”` trigger action.
 
-![Comala code editor assign trigger action with user and group](/cms_trial/assets/c820d378-b286-4543-8e62-a7830af0e9e0.png)
+Image — asset pipeline pending  
+Comala code editor assign trigger action with user and group
 
 You can also use the code editor to add the workflow trigger and the `“assign”` action.
 
@@ -88,7 +90,8 @@ When assigning a reviewer, the **user** parameter only accepts one **userID** va
 
 The Atlassian User Identification Number (userId) is visible in the URL when viewing the **User Profile.**
 
-![Comala assign trigger action code example](/cms_trial/assets/f8c0187e-ec3b-4ee6-9da9-90d907f8d854.png)
+Image — asset pipeline pending  
+Comala assign trigger action code example
 
 To assign multiple users as reviewers, use a Confluence group instead of specifying individual users by using the **group** parameter. You can reference the group using either its **group ID** or **group name**, for example:
 

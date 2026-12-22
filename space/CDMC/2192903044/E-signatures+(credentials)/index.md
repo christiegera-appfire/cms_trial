@@ -10,7 +10,8 @@ E-signatures are commonly used in regulated environments where document approval
 
 To require e-signature authentication for an approval, set the **Authentication Method** to **E-signature** under *General Settings* in the approval configuration.
 
-![Approval configuration showing the Authentication Method field set to E-signature.](/cms_trial/assets/d38d5f7c-8687-454a-a5ee-0e7c14436c14.png)
+Image — asset pipeline pending  
+Approval configuration showing the Authentication Method field set to E-signature.
 
 See [Approvals](/cms_trial/space/CDMC/2193195490/Approvals/) for detailed steps on configuring an approval.
 
@@ -33,15 +34,18 @@ This token is specific to Comala Document Management approvals and is separate f
 
 1. In the *Workflow State* dialog, click **Configure your e-signature**.
 
-   ![Workflow State dialog with the Configure your e-signature button.](/cms_trial/assets/42008759-d660-4182-9b70-23e89b90f871.png)
+   Image — asset pipeline pending  
+   Workflow State dialog with the Configure your e-signature button.
 2. A validation email is sent to your address. The link in the email is valid for 15 minutes.
 3. Open the email and click **Go to approval signing token settings**.
 
-   ![Validation email with the Go to approval signing token settings link.](/cms_trial/assets/07c4fee4-1988-4282-9e8a-63071bace93d.png)
+   Image — asset pipeline pending  
+   Validation email with the Go to approval signing token settings link.
 4. A QR code is displayed. Scan it with your authenticator app to create an authentication account linked to your email and Confluence instance. A manual setup key is provided if you can't scan the QR code. The QR code is valid for 30 minutes.
 5. Enter the 6-digit signing token from your authenticator app.
 
-   ![Signing token setup page displaying a QR code and manual setup key.](/cms_trial/assets/0fc2f7ac-c20d-494f-a461-554ec7e07f01.png)
+   Image — asset pipeline pending  
+   Signing token setup page displaying a QR code and manual setup key.
 
 ## Sign a document with an e-signature
 
@@ -51,9 +55,11 @@ Once your signing token is set up, you can use it to approve or reject documents
 2. Enter the **OTP token** from your authenticator app. The token renews every 30 seconds.
 3. Click **Approve** or **Reject**.
 
-![Signing token setup page showing Fill your E-Signature and approve.](/cms_trial/assets/6896bbc9-872c-4b28-9968-f254c8ea3be4.png)
+Image — asset pipeline pending  
+Signing token setup page showing Fill your E-Signature and approve.
 
-![Workflow State Dialog requesting an OTP token before approving a document.](/cms_trial/assets/487cebcb-a69b-462e-9c03-9255997b7890.png)
+Image — asset pipeline pending  
+Workflow State Dialog requesting an OTP token before approving a document.
 
 Each reviewer must use their own signing token. Navigating away from the dialog may require entering a new token.
 
@@ -61,7 +67,8 @@ Each reviewer must use their own signing token. Navigating away from the dialog 
 
 Global administrators can manage signing tokens for all reviewers in the instance from the *E-Signatures* tab under global settings.
 
-![Global E-Signatures settings page showing reviewer signing tokens.](/cms_trial/assets/352e6c6e-3ac4-4009-b09a-9f7504aca82e.png)
+Image — asset pipeline pending  
+Global E-Signatures settings page showing reviewer signing tokens.
 
 Administrators can:
 

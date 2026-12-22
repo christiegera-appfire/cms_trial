@@ -4,7 +4,8 @@
 
 You can use the `"clear-expiration"` trigger action to remove an existing due date from a workflow state.
 
-![Comala visual editor clearexpiration trigger action configuration](/cms_trial/assets/da1ae92d-e9c6-4023-8979-6257ddcbc353.png)
+Image — asset pipeline pending  
+Comala visual editor clearexpiration trigger action configuration
 
 The expiration is cleared from the workflow state specified in the workflow trigger condition. If no condition is set, it is cleared from the workflow state at the time when the event occurred.
 

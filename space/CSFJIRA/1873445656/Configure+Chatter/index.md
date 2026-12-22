@@ -22,7 +22,8 @@ To enable Chatter integration in Jira, visit [Configure connection settings](/c
 3. Look for *Jira for Salesforce* and click **Configure**.
 4. In the **Comment Configuration** section, enable the toggle next to **Chatter Feed**.
 
-   ![Chatter Feed toggle in Comment Configuration section.](/cms_trial/assets/435252e2-605c-4c64-87fa-9b12728cd98d.png)
+   Image — asset pipeline pending  
+   Chatter Feed toggle in Comment Configuration section.
 
 ## Next steps
 

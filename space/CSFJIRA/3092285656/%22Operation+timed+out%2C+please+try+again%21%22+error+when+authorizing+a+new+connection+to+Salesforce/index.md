@@ -4,7 +4,8 @@
 
 When performing the authorization to a new Salesforce connection, clicking "Authorize" triggers the following error:
 
-![Operation timed out error message displayed when authorizing a Salesforce connection.](/cms_trial/assets/6747155a-e252-4572-a07e-56a4d2c21718.png)
+Image — asset pipeline pending  
+Operation timed out error message displayed when authorizing a Salesforce connection.
 
 ## Environment
 

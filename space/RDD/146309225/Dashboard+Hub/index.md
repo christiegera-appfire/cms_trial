@@ -23,5 +23,5 @@ See how real teams use Dashboard Hub for Jira to save time and scale their Jira 
 
 |  |  |  |
 | --- | --- | --- |
-| [**Get started**](/cms_trial/space/RDD/146309347/Get+started/) Dashboard Hub Planning poker light | [**Use cases**](/cms_trial/space/RDD/401572816/Use+cases/) Dashboard Hub Insight data light | [**Integrations**](/cms_trial/space/RDD/146310010/Product+and+data+connections/) Dashboard Hub Collaboration light . |
-| [**FAQ**](/cms_trial/space/RDD/146309266/FAQ/) Dashboard Hub Tools light | [**Release notes**](https://appfire.atlassian.net/wiki/spaces/RDD/pages/884604994) Dashboard Hub Options light | [**Help and support**](/cms_trial/space/RDD/146309984/Help+and+support/) Dashboard Hub Support light |
+| [**Get started**](/cms_trial/space/RDD/146309347/Get+started/)  Image — asset pipeline pending Dashboard Hub Planning poker light | [**Use cases**](/cms_trial/space/RDD/401572816/Use+cases/)  Image — asset pipeline pending Dashboard Hub Insight data light | [**Integrations**](/cms_trial/space/RDD/146310010/Product+and+data+connections/)  Image — asset pipeline pending Dashboard Hub Collaboration light  . |
+| [**FAQ**](/cms_trial/space/RDD/146309266/FAQ/)  Image — asset pipeline pending Dashboard Hub Tools light | [**Release notes**](https://appfire.atlassian.net/wiki/spaces/RDD/pages/884604994)  Image — asset pipeline pending Dashboard Hub Options light | [**Help and support**](/cms_trial/space/RDD/146309984/Help+and+support/)  Image — asset pipeline pending Dashboard Hub Support light |

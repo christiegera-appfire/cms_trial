@@ -19,7 +19,8 @@ The connector comes with the "Jira Issues" lightning component to show the list 
      
    Check the **Jira Issues** section of a linked Salesforce Record to check the changes. Example:
 
-   ![Jira Issues section in Salesforce record displaying Status field.](/cms_trial/assets/cb840c8c-e1f4-490c-a6ea-1548fce7a585.png)
+   Image — asset pipeline pending  
+   Jira Issues section in Salesforce record displaying Status field.
 
    For more details about configuring the package: [Configuring settings in the Salesforce Package](/cms_trial/space/CSFJIRA/1873445530/Configure+settings+in+the+Salesforce+package/)
 
@@ -36,12 +37,17 @@ By mapping the two fields, when pushing the update of a Jira ticket to the Sales
 7. Click **Add**.
 8. Click on the"←" arrow to disable "Incoming Sync" as it is not supported.
 
-   ![Left arrow toggle to disable Incoming Sync for Jira Status field mapping.](/cms_trial/assets/efebd72f-3874-49ea-a493-8cd1a61fe742.png)
+   Image — asset pipeline pending  
+   Left arrow toggle to disable Incoming Sync for Jira Status field mapping.
 9. Save the settings.
 
 With this, when pushing the update to the associated Salesforce Record, the "Jira Status" field will be updated with the status.
 
-![Field mapping configuration showing Jira Status syncing to Salesforce record.](/cms_trial/assets/ed71d8a9-a362-406c-a8d0-54f12c23f480.png)![Jira Status field update result after pushing changes to Salesforce record.](/cms_trial/assets/7d145057-418e-487e-8cb6-b3d5be174eeb.png)
+Image — asset pipeline pending  
+Field mapping configuration showing Jira Status syncing to Salesforce record.
+
+Image — asset pipeline pending  
+Jira Status field update result after pushing changes to Salesforce record.
 
 ## Disadvantage
 

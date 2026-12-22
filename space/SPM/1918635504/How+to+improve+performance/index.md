@@ -33,17 +33,18 @@ A Jira admin can access the *Performance* tab in *App Configuration*:
 1. At the top bar, go to **Apps** > **BigPicture**.
 2. Go to **App settings** (wrench icon at top right) > **Performance**. You are taken to the *Sync rules* tab in the *Performance* section.
 
-![app-configuration-performance-synch-rules.png](/cms_trial/assets/cd99ec68-c82d-4ebe-b5c2-c67ffd37298c.png)
+Image — asset pipeline pending  
+app-configuration-performance-synch-rules.png
 
 ### Adjust the partial sync settings
 
 | **Settings** | **Description** |
 | --- | --- |
-| **Synchronization time interval** image-20240703-122800.png | Adjust how often BigPicture syncs data (a range of 1-10 seconds).  Increase the value to boost app performance (synchronization less frequent). |
-| **Updates processing control** image-20240703-122719.png | Switch the processing mode to manage better the high volume of BigPicture updates in Jira and vice versa.   - **Simple updates processing** - One queue for processing all updates. The app should process all updates quickly, but when dealing with large volumes of data, it may be inefficient and cause a risk of high CPU load (if only one queue is used, it may run continuously without emptying). - **Optimized updates processing** *(recommended)* - Splits a single long queue into into multiple smaller queues for more efficient management. Updates from Jira to frequently used boxes are the priority (high-priority queue). Updates from less used boxes go to the low-priority queue, which processes them every fifteen minutes. This prevents the app from dealing with excessive data loads at short intervals, reducing the risk of high CPU load and negative impact on Jira. - **Limited updates processing** - This mode continuously updates the boxes you use the most, but there is no low-priority queue. While this mode reduces the risk of negative effects on Jira, syncing less frequently used boxes will take longer. We don't recommend using this mode if you work with large data volumes. |
-| **Box activity threshold** image-20240703-122858.png | Defines which boxes are classified by the app as active. Enter a value ranging from 1 to 144 hours. |
-| **Active box limit** image-20240703-122921.png | Limits the number of boxes supported by the high-priority queue. Enter a value ranging from 10 - 100 boxes. |
-| **Box synchronization threshold** image-20240703-122940.png | Lets you set a synchronization timeout. Enter a value ranging from 5 - 10,000 milliseconds. |
+| **Synchronization time interval**  Image — asset pipeline pending image-20240703-122800.png | Adjust how often BigPicture syncs data (a range of 1-10 seconds).  Increase the value to boost app performance (synchronization less frequent). |
+| **Updates processing control**  Image — asset pipeline pending image-20240703-122719.png | Switch the processing mode to manage better the high volume of BigPicture updates in Jira and vice versa.   - **Simple updates processing** - One queue for processing all updates. The app should process all updates quickly, but when dealing with large volumes of data, it may be inefficient and cause a risk of high CPU load (if only one queue is used, it may run continuously without emptying). - **Optimized updates processing** *(recommended)* - Splits a single long queue into into multiple smaller queues for more efficient management. Updates from Jira to frequently used boxes are the priority (high-priority queue). Updates from less used boxes go to the low-priority queue, which processes them every fifteen minutes. This prevents the app from dealing with excessive data loads at short intervals, reducing the risk of high CPU load and negative impact on Jira. - **Limited updates processing** - This mode continuously updates the boxes you use the most, but there is no low-priority queue. While this mode reduces the risk of negative effects on Jira, syncing less frequently used boxes will take longer. We don't recommend using this mode if you work with large data volumes. |
+| **Box activity threshold**  Image — asset pipeline pending image-20240703-122858.png | Defines which boxes are classified by the app as active. Enter a value ranging from 1 to 144 hours. |
+| **Active box limit**  Image — asset pipeline pending image-20240703-122921.png | Limits the number of boxes supported by the high-priority queue. Enter a value ranging from 10 - 100 boxes. |
+| **Box synchronization threshold**  Image — asset pipeline pending image-20240703-122940.png | Lets you set a synchronization timeout. Enter a value ranging from 5 - 10,000 milliseconds. |
 
 ### Schedule full synchronization
 
@@ -51,7 +52,8 @@ Scheduled sync ensures data in all boxes is up to date. Schedule the sync using 
 
 We recommend scheduling a sync once a week during the off-peak hours. When the sync is running, performance might decrease.
 
-![image-20240703-130027.png](/cms_trial/assets/b100b671-8e83-4ab5-9195-1b74942451f6.png)
+Image — asset pipeline pending  
+image-20240703-130027.png
 
 ### Adjust live sync settings
 
@@ -64,7 +66,8 @@ To improve performance:
 
 **Go to**: Switch to the *Live sync* tab to make adjustments.
 
-![image-20240703-085657.png](/cms_trial/assets/8de47589-b294-4cc7-83e7-e3a9cf1dcdce.png)
+Image — asset pipeline pending  
+image-20240703-085657.png
 
 ### Evaluate custom field mapping
 
@@ -98,8 +101,8 @@ The *Performance* tab includes additional settings worth considering to enhance 
 
 | **Settings** | **Description** |
 | --- | --- |
-| **Maximum tasks to load** image-20240311-075445.png | To enhance loading speed, limit the number of tasks simultaneously displayed by BigPicture. A lower limit will result in improved loading performance. |
-| **Task grouping limit** image-20240703-130620.png | Limit the maximum number of tasks the app can group to optimize the process. By reducing the number of tasks, the app can perform grouping faster. |
+| **Maximum tasks to load**  Image — asset pipeline pending image-20240311-075445.png | To enhance loading speed, limit the number of tasks simultaneously displayed by BigPicture. A lower limit will result in improved loading performance. |
+| **Task grouping limit**  Image — asset pipeline pending image-20240703-130620.png | Limit the maximum number of tasks the app can group to optimize the process. By reducing the number of tasks, the app can perform grouping faster. |
 
 ### Limit the number of structure builders
 
@@ -165,7 +168,8 @@ Each time a task is updated using BigPicture, the app can add a [comment to a Ji
 1. At the top bar, go to **Apps** > **App Configuration**. Yo are taken to the *Fields* tab in the *General* section.
 2. Change the **Save issue changes to Jira Server issue comments** toggle switch to the off position.
 
-![image-20240311-072811.png](/cms_trial/assets/f6f2b7ed-9292-4042-9155-d7d4756a1b92.png)
+Image — asset pipeline pending  
+image-20240311-072811.png
 
 ### Logs collection
 
@@ -173,7 +177,8 @@ The [fine-grained logs](https://appfire.atlassian.net/wiki/spaces/DLP/pages/2975
 
 Go to App Configuration > Advanced > [Technical info tab](https://appfire.atlassian.net/wiki/spaces/DLP/pages/297571655) to switch off **fine-grained logging**. Next, scroll down to the **Others** section, where you'll find settings for the **logs collection**.
 
-![image-20240311-071703.png](/cms_trial/assets/5a6b58de-ee25-469f-8151-d1bc328ad248.png)
+Image — asset pipeline pending  
+image-20240311-071703.png
 
 ---
 

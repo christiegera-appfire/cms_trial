@@ -16,8 +16,8 @@ This macro can be added to a page using any of the following methods:
 
 |  |  |
 | --- | --- |
-| **Select from the macro browser (Insert elements)** | *Attachment Table* Insert Attachment Table macro using Insert elements |
-| **Markup shortcut (New editor - case insensitive)** | */Attachment Table* Insert Attachment Table macro using macro shortcut |
+| **Select from the macro browser (Insert elements)** | *Attachment Table*  Image — asset pipeline pending Insert Attachment Table macro using Insert elements |
+| **Markup shortcut (New editor - case insensitive)** | */Attachment Table*  Image — asset pipeline pending Insert Attachment Table macro using macro shortcut |
 
 ### Screenshot
 
@@ -25,13 +25,15 @@ This macro can be added to a page using any of the following methods:
 
 From [vxvista.org](http://vxvista.org): [Recorded Webinars](https://www.vxvista.org/display/vx4Learn/Recorded+Webinars)
 
-![Advanced Tables Attachment Table macro showing attachment table output](/cms_trial/assets/dcac274d-f18f-4223-ade9-0db060bd44b9.png)
+Image — asset pipeline pending  
+Advanced Tables Attachment Table macro showing attachment table output
 
 ## Parameters
 
 The macro parameters are categorized into various tabs, such as **Structure and Data**, **Sort** **and Filter**, **Style**, and **Export**.
 
-![Attachment Table macro configuration.jpg](/cms_trial/assets/4043a0c5-763c-46fa-b1d2-2f71199c10ec.jpg)
+Image — asset pipeline pending  
+Attachment Table macro configuration.jpg
 
 Refer to [How to use regex expressions to select attachments](https://appfire.atlassian.net/wiki/x/6Ip1B) to learn how to form the regular expressions with the parameters.
 

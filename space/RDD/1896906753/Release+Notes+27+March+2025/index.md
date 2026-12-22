@@ -32,7 +32,8 @@ Gain deeper workflow insights with the new **Transition Time from Status to Stat
 Measure how long it takes for issues to move between statuses to identify delays, spot bottlenecks, and optimize team efficiency.  
 Generate flexible reports by issue or over time (daily, weekly, monthly, etc.), and analyze transition trends to continuously improve your delivery process.
 
-![Dashboard Hub transition time from status to status](/cms_trial/assets/8c739999-f39a-4898-af05-9643e393c32f.jpeg)
+Image — asset pipeline pending  
+Dashboard Hub transition time from status to status
 
 Read more details of this new gadget here: [Transition Time from Status to Status](/cms_trial/space/RDD/1898709009/Transition+Time+from+Status+to+Status/)
 

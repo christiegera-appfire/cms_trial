@@ -10,7 +10,8 @@ Our team is thrilled to announce the latest release of 7pace Timetracker for Jir
 
 A "What's new" page shows the latest release notes in the app. A new item in the left navigation opens it and shows an indicator when there is a post you haven't seen.
 
-![whats-new.png](/cms_trial/assets/e263a2ae-8726-4f9b-bd4e-703b6567a94c.png)
+Image — asset pipeline pending  
+whats-new.png
 
 ### User emails in tooltips in reporting views
 

@@ -13,7 +13,8 @@ We usually check for new requests weekly.
 
 Request more resources in **Self Help** > **Engine Resize**.
 
-![Power Scripts for Jira Cloud engine resize configuration panel](/cms_trial/assets/b344a617-4152-4a6f-a27b-207cc8c69579.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud engine resize configuration panel
 
 The Cloud is a shared environment where memory and CPU resource allocation follows an equitable schedule. Inefficiencies in one environment impact others, including performance and maintenance costs, and both may affect service costs.
 
@@ -63,4 +64,5 @@ When updates are performed, a restart may be necessary. In these instances, an a
 
 <https://us1.powerscripts.anova.appfire.app/status>
 
-![Power Scripts for Jira Cloud monitoring dashboard with performance metrics](/cms_trial/assets/346fe0ff-3bb9-4889-b770-f5687caedb9d.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud monitoring dashboard with performance metrics

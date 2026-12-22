@@ -15,11 +15,13 @@ Keeping your data in an Azure DevOps data center closer to your geographic locat
 
 During the initial installation and setup of 7pace Timetracker, you are prompted to select where your organization’s data is located.
 
-![Choose_Location.png](/cms_trial/assets/cccb75f3-4f91-48bb-9a68-8269a9faa541.png)
+Image — asset pipeline pending  
+Choose\_Location.png
 
 The default data location is based on the closest geographical location available when you install Timetracker on your DevOps server/services organization.
 
-![Overview_Window.png](/cms_trial/assets/751a4bd5-0482-47a6-bbee-c5bde5814564.png)
+Image — asset pipeline pending  
+Overview\_Window.png
 
 You can choose your organization's region based on locality and network latency or because you have sovereignty requirements for data centers. We recommend choosing a location that is as close as possible to your Azure DevOps organization’s location ([learn more and find your organization’s location](https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/change-organization-location?view=azure-devops)).
 
@@ -29,7 +31,8 @@ To change your organization’s datacenter to one closer to you, click [here](#H
 
 You can find your organization’s data location here: **7pace Timetracker** menu bar > **Settings** > **Overview** > **Data Location**.
 
-![Timetracer_Data_Location.png](/cms_trial/assets/ebb7323c-bedc-45a0-86e9-509c21afaa95.png)
+Image — asset pipeline pending  
+Timetracer\_Data\_Location.png
 
 ### How to change your organization’s data location
 

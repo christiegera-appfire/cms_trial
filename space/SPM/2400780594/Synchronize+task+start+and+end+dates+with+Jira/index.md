@@ -30,7 +30,8 @@ Depending on the field, you have different options for mapping, including leavin
 
 For example, you can map Story Points in BigPicture with Story Points in Jira. This way, when someone changes the task estimate in Jira or BigPicture, the same number of story points will be displayed in both apps.
 
-![An example of the Story points field mapping.](/cms_trial/assets/91da9615-e358-43ba-b366-2e60542867a0.png)
+Image — asset pipeline pending  
+An example of the Story points field mapping.
 
 Note that only fields in Jira work items can be synced between Jira and BigPicture. [Basic tasks](https://appfire.atlassian.net/wiki/spaces/DLPDRAFT/pages/2024282166) cannot be field-mapped and synchronized.
 
@@ -60,7 +61,8 @@ important Each Jira field can be mapped only once. So if you map a Due date in J
 - Progress
 - Scheduling mode
 
-![General field mapping page in BigPicture.](/cms_trial/assets/9cd34f79-1ff5-40a3-a338-1480d2a238df.png)
+Image — asset pipeline pending  
+General field mapping page in BigPicture.
 
 1. Open a dropdown for the Start date Jira field and select one of the available options:
 
@@ -78,7 +80,8 @@ important Each Jira field can be mapped only once. So if you map a Due date in J
 3. Click the **Add project** button.
 4. The **Add project** modal displays.
 
-![Add project modal on the App Configuration page in BigPicture.](/cms_trial/assets/329f941b-dbe7-4fe8-8c27-61bd6c32772b.png)
+Image — asset pipeline pending  
+Add project modal on the App Configuration page in BigPicture.
 
 1. Select a Jira project from the dropdown. Confirm with the **Add and configure** button.
 2. A field mapping screen displays for the selected Jira project.
@@ -90,12 +93,13 @@ important Each Jira field can be mapped only once. So if you map a Due date in J
 1. Open a box for which you want to configure the field mapping.
 2. Click the **plus icon** (**Add or edit columns**) in the column view (or the **wrench icon** (**App settings**)) **>** **Field mapping** button.
 
-| field-mapping-column-view.png | field-mapping-app-settings.png |
+| Image — asset pipeline pending field-mapping-column-view.png | Image — asset pipeline pending field-mapping-app-settings.png |
 | --- | --- |
 
 1. A **Field sync configuration modal** displays.
 
-![Custom field mapping inside the box.](/cms_trial/assets/39350c28-7e35-494a-98d6-af48f45738f2.png)
+Image — asset pipeline pending  
+Custom field mapping inside the box.
 
 1. Open a dropdown for the Start date Jira field, and select one of the available options (for example, Start date).
 2. Open a dropdown for the End date Jira field (for example, End date or Due date).

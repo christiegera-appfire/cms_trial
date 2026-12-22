@@ -16,7 +16,8 @@ GRADUAL rollout
 
 A space administrator can [activate multiple space workflows](https://appfire.atlassian.net/wiki/spaces/CDMCD/pages/1751810236) in the app space settings and apply them conditionally using **labels**.
 
-![Comala document report with multiple active workflows](/cms_trial/assets/3ea0f14b-720c-4546-86a3-3bfe05bab831.png)
+Image — asset pipeline pending  
+Comala document report with multiple active workflows
 
 - **Multiple active workflows**: You can enable more than one workflow at the same time
 - **Label-based workflow application**: Each workflow can be assigned a **content label**, ensuring it applies only to pages with that label.
@@ -32,7 +33,8 @@ The ability to activate multiple workflows and apply them conditionally by the c
 
 The [document report](https://appfire.atlassian.net/wiki/spaces/CDMCD/pages/1388216988) now includes the name of each workflow applied to a document in a space.
 
-![Comala document report with multiple workflows and notinitialized pages](/cms_trial/assets/4dcf922a-2c0a-4beb-81cb-2ae6ef33857d.png)
+Image — asset pipeline pending  
+Comala document report with multiple workflows and notinitialized pages
 
 This update lets you see which active space workflow is applied to a document. All pages in the space are displayed, but if no active workflow is applied, no workflow name is displayed, and the document has a **Status** of **Not Initialized.**
 

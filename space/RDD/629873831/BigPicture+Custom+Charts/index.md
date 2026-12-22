@@ -27,11 +27,13 @@ Use this gadget to answer questions about your BigPicture data, such as:
 
 The BigPicture search panel lets you filter out boxes you don’t need. Search through your boxes and select the ones you want to display in the gadget.
 
-![Dashboard Hub select multiple boxes](/cms_trial/assets/0a23d09e-5eed-4606-be3b-989564653721.png)
+Image — asset pipeline pending  
+Dashboard Hub select multiple boxes
 
 You can refine your search by ID, status, Box type, start and end date range, or text. Text search filters on the BigPicture summary fields.
 
-![Dashboard Hub BigPicture Custom Charts chart preview](/cms_trial/assets/9be87733-f621-41d9-8d04-56c1786cbe35.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture Custom Charts chart preview
 
 The search also applies to all hidden fields and columns.
 
@@ -39,7 +41,8 @@ The search also applies to all hidden fields and columns.
 
 After you select the boxes that set the scope of your charts, choose whether to create the charts from box fields or task fields. If you select tasks, you can further filter the scope.
 
-![Dashboard Hub select type data](/cms_trial/assets/76a38f7e-e376-4414-be67-9d28e6a1fedf.png)
+Image — asset pipeline pending  
+Dashboard Hub select type data
 
 ### Boxes: Available types of fields
 
@@ -51,7 +54,8 @@ After you select the boxes that set the scope of your charts, choose whether to 
 
 **BigPicture built-in fields**: You can display all existing attributes of basic tasks using built-in fields. See the [Built in fields matrix](https://appfire.atlassian.net/wiki/spaces/DLP/pages/298027369/Concept+of+a+field+in+BigPicture#Built-in-fields-matrix) for details.
 
-![BigPicture_fields_mapping](/cms_trial/assets/90f4e1cc-6544-4539-82e0-d69bbd3bbe0f.png)
+Image — asset pipeline pending  
+BigPicture\_fields\_mapping
 
 **Available fields:** Icon, Key, Summary, Status, Assignee, Scheduling Mode, Start Date, End Date, Actual Cost, Baseline End Date, Baseline End Date Discrepancy, Baseline Start Date Discrepancy, Baseline Start Date, Catalog, Color, Duration Calendar Days, Duration Working Days, Estimated Cost, Milestone, Modification Time, Original Estimate, Outline level, Overdue (End Date), Overdue (Start Date), Remaining Estimate, Progress, Risk Probability, Risk Consequence, Skills, Status Category, Sub-box, Story Points, Team, Task ID, Time Spent, Workload contouring mode, Time Tracking
 
@@ -70,7 +74,8 @@ You can view the results of your BigPicture search as a table, where you can sel
 - A group of results
 - An aggregation of results
 
-![BigPictur Custom Charts gadget showing a table of boxes](/cms_trial/assets/d5685c78-8d10-41b5-9112-181cd6a54d24.png)
+Image — asset pipeline pending  
+BigPictur Custom Charts gadget showing a table of boxes
 
 #### Group results
 
@@ -84,11 +89,13 @@ Choose your columns based on the results you want to display for each group. Gro
 
 If you group the previous list of issues by the **Status** column, the results show two rows: one for the status *To Do* and one for the status *Done*.
 
-![Dashboard Hub BigPicture custom chart configuration with chart type options](/cms_trial/assets/cda52200-9d3d-4dd8-a39e-d3def96c0b64.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart configuration with chart type options
 
 If you select the **Status**, **Name**, and **ID** columns, the resulting list displays three rows.
 
-![Dashboard Hub BigPicture custom chart fields configuration](/cms_trial/assets/c7c83452-1c70-4c92-bff9-c7bdbc90b136.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart fields configuration
 
 ### Aggregations
 
@@ -102,7 +109,8 @@ Aggregations take the values of grouped rows as input and return a calculated va
 
 For example, to view the number of boxes with a status, leader, and description:
 
-![Dashboard Hub BigPicture custom chart preview with selected data](/cms_trial/assets/c7b76dde-f7c7-4d3b-a0e1-6956c2aaf51c.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart preview with selected data
 
 ---
 
@@ -116,13 +124,15 @@ A line chart represents the results of your BigPicture search as a series of dat
 
 In this example, the line chart plots the issues created and closed for a given date range.
 
-![Dashboard Hub BigPicture custom chart datasource setup](/cms_trial/assets/70abedab-4996-4a13-b16b-08dcd1de0729.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart datasource setup
 
 ### View type: Multi-line chart
 
 A multi-line chart helps you compare time-series data or trends. In this example, the chart shows the issues with an end date and a description, grouped weekly for a given date range.
 
-![Dashboard Hub BigPicture custom chart grouping settings](/cms_trial/assets/c4288b0b-492a-4ee8-b998-8e439c7a697a.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart grouping settings
 
 ### View type: Tile chart
 
@@ -130,7 +140,8 @@ A tile chart presents the information in a set of tiles. You can display the res
 
 After you apply the filters to your query, the results display in tiles showing both the number and the percentage. In this example, the tiles show *In Progress*, *Not Started*, and *Closed*.
 
-![Dashboard Hub BigPicture Custom Charts page example](/cms_trial/assets/777c12b2-e2e7-4a46-b6dd-a7b149d6d9b9.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture Custom Charts page example
 
 ### View type: Bar chart
 
@@ -138,13 +149,15 @@ A bar chart represents the results of your BigPicture search as a series of rect
 
 In this example, the bar chart shows the created and closed issues for the selected date range on a quarterly basis. You can display the bars horizontally or vertically.
 
-![Dashboard Hub BigPicture custom chart value settings](/cms_trial/assets/cbc60e7e-e82f-4de1-b11b-07326c4fde73.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart value settings
 
 ### View type: Grouped bar chart
 
 A grouped bar chart lets you compare the results of your query by grouping on specific fields.
 
-![Dashboard Hub BigPicture custom chart dashboard preview](/cms_trial/assets/ff9d407c-8156-492a-8aa6-40f6d4451076.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart dashboard preview
 
 ### View type: Stacked bar chart
 
@@ -152,7 +165,8 @@ A stacked bar chart is similar to the bar chart, but the results of the groups a
 
 In this example, the chart displays all the tasks organized by their created date and with a description. The output shows the created dates distributed across each week in a month for the selected date range.
 
-![Dashboard Hub BigPicture custom chart filter settings](/cms_trial/assets/7383d09b-0c5a-4422-8dc0-2e0e01d036ba.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart filter settings
 
 ### View type: Pie chart
 
@@ -160,7 +174,8 @@ A pie chart displays your data in a circular graph, where each slice represents 
 
 When the field selected in **Chart by** has a date format, such as Created, a new selector lets you group by day, week, month, quarter, or year.
 
-![Dashboard Hub BigPicture custom chart report example](/cms_trial/assets/c9cd01ef-bb87-4f3e-8c8c-fbf36658ca98.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart report example
 
 ### View type: Area chart
 
@@ -168,19 +183,22 @@ An area chart represents the results of your BigPicture search as a series of da
 
 In this example, the chart plots issues by their created date and closed date, grouping the created dates by month.
 
-![Dashboard Hub BigPicture custom chart completed configuration](/cms_trial/assets/33a8fb1f-ccc9-4888-a704-a88827f81ee4.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart completed configuration
 
 ### View type: Stacked area chart
 
 A stacked area chart is a variation of the area chart in which the areas are stacked rather than overlaid. Each stack represents a category or group, and its height represents the group’s total value. Use it to show each group’s contribution to the total and to track changes in the total over time. It isn’t suitable for negative values.
 
-![Dashboard Hub BigPicture custom chart setup screen](/cms_trial/assets/d84c05bb-ca06-4e29-a823-af771e17d980.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart setup screen
 
 ### Switch between chart and table view
 
 A switch in the gadget header lets you display the chart or a table with the underlying data. This option is available in the gadget’s main view when the dashboard is not in Edit mode.
 
-![Dashboard Hub BigPicture Custom Charts page example](/cms_trial/assets/9a96573e-3168-4b7c-9d2b-92c5c77704b3.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture Custom Charts page example
 
 ---
 
@@ -190,7 +208,8 @@ Colors communicate meaning and highlight information. Within teams, it’s commo
 
 Whenever you select a chart, you can set the color of each segment or value.
 
-![Dashboard Hub BigPicture Custom Charts chart preview](/cms_trial/assets/7820f442-c526-4311-99d7-7c47c5237095.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture Custom Charts chart preview
 
 The color picker lets you select a color by hexadecimal code, RGB, or from the predefined 24-color palette, chosen for the right contrasts and tones.
 
@@ -200,13 +219,15 @@ Not all results are needed when you communicate information in a chart, sometime
 
 Click the Eye icon to hide or show the corresponding segment in the chart.
 
-![Dashboard Hub BigPicture Custom Charts chart preview](/cms_trial/assets/a08145ce-9e41-4e9a-9940-0f01783a5ab6.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture Custom Charts chart preview
 
 ### Reorder segments
 
 Rearranging segments reinforces how you present information in your charts. Drag any segment or value from the handle on the left side and move it up or down to the correct place. The chart updates accordingly.
 
-![Dashboard Hub BigPicture Custom Charts chart preview](/cms_trial/assets/764dc2f9-a897-4f2f-95d3-5bf338d2cfe6.jpg)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture Custom Charts chart preview
 
 ### Limit the number of segments on the X-axis
 
@@ -218,7 +239,8 @@ You can limit the number of segments displayed on the x-axis in charts.
 
 This helps simplify visualizations by focusing on the most relevant data.
 
-![Dashboard Hub BigPicture custom chart example with configured data](/cms_trial/assets/884ff3f9-f38c-4541-8e29-11f48e98b7e7.png)
+Image — asset pipeline pending  
+Dashboard Hub BigPicture custom chart example with configured data
 
 ## Configuration
 

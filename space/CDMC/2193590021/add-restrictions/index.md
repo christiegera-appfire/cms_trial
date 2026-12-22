@@ -4,7 +4,8 @@
 
 You can use the **Add Restrictions** action to add Confluence page-level permissions for the users who you want to view or edit your document.
 
-![Comala visual editor add view restrictions trigger with recipient examples](/cms_trial/assets/bcf4b0cd-2462-4b84-9ff3-c73eda6738b0.png)
+Image — asset pipeline pending  
+Comala visual editor add view restrictions trigger with recipient examples
 
 This **Add Restrictions** trigger action can be used to ensure that users have view or edit permissions for a document at various stages in your documentation process, such as when an approval decision is made or the workflow advances to the next state.
 
@@ -30,7 +31,8 @@ When the workflow trigger Event occurs, the trigger checks that any required Con
 
 An **Add Restrictions** workflow trigger action added using the visual editor is automatically displayed in the workflow code editor as an `“add-restrictions”` trigger action.
 
-![Comala code editor addrestrictions trigger on state change event](/cms_trial/assets/0cd4c5d3-3eff-47f8-b472-51ceb6d46a4d.png)
+Image — asset pipeline pending  
+Comala code editor addrestrictions trigger on state change event
 
 You can also use the code editor to add the workflow trigger and the `“add-restrictions”` action.
 

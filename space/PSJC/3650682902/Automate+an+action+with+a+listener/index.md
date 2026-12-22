@@ -16,7 +16,8 @@ Make sure you have:
 1. Open **SIL Manager**. Go to **Settings** (⚙️) > **Marketplace Apps** > **Power Scripts** > **SIL Manager**.
 2. In the **Files** panel, select the `silprograms` folder. You can also click **File** > **New folder**, or right-click the directory and select **New** > **Folder** and create a folder for your script named `Listeners`.
 
-   ![PS-files-panel.png](/cms_trial/assets/7f558143-da34-43e9-92f4-4490b3d2c5c9.png)
+   Image — asset pipeline pending  
+   PS-files-panel.png
 3. Select the `Listeners` folder, then click **File > New file**, or right-click the folder and select **New > File**. Name the file `short_description_listener.sil`.
 4. Add the following script:
 
@@ -46,7 +47,8 @@ The script does not run automatically until you configure a listener and connect
 5. If needed, limit the listener to the project or work item type you want to use for testing.
 6. Click **Add** to save the listener.
 
-![PS-add-listener.png](/cms_trial/assets/a0858717-0d1a-43aa-9972-20fe908b9d61.png)
+Image — asset pipeline pending  
+PS-add-listener.png
 
 The listener is now configured to run your script whenever a work item is created that matches the script's conditions.
 

@@ -66,7 +66,8 @@ In this scenario, we use the **Campaign** and **Task** objects. We will associat
    - **Campaign Type** (*Picklist* field)
    - **Account Concerned** *(Multi-Select**Picklist* field*)*
 
-     ![New Campaign form with Account Concerned multi-select field in Salesforce.](/cms_trial/assets/4d3e4446-e41a-4752-b68a-47fc602bc2a1.png)
+     Image — asset pipeline pending  
+     New Campaign form with Account Concerned multi-select field in Salesforce.
 
 ### 2. Set up Jira
 
@@ -95,7 +96,8 @@ In this scenario, we use the **Campaign** and **Task** objects. We will associat
    - Jira **Task** with Salesforce **Task** object
    - Jira **Social** with Salesforce **Task** object
 
-     ![Field mapping configuration in Connector for Salesforce and Jira for Task object sync.](/cms_trial/assets/5f5bef41-6a63-47bc-a800-adc4c4f35d85.png)
+     Image — asset pipeline pending  
+     Field mapping configuration in Connector for Salesforce and Jira for Task object sync.
 4. Click **Mappings** to map the fields from Salesforce to Jira for each of the **Issue types** and configure the synchronization direction.
 
    - **Epic** to **Campaign:**
@@ -106,7 +108,8 @@ In this scenario, we use the **Campaign** and **Task** objects. We will associat
      - Jira **Status** field with the **Status** field
      - Jira **Campaign Type** field with the **Type** field
 
-       ![Field mapping between Jira Campaign Type and Salesforce Type field in Connector.](/cms_trial/assets/90741730-62cc-4cfc-8cc3-e0c24ab4983d.png)
+       Image — asset pipeline pending  
+       Field mapping between Jira Campaign Type and Salesforce Type field in Connector.
    - **Task** to **Task** and **Task** to **Social** field mapping should be the same:
 
      - Jira **Summary** field with the **Summary** field
@@ -115,7 +118,8 @@ In this scenario, we use the **Campaign** and **Task** objects. We will associat
      - Jira **Status** field with the **Status** field
      - Jira **Need to re-check (SF)** field with the **Need to re-check** field
 
-       ![Task field mapping for Need to re-check field in Connector for Salesforce and Jira.](/cms_trial/assets/e29723d4-e252-4be4-a651-95227119924f.png)
+       Image — asset pipeline pending  
+       Task field mapping for Need to re-check field in Connector for Salesforce and Jira.
 
 ### 4. Set up workflow statuses and post functions
 
@@ -125,7 +129,8 @@ In this scenario, we use the **Campaign** and **Task** objects. We will associat
    2. Click **Add Status** to create each required status and configure the status category.
    3. Check the **Allow all statuses to transition to this one** for every created status.
 
-      ![Workflow status transition settings with Allow all statuses option in Jira.](/cms_trial/assets/a8b141aa-e532-4d9a-9a96-16fd907cc8da.png)
+      Image — asset pipeline pending  
+      Workflow status transition settings with Allow all statuses option in Jira.
 2. Click the *transition* arrow to Add the **Push to Salesforce** post-function so that any transition will push the updates made in Jira to Salesforce.
 3. Add the following post functions to **In Progress** status
 
@@ -133,7 +138,8 @@ In this scenario, we use the **Campaign** and **Task** objects. We will associat
    2. Add the **Update Issue Field** post function to set the **Resolution** field to **None** value.  
       This setting will synergize with the **Automation** configuration below.
 
-      ![In Progress workflow transition with Update Issue Field post function in Jira.](/cms_trial/assets/65a576e2-125d-4840-9e9b-20008a56ef3f.png)
+      Image — asset pipeline pending  
+      In Progress workflow transition with Update Issue Field post function in Jira.
 
 ### **5. Configure Status value mapping**
 
@@ -143,10 +149,12 @@ Salesforce and Jira have different lists of statuses. For example, there’s a *
 2. Click **Mappings** for each entity mapping.
 3. Click **Configure** on the Status field:
 
-   ![Status field configuration for Task to Task mapping in Connector for Salesforce and Jira.](/cms_trial/assets/4c8890f8-968f-4955-a4eb-66f92b3a005a.png)
+   Image — asset pipeline pending  
+   Status field configuration for Task to Task mapping in Connector for Salesforce and Jira.
 4. Map the values that don’t match between Jira and Salesforce:
 
-   ![Status value mapping between Jira and Salesforce in Connector configuration.](/cms_trial/assets/aa45bd77-1af3-4ab8-ab3f-654a44f139f8.png)
+   Image — asset pipeline pending  
+   Status value mapping between Jira and Salesforce in Connector configuration.
 5. Repeat the steps for all entity mappings.
 
 ### 6. Create Jira epic from Salesforce
@@ -155,7 +163,8 @@ Salesforce and Jira have different lists of statuses. For example, there’s a *
 2. Click **Associate/Create** under *Jira work items*.
 3. Click **Create Jira Issue**and the **Create Jira Issue** pop-up window will appear.
 
-   ![Create Jira Issue dialog for creating Jira epic from Salesforce in Connector.](/cms_trial/assets/23e45c24-16f4-41fc-9eba-8c9bf463357f.png)
+   Image — asset pipeline pending  
+   Create Jira Issue dialog for creating Jira epic from Salesforce in Connector.
 4. Choose the desired **Jira Project** and select **Epic** for the **Issue**
 5. Select **Auto Push** to **push** changes automatically to the associated Jira epic.
 
@@ -168,4 +177,5 @@ The automation will transition the issue from any statuses to **Re-check** in Ji
 - The **Need to re-check (SF)** field value is changed from **No** to **Yes**.
 - The user who performs this change is the **Salesforce & Jira Cloud Connector** add-on user.
 
-  ![Automation rule configuration showing Connector for Salesforce and Jira as the user.](/cms_trial/assets/f18ded6b-a255-4a07-9f59-7d61d5d9acd3.png)
+  Image — asset pipeline pending  
+  Automation rule configuration showing Connector for Salesforce and Jira as the user.

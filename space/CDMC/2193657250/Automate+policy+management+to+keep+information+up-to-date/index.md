@@ -2,7 +2,8 @@
 
 USE CASE
 
-![Comala onboarding use case card for automatic policy management](/cms_trial/assets/befaad22-676d-4659-9ba1-37f6606ff583.png)
+Image — asset pipeline pending  
+Comala onboarding use case card for automatic policy management
 
 Automating the review and approval process to manage the lifecycle of your policies and procedures can ensure that critical documents stay fresh and up-to-date. This helps reduce the chance of accidents, compliance violations, and other problems.
 
@@ -36,7 +37,8 @@ The [Onboarding](/cms_trial/space/CDMC/2192869918/Onboarding/) use case, **Autom
 
 The **Workflow for keeping info up-to-date** ensures that information remains current by managing documents through a structured process. It is ideal for maintaining up-to-date information with flexible expiration settings.
 
-![Comala workflow diagram for keeping information up to date](/cms_trial/assets/0f902494-24e4-49ad-ba9b-904e02cdaca5.png)
+Image — asset pipeline pending  
+Comala workflow diagram for keeping information up to date
 
 Documents transition through five states:
 

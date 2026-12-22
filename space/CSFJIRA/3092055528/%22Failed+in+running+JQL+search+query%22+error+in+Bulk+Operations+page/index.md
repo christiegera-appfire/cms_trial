@@ -4,7 +4,8 @@
 
 When performing a JQL search query in the Bulk Operations tab of Salesforce, the error **"**Failure in running JQL search query**"** appears.
 
-![Bulk Operations error message about JQL search query failure in Salesforce.](/cms_trial/assets/4f5ca6cf-23a1-4c81-8f58-4d53b7148717.png)
+Image — asset pipeline pending  
+Bulk Operations error message about JQL search query failure in Salesforce.
 
 ## Environment
 
@@ -32,7 +33,8 @@ Run a check if the project still exists in your Jira Cloud site with the followi
 
 The project is archived or moved to the trash but the [bindings](https://apps-docs.servicerocket.com/salesforce-jira/binding-a-project-to-a-connection) still exist. The Bindings page will show that the project is orphaned and unknown.
 
-![Bindings page showing orphaned Jira project marked as unknown status.](/cms_trial/assets/46b1a1cb-fe73-4ebb-b2b3-519f8911cf74.png)
+Image — asset pipeline pending  
+Bindings page showing orphaned Jira project marked as unknown status.
 
 ## Workaround
 

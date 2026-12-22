@@ -38,7 +38,8 @@ Then, follow these steps:
 
 ### Claude
 
-![Customize the JMWE MCP server in Claude](/cms_trial/assets/1f45e47a-5337-46cd-bb7a-864e2a554567.png)
+Image — asset pipeline pending  
+Customize the JMWE MCP server in Claude
 
 Adding the JMWE MCP server through the Claude web interface adds it to all versions of Claude.
 

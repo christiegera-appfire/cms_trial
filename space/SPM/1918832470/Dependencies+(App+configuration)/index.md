@@ -14,10 +14,12 @@ Only Jira administrators can access this page.
 
 1. Click the **wrench** icon at the top right and select**General** from the drop-down list.
 
-   ![contentId-1918832470](/cms_trial/assets/2d4959b8-11a6-4d55-a082-3da715582b78.png)
+   Image — asset pipeline pending  
+   contentId-1918832470
 2. Next, go to the **Dependencies** tab.
 
-   ![image-20250211-130856.png](/cms_trial/assets/9d1cfad0-49f6-49f4-807d-c448ca0ad284.png)
+   Image — asset pipeline pending  
+   image-20250211-130856.png
 
 ## Dependency types
 
@@ -39,4 +41,5 @@ Dependencies **can’t** be synchronized and used as structure builders simultan
 
 Jira Cloud: If you can’t see a newly created link, click the **Refresh cache** button.
 
-![image2023-7-3_9-53-16.png](/cms_trial/assets/ddab72ec-4716-4e7f-8283-47d40e18dbfd.png)
+Image — asset pipeline pending  
+image2023-7-3\_9-53-16.png

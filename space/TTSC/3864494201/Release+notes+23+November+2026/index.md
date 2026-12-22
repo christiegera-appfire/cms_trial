@@ -12,7 +12,8 @@ This page outlines the updates included in the latest release of Time to SLA for
 
 You can now display **Duration, Status, Summary, and Detail reports** as gadgets on Jira dashboards.
 
-![image-20261123-173529.png](/cms_trial/assets/6cc0239f-557f-4569-b8fc-6454c8d8990e.png)
+Image — asset pipeline pending  
+image-20261123-173529.png
 
 Save a report configuration as a gadget or add a saved configuration directly from your dashboard. This lets you monitor SLA performance and share reporting insights without opening Time to SLA.
 
@@ -24,10 +25,12 @@ You can now use Jira Service Management (JSM) Organizations to configure SLA goa
 
 - **Filter SLA goals by JSM Organization:** Apply different SLA targets to work items associated with specific customer organizations.
 
-  ![image-20261123-172758.png](/cms_trial/assets/93491cf1-f8b4-4f0f-af40-ccddc39b84bd.png)
+  Image — asset pipeline pending  
+  image-20261123-172758.png
 - **Group Executive reports by JSM Organization:** Compare SLA performance across customers, including work item counts, average SLA durations, and success rates.
 
-  ![image-20261123-172935.png](/cms_trial/assets/745fc325-879d-4c89-afdf-af6e03ed09f5.png)
+  Image — asset pipeline pending  
+  image-20261123-172935.png
 
 You can also combine JSM Organization with other grouping fields in Executive reports for a more detailed breakdown.
 
@@ -39,7 +42,8 @@ You can now extend SLA contracts through the Time to SLA REST API. This feature 
 
 - Preview an SLA deadline extension for a specific work item.
 
-  ![Screenshot 2026-11-23 at 20.30.32.png](/cms_trial/assets/af0ac098-6265-43e3-a42a-7438cca7f4ba.png)
+  Image — asset pipeline pending  
+  Screenshot 2026-11-23 at 20.30.32.png
 - Extend an SLA deadline for a specific work item.
 - Undo an existing SLA extension.
 
@@ -49,7 +53,8 @@ For more information, refer to the [SLA contract extension](/cms_trial/space/TTS
 
 You can now clone existing calendars in Time to SLA instead of creating similar configurations from scratch.
 
-![image-20261123-173159.png](/cms_trial/assets/a4053d05-e304-408d-9617-95fa120b3180.png)
+Image — asset pipeline pending  
+image-20261123-173159.png
 
 Calendar cloning helps you reuse business hours and holiday settings when setting up calendars with similar schedules. You can then customize the cloned calendar to meet your requirements.
 

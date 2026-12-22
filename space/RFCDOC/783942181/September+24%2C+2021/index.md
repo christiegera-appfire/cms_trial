@@ -6,7 +6,8 @@ This release introduces two new chart types based on two-dimensional statistics:
 
 - The *2D quick charts* require no additional configuration and are directly available in the existing Rich Filter Two Dimensional Statistics gadgets. Users can switch between the table view and the chart view by clicking on the corresponding icon located at the bottom right of the gadget. In the chart view, it is possible to choose the chart type by selecting it in the corresponding field at the bottom of the gadget.
 
-  ![Two Dimensional Statistics gadget showing Status and Team data with table and chart view toggle buttons.](/cms_trial/assets/4cc0da43-0590-46e2-9ea3-930cda2ae58c.png)
+  Image — asset pipeline pending  
+  Two Dimensional Statistics gadget showing Status and Team data with table and chart view toggle buttons.
 
 - In the configuration form of the Rich Filter Flexi Charts gadget, when you select one of the 2D chart types, the settings for a second level of breakdown appear. You will find the configuration of 2D flexi charts quite straightforward if you are familiar with the configuration of Rich Filter Two Dimensional Statistics gadgets.
 
@@ -18,8 +19,10 @@ For more information about this new feature, have a look at the [Rich Filter Tw
 
 Clustered bar chart of Story Points by Status and by a smart filter named Team:
 
-![Clustered bar chart in Rich Filters for Jira Dashboards displaying Story Points grouped by Status and Team.](/cms_trial/assets/ebe91b67-39ae-4dac-885b-85ebc2d1ff93.png)
+Image — asset pipeline pending  
+Clustered bar chart in Rich Filters for Jira Dashboards displaying Story Points grouped by Status and Team.
 
 Stacked bar chart of Time Spent by Issue Type and Priority:
 
-![Stacked bar chart showing Time Spent grouped by Issue Type and Priority in Rich Filters.](/cms_trial/assets/4f1919d9-3587-40f1-bf7c-b08d78ba2691.png)
+Image — asset pipeline pending  
+Stacked bar chart showing Time Spent grouped by Issue Type and Priority in Rich Filters.

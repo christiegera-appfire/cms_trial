@@ -15,7 +15,8 @@ Here are a few examples of workflow states:
 
 A workflow state is a milestone in your documentation process. The document can only be in one state at a time.
 
-![Workflow state byline showing the current state and its status indicator.](/cms_trial/assets/5b9ca2a9-98e5-47a3-aa37-b17adcb11a16.png)
+Image — asset pipeline pending  
+Workflow state byline showing the current state and its status indicator.
 
 Each state in a workflow has:
 
@@ -41,7 +42,8 @@ The name of the current workflow state is displayed next to a colored status ind
 1. Click the **state byline** link to open the workflow dialog.
 2. The workflow dialog displays the state's attributes (state name or approval name, if present; any added state description; and expiration period).
 
-![Workflow state dialog displaying the current state name, description, and expiry information.](/cms_trial/assets/44f21d30-9a93-462f-aded-381ac7f7cad9.png)
+Image — asset pipeline pending  
+Workflow state dialog displaying the current state name, description, and expiry information.
 
 ### State select transition
 
@@ -49,7 +51,8 @@ Each workflow state can have rules or conditions associated with it, such as who
 
 When a state has one or more transitions configured, the *Workflow State* dialog displays a **Possible transitions** section at the bottom. Each available transition is shown as a button with its name and destination state.
 
-![Workflow state dialog showing available transitions to other workflow states.](/cms_trial/assets/35f25544-0ab2-4a03-8588-7f36fbec79af.png)
+Image — asset pipeline pending  
+Workflow state dialog showing available transitions to other workflow states.
 
 To transition to another state, click the transition button. The page moves to the destination state.
 
@@ -61,19 +64,22 @@ For example, a page in the *Approved* state might show two possible transitions:
 
 You can’t add a select transition to a state with a content review. States with content reviews use **Approve** and **Reject** buttons instead.
 
-![Workflow state dialog displaying Approve and Reject actions for a content review.](/cms_trial/assets/7bbb08b5-6e70-423e-91b2-96e267b31cf9.png)
+Image — asset pipeline pending  
+Workflow state dialog displaying Approve and Reject actions for a content review.
 
 ### Workflow final state
 
 A single state in a workflow can be set as a **final** state. The default state byline circle for a **final** state is **green**.
 
-![Workflow state dialog showing a workflow's final state.](/cms_trial/assets/d22bf195-970d-4e61-8e4b-87dd85a21bc2.png)
+Image — asset pipeline pending  
+Workflow state dialog showing a workflow's final state.
 
 The final state is your final approved workflow state for the document. A good practice is to have no direct transitions, content reviews, or select transitions in the final state. In this case, the workflow dialog only contains a link to the document activity report.
 
 To view which workflow is applied to the page, click the workflow title. This displays the details of the current workflow.
 
-![Workflow details page opened from the workflow title.](/cms_trial/assets/3b082a02-09c0-4fc3-8107-2cc58993cfd9.png)
+Image — asset pipeline pending  
+Workflow details page opened from the workflow title.
 
 **Related topics**
 

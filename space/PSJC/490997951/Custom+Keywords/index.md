@@ -17,7 +17,8 @@ To enable custom properties indexing for this indexing process, follow these ste
 7. Click the *Custom keywords* tab.
 8. Click the **Enable Custom keywords Auto Synchronization** toggle to turn on that feature.
 
-![Power Scripts for Jira Cloud custom JQL keywords interface](/cms_trial/assets/b47702b4-dd5e-4f0b-8d9c-3bc7b0f98054.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud custom JQL keywords interface
 
 Next, you need to define an indexing function and the keyword to be used.
 
@@ -57,35 +58,41 @@ This last example, although fully possible, it will be slow (and probably costly
 
 You may write your own indexing function in the SIL Manager editor.
 
-![Power Scripts for Jira Cloud JQL keyword configuration panel](/cms_trial/assets/0a828b7a-e90f-4944-9192-a9549a203da9.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL keyword configuration panel
 
 ### The Keyword
 
 The next step is to register the keyword you want to use with Jira. Click **Add JQL keyword**.
 
-![Power Scripts for Jira Cloud add JQL keyword dialog](/cms_trial/assets/2c51a32f-0aac-4956-bf46-9737ca10616c.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud add JQL keyword dialog
 
 When pressed, the above dialog will appear; you are required to provide a very simple name, no spaces and its data type (string, text, number or date).
 
 Saving it will register it to Jira. For our example, we have the above stable function which we saved under *slen.sil*, and for simplicity we named our keyword ***slen*** too:
 
-![Power Scripts for Jira Cloud JQL keyword usage example](/cms_trial/assets/ef0041fc-2dd2-4338-9afb-e90a685de72e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL keyword usage example
 
 The next step is to associate the keyword we just created with the script. Click on the **Edit** icon:
 
-![Power Scripts for Jira Cloud string length JQL keyword configuration](/cms_trial/assets/2b46fca4-dbfd-4694-ab55-082131694bb2.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud string length JQL keyword configuration
 
 Script return should match or be convertible to the data type that Jira accepts. Incorrect types will yield incorrect results
 
 Once you associated the script the screen will show you the keywords and their scripts:
 
-![Power Scripts for Jira Cloud advanced JQL keyword settings](/cms_trial/assets/5c6a6d4a-e7f4-4824-85c6-954e86b49be4.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud advanced JQL keyword settings
 
 ### Searching
 
 Because we changed the configuration, we need to trigger the initial synchronization. After synchronization is completed, we will be able to search for the property we just defined in the normal JQL search box:
 
-![Power Scripts for Jira Cloud JQL search results with custom keywords](/cms_trial/assets/5a68c485-0883-46b9-9d2b-cec551314328.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud JQL search results with custom keywords
 
 ## Advanced Usage
 
@@ -198,6 +205,7 @@ You will need to use the correct formatting for the data type you use.
 
 In the past, JQL keywords had to be pre-registered with Jira and therefore the names can not be customized, only the values. Because of this, Power Scripts for Jira Cloud came with 3 sets of each keyword data type. This allows you to add custom values to these keywords through scripting.
 
-![Power Scripts for Jira Cloud legacy JQL keywords management](/cms_trial/assets/fa213731-62d3-447b-b9b2-922616a71f8e.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud legacy JQL keywords management
 
 It is recommended to move these configurations and give them more interesting names, since these may be very hard to use by your users.

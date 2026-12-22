@@ -21,7 +21,8 @@ The **Timetracker API token** is used to connect to the Timetracker APIs (Report
 1. Navigate to your **Timetracker Settings** > **Reporting and API** > **Reporting & API** page.
 2. Click **Create New Token***.*
 
-![Generate_API_Token.png](/cms_trial/assets/dd4cfeb3-b4c9-4ffb-a969-11974dda6769.png)
+Image — asset pipeline pending  
+Generate\_API\_Token.png
 
 We also have a tutorial video which shows how to generate the Timetracker API token:
 
@@ -113,20 +114,23 @@ You can authorize your application in 7pace Timetracker using two options:
       The returned object contains a PIN and a security code (secret).  
       Now, go to the 7pace Timetracker Apps page, and in the "Pair Mobile App" field enter your PIN that was returned from the POST request:
 
-      ![DevOps_Service_Cloud_Workflow.png](/cms_trial/assets/87297f0e-f35e-41b8-9ec0-a2f0e3e1d532.png)
+      Image — asset pipeline pending  
+      DevOps\_Service\_Cloud\_Workflow.png
    2. Check if the PIN is validated by performing a POST request to:  
       *https://{your-organization}.timehub.7pace.com/api/pin/status?api-version={version}*  
       With the body containing your secret in quotation marks, as such:
 
       `"Zjk1ZmI3MjJhMDgwNDJmODkzNWVjZjM3ODdjNjhlMWI4ZDJkY2E4NmQ0ZjI0MzRiYjNhYTZmNmM2YjkxNTdjNQ=="`
 
-      ![Validate_Pin.png](/cms_trial/assets/2c873218-1fd9-41ce-bfba-e5235985db7a.png)
+      Image — asset pipeline pending  
+      Validate\_Pin.png
 
       If the PIN is validated, the server will respond with “validated” as the PIN status.
 3. Now you can request a token by performing a POST request to the *token* endpoint with data described below in "**Request definition**":  
    *https://{your-organization}.timehub.7pace.com/token*
 
-   ![Request_Definition.png](/cms_trial/assets/a6109e4d-98fe-47e9-9435-40bb2c980f10.png)
+   Image — asset pipeline pending  
+   Request\_Definition.png
 
 Your PIN is valid for one (1) minute. After you enter your PIN, this security code is bound to you, the specific user and the rest of the OAuth flow can now be executed.
 
@@ -149,7 +153,8 @@ Server will return the object with access and refresh tokens.
 
 **Diagram of the process described, above:**
 
-![Process_Diagram.png](/cms_trial/assets/5633bb2b-0902-40bd-92d0-ea8b577f9a2d.png)
+Image — asset pipeline pending  
+Process\_Diagram.png
 
 **Refreshing tokens**:
 

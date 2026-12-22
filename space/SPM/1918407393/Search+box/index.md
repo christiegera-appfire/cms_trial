@@ -22,7 +22,8 @@ The search box is available in the following [modules](/cms_trial/space/SPM/1918
 
 The text search is the default mode. Click the icon next to the search field to switch between the TEXT and the JQL modes.
 
-![Screenshot of the serach box in the Gantt module.](/cms_trial/assets/864b851f-0102-4fa0-8d09-bcf5cf7cd866.png)
+Image — asset pipeline pending  
+Screenshot of the serach box in the Gantt module.
 
 ### Text search
 
@@ -43,7 +44,8 @@ For example, the search checks the contents of **all text fields** of Jira work 
   - Text field (<225 characters)
   - Read-only text field
 
-![Screenshot of an example showing how to use the search box in the Gantt module.](/cms_trial/assets/7d6c5010-e45a-402b-80ab-cb87b96b826f.png)
+Image — asset pipeline pending  
+Screenshot of an example showing how to use the search box in the Gantt module.
 
 In the case of the Overview module, which shows boxes, you can text search using:
 
@@ -62,11 +64,13 @@ Search also applies to hidden columns. The box with results is visible once the 
 
 Start typing in the search box to open the JQL drop-down, which will help you find the query.
 
-![Screenshot of the JQL search in the Gantt module.](/cms_trial/assets/32ebe703-273f-4c23-9378-d44638203069.png)
+Image — asset pipeline pending  
+Screenshot of the JQL search in the Gantt module.
 
 The icon will change to red if the JQL query you typed is incorrect.
 
-![Incorrect JQL query highlighted in red](/cms_trial/assets/efa4efe9-76f6-4bba-bdf2-3bc9ab1d34b4.png)
+Image — asset pipeline pending  
+Incorrect JQL query highlighted in red
 
 For example, to search for a task in the Done status category, type in the following JQL query: "`statusCategory = Done`".
 
@@ -94,7 +98,8 @@ The feature is available in the following modules:
 
 Use the **Snipe to result** option to highlight all tasks that fit the search criteria. It works similarly to the "Ctrl+F" feature in any web browser. The whole row is highlighted not only the searched text. Tasks are visible on the WBS and chart (timeline).
 
-![Screenshot of the Snipe to result button in the search box in the Gantt module.](/cms_trial/assets/0a34a3a7-8b3b-4396-ba63-1b7ead92e3ac.png)
+Image — asset pipeline pending  
+Screenshot of the Snipe to result button in the search box in the Gantt module.
 
 How does **Snipe to result** work?
 
@@ -104,7 +109,8 @@ How does **Snipe to result** work?
 - Counts the number of matches.
 - Works in both TEXT and JQL modes.
 
-![Screenshot of using the Snipe to result option in the Gantt module.](/cms_trial/assets/f1b74df6-f1ad-4510-852a-1cbd7428e7f3.png)
+Image — asset pipeline pending  
+Screenshot of using the Snipe to result option in the Gantt module.
 
 You can easily switch between the results by using the arrows in the search box.
 
@@ -113,13 +119,15 @@ You can easily switch between the results by using the arrows in the search box.
 
 **Note**: If the filter option **Show BigPicture tasks when using Jira filters** is active, **all** BigPicture tasks are included in the search results. When you snipe between the tasks, BigPicture tasks are included in the rotation (even when they don’t match the search query).
 
-![Screenshot of the Show BigPicture tasks when using Jira filters option enabled in the Gantt module.](/cms_trial/assets/5db754b3-8edb-435d-8da0-d32e891cb834.png)
+Image — asset pipeline pending  
+Screenshot of the Show BigPicture tasks when using Jira filters option enabled in the Gantt module.
 
 ## Snipe to task
 
 The option is available in the Gantt module, **Change history** panel. The **Snipe to task**button takes you to a task and selects it.
 
-![Screenshot of the Snipe to task option in the Gantt module.](/cms_trial/assets/880374e4-fd37-43e1-8e96-9057dbc129cd.png)
+Image — asset pipeline pending  
+Screenshot of the Snipe to task option in the Gantt module.
 
 ## Clear the search
 

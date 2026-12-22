@@ -25,7 +25,8 @@ Because Forge changes how apps interact with Jira, please note the following ope
 - **Updated URL Structure:** Forge uses a different routing mechanism. Existing browser bookmarks, pinned tabs, or hardcoded report URLs will need to be updated to match the new URL pattern.
 - **One-Time Re-Authorization:** Upon the first login post-migration, some users may see an authentication prompt requesting permission to connect their accounts to the new Forge-based system:
 
-  ![forge-banner.png](/cms_trial/assets/44ccf47d-047a-4d47-a4ea-9a8cd062aac2.png)
+  Image — asset pipeline pending  
+  forge-banner.png
 
 ---
 

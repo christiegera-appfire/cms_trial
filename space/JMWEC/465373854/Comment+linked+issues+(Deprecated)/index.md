@@ -32,7 +32,8 @@ A workflow post-function that creates a comment on all issues linked to the cur
 5. Select `Comment linked issues` from the list of post-functions.
 6. Click on `Add` to add the post-function on the transition.
 
-   ![JMWE for Jira Cloud workflow transition function setup for commenting on linked issues](/cms_trial/assets/f153ac95-f898-4b4c-8544-79bbd7ae1366.png)
+   Image — asset pipeline pending  
+   JMWE for Jira Cloud workflow transition function setup for commenting on linked issues
 7. Select the link from the `Issue Link Type` drop-down.
 8. Input a comment in the `Comment` field.  
    To input issue or linked issue or transition or current user information in the `Comment` field see, [Using Nunjucks Templates](/cms_trial/space/JMWEC/465503811/Using+Nunjucks+Templates/).

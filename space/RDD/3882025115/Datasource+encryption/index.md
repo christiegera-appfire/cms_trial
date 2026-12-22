@@ -16,7 +16,8 @@ Revoke the key and re-encrypt your tokens:
 1. Go to **Dashboard Hub** > **App settings** to open the Global Settings.
 2. Select **Datasource encryption**.
 
-   ![Datasource encryption tab in Dashboard Hub's Global Settings](/cms_trial/assets/8dbc829a-6043-4632-b235-aa4233b053ad.png)
+   Image — asset pipeline pending  
+   Datasource encryption tab in Dashboard Hub's Global Settings
 
 ## Check the current status
 
@@ -45,7 +46,8 @@ The **Current status** section shows two messages: one about your site encryptio
 2. In **Revoke active encryption key?**, type `REVOKE` to confirm.
 3. Select **Revoke and re-encrypt**.
 
-   ![Revoke encryption key confirmation message in Dashboard Hub](/cms_trial/assets/f45f4da3-8229-469a-9f13-9804dd816ba7.png)
+   Image — asset pipeline pending  
+   Revoke encryption key confirmation message in Dashboard Hub
 
 1. Keep the page open. A **Re-encryption in progress** message appears while your tokens are re-encrypted, and the page updates when it's complete.
 

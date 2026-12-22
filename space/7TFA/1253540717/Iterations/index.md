@@ -15,7 +15,8 @@ The Iterations page provides you with a quick snapshot of how your sprint is pr
 
 ## Iterations page at-a-glance
 
-![Iterations_Page_Overview.png](/cms_trial/assets/dd368366-d69a-418a-9aa3-736328ce2196.png)
+Image — asset pipeline pending  
+Iterations\_Page\_Overview.png
 
 | **ID** | **Description** |
 | --- | --- |
@@ -39,7 +40,7 @@ The following table details the columns found on the Iterations page.
 | Assigned To | The name of the person to whom the work item is assigned. |
 | State | The current state of the work item. |
 | Effort | The number of user story/complexity points (effort) estimated for the work item. |
-| Tracked | The total time tracked for the corresponding work item.  There are two states - tracked within last 2 hours and 48 hours. Hover your mouse over your entry to see the state of the work item:  Tracked within the last two (2) hours: Last_Track_Within_Two_Hours.png Tracked within 48 hours: Last_Track_Within_48_Hours.png |
+| Tracked | The total time tracked for the corresponding work item.  There are two states - tracked within last 2 hours and 48 hours. Hover your mouse over your entry to see the state of the work item:  Tracked within the last two (2) hours:  Image — asset pipeline pending Last\_Track\_Within\_Two\_Hours.png  Tracked within 48 hours:  Image — asset pipeline pending Last\_Track\_Within\_48\_Hours.png |
 | Tracked Summary | The total tracked time for the parent work item and all its child work items. |
 | Pace | The pace at which the task is performed. This number is calculated by dividing the number of tracked hours by estimated effort. |
 | Budget | Displays the current budget assigned to the work item.  Budgets are usually assigned to iterations or even whole releases. However, if you don't want to bill a customer for certain work items in a sprint/iteration, you can simply exclude them from one budget (e.g. "Company X Billable") and move them to a different budget instead (e.g. "Company X Non-Billable") by clicking on the "Budget" column dropdown arrow next to each work item row. |
@@ -54,13 +55,15 @@ Budgets are usually assigned to iterations or even whole releases. After you as
 
 3. At the top-right corner of the web page, click the **Budget**dropdown.
 
-![Assign_Budget_to_Iteration_Step_1.png](/cms_trial/assets/1f6b5946-37da-43c3-a1dd-9f3648ec8259.png)
+Image — asset pipeline pending  
+Assign\_Budget\_to\_Iteration\_Step\_1.png
 
 The list of budgets created on the Budgets page is displayed.
 
 4. From the dropdown list, select the budget that you want to assign to the selected iteration.
 
-![Assign_Budget_to_Iteration_Step_2.png](/cms_trial/assets/1289892a-5b86-47f1-8141-2c89a713f613.png)
+Image — asset pipeline pending  
+Assign\_Budget\_to\_Iteration\_Step\_2.png
 
 The entire iteration is assigned to that budget.
 
@@ -76,13 +79,15 @@ The budget inheritance from a parent work item to child work items overrides the
 
 1. In the left pane of the Iterations page, click the iteration name.
 
-![Assign_Budget_to_Work_Item_Step_1.png](/cms_trial/assets/c82b1799-d110-4da2-a533-8231138a6d78.png)
+Image — asset pipeline pending  
+Assign\_Budget\_to\_Work\_Item\_Step\_1.png
 
 2. Highlight the row of the specific work item you want to assign to a different budget than that of the entire iteration. When you hover over the row with your mouse, the row will be highlighted in blue.
 
 3. In the Budget column of the highlighted row, click the row corresponding to the work item.
 
-![Assign_Budget_to_Work_Item_Step_2.png](/cms_trial/assets/8321ded4-d094-4fdb-be88-39e00e5786d6.png)
+Image — asset pipeline pending  
+Assign\_Budget\_to\_Work\_Item\_Step\_2.png
 
 4. From the drop-down list, select the budget that you want to assign to the work item.
 

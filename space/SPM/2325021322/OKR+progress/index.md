@@ -26,13 +26,20 @@ The direct supporting sub-items include:
 
 A parent Strategic theme is highlighted in blue, and the three direct sub-items are highlighted in yellow. The Strategic theme’s progress is based on these three sub-items and their weight.
 
-![A strategic theme and its child OKRs highlighted.](/cms_trial/assets/bcb0ea0c-1157-41b7-a886-7c49b47200bc.png)
+Image — asset pipeline pending  
+A strategic theme and its child OKRs highlighted.
 
 ### Objective/sub-Objective
 
 A parent Objective is highlighted in blue, and the three direct sub-items are highlighted in yellow. The Objective’s progress is based on these three sub-items and their weight.
 
-![An objective and its child OKRs highlighted.](/cms_trial/assets/68c9224d-9f6c-4801-ab63-d8f785de59bf.png)Objective's progress: See example![A sumple OKR hierarchy - one objective and three key results.](/cms_trial/assets/4aeaf77f-bc2f-4341-bd9b-4f269ab93ab9.png)
+Image — asset pipeline pending  
+An objective and its child OKRs highlighted.
+
+Objective's progress: See example
+
+Image — asset pipeline pending  
+A sumple OKR hierarchy - one objective and three key results.
 
 Given:
 
@@ -49,7 +56,8 @@ Therefore:
 
 A parent Key Result is highlighted in blue, and the direct sub-item is highlighted in yellow. Here, the Key Objective’s progress is based on completed Jira work items (status: **Done**) in the linked box.
 
-![The Key Result and a linked box are highlighted.](/cms_trial/assets/edc8e4f3-51ef-46d5-8add-1981bb5fff25.png)
+Image — asset pipeline pending  
+The Key Result and a linked box are highlighted.
 
 For examples, see:
 

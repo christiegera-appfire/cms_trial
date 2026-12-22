@@ -24,7 +24,8 @@ This example demonstrates the *thumbnail* column which shows image thumbnails 
 
 ### Parameters set in the macro editor
 
-![Advanced Tables Attachment Table macro thumbnail settings](/cms_trial/assets/2ab29ed2-1c77-4a0c-9fc5-04cc7afad40f.png)
+Image — asset pipeline pending  
+Advanced Tables Attachment Table macro thumbnail settings
 
 ## Wiki markup input (Old editor)
 
@@ -34,7 +35,8 @@ This example demonstrates the *thumbnail* column which shows image thumbnails 
 
 ## Example result
 
-![Advanced Tables attachment table output with image thumbnails](/cms_trial/assets/82668587-0850-49e1-8518-f3850764fc3f.png)
+Image — asset pipeline pending  
+Advanced Tables attachment table output with image thumbnails
 
 ## Other examples
 

@@ -22,7 +22,8 @@ To access Custom Reports templates from a Dashboard Hub dashboard:
 4. (optional) Open the Report Editor to customize the report. To save it as a User template to share with others, or quickly add it to another dashboard, click **Save as Template**.
 5. Once the report is ready, click **Add**.
 
-   ![DH-Catalog-CR-templates (1).png](/cms_trial/assets/f5b0f8ef-148c-4bad-a004-01d7a9325fb9.png)
+   Image — asset pipeline pending  
+   DH-Catalog-CR-templates (1).png
 
 ## Catalog sections
 

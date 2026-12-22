@@ -12,7 +12,8 @@ If you hold the pointer over the graph series line, it indicates the average tim
 
 You can also customize the color of the line segments for both the line representing the issues with the selected priorities and the line for all the issues.
 
-![Dashboard Hub Time to first response](/cms_trial/assets/36e5af35-a427-418e-bbf5-feb932670cb5.png)
+Image — asset pipeline pending  
+Dashboard Hub Time to first response
 
 ## Configuration
 

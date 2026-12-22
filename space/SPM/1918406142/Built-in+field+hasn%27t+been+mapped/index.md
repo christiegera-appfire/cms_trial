@@ -8,15 +8,18 @@ The mapping of tasks in a particular Box is irrelevant. The check is performed j
 
 BigPicture is installed on the "nostromo2" Jira instance. The host platform mapping is:
 
-![image2021-6-14_13-17-17.png](/cms_trial/assets/ec4cbdf7-a7fe-44a2-b54a-ab09a8d043ec.png)
+Image — asset pipeline pending  
+image2021-6-14\_13-17-17.png
 
 The general mapping is on the left:
 
-![image2021-6-14_13-18-17.png](/cms_trial/assets/ba474cec-e374-4039-88ae-92aa4a2b41dd.png)
+Image — asset pipeline pending  
+image2021-6-14\_13-18-17.png
 
 To avoid the error when sorting by "End date" or "Start date," the following fields have to be mapped:
 
-![image2021-6-14_13-19-29.png](/cms_trial/assets/fffbbd3c-4c85-42b4-ba1e-66faf819aa16.png)
+Image — asset pipeline pending  
+image2021-6-14\_13-19-29.png
 
 ## Built-in fields
 

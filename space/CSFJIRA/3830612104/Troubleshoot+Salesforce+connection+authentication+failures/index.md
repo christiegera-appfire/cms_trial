@@ -12,7 +12,8 @@ Before you start, make sure you have administrator rights in Jira.
 2. Next to *Connector for Salesforce and Jira,* click **Menu** (▢) > **App settings**.
 3. Under *Connector for Salesforce and Jira*, click **Connections**.
 
-   ![Connection health](/cms_trial/assets/4161d8f5-9ac1-4aa9-b89a-9003eed59549.png)
+   Image — asset pipeline pending  
+   Connection health
 4. Under the *Status* column, review any flagged connections.
 
 - **Expired**: The connection has expired because the refresh token is no longer valid. You need to revoke access and reconnect.  

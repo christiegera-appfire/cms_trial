@@ -36,7 +36,8 @@ Figure 1, below, shows these status values at the end of the workflow: **Closed*
 8. Click **Add post function** at the top of the list of existing post functions.
 9. Select **Transition issue(s)** from the list of post functions and click **Add** at the bottom of the list.
 
-![Workflow Editor Select Transition](/cms_trial/assets/47605213-ff9a-42fe-b40b-46a696f3c1e5.png)
+Image — asset pipeline pending  
+Workflow Editor Select Transition
 
 ## 3. Configure the post function
 
@@ -76,7 +77,8 @@ The configuration above uses a combination of factors to determine which issue s
 
 Your team may use a different link type to relate Bugs. Select the link type that is appropriate to your Jira instance!
 
-![Transition Issue post function configuration screen](/cms_trial/assets/5936de9f-3ddd-4e42-8424-e698e44607a3.png)
+Image — asset pipeline pending  
+Transition Issue post function configuration screen
 
 ## 4. Add the *Copy issue fields* post function
 
@@ -121,4 +123,5 @@ Save your Workflow and publish the changes. To test that the post function is co
 
 The creation of a new Bug will now reopen closed issues (but won’t affect issues in any other status), key values from the closed issue will be copied if needed, and any team member involved in work on the closed issue will be notified of the new Bug!
 
-![Copy Issue Fields post function configuration screen](/cms_trial/assets/c2d88fff-ea1a-4429-bbe0-72953886c052.png)
+Image — asset pipeline pending  
+Copy Issue Fields post function configuration screen

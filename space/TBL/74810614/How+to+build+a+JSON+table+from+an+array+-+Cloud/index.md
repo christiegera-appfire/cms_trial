@@ -26,11 +26,16 @@ This page shows how you produce a simple table from JSON data using the [JSON Ta
 
 ## Parameters set in the macro editor
 
-![Advanced Tables JSON Table macro settings for array data](/cms_trial/assets/548f130a-dd93-4edb-ac25-2e8a0c808472.png)![Advanced Tables JSON Table macro with selected columns from array data](/cms_trial/assets/78165314-9c44-4524-a6c4-2ee9b62a4c49.png)
+Image — asset pipeline pending  
+Advanced Tables JSON Table macro settings for array data
+
+Image — asset pipeline pending  
+Advanced Tables JSON Table macro with selected columns from array data
 
 The macro looks as follows before the page is published:
 
-![Advanced Tables simple JSON table shown in edit mode](/cms_trial/assets/2bd355ad-6984-4149-8886-57e849c8cc53.png)
+Image — asset pipeline pending  
+Advanced Tables simple JSON table shown in edit mode
 
 ## Wiki markup input (Old editor)
 
@@ -46,7 +51,8 @@ autoTotal=true}
 
 ## Example result
 
-![Advanced Tables simple JSON table output in page view](/cms_trial/assets/692e1559-3432-4a37-ae11-16a16d1040b6.png)
+Image — asset pipeline pending  
+Advanced Tables simple JSON table output in page view
 
 ## Other examples
 

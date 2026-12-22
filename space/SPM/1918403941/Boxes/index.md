@@ -21,7 +21,8 @@ Many of the box and [timebox attributes](/cms_trial/space/SPM/3019800816/Timebox
 
 During the box creation process, you define the following basic box attributes:
 
-![Create box dialog.](/cms_trial/assets/aeace28c-8497-41a7-bc3c-c3ab23c60b7d.png)
+Image — asset pipeline pending  
+Create box dialog.
 
 - Type (you specify the [box type](/cms_trial/space/SPM/1918830000/Box+types/) you want to serve as the template for your new box. The availability of the box types in the dropdown depends on the new box’s location in the box hierarchy and the supported [box parent types](/cms_trial/space/SPM/1918832188/Box+type+attributes/))
 - Name (name your box to reflect the purpose or goal of the initiative, such as the project name)
@@ -35,14 +36,16 @@ Once the box is created:
 
 The box ID, name, icon, and status are displayed at all times in the [module switcher](/cms_trial/space/SPM/1918667414/Navigate+between+boxes+(box+switcher)/).
 
-![Module switcher.](/cms_trial/assets/6e67d860-29dc-429a-9f43-74ba6cf82379.png)
+Image — asset pipeline pending  
+Module switcher.
 
 On the [box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page, you can further define the following:
 
 - Lead (a leader of a project, program, portfolio, iteration, and so on. The type of leader displayed on the **General** > **Basics** page depends on the box type. On the Home/root level, you define the “Main lead”)
 - Description (optional; a summary of the box content to keep other stakeholders informed. The box description is displayed in the [Overview module](/cms_trial/space/SPM/1918502655/Overview+module/) and [columns views](/cms_trial/space/SPM/1918404907/Column+views/))
 
-![Box configuration page.](/cms_trial/assets/9d1fa2b1-a139-402e-97d8-8e0ab9fd7daa.png)
+Image — asset pipeline pending  
+Box configuration page.
 
 - [Modules](/cms_trial/space/SPM/1918503298/Define+available+modules/) (module availability depends on the box type and individual box settings)
 - [Security roles](/cms_trial/space/SPM/1918797447/Box-level+permissions/) (when you create a box based on a box type, default users and groups are added per the box type settings.
@@ -95,7 +98,8 @@ You can manually change task scheduling mode in every module and gadget that sup
 
 The task is automatically assigned to the team based on the task assignee. This option can be enabled on the **App Configuration** > [**Resources**](/cms_trial/space/SPM/1918636014/Resources+(App+configuration)/) page (toggle **Tasks assigned to an individual are auto-assigned to their team** option).
 
-![App configuration page.](/cms_trial/assets/4e797b02-ede1-4941-bef7-858664f734d3.png)
+Image — asset pipeline pending  
+App configuration page.
 
 ## Box settings that affect task views
 
@@ -126,7 +130,8 @@ Many of the box and [timebox attributes](/cms_trial/space/SPM/3019800816/Timebox
 
 During the box creation process, you define the following basic box attributes:
 
-![Create box dialog.](/cms_trial/assets/aeace28c-8497-41a7-bc3c-c3ab23c60b7d.png)
+Image — asset pipeline pending  
+Create box dialog.
 
 - **Type** (you specify the [box type](/cms_trial/space/SPM/1918830000/Box+types/) you want to serve as the template for your new box. The availability of the box types in the dropdown depends on the new box’s location in the box hierarchy and the supported [box parent types](/cms_trial/space/SPM/1918832188/Box+type+attributes/))
 - **Name** (name your box to reflect the purpose or goal of the initiative, such as the project name)
@@ -140,14 +145,16 @@ Once the box is created:
 
 The box ID, name, icon, and status are displayed at all times next to the [module switcher](/cms_trial/space/SPM/1918667414/Navigate+between+boxes+(box+switcher)/).
 
-![Box status next to the box switcher.](/cms_trial/assets/336f2848-c8a0-44f0-9e48-4089e30a53fc.png)
+Image — asset pipeline pending  
+Box status next to the box switcher.
 
 On the [box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page, you can further define the following:
 
 - **Lead** (a leader of a project, program, portfolio, iteration, and so on. The type of leader displayed on the **General** > **Basics** page depends on the box type. On the Home/root level, you define the “Main lead”)
 - **Description** (optional; a summary of the box content to keep other stakeholders informed. The box description is displayed in the [Overview module](/cms_trial/space/SPM/1918502655/Overview+module/) and [columns views](/cms_trial/space/SPM/1918404907/Column+views/))
 
-![Basic box details in the box configuration.](/cms_trial/assets/c6952cc9-8f17-4204-8161-04061dfbd4f8.png)
+Image — asset pipeline pending  
+Basic box details in the box configuration.
 
 - [**Modules**](/cms_trial/space/SPM/1918503298/Define+available+modules/) (module availability depends on the box type and individual box settings)
 - [**Security roles**](/cms_trial/space/SPM/1918797447/Box-level+permissions/) (when you create a box based on a box type, default users and groups are added per the box type settings.
@@ -200,7 +207,8 @@ You can manually change the task scheduling mode in every module and gadget that
 
 The task is [automatically assigned to the team](/cms_trial/space/SPM/1918408224/Automatic+assignment/) based on the task assignee. This option can be enabled on the **App Configuration** > [**Resources**](/cms_trial/space/SPM/1918636014/Resources+(App+configuration)/) page (under the **Tasks assigned to an individual are auto-assigned to their team** toggle).
 
-![Resource configuration in the App configuration.](/cms_trial/assets/4e797b02-ede1-4941-bef7-858664f734d3.png)
+Image — asset pipeline pending  
+Resource configuration in the App configuration.
 
 ## Box settings that affect task views
 

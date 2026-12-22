@@ -44,7 +44,8 @@ In this scenario, we use the **Case** object. We will associate the **Case** obj
 2. Click **New** to add a new Record Type: **Legal Case**.  
    Apply a proper page layout to the record type you created.
 
-   ![Case object with Legal Case record type selected in Salesforce.](/cms_trial/assets/33702311-ff6c-4133-b08a-7f64dd3aec70.png)
+   Image — asset pipeline pending  
+   Case object with Legal Case record type selected in Salesforce.
 3. Go to **Fields & Relationships** and create custom Case fields in Salesforce:
 
    - **Contract Type** (*Picklist* field)
@@ -53,7 +54,8 @@ In this scenario, we use the **Case** object. We will associate the **Case** obj
 
 Now you can create a Case object as **Legal Case** with new custom fields visible.
 
-![New Case Legal Case form with custom fields in Salesforce.](/cms_trial/assets/ff1c8710-870b-4a10-a8ea-9247b45bc74f.png)
+Image — asset pipeline pending  
+New Case Legal Case form with custom fields in Salesforce.
 
 ### 2. Set up Jira
 
@@ -82,7 +84,8 @@ Create custom fields in Jira that correspond to the custom fields you've already
    - Jira **Contract Due Date**  field with the **Contract Due Date**  field
    - (Optional) **Pending for Legal?** field with the **Pending for Legal?** field
 
-     ![ Entity Mapping](/cms_trial/assets/52c34e71-d561-4e81-bdad-633f8c711070.png)
+     Image — asset pipeline pending  
+      Entity Mapping
 
 ### Associate Jira task with Salesforce records
 
@@ -105,13 +108,15 @@ Create custom fields in Jira that correspond to the custom fields you've already
    3. Check the **Allow all statuses to transition to this one** for every created status.
 2. Click the *transition* arrowto the **Waiting for Legal**status and click **Post Functions**.
 
-   ![Jira workflow diagram showing transition to Waiting for Legal status and post functions.](/cms_trial/assets/57f33da0-b5ef-45f0-9a36-00fdd7ef84f1.png)
+   Image — asset pipeline pending  
+   Jira workflow diagram showing transition to Waiting for Legal status and post functions.
 3. Add the following post functions:
 
    1. The **Update Issue Custom Field** post function that automatically updates the **Pending for Legal?**field to **Yes** whenever this transition is made.
    2. The **Push to Salesforce** postfunction automatically pushes the mapped fields to Salesforce.
 
-      ![Waiting for Legal workflow transition with Push to Salesforce post function in Jira.](/cms_trial/assets/8af5b7ce-7a75-493f-a39d-d6d42509ff08.png)
+      Image — asset pipeline pending  
+      Waiting for Legal workflow transition with Push to Salesforce post function in Jira.
 
 ### 5. Automation for Jira
 
@@ -121,7 +126,8 @@ We need to add an automation to enable the ability to transition the issue in Ji
 2. Click **Create Rule** > **Create from scratch**.
 3. Select the **Field value changed** trigger and search for **Pending for Legal?**field and click **Next**.
 
-   ![Jira automation trigger using Field value changed for Pending for Legal field.](/cms_trial/assets/2da8cdbd-8205-465a-90e9-5b38560ec055.png)
+   Image — asset pipeline pending  
+   Jira automation trigger using Field value changed for Pending for Legal field.
 4. Select **If: Add a condition**.
 5. Select **User condition** and set:
 
@@ -129,12 +135,15 @@ We need to add an automation to enable the ability to transition the issue in Ji
    - **Is**for the *Check to perform* field
    - **Connector** **for** **Salesforce & Jira** for the *Criteria*field
 
-     ![Jira automation criteria with Connector for Salesforce and Jira user condition.](/cms_trial/assets/14b7d8ed-b8c5-4d88-ba44-2bde1ba2f9bd.png)
+     Image — asset pipeline pending  
+     Jira automation criteria with Connector for Salesforce and Jira user condition.
 6. Click **Then: add an action**.
 7. Select the **Transition work item**.
 
-   ![Jira automation action Transition work item selected in Connector configuration.](/cms_trial/assets/6d464457-286e-4680-b821-8d050b376b3b.png)
+   Image — asset pipeline pending  
+   Jira automation action Transition work item selected in Connector configuration.
 8. Choose **Waiting for Jira Team**for the *Destination Status and c*lick **Next**.
 
-   ![Automation destination status set to Waiting for Jira Team in Connector for Salesforce and Jira.](/cms_trial/assets/69c70654-ca65-432a-bc59-56731ca74a83.png)
+   Image — asset pipeline pending  
+   Automation destination status set to Waiting for Jira Team in Connector for Salesforce and Jira.
 9. Click **Turn on rule**.

@@ -14,7 +14,8 @@ With the **Saved Views** feature, users can quickly switch between views with a 
 |  | - Color |
 |  | - Labels |
 
-![Foxly saved views selector showing available views for the priority table and matrix](/cms_trial/assets/a6bea3e8-3eff-4543-b634-8888b1b5569b.png)
+Image — asset pipeline pending  
+Foxly saved views selector showing available views for the priority table and matrix
 
 ## Create saved views
 
@@ -32,7 +33,11 @@ Saved views can be easily shared with colleagues by sharing the parameterized UR
 
 Saved views are stored per project.
 
-![Foxly saved views dropdown with the create view option](/cms_trial/assets/659c6b1a-cc4d-47e4-906b-2ef3fdbc3f6e.png)![Foxly create view dialog with name field and configuration options](/cms_trial/assets/d2f1e34e-429a-4285-b6fe-9679e264f35a.png)
+Image — asset pipeline pending  
+Foxly saved views dropdown with the create view option
+
+Image — asset pipeline pending  
+Foxly create view dialog with name field and configuration options
 
 ### Default view
 
@@ -40,4 +45,5 @@ The **Default View** enhances the **Saved Views** feature by ensuring consistenc
 
 We strongly recommend setting a Default View for every project using Foxly to provide a standardized experience for all team members.
 
-![Foxly saved views menu with option to set a view as default](/cms_trial/assets/7a4b6efd-3a7a-4bc3-8cd0-ddf273fef8c5.png)
+Image — asset pipeline pending  
+Foxly saved views menu with option to set a view as default

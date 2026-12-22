@@ -12,7 +12,8 @@ This release note covers JSU Cloud version `7.0.0`.
 
 ## Team-managed spaces support!
 
-![image-20260402-130712.png](/cms_trial/assets/f395368a-de92-489b-84f8-bea5a97326ad.png)
+Image — asset pipeline pending  
+image-20260402-130712.png
 
 **JSU** now supports Team-managed spaces! Space managers can now create JSU automations - including post functions, conditions, and validators - without the assistance of a Jira administrator. All features of JSU are available in team-managed spaces, and the process for adding an automation is no different from that of working with Company-managed projects.
 

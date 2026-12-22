@@ -32,7 +32,8 @@ The rule builder is the same whether you use the old workflow editor or the new 
 7. To add an optional note to help with workflow rule management, click the **Add note** icon next to the branch header on the left side of the rule builder.
 8. Click **Add** at the bottom of the page to save the rule. With this validator, the user must assign the work item to complete the transition.
 
-   ![Screenshot of a validator setup in the JSU rule builder.](/cms_trial/assets/56d6d3eb-9545-41e3-b1e2-e107e1658466.png)
+   Image — asset pipeline pending  
+   Screenshot of a validator setup in the JSU rule builder.
 
 ### Validator expressions
 
@@ -42,7 +43,8 @@ By default, validators and conditions are set to `IS`. For a single validator, y
 
 Atlassian considers some validators expensive when they require large amounts of data to be checked. For example, User in group might involve checking against thousands of users and multiple groups. The additional resource needed for these checks can slow down the system. Atlassian limits expensive operations to 10 per rule. Expensive operations are indicated in the app with a brain icon.
 
-![User in group validator with the Expensive operation icon shown.](/cms_trial/assets/85b6bd65-a911-4100-af0b-de8f4861fff5.png)
+Image — asset pipeline pending  
+User in group validator with the Expensive operation icon shown.
 
 Refer to Atlassian’s [developer documentation](https://developer.atlassian.com/cloud/jira/software/jira-expressions/#restrictions) to learn more about how they identify expensive operations.
 
@@ -57,13 +59,15 @@ Watch the overview video for a quick example, or read the sections below to lear
 You can add multiple validators under a single IF block using different expressions. For example, you can create a validator that checks if a user is in a selected group and then another to check that the parent work item is a particular status using the `AND` expression.  
 JSU checks both validators before moving to the next check. In the example below, the user must be in the Approvers group, and the Parent work item (issue) must be in the approved status for the check to pass.
 
-![JSU rule using multiple validators.](/cms_trial/assets/3ca5f58d-2635-4bd1-9685-1410c4e52e0f.png)
+Image — asset pipeline pending  
+JSU rule using multiple validators.
 
 ### Add duplicate validators
 
 If you want to add multiple validators of the same type, you can duplicate a validator and then update the configuration. The duplicate is added under the original validator. To create a duplicate, click the **Duplicate** icon in the validator configuration panel.
 
-![Screenshot of the highlighted duplicate icon in validators rule builder.](/cms_trial/assets/d6b6c74c-983c-40ab-8cad-e3c383a97794.png)
+Image — asset pipeline pending  
+Screenshot of the highlighted duplicate icon in validators rule builder.
 
 ### THEN IF and ELSE blocks
 
@@ -71,5 +75,6 @@ If the check doesn’t pass, JSU blocks the transition and displays an error mes
 
 - **THEN IF blocks**: Validators added to a THEN IF block are checked only when the previous check passes. To add a THEN IF block, click the plus icon (**+**) next to the IF header, then select **Add nested IF block**.
 
-  ![JSU-CV-nested-IF.png](/cms_trial/assets/b3964744-f1bc-4072-8c7a-69ae9c74b59d.png)
+  Image — asset pipeline pending  
+  JSU-CV-nested-IF.png
 - **ELSE** **branches**: Else branches are checked when the previous check fails. To add an ELSE branch, click the plus icon (**+**) next to the ELSE header, then select **Add nested IF block**.

@@ -10,7 +10,8 @@ Custom fields can now be scheduled to (re)calculate on demand! For scenarios whe
 
 Custom fields can now be enabled or disabled from the [My Custom Fields](/cms_trial/space/JMCFC/465471321/My+Custom+Fields/) page. Disabling a custom field will not remove it from issue screens, but the field will not recalculate, including any scheduled calculations in the future.
 
-![Jira Misc Custom Fields (JMCF) Cloud schedule calculation button](/cms_trial/assets/9c2de278-2d8b-40e7-8077-8ab5845d3810.png)
+Image — asset pipeline pending  
+Jira Misc Custom Fields (JMCF) Cloud schedule calculation button
 
 ## Documentation Changes
 

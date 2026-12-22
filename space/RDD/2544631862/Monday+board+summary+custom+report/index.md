@@ -30,16 +30,19 @@ To connect monday.com data with relevant data in your Jira instance, you need to
 2. Click **Add Gadget**.
 3. Select **Custom Reports** in the left sidebar, then select the **Monday board summary** gadget from the available reports.
 
-   ![Dashboard Hub Dashboard Hub Monday Board summary CR](/cms_trial/assets/85fa5d5a-87c8-4a43-90d4-af82242c35f3.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Dashboard Hub Monday Board summary CR
 4. On the gadget configuration page, the name is added by default.
 5. Under **Datasources**, select the monday.com API datasource you created earlier.
 6. Under **Variables**, enter the monday.com board ID for the data you want to display. A preview of the report appears similar to the following:
 
-   ![Dashboard Hub Dashboard Hub Monday Board summary CR example](/cms_trial/assets/7676d826-9883-4494-a6b3-61f821d5f5c8.png)
+   Image — asset pipeline pending  
+   Dashboard Hub Dashboard Hub Monday Board summary CR example
 7. (optional)To customize the report, click **Open Editor**.
 
    1. In the *Report Descriptor Editor*, make the required changes to the JSON file. You can customize any parameter to suit your needs, for example, use conditional nodes for different content types, or retrieve icons and colours from your monday.com boards. You can preview the changes in the editor. See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) to learn more about modifying report JSON files.
 
-      ![Dashboard Hub Monday board summary custom report Dashboard Hub Monday board summary editor](/cms_trial/assets/ae65fc9a-c2b6-43af-be87-48ec459e7edd.png)
+      Image — asset pipeline pending  
+      Dashboard Hub Monday board summary custom report Dashboard Hub Monday board summary editor
 8. (optional) To save the customized report as a template to reuse at any time, click **Save as Template**. Provide a title for the template, then click **Save Template**.
 9. When the report is ready to use, click **Add**.

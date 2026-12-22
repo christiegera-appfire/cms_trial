@@ -21,7 +21,8 @@ It is important to remember that **mail templates are resolved in line to this s
 
 Suppose you are asking for template named **template.tpl**and the language may be English, French or Romanian. To internationalize that mail message, you need to create a folder structure having sub-directories named either with **languageCode\_countryCode** or simply **languageCode**, where **languageCode** and **countryCode** are 2-letters ISO standards:
 
-![Power Scripts for Jira Cloud email template editor interface](/cms_trial/assets/0c5b2684-3ac9-4108-9b2e-2640bc213eeb.png)
+Image — asset pipeline pending  
+Power Scripts for Jira Cloud email template editor interface
 
 The resolution of the template 'template.tpl' for an English speaker coming from Great Britain will be picked up from **MAIL\_TEMPLATES\_BASE**/en\_GB/template.tpl, where MAIL\_TEMPLATES\_BASE is, in our case, KEPLER\_HOME/templates directory.
 

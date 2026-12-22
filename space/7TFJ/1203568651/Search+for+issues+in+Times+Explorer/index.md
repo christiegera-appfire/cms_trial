@@ -1,6 +1,7 @@
 # Search for issues in Times Explorer
 
-![TryItButton (2).png](/cms_trial/assets/952bd243-427c-41d6-ab5a-475442b51a32.png)
+Image — asset pipeline pending  
+TryItButton (2).png
 
 The *Times Explorer* lets you quickly search for worklog items.
 
@@ -30,8 +31,10 @@ Use the following steps to search for worklog items in the *Times Explorer*:
 
 Note that you can also focus your search on a specific date range using the date dropdown.
 
-![The pre-defined date drop-down menu.](/cms_trial/assets/23574d65-f517-4466-a58c-55d8e2a270a8.png)
+Image — asset pipeline pending  
+The pre-defined date drop-down menu.
 
 Or, you can select a specific date range by clicking the calendar and choosing a start and end date.
 
-![Select a date range in the Times Explorer](/cms_trial/assets/7b9ce3bb-48bf-4f00-b0a5-3a3ddb4af59b.png)
+Image — asset pipeline pending  
+Select a date range in the Times Explorer

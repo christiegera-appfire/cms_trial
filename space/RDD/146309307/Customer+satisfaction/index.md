@@ -8,7 +8,8 @@ This gadget is **multi-project**, so you can report across your whole portfolio 
 
 This gadget displays the customer satisfaction average rating in a period of time, together with the last customer satisfaction rating. It also displays a comparison with the previous period of time, to quickly evaluate if the team is doing better or needs improvement.
 
-![Dashboard Hub Customer satisfaction](/cms_trial/assets/21eb187b-70ec-49ee-a3e7-41f496becafb.png)
+Image — asset pipeline pending  
+Dashboard Hub Customer satisfaction
 
 ## Configuration
 

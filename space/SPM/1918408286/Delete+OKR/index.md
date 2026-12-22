@@ -29,21 +29,25 @@ You can delete an OKR on the following pages:
 
       1. Click **More actions** (**…**) next to the OKR.
 
-         ![Context menu on the okr overview page.](/cms_trial/assets/bebee14e-668e-4275-9485-365ba293c2e2.png)
+         Image — asset pipeline pending  
+         Context menu on the okr overview page.
    2. *OKR Details* page:
 
       1. Click **More actions** (**…**) in the top-right corner.
 
-         ![Context menu on the okr details page.](/cms_trial/assets/914f1545-68b4-4dc8-a045-9234f37b2c32.png)
+         Image — asset pipeline pending  
+         Context menu on the okr details page.
    3. OKR Details side panel:
 
       1. Click **More actions** (**…**).
 
-         ![Context menu on the OKR details side panel.](/cms_trial/assets/3885e758-0062-47f9-8f6b-962c965fbaf3.png)
+         Image — asset pipeline pending  
+         Context menu on the OKR details side panel.
    4. *Tree view* page:
 
       1. Click **More actions** (…) on the OKR you want to delete.
 
-         ![Context menu on the tree view page.](/cms_trial/assets/de1260a7-4559-49c7-8166-3a21e4b3478b.png)
+         Image — asset pipeline pending  
+         Context menu on the tree view page.
 2. Select **Delete**.
 3. Click **Delete** to confirm deletion.

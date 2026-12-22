@@ -2,7 +2,8 @@
 
 The Milestones & Markers report provides a high-level timeline of your portfolio, consolidating critical milestones and key project markers into a single, scannable dashboard. By highlighting major deadlines and phase transitions across your entire roadmap, it gives stakeholders and leadership immediate visibility into upcoming deliverables and overall schedule health.
 
-![milestones-markets.png](/cms_trial/assets/0093dda6-d7df-49a1-8ece-70a4b29e00f7.png)
+Image — asset pipeline pending  
+milestones-markets.png
 
 You can create a Milestones & Markers report in a Portfolio box to track multiple projects. Or create it in the main project box to track a single project.
 
@@ -22,18 +23,24 @@ The report does not show:
 | --- | --- |
 | Name | Name of the element |
 | End date | Current end date of the element |
-| Baseline | Deviation from the baseline:   - If a baseline hasn't been created, the field remains empty - If a baseline exists, the app calculates the difference (number of days) between the baseline end date and the current end date Dates highlighted in Milestones panel   - 0d → task on schedule (baseline date = end date) Green milestone   - -Xd → task behind schedule (baseline date < end date) Red milestone   - +Xd → task ahead of schedule (baseline date > end date) Purple milestone |
+| Baseline | Deviation from the baseline:   - If a baseline hasn't been created, the field remains empty - If a baseline exists, the app calculates the difference (number of days) between the baseline end date and the current end date  Image — asset pipeline pending Dates highlighted in Milestones panel    - 0d → task on schedule (baseline date = end date)  Image — asset pipeline pending Green milestone   - -Xd → task behind schedule (baseline date < end date)  Image — asset pipeline pending Red milestone   - +Xd → task ahead of schedule (baseline date > end date)  Image — asset pipeline pending Purple milestone |
 | Source | box the item was created in. |
 
 - The Today marker is always visible.
 
-  ![Today milestone](/cms_trial/assets/b1412fcb-d542-4095-99ad-168bbcd8c0ee.png)
+  Image — asset pipeline pending  
+  Today milestone
 - The milestone color corresponds to their setup in the Gantt module.
 
-  ![marker-first-row.png](/cms_trial/assets/bbde3f51-881e-49f6-8bfc-72d7c3e1f628.png)![Markers, Stage II](/cms_trial/assets/b07b1bb0-aac7-4dcc-8f1c-39e3ecdc135c.png)
+  Image — asset pipeline pending  
+  marker-first-row.png
+
+  Image — asset pipeline pending  
+  Markers, Stage II
 - color of markers corresponds to their setup
 
-  ![progress-check-a.png](/cms_trial/assets/0508b8ea-dec4-46d7-b6ef-d42d19d7f443.png)
+  Image — asset pipeline pending  
+  progress-check-a.png
 
 ### Markers
 
@@ -44,11 +51,16 @@ Inheritance from upper levels:
 
 In the Source column, you can see what box a marker is from. Markers from upper-level boxes are included in the report.
 
-![Supplementary Program](/cms_trial/assets/3dfebbe4-c5ca-477a-9e64-ef01a6cb740f.png)![supplementary-program-ii.png](/cms_trial/assets/7d18d09a-d91e-4e2c-9158-59a89762fa2e.png)
+Image — asset pipeline pending  
+Supplementary Program
+
+Image — asset pipeline pending  
+supplementary-program-ii.png
 
 Markers from lower-level boxes are not included.
 
-![markers-from-lower-level.png](/cms_trial/assets/4ecd88ac-af54-4ce6-a9bb-2141db0cf79b.png)
+Image — asset pipeline pending  
+markers-from-lower-level.png
 
 ### Milestones
 
@@ -59,11 +71,16 @@ Inheritance from lower levels:
 
 In the Source column, you can see what box a milestone is from. Milestones from lower-level boxes are included in the report.
 
-![Comparing views of milestones](/cms_trial/assets/dc368c77-dd3c-4dd5-a0a2-a792cba9c23e.png)![program-a-cross.png](/cms_trial/assets/52826384-9eb8-44bc-86fe-f4a4f649d0fc.png)
+Image — asset pipeline pending  
+Comparing views of milestones
+
+Image — asset pipeline pending  
+program-a-cross.png
 
 Milestones from upper levels are not included.
 
-![milestones-from-upper-level.png](/cms_trial/assets/6ebb8d44-cfc2-491e-b9ce-70984582fbd6.png)
+Image — asset pipeline pending  
+milestones-from-upper-level.png
 
 ## Report configuration
 
@@ -71,7 +88,8 @@ Report configuration/ edit/ delete information can be found on [Report configura
 
 ### Available fields
 
-![Milestones and Markers window, Show milestones and markers option](/cms_trial/assets/bca1a831-64bf-4404-acc1-0c0ae3552821.png)
+Image — asset pipeline pending  
+Milestones and Markers window, Show milestones and markers option
 
 | **Element** | **Description** |
 | --- | --- |

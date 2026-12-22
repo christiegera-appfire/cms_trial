@@ -17,22 +17,26 @@ Make sure you have:
 1. In Salesforce, in the upper right corner, click the gear icon (▢) and select **Setup**.
 2. In the **Quick Find** box, type `Remote Site Settings`.
 
-   ![Remote Site Settings](/cms_trial/assets/5e2fb0e9-476e-46b6-aeed-eb14a75e2725.png)
+   Image — asset pipeline pending  
+   Remote Site Settings
 3. From the results, click **Remote Site Settings**.
 4. Click **New Remote Site** on the *All Remote Sites* screen.
 
-   ![All Remote Sites screen with New Remote Site button for Connector for Salesforce and Jira (Cloud)](/cms_trial/assets/0dc6a000-c5da-466c-9bce-eed676fa5b22.png)
+   Image — asset pipeline pending  
+   All Remote Sites screen with New Remote Site button for Connector for Salesforce and Jira (Cloud)
 5. On the **Remote Site Edit** screen, enter the following details:  
    To ensure connectivity regardless of your data residency location, we recommend adding two remote sites for Jira Cloud:
 
    - **Remote Site Name:** `Global`  
      **Remote Site URL:** `https://sfjc.integration.appfire.app` (Global)
 
-     ![Remote Site configuration entry for Global URL https - - - sfjc.integration.appfire.app](/cms_trial/assets/0ec5ce0e-7d90-4a32-a90e-0a7210694466.png)
+     Image — asset pipeline pending  
+     Remote Site configuration entry for Global URL https - - - sfjc.integration.appfire.app
    - **Remote Site Name:** `Europe`  
      **Remote Site URL:**  `https://eu-sfjc.integration.appfire.app` (Europe location)
 
-     ![Remote Site configuration entry for Europe URL https - - - eu-sfjc.integration.appfire.app](/cms_trial/assets/86448596-1542-4351-a8db-1ca2da23db6b.png)
+     Image — asset pipeline pending  
+     Remote Site configuration entry for Europe URL https - - - eu-sfjc.integration.appfire.app
 
 1. Click **Save**
 

@@ -10,7 +10,8 @@ When an alert matches the defined conditions in an incident rule, an incident is
 
 This gadget displays the last three incidents, the creation date, the tags and actions, the priority, status, and the responder teams involved in the incidents.
 
-![Dashboard Hub Last incidents](/cms_trial/assets/ce0d2a73-2cdc-4ddb-a1d9-1bf65f737486.png)
+Image — asset pipeline pending  
+Dashboard Hub Last incidents
 
 ## Configuration
 

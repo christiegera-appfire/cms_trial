@@ -22,16 +22,19 @@ For example, if there is a "SAFe ART (Smart house App)" Box nested under the roo
 
 - All Boxes under "SAFe ART (Smart house App)" will inherit the roles from it - including Iterations and Program Increments (a user who is an Editor in the "SAFe ART (Smart house App)" will also be an Editor in Program Increments and Iterations)
 
-  ![Overview module, box with sub-boxes](/cms_trial/assets/510dc311-147d-45a7-92a1-024036f63c0c.png)
+  Image — asset pipeline pending  
+  Overview module, box with sub-boxes
 - All roles set up for the Home (root) Box will be inherited by the "SAFe ART (Smart house App)" and its sub-Boxes
 
-  ![Overview module, Home box](/cms_trial/assets/45887725-39e3-4f1e-af79-6151e72eb0a8.png)
+  Image — asset pipeline pending  
+  Overview module, Home box
 
 You can't make a Box private to prevent users from upper-level Boxes from having access.
 
 Inherited roles are not listed in Box Configuration > Security. Only roles assigned to the Box are listed. An Admin can manually add users if the Inheritance mode allows it. Additionally, users are granted roles based on Box Type settings when a new Box is created.
 
-![Settings, Security section](/cms_trial/assets/ea1c70b3-9de4-49f8-8836-82f48e547a4b.png)
+Image — asset pipeline pending  
+Settings, Security section
 
 ## Box Lead
 
@@ -41,4 +44,5 @@ A Box Lead assignment enables a "My focus" filter in the application's overview.
 
 When you click “My focus,” only the Boxes in which you are the “Box Lead” will be listed. Boxes in which you are an admin/viewer/editor/sub-Box creator will not be displayed:
 
-![Overview module, My focus section](/cms_trial/assets/db088c2a-fde4-46ba-b5de-a8048d0d9cc1.png)
+Image — asset pipeline pending  
+Overview module, My focus section

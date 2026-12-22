@@ -6,7 +6,8 @@ A post function that runs an Action (a sequence of one or more JMWE post functio
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. This message is only displayed if the current user is a Jira administrator.
 
-![Shared Action post function configuration screen](/cms_trial/assets/e0923833-0441-4552-a8d9-6d9ce02c732b.png)
+Image — asset pipeline pending  
+Shared Action post function configuration screen
 
 ## Issue(s) to operate on
 

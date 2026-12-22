@@ -20,7 +20,8 @@ We’ll keep the data you share with Appfire for **30 days**. However, you can *
 
 The image below shows you where to find the help and support options for a deployment.
 
-![ShareDeploymnetDataButton.png](/cms_trial/assets/30e4c205-4ddd-4b41-b237-d318b5fabd07.png)
+Image — asset pipeline pending  
+ShareDeploymnetDataButton.png
 
 ### What data you can share for your cloud-to-cloud deployments
 
@@ -33,13 +34,15 @@ You can share the following deployment data with Appfire’s support team:
 - **Destination configuration**  
   This option includes destination projects, configuration elements, and users affected by the source configuration being deployed.
 
-  ![ShareDeploymentDataSteps.png](/cms_trial/assets/42288b8f-05b1-43ed-8d9c-2bcd4ca4a957.png)
+  Image — asset pipeline pending  
+  ShareDeploymentDataSteps.png
 
 ### Last change time
 
 CMJ Cloud remembers and shows when you’ve shared data or changed your sharing preferences. Each time you click **Confirm** in the *Share info with the support team* window, the**Last change**time is updated.
 
-![ShareDeploymentDataTime.png](/cms_trial/assets/9ae1072d-e8ec-4bcd-985b-6563d790b037.png)
+Image — asset pipeline pending  
+ShareDeploymentDataTime.png
 
 ## Step-by-step guides for sharing deployment data
 

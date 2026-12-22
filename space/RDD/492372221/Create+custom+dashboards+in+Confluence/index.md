@@ -2,7 +2,8 @@
 
 Dashboard Hub provides pre-defined templates, 12+ product integrations, and over 60 powerful metrics that can be combined to visualize advanced data and create insightful, easy-to-share reports.
 
-![Dashboard Hub custom Confluence dashboard with multiple gadgets and chart visualizations](/cms_trial/assets/770a6cba-5cd3-4c82-bbc3-4be755c23c44.png)
+Image — asset pipeline pending  
+Dashboard Hub custom Confluence dashboard with multiple gadgets and chart visualizations
 
 ## Benefits of powerful Confluence dashboards
 

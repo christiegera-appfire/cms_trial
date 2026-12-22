@@ -55,7 +55,8 @@ You are viewing the documentation for **Jira Cloud**.
 | On This Page |
 | --- |
 
-![Status Entered by User Screen](/cms_trial/assets/37a19678-a092-4286-af28-9a3c1f91ec60.png)
+Image — asset pipeline pending  
+Status Entered by User Screen
 
 ## Edit a custom field
 

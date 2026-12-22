@@ -8,7 +8,8 @@ This is possible with the **Bulk transformations** option, a code-centered alter
 
 We're also giving you the option to download the current configuration mapping built by the analysis process with the **Download map** button within the **Bulk transformations** option. Keep in mind that the current mapping is always the latest mapping, and it will include any previous transformations you applied to the configuration.
 
-![BulkTransformationsButton.png](/cms_trial/assets/51213824-4d95-4c8e-b7ad-5380adec8df5.png)
+Image — asset pipeline pending  
+BulkTransformationsButton.png
 
 **What is mapping or configuration mapping?**
 
@@ -37,14 +38,16 @@ You can take this file and make changes to it or construct your own mapping file
 3. A new window will pop up where you can click the **Download map** button.  
    ℹ️ You will get a JSON file with the default mapping for all projects, configuration elements, and users in the deployment scope.
 
-   ![DownloadMapButton.png](/cms_trial/assets/a2e1d823-7704-4f55-b05f-8ce89a3d190c.png)
+   Image — asset pipeline pending  
+   DownloadMapButton.png
 4. Modify the JSON file to correct problems or change the deployment option of an element. [Check the guidelines about customizing the configuration mapping](/cms_trial/space/CMJC/759988316/Guidelines+to+customize+the+configuration+mapping/).
 5. Click **Bulk transformations** againto get the option to upload the JSON file with the changes.
 6. Either drag and drop the modified JSON file or use the **Click here to browse** button to upload it manually.
 7. Review the number of changed elements in the dialog. If there are no elements with problems reported, click **Confirm** to apply the transformations from the file.  
    The video below shows how to upload and apply custom configuration mapping.
 
-   ![UploadingJSON.mp4](/cms_trial/assets/a3d1291a-d201-4e28-bc11-124425064c6f.mp4)
+   Image — asset pipeline pending  
+   UploadingJSON.mp4
 8. Once you're done with the transformations, click **Deploy** to move on with the deployment.
 
 After you click **Confirm** on the *Bulk transformations* window, CMJ Cloud performs a new analysis of the deployed configuration and applies the transformations from the file.

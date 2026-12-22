@@ -4,7 +4,8 @@
 
 When trying to authorize the connection after logging into Salesforce, rather than continuing to the configuration wizard, a message stating *Salesforce security settings blocked the connection* displays.
 
-![Salesforce security error message stating Salesforce security settings blocked the connection.](/cms_trial/assets/089b38c9-462d-4fe3-a017-9a6ca078e373.png)
+Image — asset pipeline pending  
+Salesforce security error message stating Salesforce security settings blocked the connection.
 
 The message also provides links to this document page and to the *Support* portal.
 

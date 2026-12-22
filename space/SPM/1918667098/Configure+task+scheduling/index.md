@@ -23,8 +23,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Scheduling**. Scheduling mode on the box type configuration page. | For a box type (all boxes of a given type), you can configure:   - Default box scheduling mode |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Scheduling**. Scheduling mode on the box type configuration page. | For a particular box, you can configure:   - Box scheduling mode |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Scheduling**.  Image — asset pipeline pending Scheduling mode on the box type configuration page. | For a box type (all boxes of a given type), you can configure:   - Default box scheduling mode |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Scheduling**.  Image — asset pipeline pending Scheduling mode on the box type configuration page. | For a particular box, you can configure:   - Box scheduling mode |
 
 ## Default scheduling mode
 
@@ -79,8 +79,8 @@ The table presents what you can configure at the box type and box levels.
 
 | **Area** | **Security and access** | **What can be configured** |
 | --- | --- | --- |
-| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Scheduling**. Screenshot of the Scheduling page in the box type configuration. | For a box type (all boxes of a given type), you can configure:   - Default task scheduling mode |
-| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Scheduling**. Screenshot of the Scheduling page in the box configuration. | For a particular box, you can configure:   - Task scheduling mode |
+| Box type configuration | Only a user with the App admin security role can access and manage the box type configuration.  Go to the **App Administration** > **Box type** > **choose the box type you want to edit** > **Tasks** > **Scheduling**.  Image — asset pipeline pending Screenshot of the Scheduling page in the box type configuration. | For a box type (all boxes of a given type), you can configure:   - Default task scheduling mode |
+| Box configuration | Only a user with a minimum box admin security role can access and manage the box configuration.  Go to **box configuration** > **Tasks** > **Scheduling**.  Image — asset pipeline pending Screenshot of the Scheduling page in the box configuration. | For a particular box, you can configure:   - Task scheduling mode |
 
 ## Default scheduling mode
 

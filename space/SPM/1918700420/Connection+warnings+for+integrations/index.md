@@ -14,7 +14,8 @@ Also, all integrations connected to BigPicture are set as Not operational after 
 
 You can turn on an inactive instance by sliding the switch to the Active position.
 
-![image2021-12-2_17-29-36.png](/cms_trial/assets/e7e86c2a-0181-4b01-a62f-e088f5bfefc8.png)
+Image — asset pipeline pending  
+image2021-12-2\_17-29-36.png
 
 ---
 
@@ -160,7 +161,8 @@ For Jira Cloud, the webhook validation mechanism cannot register the webhooks by
 
 After creating the webhook, you should see the following information:
 
-![image2021-7-20_14-40-41.png](/cms_trial/assets/d68e093b-6558-40f2-8d8a-eb440a0bf344.png)
+Image — asset pipeline pending  
+image2021-7-20\_14-40-41.png
 
 ---
 

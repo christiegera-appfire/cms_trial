@@ -2,7 +2,8 @@
 
 ## Adding extensions
 
-![Copy post function to Shared action button](/cms_trial/assets/49140cd6-75fa-430b-ae6d-a8f8e52523f4.png)
+Image — asset pipeline pending  
+Copy post function to Shared action button
 
 There are three ways to create an extension (a [Post function](/cms_trial/space/JMWEC/465242045/Post+functions/), [Condition](/cms_trial/space/JMWEC/465473735/Conditions/), or [Validator](/cms_trial/space/JMWEC/465474068/Validators/)):
 

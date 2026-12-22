@@ -18,13 +18,16 @@ To add the Document Metadata Set macro,
 
 1. On a draft page, type `/document metadata set`.
 
-   ![Document Metadata Set macro.](/cms_trial/assets/54178248-ee61-4989-97f8-314d7eed18d5.png)
+   Image — asset pipeline pending  
+   Document Metadata Set macro.
 2. Choose the **Document Metadata Set** macro. Click the macro to edit and add the **Metadata Name** and **Metadata Value.**
 
-![Insert Set Metadata showing the Metadata Name and Metadata Vaule fields.](/cms_trial/assets/6ad22e27-7921-4a1a-96bf-07f379b1c665.png)
+Image — asset pipeline pending  
+Insert Set Metadata showing the Metadata Name and Metadata Vaule fields.
 
 1. Click **Insert.**
 
-![Document Metadata Set Metadata Value field.](/cms_trial/assets/ca2ccf99-3dd4-4132-9b80-65c16bf8b32c.png)
+Image — asset pipeline pending  
+Document Metadata Set Metadata Value field.
 
 1. **Publish** or **update** the page to retrieve and render the metadata value on the page.

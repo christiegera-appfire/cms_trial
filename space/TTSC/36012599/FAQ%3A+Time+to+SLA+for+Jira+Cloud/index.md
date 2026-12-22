@@ -50,7 +50,8 @@ Answer:
 
 It is! Check out the Cloud Fortified criteria Time to SLA meets below:
 
-![Time to SLA FAQ page showing Jira SLA panel example](/cms_trial/assets/215fd2ef-f5bc-4ec2-b9f5-76bee03611c1.png)
+Image — asset pipeline pending  
+Time to SLA FAQ page showing Jira SLA panel example
 
 ### **What is your privacy policy?**
 
@@ -143,7 +144,8 @@ Answer:
 
 This happens when Time to SLA for Jira Data Center is running on a version earlier than 11.5.0. From version 11.5.0, Time to SLA uses Forge-based migration support. Versions below this do not register with the Jira Cloud Migration Assistant (JCMA), so the app cannot receive migration notifications and does not appear as migratable.
 
-![Time to SLA FAQ page showing related SLA status message](/cms_trial/assets/570f7be6-61e4-45ed-b9cc-aa54a4b910f6.png)
+Image — asset pipeline pending  
+Time to SLA FAQ page showing related SLA status message
 
 **How to fix this**
 

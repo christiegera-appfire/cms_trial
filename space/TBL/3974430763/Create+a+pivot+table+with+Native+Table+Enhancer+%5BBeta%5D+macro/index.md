@@ -21,16 +21,19 @@ You need edit permissions to access the setup mode.
 
 - Add and configure a Native Table Enhancer macro or edit an existing macro. For example, edit an existing macro containing the table data to enter setup mode.
 
-  ![NTE_edit.png](/cms_trial/assets/99e92a0d-6382-4d39-8236-d2a6676a7703.png)
+  Image — asset pipeline pending  
+  NTE\_edit.png
 
 - In setup mode, click **Table tools**.
 
-  ![NTE_Table tools.png](/cms_trial/assets/5cc98260-3c17-4cec-84d4-9d9026133a86.png)
+  Image — asset pipeline pending  
+  NTE\_Table tools.png
 
 - The **Table tools** panel opens. Turn on the **Pivot view** toggle.
 - Once **Pivot view** is enabled, you will see both **Table** and **Pivot** buttons in the interactive preview. To create a pivot table, click **Pivot**.
 
-  ![NTE_click Pivot view.png](/cms_trial/assets/eaff1e53-1220-484f-bfb1-54d6e8fbf716.png)
+  Image — asset pipeline pending  
+  NTE\_click Pivot view.png
 
 ## **Create a pivot table**
 
@@ -46,7 +49,8 @@ The pivot view displays the pivot fields and an empty preview. Pivot uses the ta
 
 To create a view, configure the pivot fields: **Rows**, **Columns (optional)**, **Values**, and **Calculate values as**.
 
-![NTE_Pivot.png](/cms_trial/assets/b4f926ef-cd4e-4d63-8893-0ee5e9ce9407.png)
+Image — asset pipeline pending  
+NTE\_Pivot.png
 
 ### **Pivot fields**
 
@@ -61,19 +65,22 @@ To create a view, configure the pivot fields: **Rows**, **Columns (optional)**, 
 
   - From the Rows dropdown, select one or more fields; they appear in the table in the order you select. For example, select *Category* and *Subcategory.*
 
-    ![NTE_select rows.png](/cms_trial/assets/ace074ef-98c6-4457-9e94-02413141ab21.png)
+    Image — asset pipeline pending  
+    NTE\_select rows.png
 
 - **Columns**: This is optional. Unique values of the chosen field become column headers and create a two-dimensional matrix.
 
   - For example, select *Region,* so each region appears as its own column.
 
-    ![NTE_select column.png](/cms_trial/assets/5a3ebb8b-79b0-400f-9f9c-d35856501442.png)
+    Image — asset pipeline pending  
+    NTE\_select column.png
 
 **Too many unique column values**
 
 - A Columns field with more than 100 unique values triggers an error. For example, you will see a message: “Product Name has 230 different values. Choose a Columns field with 100 or fewer.”
 
-  ![NTE_error message for 100 values.png](/cms_trial/assets/decea52f-51c7-464f-bb94-d3881d6588e8.png)
+  Image — asset pipeline pending  
+  NTE\_error message for 100 values.png
 - To continue, select a Columns field with 100 or fewer values, such as Region, or leave the Columns field empty if a two-dimensional matrix is not needed.
 
 - **Values**: Select one or more fields you want to summarize. For example, **Units Sold (90 Days) and Unit Price ($)**.
@@ -87,16 +94,19 @@ To create a view, configure the pivot fields: **Rows**, **Columns (optional)**, 
 
 The example shows, in each region, how many units were sold and the total unit price for each subcategory.
 
-![NTE_select multiple values.png](/cms_trial/assets/120f4ac6-37e6-475d-b808-ef6ab0e78c93.png)
+Image — asset pipeline pending  
+NTE\_select multiple values.png
 
 - Once you choose a column under any pivot field, it becomes unavailable for selection in other fields.
 
   - For example, the column names chosen for **Rows** get disabled under the **Columns** field dropdown.
 
-    ![NTE_column disabled.png](/cms_trial/assets/a5270589-5729-4e9a-86b7-e36ade076835.png)
+    Image — asset pipeline pending  
+    NTE\_column disabled.png
 - If a row has no value for the chosen Values field, then the pivot does not display that row, and the macro shows a warning message, for example, “*1 row with no Units Sold (90 Days) value was left out”*.
 
-  ![NTE_Pivot_with row left out message.png](/cms_trial/assets/eeb189f0-6f90-4048-9258-ce1db5602475.png)
+  Image — asset pipeline pending  
+  NTE\_Pivot\_with row left out message.png
 
 - **Calculate values as**: Apply built-in aggregation functions to numeric and string fields.
 
@@ -106,7 +116,8 @@ The example shows, in each region, how many units were sold and the total unit p
     - For numeric field types, **Calculate values as** field default value is **Sum**. All calculation types are applicable to numeric field types.
     - For string field types, **Calculate values as** fielddefault value is **Count**. For string types, only Count and Distinct count are applicable.
 
-      ![NTE_Pivot_calculation type.png](/cms_trial/assets/d7893d3d-e7ab-4183-bc25-56c2d725c4e9.png)
+      Image — asset pipeline pending  
+      NTE\_Pivot\_calculation type.png
 
 Click **Reset** to clear all the pivot field selections and move back to empty preview.
 
@@ -119,29 +130,35 @@ Click **Reset** to clear all the pivot field selections and move back to empty p
 - You can modify the pivot view as required in page view mode, but you cannot save changes.
 - After you save the macro, the configured table appears on the Confluence page in edit mode. The macro does not show the applied feature configurations in edit mode, and the native table is displayed as is.
 
-  ![NTE_Page edit mode.png](/cms_trial/assets/46e2c6f1-e02e-4d12-81c2-80f20056c953.png)
+  Image — asset pipeline pending  
+  NTE\_Page edit mode.png
 - **Publish** the page. To see the pivot view, click **Pivot**.
 
   - Every viewer sees the same pivot view in page view mode. To analyze data, viewers can create different pivot views, but you cannot save them because the pivot configured in macro setup mode remains as the default.
 
-    ![NTE_Page view mode.png](/cms_trial/assets/d8ecadae-c4f0-4e8b-a743-c2e912c75c58.png)
+    Image — asset pipeline pending  
+    NTE\_Page view mode.png
 
 To view the pivot in full-screen view, click **Full screen** in page view mode. You can interact with your data, but you cannot save changes while in full-screen view. To exit the **Full screen** view, click **Close**.
 
-![NTE_pivot_full screen.png](/cms_trial/assets/2ed7eba4-fcb7-416b-b7e0-f63bd70f551b.png)
+Image — asset pipeline pending  
+NTE\_pivot\_full screen.png
 
 ## Disable the pivot view
 
 - If you do not want to show the configured pivot view to viewers, then edit the macro and navigate to **Table** > **Table tools.**
 - Turn off the **Pivot view** toggle and click **Save**. When you disable the **Pivot view**, the macro hides and saves the view. When you enable **Pivot view** again, the macro displays the saved pivot view.
 
-  ![NTE_disbale pivot view.png](/cms_trial/assets/a555a9a3-bc39-4b0c-ad9d-7542ae2ad3ae.png)
+  Image — asset pipeline pending  
+  NTE\_disbale pivot view.png
 
 ## Reset pivot and disable pivot view
 
 - If you want to delete the saved pivot configuration, click **Reset**.
 
-  ![NTE_pivot_click Reset.png](/cms_trial/assets/e4235055-6d06-466b-b963-74d1dbb61f27.png)
+  Image — asset pipeline pending  
+  NTE\_pivot\_click Reset.png
 - Go to **Table** > **Table tools**. Turn off the **Pivot view** toggle and click **Save**.
 
-  ![NTE_turnoff_pivot.png](/cms_trial/assets/cdd477cd-2158-4900-a774-84c251d9a9a0.png)
+  Image — asset pipeline pending  
+  NTE\_turnoff\_pivot.png

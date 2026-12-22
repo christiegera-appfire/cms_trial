@@ -18,7 +18,8 @@ This feature is rolling out gradually, starting with a limited group of customer
 
 The AI Agent does not access your company’s instance, so it can’t help with custom implementations or data-specific issues. For those, contact our [support team](https://appfire.atlassian.net/servicedesk/customer/portal/11).
 
-![Screenshot presenting the new AI Agent.](/cms_trial/assets/346eb2dc-e029-45a3-8f9a-94deb94e1d80.png)
+Image — asset pipeline pending  
+Screenshot presenting the new AI Agent.
 
 ## Notes
 
@@ -26,7 +27,8 @@ You can create notes for Jira work items, BigPicture boxes, and basic tasks. Not
 
 Learn more on the [Create notes](/cms_trial/space/SPM/2372665547/Create+notes/) page.
 
-![Screenshot presenting the new option to add notes to tasks.](/cms_trial/assets/8f96176d-58db-4701-bca1-ba2a863b35f1.png)
+Image — asset pipeline pending  
+Screenshot presenting the new option to add notes to tasks.
 
 ## Priority icon next to the taskbar (Gantt module)
 
@@ -34,7 +36,8 @@ Select the **Taskbar > Priority** option to display the **Priority icon** on the
 
 Learn more on the [Taskbar](/cms_trial/space/SPM/1918637856/Taskbar/) page.
 
-![Screenshot presenting the Priority icon next to the taskbar in the Gantt module.](/cms_trial/assets/c0206fb2-5cde-441a-ae27-f3c7b87caf26.png)
+Image — asset pipeline pending  
+Screenshot presenting the Priority icon next to the taskbar in the Gantt module.
 
 ---
 

@@ -13,5 +13,5 @@ This upgrade ensures you’re using an **enterprise-grade, scalable, and future-
 
 |  |  |  |
 | --- | --- | --- |
-| [**Get started**](/cms_trial/space/JSUCLOUD/12518219/Get+started+with+JSU+Automation+Suite+for+Jira+for+Cloud/) Planning-poker_light.png | [**Use cases**](https://appfire.atlassian.net/wiki/spaces/JSU/pages/12682671) Insight-data_light.png | [**Features**](/cms_trial/space/JSUCLOUD/12518429/Features/) Tools_light.png |
-| [**Migrations**](/cms_trial/space/JSUCLOUD/12519552/Migrations/) icon-feature-cloud-blue-light.png | [**Release notes**](/cms_trial/space/JSUCLOUD/872972294/Release+notes/) Options_light.png | [**Help and support**](/cms_trial/space/JSUCLOUD/12518315/Help+and+support/) Support_light.png |
+| [**Get started**](/cms_trial/space/JSUCLOUD/12518219/Get+started+with+JSU+Automation+Suite+for+Jira+for+Cloud/)  Image — asset pipeline pending Planning-poker\_light.png | [**Use cases**](https://appfire.atlassian.net/wiki/spaces/JSU/pages/12682671)  Image — asset pipeline pending Insight-data\_light.png | [**Features**](/cms_trial/space/JSUCLOUD/12518429/Features/)  Image — asset pipeline pending Tools\_light.png |
+| [**Migrations**](/cms_trial/space/JSUCLOUD/12519552/Migrations/)  Image — asset pipeline pending icon-feature-cloud-blue-light.png | [**Release notes**](/cms_trial/space/JSUCLOUD/872972294/Release+notes/)  Image — asset pipeline pending Options\_light.png | [**Help and support**](/cms_trial/space/JSUCLOUD/12518315/Help+and+support/)  Image — asset pipeline pending Support\_light.png |
