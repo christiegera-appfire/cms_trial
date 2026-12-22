@@ -9,7 +9,7 @@ When migrating to Comala Document Management for Cloud using the Atlassian CCMA,
 
 For audit purposes, the migration data for each page includes a record of the document workflow events and activity history as a custom content property in CSV file format (from Comala Document Management Data Center v7.10.1).
 
-You can also include page metadata and page workflows in the migration data if you undertake the following tasks before migration:
+Page metadata is migrated automatically. To include page workflows in the migration, complete the following task before migration:
 
 - [Consolidate your page workflows](/cms_trial/space/CDMC/2192902721/Moving+your+workflows+to+the+cloud/) as a label space workflow
 
@@ -22,10 +22,15 @@ In a migration, global workflows and space workflows are translated into their c
 - all the users and user groups (in any macro that uses them), replaced with the right cloud IDs, are created in the cloud spaces (taking into account if they were enabled or disabled on the server side)
 - **Label** conditions, including **Invert labels**
 - workflow parameter values defined at the space level
+- supported workflow trigger events, conditions, and actions
+- supported approval settings, including reviewer and assigner restrictions
+- Data Center value references translated into their equivalent cloud variables
+
+For details about supported workflow elements and migration limitations, see [Workflow elements translated from data center](/cms_trial/space/CDMC/2232485018/Workflow+elements+translated+from+data+center/).
 
 All the linked global scope workflows in a space are migrated and automatically set as enabled space workflows in the migrated space. When the migrated space includes both global scope and space workflows, space scope workflow names are appended with a "~" prefix in the cloud. This means that the workflow order in the app space settings is maintained from the hosted instance (v7.12.1+).
 
-![contentId-2192870471](/cms_trial/assets/0f4d64e1-dd96-4c6a-a4f1-b15c69e895bb.png)
+![contentId-2192870471](/cms_trial/assets/d527a2f5-5443-4521-973f-a916553839b9.png)
 
 **Page workflows** in each space are not included in the migration. However, a space administrator can [consolidate page workflows](/cms_trial/space/CDMC/2192902721/Moving+your+workflows+to+the+cloud/) in each space as a space workflow before migration using the Page Workflows dashboard in the data center app.
 
@@ -43,7 +48,7 @@ The migration includes the data for the current workflow state on a page.
 
 The migrated workflow state data includes the following elements (if present):
 
-![contentId-2192870471](/cms_trial/assets/7139e3eb-5309-4131-a6e3-1f32643cb93b.png)
+![contentId-2192870471](/cms_trial/assets/3e714b88-87d6-4b06-8531-f951a72fdeb3.png)
 
 - state due date
 - assignees of any approvals in the state
@@ -82,6 +87,6 @@ In the hosted Confluence app, a global administrator can run an [audit and valid
 
 In the cloud app, the **Document Activity report** on a migrated page includes the last workflow state and the related workflow state information. The document activity also includes a **View Historical Activity** option (from Comala Document Management Data Center 7.10.1) that lets you view the **migrated full workflow history data**. This means any historical activity information that was moved from the server during migration, such as who edited or approved a page, is now easily accessible directly from the report with a single click.
 
-![contentId-2192870471](/cms_trial/assets/f4778a46-6c46-42ca-b957-4aacb9e4f8b1.png)
+![contentId-2192870471](/cms_trial/assets/5b41d73e-256b-40f8-8137-7ecaf6fe4c06.png)
 
 Migrated workflow history does not merge with the existing Cloud document activity.

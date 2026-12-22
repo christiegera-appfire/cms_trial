@@ -28,6 +28,7 @@ Our user guides are organized to help you create dashboards, add gadgets, and co
   - [Performance Options](/cms_trial/space/RDD/811106832/Performance+Options/)
   - [Datasource encryption](/cms_trial/space/RDD/3882025115/Datasource+encryption/)
   - [Datasource Restrictions](/cms_trial/space/RDD/1900118024/Datasource+Restrictions/)
+  - [Manage allowed external domains](/cms_trial/space/RDD/4041932988/Manage+allowed+external+domains/)
   - [Dashboard Hub audit log](/cms_trial/space/RDD/3659464768/Dashboard+Hub+audit+log/)
   - [How to change a dashboard owner](/cms_trial/space/RDD/1157562476/How+to+change+a+dashboard+owner/)
   - [Feature Management](/cms_trial/space/RDD/2141683713/Feature+Management/)

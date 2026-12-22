@@ -1,6 +1,6 @@
 # Release notes
 
-This page provides a brief overview of the release notes for individual releases of the Product for Jira app.
+This page provides a brief overview of the release notes for individual releases of the Time to SLA for Jira app.
 
 | **Title** | **Release date** | **Highlights** |
 | --- | --- | --- |

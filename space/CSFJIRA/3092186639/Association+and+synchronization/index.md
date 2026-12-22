@@ -33,3 +33,4 @@ This is a directory of knowledge base articles regarding association and synchro
 - [How to sync the Jira "Flagged" status into Salesforce using the Connector for Salesforce & Jira](/cms_trial/space/CSFJIRA/3092121159/How+to+sync+the+Jira+%22Flagged%22+status+into+Salesforce+using+the+Connector+for+Salesforce+%26+Jira/)
 - [Association and Association Count fields are not working after migration](/cms_trial/space/CSFJIRA/3091629214/Association+and+Association+Count+fields+are+not+working+after+migration/)
 - [Broken images in Jira Issues/Jira Comments Lightning components](/cms_trial/space/CSFJIRA/3289121070/Broken+images+in+Jira+Issues%2FJira+Comments+Lightning+components/)
+- [How to Sync Salesforce Case ID to a Jira Custom Field](/cms_trial/space/CSFJIRA/3880714258/How+to+Sync+Salesforce+Case+ID+to+a+Jira+Custom+Field/)

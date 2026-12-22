@@ -1,4 +1,4 @@
-# Release notes December 2026
+# Release notes 15 December 2026
 
 **Release date**: December 15, 2026
 
@@ -47,6 +47,12 @@ You can now grant hybrid users access to dashboards in the Jira Service Manageme
 ### SLA Report by Field gadget
 
 You can now select one SLA to report on to display more concise data.
+
+### Atlassian Enterprise Certified
+
+Dashboard Hub has earned the Atlassian Enterprise Certified (AEC) badge. Atlassian verified that the app meets enterprise standards for security, reliability, privacy and compliance, accessibility, and responsible AI use.
+
+Learn more about the [Atlassian Enterprise Certified program](https://developer.atlassian.com/platform/marketplace/atlassian-enterprise-certified-program/).
 
 ---
 

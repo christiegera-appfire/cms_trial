@@ -2,7 +2,8 @@
 
 | **Title** | **Highlights** | **Release date** |
 | --- | --- | --- |
-| [Release notes December 2026](https://support.appfire.com/space/RDD/3977248769/Release+notes+December+2026) | - AI Copilot - Enhancements - UI improvements - Bug fixes | December 15, 2026 |
+| [Release notes 22 December 2026](https://support.appfire.com/space/RDD/4042195002/Release+notes+22+December+2026) | - External page gadget and customer-managed egress - Data residency migrations | December 22, 2026 |
+| [Release notes 15 December 2026](https://support.appfire.com/space/RDD/3977248769/Release+notes+December+2026) | - AI Copilot - Enhancements - UI improvements - Bug fixes | December 15, 2026 |
 | [Release notes 12 November 2026](/cms_trial/space/RDD/3847684206/Release+notes+12+November+2026/) | - Improved datasource token management - Dataplane to Dashboard Hub migration bug fixes | November 12, 2026 |
 | [Release notes 9 November 2026](/cms_trial/space/RDD/3768451431/Release+notes+9+November+2026/) | - Dashboard AI insights - Enhancements - Bug fixes - Retirement of External Page gadget | November 9, 2026 |
 | [Release notes 6 October 2026](/cms_trial/space/RDD/3639902230/Release+notes+6+October+2026/) | - Audit log feature - Asset Custom Charts enhancements - Worklog Insights enhancements - Improvements to the JCMA migration experience - Bug fixes | October 6, 2026 |

@@ -4,7 +4,7 @@
 
 Existing **global workflows** and **space workflows** are included in the migration. A **global workflow** in a space is migrated to the cloud as an **active space workflow**. If a global-scope workflow was included in a migrated space, space-scope workflows are migrated with a "~" prefix in the cloud to preserve the workflow order from the hosted instance.
 
-![contentId-2192902721](/cms_trial/assets/4a65de08-1508-4d77-a66c-db2648e05afb.png)
+![contentId-2192902721](/cms_trial/assets/77b71ecb-b886-4fae-aa26-7e9fdf3b28a7.png)
 
 **Page workflows** are not migrated, but you can use the [Page Workflows dashboard](https://appfire.atlassian.net/wiki/spaces/CDML/pages/1639157765) to review active page workflows in your data center instance and consolidate them into a space workflow before migration.
 
@@ -25,7 +25,7 @@ Go to Confluence **Global Administration** > **Comala Document Management** > **
 - **Space Workflows and Linked Global Workflows Report**
 - **Page Workflows Report**
 
-![contentId-2192902721](/cms_trial/assets/bf62414a-90e0-4ef9-80a7-473126884cd5.png)
+![contentId-2192902721](/cms_trial/assets/14f530c4-edbd-4b75-b47f-9ce805dbf652.png)
 
 Global workflows and space workflows, including linked global workflows, are migrated to the cloud. Page workflows are not migrated, but before migration, you can [consolidate a page workflow](/cms_trial/space/CDMC/2192902721/Moving+your+workflows+to+the+cloud/) as a labeled space workflow to include in the migration.
 
@@ -33,14 +33,17 @@ Global workflows and space workflows, including linked global workflows, are mig
 
 A migration includes all global and space workflows, including global workflows linked to a space as global-scope workflows. These workflows are translated into their cloud-compatible equivalents. Global workflows are added to the app global workflows screen, and space workflows are added to the related app space settings in Confluence Cloud.
 
-![contentId-2192902721](/cms_trial/assets/d7434977-3be6-4199-8c64-7792fb1ef503.png)
+![contentId-2192902721](/cms_trial/assets/9369ee23-0423-4109-81fb-4177b7ba19f9.png)
 
-Each migrated workflow includes the following:
+Each migrated workflow includes the following supported elements:
 
-- Label workflow conditions
-- Invert labels as the Exclude labels option
-- Workflow triggers with supported trigger events in the cloud
-- The values of the workflow parameters that are defined at the space level
+- Workflow label conditions, including inverted labels translated to the **Exclude labels** option.
+- Supported workflow trigger events, conditions, and actions.
+- Reviewer and assigner settings, including eligibility and exclusion restrictions.
+- Workflow parameter values defined at the space level.
+- Data Center value references translated into their equivalent cloud variables.
+
+For details about supported translations and migration limitations, see [Workflow elements translated from data center](/cms_trial/space/CDMC/2232485018/Workflow+elements+translated+from+data+center/).
 
 If the space workflows in your hosted instance include a linked global workflow, they are migrated and added as active space workflows in the cloud space. When a global scope workflow is migrated for a space, the space scope workflows are appended with a "~" to ensure the migrated global scope workflows are ordered at the top of the app space settings.
 
@@ -54,17 +57,17 @@ Page workflows are not included in the migration. However, these can be consolid
 
 The active page workflows on a page or blog post in a space in your data center instance are displayed in the [Page Workflows dashboard](https://appfire.atlassian.net/wiki/spaces/CDML/pages/1639157765).
 
-![contentId-2192902721](/cms_trial/assets/138296e3-29aa-4b1f-ab70-0392afa5320a.png)
+![contentId-2192902721](/cms_trial/assets/d84db1cd-91c1-4ff4-9b16-f37aeeef8327.png)
 
 All active page workflows are listed, even if a space workflow is currently active and applied to the page.
 
 You can use the **Page Workflows dashboard** to consolidate a page workflow using the **Consolidate** option in the **Actions** menu.
 
-![contentId-2192902721](/cms_trial/assets/d2ce0600-1043-41b3-afc6-54ac827b957c.png)
+![contentId-2192902721](/cms_trial/assets/c1b50aeb-6ec0-47f3-afa8-977b5a1dab54.png)
 
 You must add a text string in the **Consolidate Page Workflow** dialog box. This string is used as a content label filter when you **Transform** the workflow into a space workflow.
 
-![contentId-2192902721](/cms_trial/assets/320cce71-ddc1-4fd0-8f08-a380d23f6d4d.png)
+![contentId-2192902721](/cms_trial/assets/df2223aa-4ac7-4e77-8694-69ac227285ee.png)
 
 The workflow is added to the **Space Workflows** dashboard in your hosted instance as an active space workflow with a content label filter and is included in a migration as a space workflow with a label condition.
 
@@ -80,7 +83,7 @@ You can also run a [bulk consolidation of your page workflows using a script](/c
 
 The Atlassian Confluence Cloud Migration Assistant includes a vendor app and a **pre-migration workflow assessment** that checks the cloud compatibility of workflows in the migration plan.
 
-![contentId-2192902721](/cms_trial/assets/acb578b9-79bb-4936-8b5b-b84d02e549ac.png)
+![contentId-2192902721](/cms_trial/assets/aa6ec8bb-e544-46c0-8546-4e07bec5c57b.png)
 
 You should use the [Workflows Usage reports](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649957481) in your hosted app global administration to identify where workflows are configured.
 
@@ -94,19 +97,21 @@ Page workflows are not migrated. Before migrating, you can consolidate these as 
 
 You translate a hosted app workflow to a cloud-compatible workflow template using the [Workflow Translator for Cloud](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649924970) tool.
 
-![contentId-2192902721](/cms_trial/assets/dd8dd43b-7951-401d-9cfc-f3be3476c2e4.png)
+![contentId-2192902721](/cms_trial/assets/170d6715-8848-45b9-b954-6b08908253ec.png)
 
 We recommend reviewing your workflows' functionality in the cloud as part of your preparation for migrating to Confluence Cloud.
 
 The translated workflow template code can be copied and pasted into the [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/) in the document management app space settings or the global workflows screen in Confluence Cloud
 
-![contentId-2192902721](/cms_trial/assets/96cf221b-b780-46e7-8acf-bcd296a0a683.png)
+![contentId-2192902721](/cms_trial/assets/e9b448c4-4a95-4b18-a0b9-386a03009e21.png)
 
 Saving the copied workflow adds it to the document management app space settings or the global workflows screen.
 
-![contentId-2192902721](/cms_trial/assets/b89dbe0d-3aab-4b74-b22a-078ec2d2ab90.png)
+![contentId-2192902721](/cms_trial/assets/5f34e0d9-bc66-439b-aec3-51c84e5110a9.png)
 
-The tool cannot to translate all workflow elements into a cloud-compatible workflow.
+Not all Data Center workflow elements have cloud equivalents. Supported value references are automatically translated into cloud variables. Value references without a cloud equivalent remain unchanged and are reported in the migration messages.
+
+For supported translations and post-migration checks, see [Migrate data center value references to cloud](/cms_trial/space/CDMC/3844177948/Migrate+data+center+value+references+to+cloud/).
 
 ## Unsupported workflow elements
 
@@ -114,8 +119,14 @@ Migrated workflows and the [Workflow Translator for Cloud](https://appfire.atlas
 
 - The [Workflow Translator for Cloud](https://appfire.atlassian.net/wiki/spaces/CDML/pages/649924970) tool workflow template markup highlights unsupported workflow elements
 - The **Unsupported Macros** message box provides further details
+- Triggers that are not migrated and the reasons for their omission.
+- Triggers that behave differently in cloud.
+- Approval settings that are migrated but not enforced in cloud.
+- Value references without a cloud equivalent.
 
-![contentId-2192902721](/cms_trial/assets/b9a970f4-f816-4fe1-87af-43038ddd7ea6.png)
+Review these details and migration messages before using the translated workflow in cloud.
+
+![contentId-2192902721](/cms_trial/assets/c3cc74ae-85e2-4489-9de8-b099ee6223ba.png)
 
 Some workflow elements, such as layout parameters for adding footers, headers, or workflow instructions, are not supported in Confluence Cloud.
 
@@ -123,11 +134,14 @@ Translation of a workflow trigger is supported when the trigger has an equivalen
 
 Details of the workflow elements translated to the cloud are available on the [Workflow elements translated from data center](/cms_trial/space/CDMC/2232485018/Workflow+elements+translated+from+data+center/) page.
 
-A trigger with a supported event might be translated without some trigger actions if the action is unavailable in the cloud. When this occurs, the workflow trigger in the translated cloud-compatible workflow template can have empty trigger actions.
+During migration, unsupported trigger conditions and actions are handled differently:
 
-These triggers must be edited or recreated using the [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/) or the [visual editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/) in the cloud app.
+- If a trigger contains an unsupported condition, the entire trigger is omitted from the translation. A migration message identifies the trigger and explains why it was omitted.
+- If a trigger contains an unsupported action, only that action is omitted. The translated trigger might contain no actions.
 
-![contentId-2192902721](/cms_trial/assets/12a96d84-3e15-4e0e-8bb4-855f41a4b7dd.png)
+Review the migration messages and use the [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/) or [visual editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/) to edit or recreate triggers as needed.
+
+![contentId-2192902721](/cms_trial/assets/e53775a0-9f3f-4525-9d9e-ec4db28f43e4.png)
 
 ## Changes in workflow functionality
 
@@ -135,8 +149,11 @@ Some [workflow elements are translated](/cms_trial/space/CDMC/2232485018/Workflo
 
 - **Assignment of approval reviewers**
 
-  - No option in the workflow in the cloud to limit the users who can assign reviewers.
-  - View-only users can be assigned as a reviewer to an approval. Whilst assigned, they can assign other users as a reviewer.
+  - Cloud provides **Eligible assigners** and **Excluded assigners** settings to control which users, groups, and teams can assign or unassign reviewers.
+  - These restrictions apply when **Manually assign reviewers** is enabled. Users must also have permission to edit the page to manage reviewer assignments.
+  - Reviewers can approve or reject content with either **View** or **Edit** permission, subject to the configured reviewer restrictions.
+
+  For more information, see [Approvals](/cms_trial/space/CDMC/2193195490/Approvals/).
 - **Workflow final state and draft view restriction**
 
   - Users are directed to the latest version of the page.

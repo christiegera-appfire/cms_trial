@@ -50,5 +50,6 @@ This is a directory of knowledge base articles regarding errors and error messag
 - [Error "None.get" when creating Jira tickets with "Use Request Type fields" enabled](/cms_trial/space/CSFJIRA/3151003917/Error+%22None.get%22+when+creating+Jira+tickets+with+%22Use+Request+Type+fields%22+enabled/)
 - [Project Not Showing in the Bindings List](/cms_trial/space/CSFJIRA/3151003889/Project+Not+Showing+in+the+Bindings+List/)
 - ["Invalid Query" error when loading the Connector for Salesforce panel in a Jira Issue](/cms_trial/space/CSFJIRA/3488285989/%22Invalid+Query%22+error+when+loading+the+Connector+for+Salesforce+panel+in+a+Jira+Issue/)
+- [Troubleshooting "Unknown Error" in Jira Cloud Connector for Salesforce Associations](/cms_trial/space/CSFJIRA/3881665161/Troubleshooting+%22Unknown+Error%22+in+Jira+Cloud+Connector+for+Salesforce+Associations/)
 
 AdministratorLicensingAccess & PrivilegeApex triggerJQL OperationAssociationsTimeoutValidationAuthorizationVisualforceCreate/Push/Pull Action
