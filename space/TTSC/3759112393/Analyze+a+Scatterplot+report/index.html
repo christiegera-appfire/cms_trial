@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem("theme");
+    if (saved === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  } catch (e) {}
+})();
+</script>
+<meta charset="utf-8">
+<title>Analyze a Scatterplot report | Appfire Docs</title>
+<meta name="description" content="Once you&#x27;ve generated a Scatterplot report, you can analyze performance trends, identify outliers, and investigate individual work items or SLA cycles.…">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/cms_trial/tokens.css">
+<link rel="stylesheet" href="/cms_trial/styles.css">
+<meta name="robots" content="noindex, nofollow">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Analyze a Scatterplot report",
+  "url": "https://christiegera-appfire.github.io/cms_trial/space/TTSC/3759112393/Analyze+a+Scatterplot+report/",
+  "dateModified": "2026-12-16T10:45:05.442Z"
+}
+</script>
+</head>
+<body>
+<div id="top-nav-mount">
+<header class="top-nav">
+  <div class="top-nav-inner">
+    <a class="top-nav-brand" href="/cms_trial/"><img class="top-nav-logo top-nav-logo-dark" src="/cms_trial/brand-assets/appfire-lockup-white.svg" alt="Appfire" loading="lazy"><img class="top-nav-logo top-nav-logo-light" src="/cms_trial/brand-assets/appfire-lockup-black.svg" alt="Appfire" loading="lazy"><span class="top-nav-divider"></span><span class="top-nav-docs-label">Docs</span></a>
+    <nav class="top-nav-links">
+      <a href="/cms_trial/product-directory/">Product directory</a>
+      <a href="/cms_trial/search/">Search <kbd>⌘K</kbd></a>
+      <div class="lang-picker">
+        <button class="lang-picker-btn" type="button" title="Translate this page" aria-label="Translate this page">🌐</button>
+        <div class="lang-picker-menu"></div>
+      </div>
+      <button class="theme-toggle-btn" type="button" title="Switch between light and dark" aria-label="Switch between light and dark">
+        <span class="theme-toggle-icon-dark">☾</span>
+        <span class="theme-toggle-icon-light">☀</span>
+      </button>
+    </nav>
+  </div>
+</header>
+<!-- Theme toggle click handler. The anti-flash script in <head> already
+     handles restoring a saved "light" preference before paint — this
+     just wires up clicking the button to actually change and persist it. -->
+<script>
+(function () {
+  var btn = document.querySelector(".theme-toggle-btn");
+  if (!btn) return;
+
+  btn.addEventListener("click", function () {
+    var isLight = document.documentElement.getAttribute("data-theme") === "light";
+    if (isLight) {
+      document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("theme", "dark"); } catch (e) {}
+    } else {
+      document.documentElement.setAttribute("data-theme", "light");
+      try { localStorage.setItem("theme", "light"); } catch (e) {}
+    }
+  });
+})();
+</script>
+<!-- Language picker — links to Google Translate's real, public proxy for
+     the CURRENT page (computed client-side from window.location), which
+     translates the actual live page on the fly. No API key, no per-
+     character cost, works today. Lower polish than a real native
+     multi-language site (shows Google's own banner, different domain
+     while translated) — a real starting point, not the final answer.
+
+     Languages chosen based on real signal: Atlassian's own cloud docs/
+     support content is only actively translated into Japanese beyond
+     English (confirmed via their own support documentation) — the
+     strongest available signal for what this specific audience actually
+     needs — plus the other major enterprise-software markets. -->
+<script>
+(function () {
+  var btn = document.querySelector(".lang-picker-btn");
+  var menu = document.querySelector(".lang-picker-menu");
+  if (!btn || !menu) return;
+
+  var LANGUAGES = [
+    { code: "ja", label: "日本語 (Japanese)" },
+    { code: "de", label: "Deutsch (German)" },
+    { code: "fr", label: "Français (French)" },
+    { code: "es", label: "Español (Spanish)" },
+    { code: "pt", label: "Português (Portuguese)" },
+    { code: "zh-CN", label: "中文 (Chinese, Simplified)" },
+    { code: "pl", label: "Polski (Polish)" },
+  ];
+
+  menu.innerHTML = LANGUAGES.map(function (lang) {
+    return '<a href="#" data-lang="' + lang.code + '">' + lang.label + "</a>";
+  }).join("");
+
+  btn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    menu.classList.toggle("open");
+  });
+
+  document.addEventListener("click", function () {
+    menu.classList.remove("open");
+  });
+
+  menu.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      var lang = a.dataset.lang;
+      var currentUrl = window.location.href;
+      var translateUrl = "https://translate.google.com/translate?sl=en&tl=" + lang + "&u=" + encodeURIComponent(currentUrl);
+      window.open(translateUrl, "_blank", "noopener");
+      menu.classList.remove("open");
+    });
+  });
+})();
+</script>
+</div>
+<div class="shell">
+  <main class="content">
+    <div class="page-actions-row">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/cms_trial/space/TTSC/25001987/Time+to+SLA+for+Jira+Cloud+Help+Center/">Time to SLA for Jira Cloud</a> <span class="breadcrumb-sep">/</span> <a href="/cms_trial/space/TTSC/25001987/Time+to+SLA+for+Jira+Cloud+Help+Center/">Time to SLA for Jira Cloud Help Center</a> <span class="breadcrumb-sep">/</span> <a href="/cms_trial/space/TTSC/36012079/Reports/">Reports</a> <span class="breadcrumb-sep">/</span> <a href="/cms_trial/space/TTSC/3758588169/Scatterplot+reports/">Scatterplot reports</a> <span class="breadcrumb-sep">/</span> <span aria-current="page">Analyze a Scatterplot report</span></nav>
+      <div class="page-actions-buttons">
+        <button class="copy-markdown-btn" type="button">Copy page as Markdown</button>
+        <a class="open-in-confluence" href="https://appfire.atlassian.net/wiki/spaces/TTSC/pages/3759112393" target="_blank" rel="noopener">Open in Confluence</a>
+      </div>
+    </div>
+    <h1>Analyze a Scatterplot report</h1>
+    <div class="page-meta">Updated 5 days ago · 5 min read</div>
+    <p>Once you've generated a Scatterplot report, you can analyze performance trends, identify outliers, and investigate individual work items or SLA cycles. You can also customize the chart, filter the results, and export data for further analysis.</p><h2 id="understand-your-report">Understand your report</h2><p>Each point on the scatterplot represents a work item or completed SLA cycle. What the points measure depends on the report type.</p><div class="wide-table-wrapper"><div class="wide-table-scroll"><table><tr><th></th><th><p><strong>Workflow-based report</strong></p></th><th><p><strong>SLA-based report</strong></p></th></tr><tr><td><p><strong>Each point represents</strong></p></td><td><p>A resolved work item</p></td><td><p>A completed SLA cycle</p></td></tr><tr><td><p><strong>Horizontal axis</strong></p></td><td><p>Work item resolution date</p></td><td><p>SLA end date</p></td></tr><tr><td><p><strong>Vertical axis</strong></p></td><td><p>Cycle time</p></td><td><p>SLA cycle time (%)</p></td></tr></table></div><p class="wide-table-note">This table scrolls sideways →</p></div><p>In <strong>Workflow-based reports</strong>, points higher on the chart represent longer cycle times. For example, if most work items take two to three days to complete but a few take more than ten days, those points may indicate delays worth investigating.</p><img alt="Example of a workflow-based report. " class="doc-image" loading="lazy" src="/cms_trial/assets/6893e023-f35b-4339-87d0-7e2c991c5030.png"/><p>In <strong>SLA-based reports</strong>, cycle time is expressed as a percentage of the SLA target. The horizontal line at <strong>100%</strong> represents the SLA target. Values above 100% indicate a breach.</p><img alt="Example of an SLA-based report." class="doc-image" loading="lazy" src="/cms_trial/assets/8676a13b-f5b9-4e69-9662-4bf3d82996bf.png"/><p>For example, if an SLA has a five-day target and is completed in three days, its SLA cycle time is 60%. If it takes six days, its SLA cycle time is 120%, meaning the SLA was breached.</p><p>A work item can appear more than once if it has multiple completed SLA cycles.</p><h3 id="review-performance-metrics">Review performance metrics</h3><p>The <strong>Performance overview</strong> at the top of the report summarizes performance using the following metrics:</p><img alt="Workflow-based report, Performance overview." class="doc-image" loading="lazy" src="/cms_trial/assets/161c084d-8208-4389-8a5a-2c38bf4977fd.png"/><img alt="SLA-based report, Performance overview." class="doc-image" loading="lazy" src="/cms_trial/assets/45fe75b9-d813-4a6a-a9a3-dbaba882e56d.png"/><div class="wide-table-wrapper"><div class="wide-table-scroll"><table><tr><th><p><strong>Metric</strong></p></th><th><p><strong>Description</strong></p></th></tr><tr><td><p><strong>Work items</strong></p></td><td><p>Number of work items included in the chart.</p></td></tr><tr><td><p><strong>Minimum</strong></p></td><td><p>Lowest cycle time or SLA cycle time percentage.</p></td></tr><tr><td><p><strong>Maximum</strong></p></td><td><p>Highest cycle time or SLA cycle time percentage.</p></td></tr><tr><td><p><strong>Median</strong></p></td><td><p>Value at or below which 50% of the results fall.</p></td></tr><tr><td><p><strong>85th percentile</strong></p></td><td><p>Value at or below which 85% of the results fall.</p></td></tr><tr><td><p><strong>95th percentile</strong></p></td><td><p>Value at or below which 95% of the results fall.</p></td></tr></table></div><p class="wide-table-note">This table scrolls sideways →</p></div><p>The percentile metrics help teams establish a <strong>Service Level Expectation (SLE)</strong>, a data-based forecast of how long similar work items are likely to take to complete.</p><p>For example, if the 85th percentile in a Workflow-based report is five days, 85% of the work items were completed within five days. Your team can use this historical data to forecast that similar work items are likely to be completed within five days with approximately 85% probability.</p><p>In SLA-based reports, percentiles represent SLA cycle time as a percentage of the target, helping teams assess how consistently they meet their SLA commitments.</p><h2 id="explore-your-data">Explore your data</h2><p>The scatterplot is interactive, so you can focus on specific periods, compare different groups, and investigate unusual results.</p><p><strong>Navigate the chart</strong></p><p>Drag the chart to move across the reporting period, or use the zoom controls to examine a smaller area. You can also hold <strong>⌘</strong> and scroll to zoom, or use <strong>Show whole report</strong> to restore the full view.</p><p>When several points appear close together, they're displayed as a cluster. Hover over a point or cluster to see its details, including the relevant work items, dates, and cycle times or SLA target percentages.</p><p>Click a point or cluster to view its corresponding records in the tables below the chart. To examine individual points within a cluster, zoom in further.</p><p><strong>Customize the display</strong></p><p>Click <strong>Display</strong> to adjust how the chart presents your data.</p><img alt="Display options for Scatterplot reports." class="doc-image" loading="lazy" src="/cms_trial/assets/fe2a9135-7e93-4a0b-b89b-b9702f4e07c5.png"/><p>You can:</p><ul><li><p><strong>Show or hide the trend line</strong> to see how performance changes over time. The trend uses a 7-day rolling median, with a shaded band representing the middle 50% of values. Under <strong>Calculated from</strong>, choose whether it uses all report data or only the visible area.</p></li><li><p><strong>Customize percentile lines</strong> to compare results against different thresholds. The 50th (median), 85th, and 95th percentiles are displayed by default. You can add or remove lines and specify custom percentiles between 1 and 99.</p></li><li><p><strong>Change point colors</strong> using <strong>Color by</strong> to distinguish work items by fields such as Priority, Assignee, or Work type.</p></li></ul><p>For example, you can color points by Priority and display the 85th percentile line to compare high-priority work items against the overall performance threshold.</p><p>Changing the chart display doesn't alter the underlying report data.</p><p><strong>Filter the results</strong></p><p>Use <strong>Filter</strong> above the chart to focus on specific work items or SLA cycles.</p><img alt="Filter options in Scatterplot reports." class="doc-image" loading="lazy" src="/cms_trial/assets/72089b92-30bc-4311-899a-bffec78cd290.png"/><ol><li><p>Click <strong>Filter</strong>.</p></li><li><p>Select a category, such as <strong>Spaces</strong>, <strong>Work item fields</strong>, or <strong>SLAs</strong>.</p></li><li><p>Choose the values you want to display.</p></li></ol><p>The available options depend on the report configuration. You can combine filters to narrow the results further and use <strong>Reset filters</strong> to clear your selections.</p><p>Filters change which data points are displayed without altering the underlying report metrics.</p><h3 id="investigate-results-in-the-tables">Investigate results in the tables</h3><p>Below the chart, you can examine the data in two ways:</p><h4 id="breakdown">Breakdown</h4><p>Compare performance across different groups of work items. You can group results by up to three fields. For example, grouping by <strong>Space</strong>, <strong>Priority</strong>, and <strong>Assignee</strong> lets you compare performance across different teams and work item categories.</p><img alt="Workflow-based report, Breakdown section." class="doc-image" loading="lazy" src="/cms_trial/assets/38138e30-86aa-40c5-a7ed-a756bd5c5827.png"/><img alt="SLA-based report, Breakdown section." class="doc-image" loading="lazy" src="/cms_trial/assets/c88f0033-3300-48f7-be3b-8cf029973061.png"/><p>The table displays metrics such as minimum, median, percentile values, and maximum. SLA-based reports also include <strong>Compliance (%)</strong>, which shows the percentage of SLA cycles that met their targets.</p><p>Expand or collapse groups to explore the results in more detail.</p><h4 id="work-items">Work items</h4><p>The <strong>Work items</strong> table provides a closer look at individual records, including their cycle times or SLA target values. You can use it to identify work items that took unusually long or SLA cycles that exceeded their targets.</p><img alt="Workflow-based report, Work items section." class="doc-image" loading="lazy" src="/cms_trial/assets/0b34587b-6eae-4233-bcdd-553a05014202.png"/><img alt="SLA-based report, Work items section." class="doc-image" loading="lazy" src="/cms_trial/assets/f6176cde-2d9e-443a-b6c7-aa47ee196a3e.png"/><p>When you select a point or cluster on the chart, the tables show the corresponding data. Clear the selection to return to the full results.</p><h2 id="export-and-share-reports">Export and share reports</h2><p>You can export report data as CSV files for further analysis or sharing outside Time to SLA.</p><ul><li><p>To export grouped results, open <strong>Breakdown</strong>, configure the grouping fields, and click <strong>Export breakdown</strong>.</p><img alt="Export button in Breakdown section." class="doc-image" loading="lazy" src="/cms_trial/assets/991ddbe2-2066-40ea-9878-b6641d4e0fc8.png"/></li><li><p>To export individual records, open <strong>Work items</strong> and click <strong>Export work items</strong>.</p></li></ul><p>To share a report, click <strong>Share</strong> and grant access to users, groups, or spaces. You can assign <strong>Viewer</strong> access to people who only need to review the results or <strong>Editor</strong> access to those who need to modify the report.</p><img alt="Share button." class="doc-image" loading="lazy" src="/cms_trial/assets/90412542-4e59-49b7-9864-db4861c46f59.png"/><div class="panel panel-warning"><p>Report permissions override Jira permissions. Users with access to a report can see all work items included in it, even if they don't have permission to view those work items individually in Jira. <u>Make sure you share reports only with the appropriate users</u>.</p></div>
+  </main>
+  <aside class="sidebar">
+<div class="brand"><span class="brand-mark">Appfire Docs</span></div>
+<div class="brand-tag">Live docs, fetched from Confluence via API.</div>
+<nav><ul><li><details open><summary><a href="/cms_trial/space/TTSC/25001987/Time+to+SLA+for+Jira+Cloud+Help+Center/">Time to SLA for Jira Cloud Help Center</a></summary><ul><li><details><summary><a href="/cms_trial/space/TTSC/35488405/About+Time+to+SLA/">About Time to SLA</a></summary><ul><li><a href="/cms_trial/space/TTSC/38437131/Guide+to+SLAs/">Guide to SLAs</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/35456108/Get+started+with+Time+to+SLA+for+Cloud/">Get started with Time to SLA for Cloud</a></summary><ul><li><a href="/cms_trial/space/TTSC/35684371/Installation/">Installation</a></li><li><a href="/cms_trial/space/TTSC/36110655/Manage+permissions/">Manage permissions</a></li><li><a href="/cms_trial/space/TTSC/36209166/DC+to+Cloud+migration+guide/">DC to Cloud migration guide</a></li><li><a href="/cms_trial/space/TTSC/36831915/Time+to+SLA+feature+differences+between+Jira+Data+Center+and+Cloud/">Time to SLA feature differences between Jira Data Center and Cloud</a></li><li><a href="/cms_trial/space/TTSC/3807510541/TTS+Cloud+video+library/">TTS Cloud video library</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/36110821/Use+cases/">Use cases</a></summary><ul><li><a href="/cms_trial/space/TTSC/1315340492/I+want+to+track+the+cycle+and+lead+time/">I want to track the cycle and lead time</a></li><li><a href="/cms_trial/space/TTSC/1316683779/I+want+to+receive+periodic+reports+with+subcriptions/">I want to receive periodic reports with subcriptions</a></li><li><a href="/cms_trial/space/TTSC/1317175298/I+want+to+monitor+SLA+metrics+at+a+glance/">I want to monitor SLA metrics at a glance</a></li><li><a href="/cms_trial/space/TTSC/37388346/I+need+work+item-specific+SLA+actions%21/">I need work item-specific SLA actions!</a></li><li><a href="/cms_trial/space/TTSC/37388377/I+want+SLA+templates/">I want SLA templates</a></li><li><a href="/cms_trial/space/TTSC/36832212/I+want+to+track+the+time+in+status/">I want to track the time in status</a></li><li><a href="/cms_trial/space/TTSC/36799597/I+want+SLAs+to+be+reset+when+reassigned/">I want SLAs to be reset when reassigned</a></li><li><a href="/cms_trial/space/TTSC/37224649/I+want+to+pause+the+time/">I want to pause the time</a></li><li><a href="/cms_trial/space/TTSC/37224732/I+want+my+SLA+to+be+triggered+by+other+SLA/">I want my SLA to be triggered by other SLA</a></li><li><a href="/cms_trial/space/TTSC/289079333/I+want+to+monitor+team+performance+to+measure+SLA+success/">I want to monitor team performance to measure SLA success</a></li><li><a href="/cms_trial/space/TTSC/289770479/I+need+next+business+day+SLA+for+VIP+customers%21/">I need next business day SLA for VIP customers!</a></li><li><a href="/cms_trial/space/TTSC/1316880389/I+want+dashboard+gadgets+to+track+SLA+performance/">I want dashboard gadgets to track SLA performance</a></li><li><a href="/cms_trial/space/TTSC/2824765517/I+want+to+track+SLAs+during+planned+work+outside+business+hours/">I want to track SLAs during planned work outside business hours</a></li><li><a href="/cms_trial/space/TTSC/3403579447/I+want+to+send+SLA+notifications+to+Slack/">I want to send SLA notifications to Slack</a></li><li><a href="/cms_trial/space/TTSC/3406823816/I+want+to+combine+multiple+SLA+actions+into+one+workflow/">I want to combine multiple SLA actions into one workflow</a></li><li><a href="/cms_trial/space/TTSC/3407446166/I+want+to+trigger+Jira+automation+from+SLA+events/">I want to trigger Jira automation from SLA events</a></li><li><a href="/cms_trial/space/TTSC/3426714512/I+want+to+review+cross-project+SLA+compliance+data+without+manual+spreadsheet+exports/">I want to review cross-project SLA compliance data without manual spreadsheet exports</a></li><li><a href="/cms_trial/space/TTSC/3742531595/Track+SLA+deadlines+across+Salesforce+and+Jira/">Track SLA deadlines across Salesforce and Jira</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/1678575285/SLA+configuration/">SLA configuration</a></summary><ul><li><a href="/cms_trial/space/TTSC/35750012/Create+calendars/">Create calendars</a></li><li><a href="/cms_trial/space/TTSC/35651691/Define+SLAs/">Define SLAs</a></li><li><a href="/cms_trial/space/TTSC/35881090/Actions/">Actions</a></li><li><a href="/cms_trial/space/TTSC/3748495621/Manage+SLAs/">Manage SLAs</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/35815641/Track+SLAs/">Track SLAs</a></summary><ul><li><a href="/cms_trial/space/TTSC/35815658/SLA+panel/">SLA panel</a></li><li><a href="/cms_trial/space/TTSC/35456368/SLA+History+tab/">SLA History tab</a></li><li><a href="/cms_trial/space/TTSC/2875654192/SLA+fields/">SLA fields</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/36799257/TTS+work+item+actions/">TTS work item actions</a></summary><ul><li><a href="/cms_trial/space/TTSC/2001470255/SLA+contract+extension/">SLA contract extension</a></li></ul></details></li><li><a href="/cms_trial/space/TTSC/35456416/Recalculation/">Recalculation</a></li><li><details open><summary><a href="/cms_trial/space/TTSC/36012079/Reports/">Reports</a></summary><ul><li><details open><summary><a href="/cms_trial/space/TTSC/3758588169/Scatterplot+reports/">Scatterplot reports</a></summary><ul><li><a href="/cms_trial/space/TTSC/3759145173/Create+a+Scatterplot+report/">Create a Scatterplot report</a></li><li><a href="/cms_trial/space/TTSC/3759112393/Analyze+a+Scatterplot+report/" class="active">Analyze a Scatterplot report</a></li></ul></details></li><li><a href="/cms_trial/space/TTSC/3637936320/Workflow+Intelligence+report/">Workflow Intelligence report</a></li><li><a href="/cms_trial/space/TTSC/3404431363/Executive+reports/">Executive reports</a></li><li><a href="/cms_trial/space/TTSC/36044860/Summary+report/">Summary report</a></li><li><a href="/cms_trial/space/TTSC/36143159/Detail+report/">Detail report</a></li><li><a href="/cms_trial/space/TTSC/36077648/Durations+report/">Durations report</a></li><li><a href="/cms_trial/space/TTSC/44761089/Status+report/">Status report</a></li><li><a href="/cms_trial/space/TTSC/36012105/Periodic+reports/">Periodic reports</a></li><li><a href="/cms_trial/space/TTSC/36241436/Background+reports/">Background reports</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/181436799/Gadgets/">Gadgets</a></summary><ul><li><a href="/cms_trial/space/TTSC/35815718/Periodic+Met+vs.+Breached+SLA+gadget/">Periodic Met vs. Breached SLA gadget</a></li><li><a href="/cms_trial/space/TTSC/182780060/SLA%2FAssignee+Performance+gadget/">SLA/Assignee Performance gadget</a></li><li><a href="/cms_trial/space/TTSC/3869049192/Display+SLA+reports+on+Jira+dashboards/">Display SLA reports on Jira dashboards</a></li></ul></details></li><li><a href="/cms_trial/space/TTSC/1489764522/TTS+-+Reset+SLA+workflow+rule/">TTS - Reset SLA workflow rule</a></li><li><details><summary><a href="/cms_trial/space/TTSC/36209134/REST+APIs/">REST APIs</a></summary><ul><li><a href="/cms_trial/space/TTSC/3844178089/Manage+API+tokens/">Manage API tokens</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/37290034/Administration/">Administration</a></summary><ul><li><a href="/cms_trial/space/TTSC/48529969/SLA+calculation+scope/">SLA calculation scope</a></li><li><a href="/cms_trial/space/TTSC/36110672/Import%2FExport/">Import/Export</a></li><li><a href="/cms_trial/space/TTSC/36110718/Audit+logs/">Audit logs</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/36012527/App+integrations/">App integrations</a></summary><ul><li><a href="/cms_trial/space/TTSC/3742760964/Connector+for+Salesforce+%26+Jira/">Connector for Salesforce &amp; Jira</a></li><li><a href="/cms_trial/space/TTSC/238158024/Dashboard+Hub/">Dashboard Hub</a></li><li><a href="/cms_trial/space/TTSC/448299080/PowerBI+Connector+for+Jira/">PowerBI Connector for Jira</a></li><li><a href="/cms_trial/space/TTSC/599621661/EazyBI/">EazyBI</a></li><li><a href="/cms_trial/space/TTSC/4002185469/Assets+for+Jira+Service+Management/">Assets for Jira Service Management</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/860717625/Release+notes/">Release notes</a></summary><ul><li><a href="/cms_trial/space/TTSC/3758588188/Release+notes+18+December+2026/">Release notes 18 December 2026</a></li><li><a href="/cms_trial/space/TTSC/4005363719/Release+notes+14+December+2026/">Release notes 14 December 2026</a></li><li><a href="/cms_trial/space/TTSC/3982098503/Release+notes+4+December+2026/">Release notes 4 December 2026</a></li><li><a href="/cms_trial/space/TTSC/3955228673/Release+notes+1+December+2026/">Release notes 1 December 2026</a></li><li><a href="/cms_trial/space/TTSC/3877339146/Release+notes+24+November+2026/">Release notes 24 November 2026</a></li><li><a href="/cms_trial/space/TTSC/3864494201/Release+notes+23+November+2026/">Release notes 23 November 2026</a></li><li><a href="/cms_trial/space/TTSC/3842637883/Release+notes+11+November+2026/">Release notes 11 November 2026</a></li><li><a href="/cms_trial/space/TTSC/3803086934/Release+notes+26+October+2026/">Release notes 26 October 2026</a></li><li><a href="/cms_trial/space/TTSC/3844178133/Release+notes+22+October+2026/">Release notes 22 October 2026</a></li><li><a href="/cms_trial/space/TTSC/3750330600/Release+notes+13+October+2026/">Release notes 13 October 2026</a></li><li><a href="/cms_trial/space/TTSC/3708321800/Release+notes+25+September+2026/">Release notes 25 September 2026</a></li><li><a href="/cms_trial/space/TTSC/3692724227/Release+notes+23+September+2026/">Release notes 23 September 2026</a></li><li><a href="/cms_trial/space/TTSC/3670704140/Release+notes+16+September+2026/">Release notes 16 September 2026</a></li><li><a href="/cms_trial/space/TTSC/3653992482/Release+notes+14+September+2026/">Release notes 14 September 2026</a></li><li><a href="/cms_trial/space/TTSC/3659104319/Release+notes+11+September+2026/">Release notes 11 September 2026</a></li><li><a href="/cms_trial/space/TTSC/3634233352/Release+notes+4+September+2026/">Release notes 4 September 2026</a></li><li><a href="/cms_trial/space/TTSC/3591183214/Release+notes+26+August+2026/">Release notes 26 August 2026</a></li><li><a href="/cms_trial/space/TTSC/3563028481/Release+notes+20+August+2026/">Release notes 20 August 2026</a></li><li><a href="/cms_trial/space/TTSC/3549921396/Release+notes+13+August+2026/">Release notes 13 August 2026</a></li><li><a href="/cms_trial/space/TTSC/860422871/Archived/">Archived</a></li></ul></details></li><li><details><summary><a href="/cms_trial/space/TTSC/1669595182/Help+and+support/">Help and support</a></summary><ul><li><a href="/cms_trial/space/TTSC/2513797296/Changes+after+the+Forge+migration/">Changes after the Forge migration</a></li><li><a href="/cms_trial/space/TTSC/649660539/Data+residency/">Data residency</a></li><li><a href="/cms_trial/space/TTSC/36012599/FAQ%3A+Time+to+SLA+for+Jira+Cloud/">FAQ: Time to SLA for Jira Cloud</a></li><li><a href="/cms_trial/space/TTSC/34932181/FAQ%3A+SLAs/">FAQ: SLAs</a></li><li><a href="/cms_trial/space/TTSC/35881031/FAQ%3A+Calendars/">FAQ: Calendars</a></li><li><a href="/cms_trial/space/TTSC/36241419/FAQ%3A+Recalculation/">FAQ: Recalculation</a></li><li><a href="/cms_trial/space/TTSC/36208985/FAQ%3A+Reports/">FAQ: Reports</a></li></ul></details></li></ul></details></li></ul></nav>
+<div class="sidebar-resize-handle" title="Drag to resize"></div></aside>
+  <aside class="page-toc-rail"><div class="page-toc"><div class="page-toc-title">On this page</div><ul><li class="toc-level-2"><a href="#understand-your-report">Understand your report</a></li><li class="toc-level-3"><a href="#review-performance-metrics">Review performance metrics</a></li><li class="toc-level-2"><a href="#explore-your-data">Explore your data</a></li><li class="toc-level-3"><a href="#investigate-results-in-the-tables">Investigate results in the tables</a></li><li class="toc-level-4"><a href="#breakdown">Breakdown</a></li><li class="toc-level-4"><a href="#work-items">Work items</a></li><li class="toc-level-2"><a href="#export-and-share-reports">Export and share reports</a></li></ul></div></aside>
+</div>
+<!-- "Get Help" — a plain link to the real, already-working Refined JSM
+     portal, at a different path on the SAME domain. No custom OAuth
+     backend needed for this: Refined's own JSM integration already
+     correctly handles brand-new, first-time visitors in production today,
+     which is exactly the case our earlier OAuth-based attempt structurally
+     couldn't solve (Atlassian's own consent screen blocks anyone with zero
+     prior relationship to the site, before ever reaching JSM). Styled to
+     match the rest of the site and left as a same-tab navigation (not
+     target="_blank") so clicking it feels like moving to another page on
+     one continuous site, not popping open a separate system. -->
+<a class="get-help-btn" href="https://support.appfire.com/page/support">Get Help</a>
+
+<!-- Advanced Tables (Table Plus, etc.) enhancement — reconstructs the parts
+     of the macro's real behavior that aren't stored as static content:
+     click-to-sort columns, computed numeric totals, and hover highlighting.
+     Harmless to include on every page — it does nothing if no
+     .advanced-table elements are present. -->
+<script>
+(function () {
+  document.querySelectorAll(".advanced-table").forEach(function (container) {
+    var table = container.querySelector("table");
+    if (!table) return;
+
+    var enableSorting = container.dataset.enableSorting === "true";
+    var autoTotal = container.dataset.autoTotal === "true";
+    var enableHighlighting = container.dataset.enableHighlighting === "true";
+    var highlightColor = container.dataset.highlightColor || "";
+
+    var headerRow = table.rows[0];
+    var tbody = table.tBodies[0] || table;
+
+    // Highlighting: toggle a background color on row hover, matching the
+    // macro's own configured highlight color rather than a fixed one.
+    if (enableHighlighting && highlightColor && headerRow) {
+      Array.prototype.slice.call(tbody.rows).forEach(function (row) {
+        if (row === headerRow) return;
+        row.addEventListener("mouseenter", function () { row.style.backgroundColor = highlightColor; });
+        row.addEventListener("mouseleave", function () { row.style.backgroundColor = ""; });
+      });
+    }
+
+    // Sorting: click a header cell to sort by that column. Numeric-aware —
+    // compares as numbers when both values parse as one, falls back to
+    // string comparison otherwise. Repeated clicks toggle ascending/descending.
+    if (enableSorting && headerRow) {
+      Array.prototype.forEach.call(headerRow.cells, function (cell, colIndex) {
+        cell.classList.add("sortable-col");
+        cell.title = "Click to sort";
+        var ascending = true;
+        cell.addEventListener("click", function () {
+          var rows = Array.prototype.slice.call(tbody.rows).filter(function (r) { return r !== headerRow; });
+          rows.sort(function (a, b) {
+            var av = (a.cells[colIndex] ? a.cells[colIndex].textContent : "").trim();
+            var bv = (b.cells[colIndex] ? b.cells[colIndex].textContent : "").trim();
+            var an = parseFloat(av), bn = parseFloat(bv);
+            var cmp = (!isNaN(an) && !isNaN(bn)) ? (an - bn) : av.localeCompare(bv);
+            return ascending ? cmp : -cmp;
+          });
+          rows.forEach(function (row) { tbody.appendChild(row); });
+          ascending = !ascending;
+        });
+      });
+    }
+
+    // Computed totals: sum any column where every non-empty cell parses as
+    // a number, appended as a footer row. This approximates the common
+    // case (a numeric sum) — the real macro lets authors choose different
+    // calculation types per column (min, max, average...), which isn't
+    // reconstructed here.
+    if (autoTotal && headerRow) {
+      var dataRows = Array.prototype.slice.call(tbody.rows).filter(function (r) { return r !== headerRow; });
+      var totals = [];
+      for (var c = 0; c < headerRow.cells.length; c++) {
+        (function (colIndex) {
+          var allNumeric = true, sum = 0, sawAny = false;
+          dataRows.forEach(function (row) {
+            var cell = row.cells[colIndex];
+            var text = cell ? cell.textContent.trim() : "";
+            if (text === "") return;
+            var n = parseFloat(text);
+            if (isNaN(n)) { allNumeric = false; return; }
+            sum += n;
+            sawAny = true;
+          });
+          totals.push(allNumeric && sawAny ? sum : null);
+        })(c);
+      }
+      if (totals.some(function (t) { return t !== null; })) {
+        var footRow = document.createElement("tr");
+        footRow.className = "advanced-table-total-row";
+        totals.forEach(function (t) {
+          var td = document.createElement("td");
+          td.textContent = t !== null ? String(t) : "";
+          footRow.appendChild(td);
+        });
+        tbody.appendChild(footRow);
+      }
+    }
+  });
+})();
+</script>
+
+<!-- Aura Tab Group enhancement — click-to-switch tabs. Harmless to include
+     on every page; does nothing if no .aura-tab-group elements exist. -->
+<script>
+(function () {
+  document.querySelectorAll(".aura-tab-group").forEach(function (group) {
+    var buttons = group.querySelectorAll(".aura-tab-btn");
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var targetId = btn.dataset.target;
+        group.querySelectorAll(".aura-tab-btn").forEach(function (b) { b.classList.remove("active"); });
+        group.querySelectorAll(".aura-tab-panel").forEach(function (p) { p.classList.remove("active"); });
+        btn.classList.add("active");
+        var panel = document.getElementById(targetId);
+        if (panel) panel.classList.add("active");
+      });
+    });
+  });
+})();
+</script>
+
+<!-- Cmd+K (or Ctrl+K) jumps to the search page; if already there, focuses the
+     search input instead of navigating. "/" does the same, unless focus is
+     already inside a text input/textarea (so typing a literal "/" in a
+     search box or form field doesn't get hijacked). -->
+<script>
+(function () {
+  var SEARCH_URL = "__SEARCH_URL__";
+  document.addEventListener("keydown", function (e) {
+    var isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
+    var isSlash = e.key === "/" && !isTypingInField(e.target);
+    if (!isCmdK && !isSlash) return;
+
+    e.preventDefault();
+    var existingInput = document.getElementById("search-input");
+    if (existingInput) {
+      existingInput.focus();
+    } else {
+      window.location.href = SEARCH_URL;
+    }
+  });
+
+  function isTypingInField(el) {
+    if (!el) return false;
+    var tag = el.tagName.toLowerCase();
+    return tag === "input" || tag === "textarea" || el.isContentEditable;
+  }
+})();
+</script>
+
+<!-- Cmd+K (or Ctrl+K) jumps to the search page; if already there, focuses the
+     search input instead of navigating. "/" does the same, unless focus is
+     already inside a text input/textarea (so typing a literal "/" in a
+     search box or form field doesn't get hijacked). -->
+<script>
+(function () {
+  var SEARCH_URL = "/cms_trial/search/";
+  document.addEventListener("keydown", function (e) {
+    var isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
+    var isSlash = e.key === "/" && !isTypingInField(e.target);
+    if (!isCmdK && !isSlash) return;
+
+    e.preventDefault();
+    var existingInput = document.getElementById("search-input");
+    if (existingInput) {
+      existingInput.focus();
+    } else {
+      window.location.href = SEARCH_URL;
+    }
+  });
+
+  function isTypingInField(el) {
+    if (!el) return false;
+    var tag = el.tagName.toLowerCase();
+    return tag === "input" || tag === "textarea" || el.isContentEditable;
+  }
+})();
+</script>
+
+<!-- Real TOC scroll-spy — highlights the currently-visible heading in the
+     "On this page" panel as the reader scrolls. Harmless no-op if there's
+     no .page-toc on the page (most pages with few/no headings). -->
+<script>
+(function () {
+  var tocLinks = document.querySelectorAll(".page-toc a[href^='#']");
+  if (!tocLinks.length) return;
+
+  var headingMap = {};
+  var headings = [];
+  tocLinks.forEach(function (link) {
+    var id = link.getAttribute("href").slice(1);
+    var heading = document.getElementById(id);
+    if (heading) {
+      headingMap[id] = link;
+      headings.push(heading);
+    }
+  });
+  if (!headings.length) return;
+
+  var activeLink = null;
+  function setActive(id) {
+    var link = headingMap[id];
+    if (!link || link === activeLink) return;
+    if (activeLink) activeLink.classList.remove("active");
+    link.classList.add("active");
+    activeLink = link;
+  }
+
+  // rootMargin biases toward the upper third of the viewport, so a
+  // heading is marked "current" once it's crossed into the reading area,
+  // not only once it's scrolled to the very top edge.
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) setActive(entry.target.id);
+    });
+  }, { rootMargin: "-15% 0px -75% 0px", threshold: 0 });
+
+  headings.forEach(function (h) { observer.observe(h); });
+
+  // Sets the first heading active immediately on load, rather than
+  // leaving the TOC with nothing highlighted until the reader scrolls.
+  setActive(headings[0].id);
+})();
+</script>
+
+<!-- "Copy page as Markdown" — fetches the real .md file generated
+     alongside this page at build time (index.md, same directory as
+     index.html) and copies its content to clipboard. Computed from the
+     current page's own URL rather than needing a value threaded through
+     from the build, since every page's markdown sits at the same
+     predictable relative path. -->
+<script>
+(function () {
+  var btn = document.querySelector(".copy-markdown-btn");
+  if (!btn) return;
+
+  btn.addEventListener("click", function () {
+    var mdUrl = window.location.pathname.replace(/\/?$/, "/") + "index.md";
+    fetch(mdUrl)
+      .then(function (r) {
+        if (!r.ok) throw new Error("not found");
+        return r.text();
+      })
+      .then(function (text) {
+        return navigator.clipboard.writeText(text);
+      })
+      .then(function () {
+        btn.textContent = "Copied!";
+        setTimeout(function () { btn.textContent = "Copy page as Markdown"; }, 1500);
+      })
+      .catch(function () {
+        btn.textContent = "Failed to copy";
+        setTimeout(function () { btn.textContent = "Copy page as Markdown"; }, 1500);
+      });
+  });
+})();
+</script>
+
+<!-- Drag-to-resize sidebar. Updates the --sidebar-width custom property
+     that the grid layout reads (clamped 200-480px in CSS regardless of
+     what gets set here, so a stray value can't break the layout), and
+     persists the chosen width in localStorage so it survives page
+     navigation instead of resetting on every load. -->
+<script>
+(function () {
+  var handle = document.querySelector(".sidebar-resize-handle");
+  if (!handle) return;
+
+  var STORAGE_KEY = "sidebarWidth";
+  var saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) {
+    document.documentElement.style.setProperty("--sidebar-width", saved + "px");
+  }
+
+  var dragging = false;
+  var startX = 0;
+  var startWidth = 0;
+
+  function currentWidth() {
+    var sidebar = document.querySelector(".sidebar");
+    return sidebar ? sidebar.getBoundingClientRect().width : 288;
+  }
+
+  handle.addEventListener("mousedown", function (e) {
+    dragging = true;
+    startX = e.clientX;
+    startWidth = currentWidth();
+    handle.classList.add("dragging");
+    document.body.style.userSelect = "none";
+    e.preventDefault();
+  });
+
+  document.addEventListener("mousemove", function (e) {
+    if (!dragging) return;
+    var newWidth = startWidth + (e.clientX - startX);
+    document.documentElement.style.setProperty("--sidebar-width", newWidth + "px");
+  });
+
+  document.addEventListener("mouseup", function () {
+    if (!dragging) return;
+    dragging = false;
+    handle.classList.remove("dragging");
+    document.body.style.userSelect = "";
+    // Read back the actual rendered width (post-clamp) rather than the
+    // raw drag value, so a resize past the min/max bound doesn't save an
+    // out-of-range number that would just get re-clamped next load anyway.
+    localStorage.setItem(STORAGE_KEY, Math.round(currentWidth()));
+  });
+})();
+</script>
+
+</body>
+</html>

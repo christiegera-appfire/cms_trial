@@ -4,6 +4,7 @@ This page provides a brief overview of the release notes for individual releases
 
 | **Title** | **Release date** | **Highlights** |
 | --- | --- | --- |
+| [Release notes 18 December 2026](/cms_trial/space/TTSC/3758588188/Release+notes+18+December+2026/) | 18 December 2026 | - Introducing Scatterplot reports - Bug fixes |
 | [Release notes 14 December 2026](/cms_trial/space/TTSC/4005363719/Release+notes+14+December+2026/) | 14 December 2026 | - Introducing the Assets integration - Enhancements, bug fixes |
 | [Release notes 4 December 2026](/cms_trial/space/TTSC/3982098503/Release+notes+4+December+2026/) | 4 December 2026 | - Bulk actions for SLAs - Updated report subscription scheduling - UI improvements |
 | [Release notes 1 December 2026](/cms_trial/space/TTSC/3955228673/Release+notes+1+December+2026/) | 1 December 2026 | - Enhanced comment-based SLA conditions for Jira Service Management - UI improvements to SLA recalculation and cloning - Bug fixes |
