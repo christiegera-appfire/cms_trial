@@ -6575,8 +6575,8 @@
       "title": "SLA goals",
       "parent_id": "35651691",
       "position": 3,
-      "version": 45,
-      "last_updated": "2026-11-23T14:52:51.280Z",
+      "version": 46,
+      "last_updated": "2026-12-23T10:53:53.306Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -7147,12 +7147,93 @@
           {
             "type": "heading",
             "attrs": {
+              "level": 3,
+              "localId": "8ae35cfc34e7"
+            },
+            "content": [
+              {
+                "text": "Select a calendar from Assets",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "7f6572bc1991"
+            },
+            "content": [
+              {
+                "text": "When using the ",
+                "type": "text"
+              },
+              {
+                "text": "Assets-based Duration",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " goal target type, you can dynamically select a calendar based on the Assets object associated with a work item.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "378ae112d5a8"
+            },
+            "content": [
+              {
+                "text": "This is useful when assets have different support hours or are managed by teams across multiple time zones.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "4e8d40fac3e8"
+            },
+            "content": [
+              {
+                "text": "For more information, see ",
+                "type": "text"
+              },
+              {
+                "text": "Configure Assets-based calendars",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  },
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4003561501/Configure+Assets-based+calendars?atl_f=PAGETREE"
+                    }
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
               "level": 2,
               "localId": "f26782ffd1ba"
             },
             "content": [
               {
-                "text": "Goal Target Type",
+                "text": "Goal target type",
                 "type": "text"
               }
             ]
@@ -7164,7 +7245,7 @@
             },
             "content": [
               {
-                "text": "There are six goal target types you can choose from.",
+                "text": "Choose a goal target type based on how you want to determine the SLA duration or deadline.",
                 "type": "text"
               }
             ]
@@ -8366,6 +8447,131 @@
             "type": "heading",
             "attrs": {
               "level": 3,
+              "localId": "63a9249f591c"
+            },
+            "content": [
+              {
+                "text": "Assets-based duration",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "ec920d04df74"
+            },
+            "content": [
+              {
+                "text": "Use this goal target type to dynamically determine the SLA duration from an attribute of the Assets object associated with a work item.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "baf7766b6ab0"
+            },
+            "content": [
+              {
+                "text": "For example, you can set different resolution targets for servers based on their business criticality without creating separate SLA goals for each server.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "e16bfee804ec"
+            },
+            "content": [
+              {
+                "text": "You can also retrieve the calendar from Assets to apply asset-specific working hours, time zones, and holidays.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "b31fa5aabecb"
+            },
+            "content": [
+              {
+                "text": "For configuration instructions, see:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "attrs": {
+              "localId": "e683a456-3870-4d4c-a54a-9e2c8068a48d"
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "968003ba-6a28-47fb-9dfd-31f48b51da73"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "1abf59aa729b"
+                    },
+                    "content": [
+                      {
+                        "text": "Configure Assets-based SLA goals",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4002709817"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "8447adc1-1eb5-48a4-864e-7a66812b2f9c"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "177c5a9eaf69"
+                    },
+                    "content": [
+                      {
+                        "text": "Configure Assets-based calendars",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4003561501"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
               "localId": "9006a31ec3ee"
             },
             "content": [
@@ -9429,6 +9635,68 @@
             ]
           },
           {
+            "type": "panel",
+            "attrs": {
+              "panelType": "info",
+              "localId": "1f9b6cf0bf28"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "06032e6c91c5"
+                },
+                "content": [
+                  {
+                    "text": "Assets Criteria determines which work items an SLA goal applies to. To dynamically determine the SLA duration or calendar based on an asset, use ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Assets-based Duration",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": ". For more information, see ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Configure Assets-based SLA goals",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      },
+                      {
+                        "type": "link",
+                        "attrs": {
+                          "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4002709817"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "text": ".",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "type": "heading",
             "attrs": {
               "level": 3,
@@ -10408,8 +10676,8 @@
       "title": "Get started with Time to SLA for Cloud",
       "parent_id": "25001987",
       "position": 126517135,
-      "version": 77,
-      "last_updated": "2026-10-08T18:33:23.740Z",
+      "version": 78,
+      "last_updated": "2026-12-23T10:53:37.311Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -10696,6 +10964,15 @@
               "panelType": "success",
               "localId": "abdc0e9a-f2da-47af-bd3a-59e97be17ae9"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -10885,6 +11162,15 @@
               "panelType": "success",
               "localId": "09114957-b8df-4ab9-a9e7-5ee3fb228aed"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -11081,58 +11367,27 @@
             },
             "content": [
               {
-                "text": "You can pick an SLA template to get started:",
+                "text": "You can choose from the following SLA templates:",
                 "type": "text"
-              }
-            ]
-          },
-          {
-            "type": "mediaSingle",
-            "attrs": {
-              "layout": "center",
-              "width": 760,
-              "widthType": "pixel"
-            },
-            "content": [
-              {
-                "type": "media",
-                "attrs": {
-                  "width": 795,
-                  "alt": "The SLA template options on the Time to SLA for Jira Cloud New SLA page.",
-                  "id": "b77d756c-6f65-4c66-b82c-c458af7f8b44",
-                  "collection": "contentId-35456108",
-                  "type": "file",
-                  "localId": "a5d068fc-92a8-49ad-befd-0aeb307ac622",
-                  "height": 422
-                },
-                "marks": [
-                  {
-                    "type": "border",
-                    "attrs": {
-                      "size": 2,
-                      "color": "#091e4224"
-                    }
-                  }
-                ]
               }
             ]
           },
           {
             "type": "bulletList",
             "attrs": {
-              "localId": "b2e8b360-946f-48b6-b1bd-c039de8b0c98"
+              "localId": "78db7988-d59f-448e-a0f7-5b26fdd25464"
             },
             "content": [
               {
                 "type": "listItem",
                 "attrs": {
-                  "localId": "fe919ae6-5918-4c0b-b709-81d21330cecd"
+                  "localId": "7ea0fd94-5919-4d72-9bcf-783df26ac60f"
                 },
                 "content": [
                   {
                     "type": "paragraph",
                     "attrs": {
-                      "localId": "db833b48-605f-4cfb-b42e-b3645c40279b"
+                      "localId": "0cb966755585"
                     },
                     "content": [
                       {
@@ -11155,13 +11410,13 @@
               {
                 "type": "listItem",
                 "attrs": {
-                  "localId": "5d1f9439-50d5-46b3-b86f-1f59f594857d"
+                  "localId": "e20717a4-74de-4ec0-9fc5-458ff49665b2"
                 },
                 "content": [
                   {
                     "type": "paragraph",
                     "attrs": {
-                      "localId": "c9bc4995-565e-4c9c-aec2-a5644e217216"
+                      "localId": "49bfcddd02e9"
                     },
                     "content": [
                       {
@@ -11184,13 +11439,13 @@
               {
                 "type": "listItem",
                 "attrs": {
-                  "localId": "65c40b35-a260-487e-8297-e82d68ebc564"
+                  "localId": "0dd1dca8-3a21-4f2a-b05a-67a47609d46f"
                 },
                 "content": [
                   {
                     "type": "paragraph",
                     "attrs": {
-                      "localId": "9665a75a-db95-48f8-96b4-3f2061d22d9f"
+                      "localId": "fed6b94a3606"
                     },
                     "content": [
                       {
@@ -11215,7 +11470,139 @@
           {
             "type": "paragraph",
             "attrs": {
-              "localId": "59e41af51b0f"
+              "localId": "a676b0343490"
+            },
+            "content": [
+              {
+                "text": "If you use Assets, three additional templates are available:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "attrs": {
+              "localId": "21c704db-701b-4cb8-af31-988f79862d66"
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "481074a6-e3a6-4854-a822-fe35dc70b0ac"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "31cbdd1087e2"
+                    },
+                    "content": [
+                      {
+                        "text": "Asset availability",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " \u2013 Measure the percentage of time an asset is available.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "05e1940d-2f9d-4216-b4e7-273cf79533bf"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "aa77faac8dc9"
+                    },
+                    "content": [
+                      {
+                        "text": "Asset downtime",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " \u2013 Track how long an asset is unavailable.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "1898a8af-4348-4710-8cc3-4a59cb6b84bd"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "a4ad6c27cb11"
+                    },
+                    "content": [
+                      {
+                        "text": "Asset reliability",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " \u2013 Track the number of asset failures.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "13c47b25cd23"
+            },
+            "content": [
+              {
+                "text": "Unlike traditional SLAs, asset commitments measure asset performance using status history in Assets. For configuration instructions, see ",
+                "type": "text"
+              },
+              {
+                "text": "Configure an asset commitment",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "ba729d075265"
             },
             "content": [
               {
@@ -11232,7 +11619,7 @@
                 ]
               },
               {
-                "text": ", choose a template, and configure the SLA for your Jira spaces. To configure all SLA settings yourself, select ",
+                "text": ", choose a template, and complete its configuration. To configure a traditional SLA from scratch, select ",
                 "type": "text"
               },
               {
@@ -11532,6 +11919,15 @@
               "panelType": "success",
               "localId": "74a728da-a4b8-4767-b210-f3c50fca1ca6"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -11673,6 +12069,15 @@
               "panelType": "info",
               "localId": "952a6880-7ab7-4709-896a-2381d5362d34"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -11854,6 +12259,15 @@
               "panelType": "note",
               "localId": "19862718-a555-4f29-b82a-8f8e7154e2b9"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -17466,8 +17880,8 @@
       "title": "About Time to SLA",
       "parent_id": "25001987",
       "position": 126516451,
-      "version": 51,
-      "last_updated": "2026-09-07T12:42:24.294Z",
+      "version": 52,
+      "last_updated": "2026-12-23T10:52:57.956Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -17768,6 +18182,50 @@
                       },
                       {
                         "text": ": Manage SLAs across multiple projects effortlessly.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "2a24e5fd-b999-47a1-8213-0aec36c78590"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "162d98f64f8a"
+                    },
+                    "content": [
+                      {
+                        "text": "Assets integration",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          },
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4002185469"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "text": ":",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Adapt SLA targets and calendars to individual assets and track asset availability, downtime, and reliability directly in Jira.",
                         "type": "text"
                       }
                     ]
@@ -18139,7 +18597,7 @@
                     },
                     "content": [
                       {
-                        "text": "Create Summary, Detail, Durations, Status, scheduled, and Executive Reports.",
+                        "text": "Create Summary, Detail, Durations, Status, scheduled, and Executive reports.",
                         "type": "text"
                       }
                     ]
@@ -18160,6 +18618,46 @@
                     "content": [
                       {
                         "text": "Retrieve and manage supported Time to SLA data through the REST API. ",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "918e25f3-99f7-4b02-8d62-708557df6245"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "9e2841a02016"
+                    },
+                    "content": [
+                      {
+                        "text": "Dynamically determine SLA durations and calendars using Assets object attributes.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "ed6f1004-13eb-4ea8-b601-b0b1212d398d"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "2e745be7cbd6"
+                    },
+                    "content": [
+                      {
+                        "text": "Track asset availability, downtime, and reliability against defined service commitments.",
                         "type": "text"
                       }
                     ]
@@ -18367,7 +18865,16 @@
             "type": "rule",
             "attrs": {
               "localId": "8f24e9809d36"
-            }
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ]
           },
           {
             "type": "paragraph",
@@ -18464,8 +18971,8 @@
       "title": "Define SLAs",
       "parent_id": "1678575285",
       "position": 423846368,
-      "version": 49,
-      "last_updated": "2026-12-09T19:57:05.335Z",
+      "version": 50,
+      "last_updated": "2026-12-23T10:53:26.041Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -18535,6 +19042,55 @@
               {
                 "text": "This guide explains how to create an SLA in Time to SLA for Jira Cloud.",
                 "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "attrs": {
+              "panelType": "info",
+              "localId": "9a1fe357-a94b-416c-b687-c2b36469e22d"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "6a3e7d00d5d6"
+                },
+                "content": [
+                  {
+                    "text": "To track asset availability, downtime, or reliability rather than work item resolution or response times, see ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Asset commitments",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      },
+                      {
+                        "type": "link",
+                        "attrs": {
+                          "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4001956341"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "text": ". Asset commitments follow a different configuration process and do not require SLA start or stop conditions.",
+                    "type": "text"
+                  }
+                ]
               }
             ]
           },
@@ -18950,7 +19506,20 @@
                         ]
                       },
                       {
-                        "text": " to create an SLA from scratch. If you haven't created any SLAs yet, you can select ",
+                        "text": " and select ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Create from scratch",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ". If you haven't created any SLAs yet, click ",
                         "type": "text"
                       },
                       {
@@ -19337,7 +19906,7 @@
                             },
                             "content": [
                               {
-                                "text": "Goal Calendar: ",
+                                "text": "Goal Calendar:",
                                 "type": "text",
                                 "marks": [
                                   {
@@ -19346,20 +19915,45 @@
                                 ]
                               },
                               {
-                                "text": "Select the goal calendar. You can also use the ",
+                                "text": " Select the calendar that defines when SLA time counts. You can also select a calendar dynamically using a Jira custom field or an Assets object. For more information, see ",
                                 "type": "text"
                               },
                               {
-                                "text": "Select calendar via Jira issue",
+                                "text": "SLA goals",
                                 "type": "text",
                                 "marks": [
                                   {
-                                    "type": "em"
+                                    "type": "strong"
+                                  },
+                                  {
+                                    "type": "link",
+                                    "attrs": {
+                                      "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35390901"
+                                    }
                                   }
                                 ]
                               },
                               {
-                                "text": " feature to ensure teams can dynamically select their calendar based on their geographical location.",
+                                "text": " and ",
+                                "type": "text"
+                              },
+                              {
+                                "text": "Configure Assets-based calendars",
+                                "type": "text",
+                                "marks": [
+                                  {
+                                    "type": "strong"
+                                  },
+                                  {
+                                    "type": "link",
+                                    "attrs": {
+                                      "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4002185469"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "text": ".",
                                 "type": "text"
                               }
                             ]
@@ -19388,13 +19982,16 @@
                                 ]
                               },
                               {
-                                "text": " There are five you can choose from. Refer to the ",
+                                "text": " Select how the SLA duration or deadline is determined. For more information, see ",
                                 "type": "text"
                               },
                               {
-                                "text": "related documentation",
+                                "text": "SLA goals",
                                 "type": "text",
                                 "marks": [
+                                  {
+                                    "type": "strong"
+                                  },
                                   {
                                     "type": "link",
                                     "attrs": {
@@ -19404,7 +20001,7 @@
                                 ]
                               },
                               {
-                                "text": " to learn more about each type. ",
+                                "text": ".",
                                 "type": "text"
                               }
                             ]
@@ -22406,8 +23003,8 @@
       "title": "Create calendars",
       "parent_id": "1678575285",
       "position": 423845377,
-      "version": 49,
-      "last_updated": "2026-11-23T14:55:24.123Z",
+      "version": 50,
+      "last_updated": "2026-12-23T10:53:46.739Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -22796,6 +23393,35 @@
                     ]
                   }
                 ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "6ebaaced5d97"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "05f575952e64"
+                    },
+                    "content": [
+                      {
+                        "text": "Assets object:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Displays the Assets object linked to the calendar, if configured.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -23103,6 +23729,72 @@
                       },
                       {
                         "text": ". Time to SLA uses this time zone to calculate working hours, holidays, and exceptions.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "9e1be71a2dcd"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "eaf39054a278"
+                    },
+                    "content": [
+                      {
+                        "text": "(Optional) In ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Assets object",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ", select an Assets object to link to the calendar. This allows Time to SLA to dynamically select the calendar when calculating Assets-based SLA goals.",
+                        "type": "text"
+                      },
+                      {
+                        "type": "hardBreak"
+                      },
+                      {
+                        "text": "Linking an Assets object does not synchronize calendar settings. Working hours, holidays, and exceptions are still managed in Time to SLA.",
+                        "type": "text"
+                      },
+                      {
+                        "type": "hardBreak"
+                      },
+                      {
+                        "text": "For more information, see ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Configure Assets-based calendars",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          },
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4003561501/Configure+Assets-based+calendars?atl_f=PAGETREE"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "text": ". ",
                         "type": "text"
                       }
                     ]
@@ -25340,12 +26032,50 @@
                         "type": "text",
                         "marks": [
                           {
+                            "type": "strong"
+                          },
+                          {
                             "type": "link",
                             "attrs": {
                               "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35651691"
                             }
                           }
                         ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "97d44a9d3c24"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "3bc596cfe3a9"
+                    },
+                    "content": [
+                      {
+                        "text": "Configure Assets-based calendars",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          },
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/TTSC/pages/4003561501/Configure+Assets-based+calendars?atl_f=PAGETREE"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "text": " - Dynamically select calendars based on the assets associated with Jira work items.",
+                        "type": "text"
                       }
                     ]
                   }
@@ -26747,8 +27477,8 @@
       "title": "SLA panel",
       "parent_id": "35815641",
       "position": 1268,
-      "version": 35,
-      "last_updated": "2026-10-13T11:55:01.026Z",
+      "version": 37,
+      "last_updated": "2026-12-23T10:53:16.652Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -26792,7 +27522,7 @@
             },
             "content": [
               {
-                "text": "The SLA panel displays SLA progress and status directly in Jira work items. You can use it to track remaining time, view SLA deadlines, identify breaches, and review the goals and calendars associated with each SLA.",
+                "text": "The SLA panel displays SLA progress and asset commitment results directly in Jira work items. You can use it to track remaining time, view SLA deadlines, identify breaches, and monitor asset availability, downtime, and reliability.",
                 "type": "text"
               }
             ]
@@ -26800,11 +27530,23 @@
           {
             "type": "paragraph",
             "attrs": {
-              "localId": "28b7c7c20d50"
+              "localId": "5b7c24af3192"
             },
             "content": [
               {
-                "text": "Each applicable SLA appears as a separate card in the panel. If multiple SLAs apply to a work item, you can view their information together.",
+                "text": "Each applicable SLA or asset commitment appears as a separate card in the panel.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "1c050b40125b"
+            },
+            "content": [
+              {
+                "text": "The panel uses colors, icons, and status indicators to help you interpret results. You can also customize which information appears and how SLAs are ordered.",
                 "type": "text"
               }
             ]
@@ -26858,6 +27600,15 @@
               "panelType": "info",
               "localId": "4412f8387acf"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "heading",
@@ -27387,6 +28138,15 @@
               "panelType": "info",
               "localId": "26e2c41b69ea"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -27879,6 +28639,15 @@
               "panelType": "note",
               "localId": "3e5948a85605"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -28547,6 +29316,233 @@
             "type": "heading",
             "attrs": {
               "level": 2,
+              "localId": "5c720449dcbd"
+            },
+            "content": [
+              {
+                "text": "Asset commitments",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "22365b91ded3"
+            },
+            "content": [
+              {
+                "text": "If you use the Assets integration, the SLA panel can also display asset availability, downtime, and reliability commitments for the asset associated with a work item.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "b3fc9756f2f4"
+            },
+            "content": [
+              {
+                "text": "An asset commitment card displays:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "attrs": {
+              "localId": "63f6ceb3-7613-4d3c-9206-5e4980faecad"
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "6e7fac81-544b-4e9c-9a9d-5cd245676184"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "3c073721451c"
+                    },
+                    "content": [
+                      {
+                        "text": "The associated asset.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "c49f56d2-e355-4ac4-afe3-da3c2bfcb7c0"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "074c104bdef9"
+                    },
+                    "content": [
+                      {
+                        "text": "The measured value and commitment target.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "a1351ff7-beed-4c67-8e40-a1a927fad35c"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "1f1e987e4ff1"
+                    },
+                    "content": [
+                      {
+                        "text": "The measurement period.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "d95d8441-6cdb-46a8-94ff-6853ec341898"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "83f6bbe7ff02"
+                    },
+                    "content": [
+                      {
+                        "text": "The compliance status: ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Compliant",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ", ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "At risk",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ", ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Not compliant",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ", or ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Collecting data",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ".",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "8083721ce9c4"
+            },
+            "content": [
+              {
+                "text": "To review the asset's downtime history and additional performance metrics, open the three-dot menu on the commitment card and select ",
+                "type": "text"
+              },
+              {
+                "text": "Show history",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "e7dbd8e20edd"
+            },
+            "content": [
+              {
+                "text": "For more information, see ",
+                "type": "text"
+              },
+              {
+                "text": "Understand asset commitment results",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
               "localId": "93944c3b8b32"
             },
             "content": [
@@ -28951,6 +29947,15 @@
               "panelType": "note",
               "localId": "9cbb6e6fd8e0"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -30693,8 +31698,8 @@
       "title": "Actions",
       "parent_id": "1678575285",
       "position": 423846728,
-      "version": 46,
-      "last_updated": "2026-07-02T15:02:39.630Z",
+      "version": 47,
+      "last_updated": "2026-12-23T10:53:03.581Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -30777,6 +31782,36 @@
               {
                 "text": "For example, when an SLA is breached, you can change the priority, assign the work item to another user, and send a Slack message to your team.",
                 "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "attrs": {
+              "panelType": "info",
+              "localId": "1133aa20ad5b"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "82771b9a4a67"
+                },
+                "content": [
+                  {
+                    "text": "Notifications are supported for SLAs using Assets-based durations and calendars. Asset commitments (availability, downtime, and reliability) do not currently support notifications.",
+                    "type": "text"
+                  }
+                ]
               }
             ]
           },
@@ -30872,6 +31907,15 @@
               "panelType": "info",
               "localId": "86f7bbba-9a09-4bd9-880d-12447d01e212"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "heading",
@@ -31086,6 +32130,15 @@
               "panelType": "note",
               "localId": "56faf0ab-fc97-4855-9f12-652bc56d15b2"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -31379,6 +32432,15 @@
               "panelType": "info",
               "localId": "26c1344e-6851-4609-a9e1-83050ed72fc7"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -31578,6 +32640,15 @@
               "panelType": "info",
               "localId": "5d2e2b05-cf66-49e8-a69e-c877b7fa1f6f"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
@@ -32538,6 +33609,15 @@
               "panelType": "info",
               "localId": "d7d64c71-778c-4f6a-840c-bace94fb4516"
             },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
             "content": [
               {
                 "type": "paragraph",
