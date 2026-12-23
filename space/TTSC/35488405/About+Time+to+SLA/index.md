@@ -15,6 +15,7 @@ Time to SLA combines simplicity with enterprise-grade flexibility, without the l
 - [**Built-in templates**](/cms_trial/space/TTSC/35456108/Get+started+with+Time+to+SLA+for+Cloud/): Get started instantly with ready-made SLA configurations like *Time to resolution*, *Time to first response*, and *Time in progress*.
 - **No artificial limits**: Define as many SLAs and SLA goals as you need.
 - **Cross-project coverage**: Manage SLAs across multiple projects effortlessly.
+- [**Assets integration**](/cms_trial/space/TTSC/4002185469/Assets+for+Jira+Service+Management/)**:** Adapt SLA targets and calendars to individual assets and track asset availability, downtime, and reliability directly in Jira.
 - [**Automation-ready**](/cms_trial/space/TTSC/1464075666/Use+SLA+actions+with+Jira+automation/): Trigger Jira automations directly from SLA events for escalations or workflow actions.
 - [**Smart notifications**](/cms_trial/space/TTSC/35881090/Actions/): Notify assignees or managers before an SLA breach.
 - [**REST API access**](/cms_trial/space/TTSC/36209134/REST+APIs/): Retrieve and manage SLA data programmatically.
@@ -36,8 +37,10 @@ Time to SLA lets you:
 - Configure SLA actions to send email or Slack notifications and to perform supported Jira actions when SLA events occur.
 - Display SLA information on Jira work items and, when configured, on linked work items.
 - Recalculate SLA data for existing work items.
-- Create Summary, Detail, Durations, Status, scheduled, and Executive Reports.
+- Create Summary, Detail, Durations, Status, scheduled, and Executive reports.
 - Retrieve and manage supported Time to SLA data through the REST API.
+- Dynamically determine SLA durations and calendars using Assets object attributes.
+- Track asset availability, downtime, and reliability against defined service commitments.
 
 ## See it in action
 

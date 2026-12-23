@@ -6,6 +6,8 @@ Actions define what happens when an SLA reaches a specific point or breaches. Yo
 
 For example, when an SLA is breached, you can change the priority, assign the work item to another user, and send a Slack message to your team.
 
+Notifications are supported for SLAs using Assets-based durations and calendars. Asset commitments (availability, downtime, and reliability) do not currently support notifications.
+
 ## Video overview
 
 ## Why use SLA actions

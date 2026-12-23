@@ -31,14 +31,14 @@ This page provides a brief overview of the release notes for individual releases
 | [Release notes 20 February 2025](/cms_trial/space/JQLSEARCH/1778516004/Release+notes+20+February+2025/) | February 20, 2025 | - Bug fixes |
 | [Release notes 11 February 2025](/cms_trial/space/JQLSEARCH/1745027081/Release+notes+11+February+2025/) | February 11, 2025 | - Bug fix |
 | [Release notes 30 January 2025](/cms_trial/space/JQLSEARCH/1698892055/Release+notes+30+January+2025/) | January 30, 2025 | - Bug fix |
-| [Release notes 14 January 2025](/cms_trial/space/JQLSEARCH/1626047396/Release+notes+14+January+2025/) | January 14, 2025 | - Improvement |
-| [Release notes 10 December 2024](/cms_trial/space/JQLSEARCH/1518764036/Release+notes+10+December+2024/) | December 10, 2024 | - Cheat sheet improvements |
-| [Release notes 9 December 2024](/cms_trial/space/JQLSEARCH/1540849761/Release+notes+9+December+2024/) | December 9, 2024 | - Bug fix |
-| [Release notes 22 November 2024](/cms_trial/space/JQLSEARCH/1501298714/Release+notes+22+November+2024/) | November 22, 2024 | - Bug fix |
-| [Release notes 12 November 2024](/cms_trial/space/JQLSEARCH/1482227716/Release+notes+12+November+2024/) | November 12, 2024 | - Bug fix |
+| [Release notes 14 January 2025](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/1626047396) | January 14, 2025 | - Improvement |
+| [Release notes 10 December 2024](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/1518764036) | December 10, 2024 | - Cheat sheet improvements |
+| [Release notes 9 December 2024](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/1540849761) | December 9, 2024 | - Bug fix |
+| [Release notes 22 November 2024](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/1501298714) | November 22, 2024 | - Bug fix |
+| [Release notes 12 November 2024](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/1482227716) | November 12, 2024 | - Bug fix |
 | [Deprecation notices 2024](/cms_trial/space/JQLSEARCH/1243480091/Deprecation+notices+2024/) | September 30, 2024 | - Deprecation notice |
 
-## Server/Data Center
+## Data Center
 
 See our [Marketplace listing](https://marketplace.atlassian.com/apps/1214791?tab=overview&hosting=datacenter) for the full version history for JQL Search Extensions for Jira Server/Data Center.
 

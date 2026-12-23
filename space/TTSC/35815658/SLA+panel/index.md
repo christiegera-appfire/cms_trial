@@ -1,8 +1,10 @@
 # SLA panel
 
-The SLA panel displays SLA progress and status directly in Jira work items. You can use it to track remaining time, view SLA deadlines, identify breaches, and review the goals and calendars associated with each SLA.
+The SLA panel displays SLA progress and asset commitment results directly in Jira work items. You can use it to track remaining time, view SLA deadlines, identify breaches, and monitor asset availability, downtime, and reliability.
 
-Each applicable SLA appears as a separate card in the panel. If multiple SLAs apply to a work item, you can view their information together.
+Each applicable SLA or asset commitment appears as a separate card in the panel.
+
+The panel uses colors, icons, and status indicators to help you interpret results. You can also customize which information appears and how SLAs are ordered.
 
 Image — asset pipeline pending  
 An SLA panel created by Time to SLA for Jira Cloud on the Jira work item view.
@@ -94,6 +96,21 @@ The SLA panel dynamically changes as the SLA progresses. Here’s what the diffe
 | Image — asset pipeline pending SLA panel status (red) that shows 'SLA is breached'. | The SLA is exceeded/breached/violated. |
 | Image — asset pipeline pending SLA panel status (grey) that shows 'no target'. | The SLA doesn’t have a target. There can be three reasons:   1. `No target` is chosen as the goal. 2. `Negotiation date` is chosen as the goal, but it hasn't been set on the work item yet. 3. The JQL works, but the start condition hasn't been met yet. The SLA will start counting when the condition is met. |
 | Image — asset pipeline pending SLA panel status (blue with moon icon) that shows 'out of working hours'. | The SLA’s calendar is out of working hours. |
+
+## Asset commitments
+
+If you use the Assets integration, the SLA panel can also display asset availability, downtime, and reliability commitments for the asset associated with a work item.
+
+An asset commitment card displays:
+
+- The associated asset.
+- The measured value and commitment target.
+- The measurement period.
+- The compliance status: **Compliant**, **At risk**, **Not compliant**, or **Collecting data**.
+
+To review the asset's downtime history and additional performance metrics, open the three-dot menu on the commitment card and select **Show history**.
+
+For more information, see **Understand asset commitment results**.
 
 ## How to customize the SLA panel
 

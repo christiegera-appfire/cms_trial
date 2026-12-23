@@ -45,16 +45,21 @@ You can create the SLA from a template or from scratch.
 Image — asset pipeline pending  
 The SLA templates on the Time to SLA for Jira Cloud New SLA page.
 
-You can pick an SLA template to get started:
-
-Image — asset pipeline pending  
-The SLA template options on the Time to SLA for Jira Cloud New SLA page.
+You can choose from the following SLA templates:
 
 - **Time to resolution** – Track how long work items take to resolve.
 - **Time to first response** – Measure response time for new work items.
 - **Time in “In Progress”** – Monitor how long a work item stays in a particular status.
 
-Select **Create from template**, choose a template, and configure the SLA for your Jira spaces. To configure all SLA settings yourself, select **Create from scratch**. The video below walks you through the steps.
+If you use Assets, three additional templates are available:
+
+- **Asset availability** – Measure the percentage of time an asset is available.
+- **Asset downtime** – Track how long an asset is unavailable.
+- **Asset reliability** – Track the number of asset failures.
+
+Unlike traditional SLAs, asset commitments measure asset performance using status history in Assets. For configuration instructions, see **Configure an asset commitment**.
+
+Select **Create from template**, choose a template, and complete its configuration. To configure a traditional SLA from scratch, select **Create from scratch**. The video below walks you through the steps.
 
 Video script
 

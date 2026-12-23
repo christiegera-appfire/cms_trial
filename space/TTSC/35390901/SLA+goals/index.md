@@ -41,9 +41,17 @@ To use this feature, you need to add the TTS - Dynamic Calendar field to your in
 
 The field must contain a calendar for Time to SLA to calculate the goal. If the field is empty, the SLA doesn't appear in the SLA panel.
 
-## Goal Target Type
+### Select a calendar from Assets
 
-There are six goal target types you can choose from.
+When using the **Assets-based Duration** goal target type, you can dynamically select a calendar based on the Assets object associated with a work item.
+
+This is useful when assets have different support hours or are managed by teams across multiple time zones.
+
+For more information, see [**Configure Assets-based calendars**](/cms_trial/space/TTSC/4003561501/Configure+Assets-based+calendars/).
+
+## Goal target type
+
+Choose a goal target type based on how you want to determine the SLA duration or deadline.
 
 ### Duration
 
@@ -127,6 +135,19 @@ To set an SLA goal as a Dynamic duration, you need to create a custom field th
 
 First, you need to create the custom field. If you don’t know how, [refer to this page](https://appfire.atlassian.net/wiki/spaces/TTSC/pages/35881063). Then, you can set the SLA Goal as a dynamic duration.
 
+### Assets-based duration
+
+Use this goal target type to dynamically determine the SLA duration from an attribute of the Assets object associated with a work item.
+
+For example, you can set different resolution targets for servers based on their business criticality without creating separate SLA goals for each server.
+
+You can also retrieve the calendar from Assets to apply asset-specific working hours, time zones, and holidays.
+
+For configuration instructions, see:
+
+- [Configure Assets-based SLA goals](/cms_trial/space/TTSC/4002709817/Configure+Assets-based+SLA+goals/)
+- [Configure Assets-based calendars](/cms_trial/space/TTSC/4003561501/Configure+Assets-based+calendars/)
+
 ### Next business day
 
 `Next business day` refers to the next working day according to the company's regular business hours. For example, let’s say a company operates from Monday to Friday, from 8 AM to 6 PM. For an SLA that started counting at 9 AM, selecting this will give you time to work on the work item until 6 PM. You can pick as many business days as you'd like and not worry about break times, as the calculation will be done accordingly.
@@ -182,6 +203,8 @@ You can filter work items by Assets schema, object type, specific objects, and a
 The configured criteria appear under **Filter by**, along with a summary of the selected scope.
 
 To modify the criteria, click **Edit**. You can also expand **Logic** to review the conditions without reopening the dialog.
+
+Assets Criteria determines which work items an SLA goal applies to. To dynamically determine the SLA duration or calendar based on an asset, use **Assets-based Duration**. For more information, see [**Configure Assets-based SLA goals**](/cms_trial/space/TTSC/4002709817/Configure+Assets-based+SLA+goals/).
 
 ### Date Comparison
 

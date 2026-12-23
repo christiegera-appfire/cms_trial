@@ -22,6 +22,7 @@ The calendar list contains the following information:
 - **Calendar Detail:** Displays the calendar's working days and hours.
 - **Holidays:** Lists the holidays configured for the calendar.
 - **Exceptions:** Lists the exceptions associated with the calendar, including shared exceptions.
+- **Assets object:** Displays the Assets object linked to the calendar, if configured.
 
 Available actions:
 
@@ -36,8 +37,11 @@ Available actions:
 1. In Jira, open **Apps** > **Time to SLA**.
 2. Go to **Calendars** > **Add New Calendar**.
 3. Select a **Time Zone**. Time to SLA uses this time zone to calculate working hours, holidays, and exceptions.
-4. Configure the calendar using the **Business Hours**, **Holidays**, and **Exceptions** tabs.
-5. Click **Save**.
+4. (Optional) In **Assets object**, select an Assets object to link to the calendar. This allows Time to SLA to dynamically select the calendar when calculating Assets-based SLA goals.  
+   Linking an Assets object does not synchronize calendar settings. Working hours, holidays, and exceptions are still managed in Time to SLA.  
+   For more information, see [**Configure Assets-based calendars**](/cms_trial/space/TTSC/4003561501/Configure+Assets-based+calendars/).
+5. Configure the calendar using the **Business Hours**, **Holidays**, and **Exceptions** tabs.
+6. Click **Save**.
 
 ### Business hours
 
@@ -188,4 +192,5 @@ You can clone an existing calendar to create a new one without configuring its w
 
 After creating your calendar, you can assign it to an SLA to define when the SLA counts working time.
 
-- [Define SLAs](/cms_trial/space/TTSC/35651691/Define+SLAs/)
+- [**Define SLAs**](/cms_trial/space/TTSC/35651691/Define+SLAs/)
+- [**Configure Assets-based calendars**](/cms_trial/space/TTSC/4003561501/Configure+Assets-based+calendars/) - Dynamically select calendars based on the assets associated with Jira work items.

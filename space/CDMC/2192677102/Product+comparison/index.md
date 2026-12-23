@@ -3,7 +3,7 @@
 Image — asset pipeline pending  
 Comala Document Management product comparison header
 
-Last updated July 10, 2026
+Last updated December 7, 2026
 
 ## **Hosted app and cloud app differences**
 
@@ -70,10 +70,10 @@ This page compares the features and functionality of the hosted app (server and 
 | --- | --- | --- | --- |
 | **Approvals** | One or more approvals can be added to a workflow state | ✅ | ✅ |
 | **Minimum reviewers** | Set the number of users who must review an approval to complete the approval. | ✅ | ✅ |
-| **Limit the users who can be assigned.** | Limit the users who can be manually assigned to an approval using the workflow popup to   - one or more individual users - users who are members of one or more user groups | ✅ | ❌ |
+| **Limit the users who can be assigned.** | Limit the users who can be manually assigned to an approval using the workflow popup to   - one or more individual users - users who are members of one or more user groups | ✅ | ✅ |
 | **Manual assignment of reviewers** | Assignment of one or more reviewers to an approval using the workflow popup on the page | ✅ | ✅ |
 | **Preassignment of reviewers** | Assignment of reviewers to approval by the workflow on the workflow transition to the state containing the approval | ✅ | ✅ |
-| **Limit assigners** | Limit the user(s) and/or group(s) that can manually assign users to the approval. | ✅ | ❌ |
+| **Limit assigners** | Limit the user(s) and/or group(s) that can manually assign users to the approval. | ✅ | ✅ |
 | [Unmapped block: nestedExpand] | [Unmapped block: nestedExpand] |
 | **Custom approval buttons** | Customize the displayed names for the approval buttons in the workflow popup for each approval. | ✅ | ✅ |
 | **Approval e-signatures** | Reviewer identity authentication to activate an approval and undertake an approval | ✅ | ⚠️ |

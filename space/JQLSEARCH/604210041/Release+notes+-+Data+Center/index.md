@@ -1,4 +1,4 @@
-# Release notes - Server/Data Center
+# Release notes - Data Center
 
 See our [Marketplace listing](https://marketplace.atlassian.com/apps/1214791?tab=overview&hosting=datacenter) for the full version history for JQL Search Extensions for Jira Server/Data Center.
 

@@ -6,6 +6,8 @@ Each SLA defines which work items to track, the time targets they need to meet, 
 
 This guide explains how to create an SLA in Time to SLA for Jira Cloud.
 
+To track asset availability, downtime, or reliability rather than work item resolution or response times, see [**Asset commitments**](/cms_trial/space/TTSC/4001956341/Asset+commitments/). Asset commitments follow a different configuration process and do not require SLA start or stop conditions.
+
 ## Define an SLA
 
 Watch this 2-minute video to get an overview:
@@ -42,7 +44,7 @@ To create an SLA, follow these steps:
 
 1. In Jira, go to **Apps > Time to SLA**.
 2. Open the *SLAs* page.
-3. Click **+ SLA** to create an SLA from scratch. If you haven't created any SLAs yet, you can select **Create your first SLA**.
+3. Click **+ SLA** and select **Create from scratch**. If you haven't created any SLAs yet, click **Create your first SLA**.
 
 ### Step 1: Set up your SLA definition
 
@@ -66,8 +68,8 @@ You can add multiple goals to a single SLA. Each goal has its own target, calend
    A screenshot showing the SLA goal creation, step 2.
 
    - **Goal Name:** Enter the name of the goal.
-   - **Goal Calendar:** Select the goal calendar. You can also use the *Select calendar via Jira issue* feature to ensure teams can dynamically select their calendar based on their geographical location.
-   - **Goal Target Type:** There are five you can choose from. Refer to the [related documentation](/cms_trial/space/TTSC/35390901/SLA+goals/) to learn more about each type.
+   - **Goal Calendar:** Select the calendar that defines when SLA time counts. You can also select a calendar dynamically using a Jira custom field or an Assets object. For more information, see [**SLA goals**](/cms_trial/space/TTSC/35390901/SLA+goals/) and [**Configure Assets-based calendars**](/cms_trial/space/TTSC/4002185469/Assets+for+Jira+Service+Management/).
+   - **Goal Target Type:** Select how the SLA duration or deadline is determined. For more information, see [**SLA goals**](/cms_trial/space/TTSC/35390901/SLA+goals/).
    - **Goal Issues:** Select the work items the goal will apply to. If you select *Only specific issues in selected projects*, a dropdown will be revealed, and you’ll need to perform a set of configurations to narrow down the SLA scope. You can directly select the work item types the SLA will be applied to, or click **+ More** to select work items based on:
 
      - **Request Type –** Tailor the SLA to the unique needs of that type of request. For instance, you might want different SLAs for bug fixes, feature requests, or support queries.
