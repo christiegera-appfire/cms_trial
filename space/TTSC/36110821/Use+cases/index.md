@@ -20,3 +20,5 @@ Explore use cases of how Time to SLA can solve the bottlenecks in your work.
 - [I want to trigger Jira automation from SLA events](/cms_trial/space/TTSC/3407446166/I+want+to+trigger+Jira+automation+from+SLA+events/)
 - [I want to review cross-project SLA compliance data without manual spreadsheet exports](/cms_trial/space/TTSC/3426714512/I+want+to+review+cross-project+SLA+compliance+data+without+manual+spreadsheet+exports/)
 - [Track SLA deadlines across Salesforce and Jira](/cms_trial/space/TTSC/3742531595/Track+SLA+deadlines+across+Salesforce+and+Jira/)
+- [Set SLA targets based on asset criticality](/cms_trial/space/TTSC/4003659783/Set+SLA+targets+based+on+asset+criticality/)
+- [Track asset availability, downtime, and reliability in Jira](/cms_trial/space/TTSC/4002709879/Track+asset+availability%2C+downtime%2C+and+reliability+in+Jira/)
