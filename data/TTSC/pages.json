@@ -238935,6 +238935,804 @@
       }
     },
     {
+      "id": "4002709879",
+      "title": "Track asset availability, downtime, and reliability in Jira",
+      "parent_id": "36110821",
+      "position": 889652217,
+      "version": 1,
+      "last_updated": "2026-12-09T14:49:00.886Z",
+      "adf": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "panel",
+            "attrs": {
+              "panelColor": "#DEEBFF",
+              "panelType": "custom",
+              "localId": "1641efae1774"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "e53fc18e4ccb"
+                },
+                "content": [
+                  {
+                    "text": "\ud83e\udd14 ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Context:",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": " Your IT team is responsible for maintaining the availability and reliability of business-critical infrastructure tracked in Assets.",
+                    "type": "text"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "189ec923e277"
+                },
+                "content": [
+                  {
+                    "text": "\ud83c\udf27\ufe0f ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "User problem:",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": " Your team consistently resolves incidents within SLA targets, but some assets experience recurring outages. Traditional SLAs measure incident resolution times but do not reveal whether the affected assets meet their operational commitments.",
+                    "type": "text"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "357a46fe6255"
+                },
+                "content": [
+                  {
+                    "text": "\u2614 ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Solution:",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": " Use asset commitments in Time to SLA.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "fcbb3abe1e41"
+            },
+            "content": [
+              {
+                "text": "With asset commitments, you can measure infrastructure performance using the status history recorded in Assets.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "19780d6ea32f"
+            },
+            "content": [
+              {
+                "text": "For example, your organization defines the following commitments for its production servers over a rolling 30-day period:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "attrs": {
+              "layout": "default",
+              "width": 760.0,
+              "localId": "e79c3fe8-fa47-4f5b-8bc8-f12bfbbae437"
+            },
+            "content": [
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "4bbe6fc9-1bac-47a3-8bf1-427264d49e45"
+                },
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "ddec018a-44ae-49b8-b849-7d72cf0859ac"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "81e0f07f54de"
+                        },
+                        "content": [
+                          {
+                            "text": "Commitment",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "9fe31d5d-3378-41e0-b155-d04e16d0c198"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "0f63c4902b1e"
+                        },
+                        "content": [
+                          {
+                            "text": "Target",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "35eb4f8f-8dbf-4dc4-a321-dec6a2fac5c6"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "c6e31fe6d6e9"
+                        },
+                        "content": [
+                          {
+                            "text": "Actual performance",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "9d9e891f-09b3-41c9-9696-5d5ba5adc9b3"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "317d012a22c3"
+                        },
+                        "content": [
+                          {
+                            "text": "Res",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          },
+                          {
+                            "text": "ult",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "28851e40-b508-4ef5-a735-bf1a8f2c2f0e"
+                },
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "151b1cde-4db0-4b06-81c3-780b050bc762"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "6b1e753e0559"
+                        },
+                        "content": [
+                          {
+                            "text": "Availability",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "616e6c10-b05e-49c5-ae8e-d30af2772608"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "a2999af98fc0"
+                        },
+                        "content": [
+                          {
+                            "text": "At least 99.5%",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "cb3b6c57-8486-4e01-aae1-c12dfde543ee"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "e78cc45b943c"
+                        },
+                        "content": [
+                          {
+                            "text": "99.86%",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "cec40300-b4fb-46b6-a763-b672dfdfc967"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "75a75205c508"
+                        },
+                        "content": [
+                          {
+                            "text": "Compliant",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "583c93ce-b783-43af-a5ac-f0deef16c5af"
+                },
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "3a830e2f-ec4e-4f03-8ba3-4d5fe9a6c4c9"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "382f8cd7e562"
+                        },
+                        "content": [
+                          {
+                            "text": "Downtime",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "401a71ba-0bb0-4ff0-b799-67622ff30039"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "f5a99f822418"
+                        },
+                        "content": [
+                          {
+                            "text": "At most 5 hours",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "c57fe48c-1973-4254-8078-1e39a5eb72f7"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "562784800531"
+                        },
+                        "content": [
+                          {
+                            "text": "1 hour",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "f47949b1-99e3-4e50-bfc7-04707ad1ba87"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "c5b86fd3fb05"
+                        },
+                        "content": [
+                          {
+                            "text": "Compliant",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "d92c924b-9ecf-4da5-a8a8-7ede3c97eab0"
+                },
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "ca620185-ed06-44e9-8480-f4f8fc0fcc55"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "bc8e56403caf"
+                        },
+                        "content": [
+                          {
+                            "text": "Reliability",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "fb489b7d-add2-4449-a488-5d32692aea1b"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "9c21213465fd"
+                        },
+                        "content": [
+                          {
+                            "text": "At most 3 failures",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "dcf1e68e-7a81-4a32-b9f1-d04fa2da4913"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "db6f53515d10"
+                        },
+                        "content": [
+                          {
+                            "text": "4 failures",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "d32de1ee-9dc2-40a9-8dc6-f1a2c13e2edb"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "fb8cbdfe04ff"
+                        },
+                        "content": [
+                          {
+                            "text": "Not compliant",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "5aff4190448f"
+            },
+            "content": [
+              {
+                "text": "Although the server meets its availability and downtime commitments, it experiences more failures than permitted. This helps your team identify recurring infrastructure problems that traditional SLAs alone may not reveal.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "e416d3b964bc"
+            },
+            "content": [
+              {
+                "text": "To implement this scenario:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "attrs": {
+              "localId": "3a480d34-b4d0-49c8-8fac-42bad2ad07a3",
+              "order": 1
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "d9d74732-d102-4777-8da7-2ea3defe086b"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "c05a558b5306"
+                    },
+                    "content": [
+                      {
+                        "text": "Ensure your Assets objects have statuses that reflect their operational state.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "94fa32ec-4e12-4d8c-93b7-89f9410872aa"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "090da0e0e532"
+                    },
+                    "content": [
+                      {
+                        "text": "In Time to SLA, create commitments using the ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Asset availability",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ", ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Asset downtime",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ", and ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Asset reliability",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " templates.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "ab31d746-61fb-4178-bca1-01e96b90ecc3"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "7a148a13d4ed"
+                    },
+                    "content": [
+                      {
+                        "text": "Configure the thresholds, measurement periods, calendars, and statuses that indicate downtime.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "402408bd-1e79-40da-b238-be52fd72303e"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "54fa2c8e05ef"
+                    },
+                    "content": [
+                      {
+                        "text": "Select an asset on a Jira work item to view its commitment results in the SLA panel.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "24e94ee74324"
+            },
+            "content": [
+              {
+                "text": "For detailed instructions, see ",
+                "type": "text"
+              },
+              {
+                "text": "Configure an asset commitment",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "2095302a9689"
+            },
+            "content": [
+              {
+                "text": "You can also select ",
+                "type": "text"
+              },
+              {
+                "text": "Show history",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " on a commitment card to review individual outages, recovery times, and additional performance metrics.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "localId": "61e499779e43"
+            },
+            "content": [
+              {
+                "text": "Problem solved!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "0ae0c6a0a030"
+            },
+            "content": [
+              {
+                "text": "You can evaluate asset performance alongside incident SLAs, identify recurring failures, and make more informed decisions about infrastructure maintenance and replacement.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "18025cf244fd"
+            },
+            "content": [
+              {
+                "text": "Note:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " Asset commitment results are currently available in the SLA panel. Reports and notifications are not supported for asset commitments.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "version": 1
+      }
+    },
+    {
       "id": "4003561501",
       "title": "Configure Assets-based calendars",
       "parent_id": "4002185469",
@@ -243611,6 +244409,706 @@
             "content": [
               {
                 "text": "As a result, the same asset may have different commitment results depending on the calendar used.",
+                "type": "text"
+              }
+            ]
+          }
+        ],
+        "version": 1
+      }
+    },
+    {
+      "id": "4003659783",
+      "title": "Set SLA targets based on asset criticality",
+      "parent_id": "36110821",
+      "position": 889651842,
+      "version": 1,
+      "last_updated": "2026-12-09T14:46:30.049Z",
+      "adf": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "panel",
+            "attrs": {
+              "panelColor": "#DEEBFF",
+              "panelType": "custom",
+              "localId": "933ac90d5fc2"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ],
+            "content": [
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "387a92460a4c"
+                },
+                "content": [
+                  {
+                    "text": "\ud83e\udd14 ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Context:",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": " Not all IT assets are equally critical to business operations. A production database may require immediate attention, while a development server can tolerate longer resolution times.",
+                    "type": "text"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "acbbf20457fc"
+                },
+                "content": [
+                  {
+                    "text": "\ud83c\udf27\ufe0f ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "User problem:",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": " Work item priorities alone may not reflect the business criticality of the affected asset. Maintaining separate SLA goals for different assets also increases administrative effort.",
+                    "type": "text"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "attrs": {
+                  "localId": "99496325973d"
+                },
+                "content": [
+                  {
+                    "text": "\u2614 ",
+                    "type": "text"
+                  },
+                  {
+                    "text": "Solution:",
+                    "type": "text",
+                    "marks": [
+                      {
+                        "type": "strong"
+                      }
+                    ]
+                  },
+                  {
+                    "text": " Use Assets-based SLA durations in Time to SLA.",
+                    "type": "text"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "3b5c767cf81d"
+            },
+            "content": [
+              {
+                "text": "With the Assets integration, you can store resolution targets directly on your Assets objects based on their business criticality.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "4bdbe1f8926e"
+            },
+            "content": [
+              {
+                "text": "For example:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "attrs": {
+              "layout": "default",
+              "localId": "293054e2-00e7-4c6c-bcf5-55029175404a"
+            },
+            "content": [
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "1d1b4fe2-c0b4-4bc5-85db-7a967c76e16d"
+                },
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "96d20a5c-76a8-43f0-be59-b73488ca2277"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "97834947829b"
+                        },
+                        "content": [
+                          {
+                            "text": "Asset",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "f79238b6-a3d7-41a0-91b8-ac7a502840bf"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "1d444b787a6e"
+                        },
+                        "content": [
+                          {
+                            "text": "Criticality",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "58163062-5b35-42e3-9f23-dae41849622d"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "4059289d48ad"
+                        },
+                        "content": [
+                          {
+                            "text": "ResolutionTarget",
+                            "type": "text",
+                            "marks": [
+                              {
+                                "type": "strong"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "a59c5353-bebb-4a6e-b31a-9d028dcd3900"
+                },
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "8ff93d50-815c-47bf-9744-0c13d13ef47c"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "c70947b72a4c"
+                        },
+                        "content": [
+                          {
+                            "text": "Production database",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "77fdabb2-f114-4e55-a842-83ed92c4090d"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "de90ead9e0e5"
+                        },
+                        "content": [
+                          {
+                            "text": "Critical",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "47808f79-4562-4d82-8fa7-088f48687827"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "96dfd3de5dc1"
+                        },
+                        "content": [
+                          {
+                            "text": "1h",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "cc2b38b2-fa24-4f2d-ae17-287877769b55"
+                },
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "18f04bf0-a1f3-43f0-8524-91c881b801f7"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "506cc166ab67"
+                        },
+                        "content": [
+                          {
+                            "text": "Application server",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "965ad652-a964-450d-92cd-e73706d81c57"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "427233bea271"
+                        },
+                        "content": [
+                          {
+                            "text": "High",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "fcc731f6-a40d-45fb-abc7-cb662f09d235"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "d70a46f8d2da"
+                        },
+                        "content": [
+                          {
+                            "text": "4h",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "attrs": {
+                  "localId": "99466f85-9e06-41ce-9560-0c3fc7c3847d"
+                },
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "d81aaf53-deed-4099-91c2-0bc49fe6a7b3"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "30660fcae7f3"
+                        },
+                        "content": [
+                          {
+                            "text": "Development server",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "37aa6e9b-95fe-4916-a01d-c739c1c001c7"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "05175bd39572"
+                        },
+                        "content": [
+                          {
+                            "text": "Low",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "attrs": {
+                      "colspan": 1,
+                      "rowspan": 1,
+                      "localId": "3f2000ab-915d-4243-b5f7-a7e1d0cbb773"
+                    },
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "localId": "a2b57b0cfc6a"
+                        },
+                        "content": [
+                          {
+                            "text": "8h",
+                            "type": "text"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "c4785bd0f510"
+            },
+            "content": [
+              {
+                "text": "To implement this scenario:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "attrs": {
+              "localId": "95384aa9-1866-4e52-9118-0ad8f3ec09f8",
+              "order": 1
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "47ed036f-a7be-414b-8b28-ab96c913c6c4"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "69390694d7b6"
+                    },
+                    "content": [
+                      {
+                        "text": "Create a text attribute named ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "ResolutionTarget",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "code"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " on your Assets object type and populate it with the appropriate duration for each asset.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "f4356589-7416-405e-8eb5-688e4f770f61"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "014e1bf062bb"
+                    },
+                    "content": [
+                      {
+                        "text": "Create a Time to resolution SLA in Time to SLA.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "ecdd506c-2949-40f5-8ad9-e9ce31411d7c"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "f5afa8a7b50f"
+                    },
+                    "content": [
+                      {
+                        "text": "Select ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Assets-based Duration",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " as the ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Goal Target Type",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ".",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "b78a9c43-9c7c-46cc-95f7-7b33d150d377"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "cae095952ea2"
+                    },
+                    "content": [
+                      {
+                        "text": "Select the Assets object field and enter ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "$.ResolutionTarget",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "code"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " in ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "Duration attribute",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": ".",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "a26f4b66-fcab-41db-a753-24fbeb7a575f"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "b319e0e06897"
+                    },
+                    "content": [
+                      {
+                        "text": "Preview your configuration and save the SLA.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "dec98c8a3e54"
+            },
+            "content": [
+              {
+                "text": "For detailed instructions, see ",
+                "type": "text"
+              },
+              {
+                "text": "Configure Assets-based SLA goals",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": ".",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "6af4797a10df"
+            },
+            "content": [
+              {
+                "text": "When an agent selects the production database on an incident, Time to SLA applies a one-hour resolution target. An incident affecting the development server receives an eight-hour target, even if both work items have the same Jira priority.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "localId": "4d9becab8657"
+            },
+            "content": [
+              {
+                "text": "Problem solved!",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "1b65e9c274e7"
+            },
+            "content": [
+              {
+                "text": "You can align SLA targets with the business criticality of your assets, prioritize time-sensitive incidents, and maintain service requirements centrally in Assets without creating separate SLA configurations for each asset.",
                 "type": "text"
               }
             ]
