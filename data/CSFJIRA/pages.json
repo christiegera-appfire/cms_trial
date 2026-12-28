@@ -270502,6 +270502,779 @@
       }
     },
     {
+      "id": "3428450492",
+      "title": "Auditing massive changelog of entries in Salesforce and Jira",
+      "parent_id": "3092186639",
+      "position": 14562,
+      "version": 2,
+      "last_updated": "2026-12-16T05:01:09.956Z",
+      "adf": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "2cd8be219f08"
+            },
+            "content": [
+              {
+                "text": "This troubleshooting article addresses issues where the ",
+                "type": "text"
+              },
+              {
+                "text": "Connector for Salesforce & Jira",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " causes a massive influx of changelog entries in Jira, potentially impacting system performance. This behavior often occurs even when no manual changes are made in Salesforce or when the Jira ticket is closed.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "localId": "3521a9af4975"
+            },
+            "content": [
+              {
+                "text": "Summary",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "82eeb17e50d3"
+            },
+            "content": [
+              {
+                "text": "The article covers two primary scenarios:",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "attrs": {
+              "localId": "cffa6cd97f37",
+              "order": 1
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "e1fd35d99faa"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "4917ab8ee714"
+                    },
+                    "content": [
+                      {
+                        "text": "Massive Changelog Influx:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " A single Jira issue receiving tens of thousands of updates (e.g., over 141,000 entries).",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "c9a8f95afcb6"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "4ac08294e5b0"
+                    },
+                    "content": [
+                      {
+                        "text": "Redundant Bulk Push Operations:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Multiple simultaneous push operations from Salesforce to the same Jira issue ID.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "rule",
+            "attrs": {
+              "localId": "a7908796e20f"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "localId": "94debdd3c21d"
+            },
+            "content": [
+              {
+                "text": "Scenario 1: Massive Changelog Influx on Jira Issues",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "b955ddc8ad5e"
+            },
+            "content": [
+              {
+                "text": "Problem/Context:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "Extreme volume of events and changelog entries on specific Jira issues is observed. These updates may persist for hours and occur even if the Jira ticket is in a \"Closed\" status.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "51bdeb123aa5"
+            },
+            "content": [
+              {
+                "text": "Cause:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "This is typically triggered by an ",
+                "type": "text"
+              },
+              {
+                "text": "Automatic Pull",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " setting or an ",
+                "type": "text"
+              },
+              {
+                "text": "Apex Trigger",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " in Salesforce that continuously fires updates to Jira based on the configured field bindings.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "aa718cde180e"
+            },
+            "content": [
+              {
+                "text": "Solution:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "attrs": {
+              "localId": "69d0effc2dbf"
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "4f122a860483"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "25b446ac115f"
+                    },
+                    "content": [
+                      {
+                        "text": "Disable Automatic Pull:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Navigate to the specific association in the connector settings and disable the \"Automatic Pull\" feature to stop Salesforce from pushing updates automatically.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "3206e5a249aa"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "ae84109bb526"
+                    },
+                    "content": [
+                      {
+                        "text": "Unlink the Ticket:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " If the updates are no longer required for a specific issue, unlinking the Jira ticket from the Salesforce record will immediately stop the influx.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "51cb63e0e9c9"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "419b807231e6"
+                    },
+                    "content": [
+                      {
+                        "text": "Review Salesforce History:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Check the Salesforce record's history for any background processes or system updates occurring at the time of the influx.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "rule",
+            "attrs": {
+              "localId": "b7e23c905f13"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "localId": "738337fd01c4"
+            },
+            "content": [
+              {
+                "text": "Scenario 2: Redundant Bulk Push Operations",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "b315d20460dd"
+            },
+            "content": [
+              {
+                "text": "Problem/Context:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "Logs show multiple \"bulk push start\" entries for the same Jira issue ID within seconds of each other.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "5aef0903d692"
+            },
+            "content": [
+              {
+                "text": "Cause:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "type": "hardBreak"
+              },
+              {
+                "text": "Redundancy in ",
+                "type": "text"
+              },
+              {
+                "text": "Apex Trigger",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " implementation or Salesforce ",
+                "type": "text"
+              },
+              {
+                "text": "Flows/Automations",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " that trigger the ",
+                "type": "text"
+              },
+              {
+                "text": "pushUpdatesToJira()",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "code"
+                  }
+                ]
+              },
+              {
+                "text": " API multiple times for a single record update.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "a604c62e809a"
+            },
+            "content": [
+              {
+                "text": "Solution/Workaround:",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "attrs": {
+              "localId": "6df3c79b6002",
+              "order": 1
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "303db04a50b1"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "3ee2a1650c60"
+                    },
+                    "content": [
+                      {
+                        "text": "Audit Apex Triggers:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Review your Salesforce Apex Triggers for any code that calls the Jira Connector API. Ensure there is no redundant logic causing multiple calls.",
+                        "type": "text"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "bulletList",
+                    "attrs": {
+                      "localId": "d362431894a4"
+                    },
+                    "content": [
+                      {
+                        "type": "listItem",
+                        "attrs": {
+                          "localId": "4d95bdbfcd35"
+                        },
+                        "content": [
+                          {
+                            "type": "paragraph",
+                            "attrs": {
+                              "localId": "46a2905e0cc1"
+                            },
+                            "content": [
+                              {
+                                "text": "Code to look for:",
+                                "type": "text",
+                                "marks": [
+                                  {
+                                    "type": "em"
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "codeBlock",
+                    "attrs": {
+                      "language": "java",
+                      "localId": "6248b4814927"
+                    },
+                    "content": [
+                      {
+                        "text": "trigger CaseUpdatedTrigger on Case (after update) {\n    JCFS.API.pushUpdatesToJira();\n}",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "43c69367ab3b"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "928459106760"
+                    },
+                    "content": [
+                      {
+                        "text": "Check Jira Automations:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Verify if any Jira Automations are updating fields that are mapped back to Salesforce, potentially creating a loop.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "91a5489e554f"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "3ff6ed148717"
+                    },
+                    "content": [
+                      {
+                        "text": "Workflow Post-Functions:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Inspect Jira workflow post-functions to ensure they are not triggering unnecessary updates upon transition.",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "8694674a0d0b"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "09f888f4dc2c"
+                    },
+                    "content": [
+                      {
+                        "text": "Validation Errors:",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "strong"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " Check for ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "JiraValidationException",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "code"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " in logs, which may indicate that the connector is repeatedly trying to push data that fails Jira's field validation (e.g., \"Specify a valid value for Case Severity\").",
+                        "type": "text"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "rule",
+            "attrs": {
+              "localId": "cd7f6c01fccd"
+            },
+            "marks": [
+              {
+                "type": "breakout",
+                "attrs": {
+                  "mode": "wide",
+                  "width": 760
+                }
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "localId": "170004682f09"
+            },
+            "content": [
+              {
+                "text": "Related Resources",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "attrs": {
+              "localId": "31cb17a05d94"
+            },
+            "content": [
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "609195aeb651"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "8b14ac46d5b7"
+                    },
+                    "content": [
+                      {
+                        "text": "Configure Automatic Pull from Salesforce",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/1873446010"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "attrs": {
+                  "localId": "645b536952c4"
+                },
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "localId": "7d6b78c52082"
+                    },
+                    "content": [
+                      {
+                        "text": "Configure Workflow Post-Functions in Jira",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "link",
+                            "attrs": {
+                              "href": "https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/1873969278"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "version": 1
+      }
+    },
+    {
       "id": "3447259177",
       "title": "Release notes 13 July 2026",
       "parent_id": "3091858027",
