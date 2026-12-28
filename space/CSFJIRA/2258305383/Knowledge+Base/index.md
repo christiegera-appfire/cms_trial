@@ -73,6 +73,7 @@ Before contacting us for support, consult our knowledge base which compiles fr
   - [Association and Association Count fields are not working after migration](/cms_trial/space/CSFJIRA/3091629214/Association+and+Association+Count+fields+are+not+working+after+migration/)
   - [Broken images in Jira Issues/Jira Comments Lightning components](/cms_trial/space/CSFJIRA/3289121070/Broken+images+in+Jira+Issues%2FJira+Comments+Lightning+components/)
   - [How to Sync Salesforce Case ID to a Jira Custom Field](/cms_trial/space/CSFJIRA/3880714258/How+to+Sync+Salesforce+Case+ID+to+a+Jira+Custom+Field/)
+  - [Auditing massive changelog of entries in Salesforce and Jira](/cms_trial/space/CSFJIRA/3428450492/Auditing+massive+changelog+of+entries+in+Salesforce+and+Jira/)
 - [General](/cms_trial/space/CSFJIRA/3091662302/General/)
   - [How to map record types in Salesforce](/cms_trial/space/CSFJIRA/3103457307/How+to+map+record+types+in+Salesforce/)
   - [Unable to search Jira issues in the Salesforce component](/cms_trial/space/CSFJIRA/3102834715/Unable+to+search+Jira+issues+in+the+Salesforce+component/)
