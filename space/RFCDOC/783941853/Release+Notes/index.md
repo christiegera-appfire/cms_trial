@@ -4,6 +4,7 @@
 
 | **Title** | **Highlights** | **Release date** |
 | --- | --- | --- |
+| [Release notes December 2026](/cms_trial/space/RFCDOC/4046292070/Release+notes+December+2026/) | - Faster loading for your dashboards | December 29, 2026 |
 | [Release notes November 16th 2026](/cms_trial/space/RFCDOC/3853353134/Release+notes+November+16th+2026/) | - Support for Element Connect fields | November 16, 2026 |
 | [Release notes October 23rd 2026](/cms_trial/space/RFCDOC/3532655663/Release+notes+October+23rd+2026/) | - Rich Filters now supports issue hierarchies | October 23, 2026 |
 | [Release notes October 19th 2026](/cms_trial/space/RFCDOC/2975072309/Release+notes+October+19th+2026/) | - Support for Jira formula field type | October 19, 2026 |
