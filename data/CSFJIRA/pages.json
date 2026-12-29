@@ -313114,11 +313114,11 @@
     },
     {
       "id": "3880714258",
-      "title": "How to Sync Salesforce Case ID to a Jira Custom Field",
+      "title": "How to sync the Salesforce Case ID to a Jira custom field",
       "parent_id": "3092186639",
       "position": 14191,
-      "version": 2,
-      "last_updated": "2026-12-15T05:54:28.150Z",
+      "version": 3,
+      "last_updated": "2026-12-29T15:19:54.444Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -313155,7 +313155,20 @@
                 ]
               },
               {
-                "text": " (or any other Salesforce field) and automatically populate it into a Jira custom field after creating a Salesforce record from a Jira issue. This is achieved by configuring field mappings and utilizing the \"Pull\" functionality within the ",
+                "text": " (or any other Salesforce field) and automatically populate it into a Jira custom field after you create a Salesforce record from a Jira issue. To do this, you configure field mappings and use the ",
+                "type": "text"
+              },
+              {
+                "text": "Pull",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "strong"
+                  }
+                ]
+              },
+              {
+                "text": " functionality in ",
                 "type": "text"
               },
               {
@@ -313260,7 +313273,7 @@
             },
             "content": [
               {
-                "text": "Use Case",
+                "text": "Use case",
                 "type": "text"
               }
             ]
@@ -313272,7 +313285,7 @@
             },
             "content": [
               {
-                "text": "A user successfully creates a Salesforce Case from a Jira issue using the connector. They want the generated Salesforce ",
+                "text": "You create a Salesforce case from a Jira issue using the connector. You want the generated Salesforce ",
                 "type": "text"
               },
               {
@@ -313285,7 +313298,7 @@
                 ]
               },
               {
-                "text": " to be automatically stored in a specific Jira custom field for tracking or reporting purposes.",
+                "text": " to be stored automatically in a specific Jira custom field for tracking or reporting.",
                 "type": "text"
               }
             ]
@@ -313310,7 +313323,7 @@
             },
             "content": [
               {
-                "text": "To sync the Salesforce Case ID to Jira, follow these two main steps:",
+                "text": "To sync the Salesforce Case ID to Jira, configure a field mapping and then populate the field in Jira.",
                 "type": "text"
               }
             ]
@@ -313318,12 +313331,12 @@
           {
             "type": "heading",
             "attrs": {
-              "level": 3,
+              "level": 2,
               "localId": "7bf78131d964"
             },
             "content": [
               {
-                "text": "1. Configure Field Mapping",
+                "text": "Configure the field mapping",
                 "type": "text"
               }
             ]
@@ -313335,7 +313348,7 @@
             },
             "content": [
               {
-                "text": "First, you must establish a mapping between the Salesforce field and the Jira field.",
+                "text": "First, map the Salesforce field to the Jira field.",
                 "type": "text"
               }
             ]
@@ -313360,7 +313373,7 @@
                     },
                     "content": [
                       {
-                        "text": "In Jira, navigate to your project's ",
+                        "text": "In Jira, go to your project's ",
                         "type": "text"
                       },
                       {
@@ -313483,7 +313496,7 @@
                             },
                             "content": [
                               {
-                                "text": "Salesforce Field:",
+                                "text": "Salesforce field:",
                                 "type": "text",
                                 "marks": [
                                   {
@@ -313538,7 +313551,7 @@
                             },
                             "content": [
                               {
-                                "text": "Jira Field:",
+                                "text": "Jira field:",
                                 "type": "text",
                                 "marks": [
                                   {
@@ -313547,7 +313560,20 @@
                                 ]
                               },
                               {
-                                "text": " Select your desired Jira custom field (e.g., a text field named \"SF Case ID\").",
+                                "text": " Select your Jira custom field (for example, a text field named ",
+                                "type": "text"
+                              },
+                              {
+                                "text": "SF Case ID",
+                                "type": "text",
+                                "marks": [
+                                  {
+                                    "type": "strong"
+                                  }
+                                ]
+                              },
+                              {
+                                "text": ").",
                                 "type": "text"
                               }
                             ]
@@ -313576,7 +313602,7 @@
                                 ]
                               },
                               {
-                                "text": " Ensure the mapping allows syncing from Salesforce to Jira (Pull).",
+                                "text": " Make sure the mapping allows syncing from Salesforce to Jira (Pull).",
                                 "type": "text"
                               }
                             ]
@@ -313616,7 +313642,7 @@
             },
             "content": [
               {
-                "text": "For detailed steps on mapping, refer to the ",
+                "text": "For detailed mapping steps, see the ",
                 "type": "text"
               },
               {
@@ -313640,12 +313666,12 @@
           {
             "type": "heading",
             "attrs": {
-              "level": 3,
+              "level": 2,
               "localId": "ee314f1cc8b2"
             },
             "content": [
               {
-                "text": "2. Populate the Field in Jira",
+                "text": "Populate the field in Jira",
                 "type": "text"
               }
             ]
@@ -313657,7 +313683,7 @@
             },
             "content": [
               {
-                "text": "Once the mapping is configured, you can populate the Jira field using one of the following methods:",
+                "text": "After you configure the mapping, populate the Jira field using one of the following methods.",
                 "type": "text"
               }
             ]
@@ -313665,12 +313691,12 @@
           {
             "type": "heading",
             "attrs": {
-              "level": 4,
+              "level": 3,
               "localId": "ac0b85755a5f"
             },
             "content": [
               {
-                "text": "Method A: Automatic Pull upon Creation",
+                "text": "Method A: Automatic pull on creation",
                 "type": "text"
               }
             ]
@@ -313682,7 +313708,7 @@
             },
             "content": [
               {
-                "text": "When creating a new Salesforce record from the Jira issue:",
+                "text": "When you create a new Salesforce record from the Jira issue:",
                 "type": "text"
               }
             ]
@@ -313748,12 +313774,12 @@
                         "type": "text",
                         "marks": [
                           {
-                            "type": "strong"
+                            "type": "em"
                           }
                         ]
                       },
                       {
-                        "text": " dialog, look for the ",
+                        "text": " dialog, find the ",
                         "type": "text"
                       },
                       {
@@ -313766,7 +313792,7 @@
                         ]
                       },
                       {
-                        "text": " dropdown.",
+                        "text": " drop-down.",
                         "type": "text"
                       }
                     ]
@@ -313865,7 +313891,7 @@
                                 ]
                               },
                               {
-                                "text": " Jira will immediately pull the field values (including the new Case ID) from Salesforce into the mapped Jira field.",
+                                "text": " Jira immediately pulls the field values (including the new Case ID) from Salesforce into the mapped Jira field.",
                                 "type": "text"
                               }
                             ]
@@ -313881,12 +313907,12 @@
           {
             "type": "heading",
             "attrs": {
-              "level": 4,
+              "level": 3,
               "localId": "dad2ada4be2a"
             },
             "content": [
               {
-                "text": "Method B: Manual Pull",
+                "text": "Method B: Manual pull",
                 "type": "text"
               }
             ]
@@ -313898,7 +313924,7 @@
             },
             "content": [
               {
-                "text": "If the record is already created or the automatic pull was not selected:",
+                "text": "If the record already exists or you didn't select the automatic pull:",
                 "type": "text"
               }
             ]
@@ -313956,7 +313982,7 @@
                         ]
                       },
                       {
-                        "text": " panel, locate the associated Case.",
+                        "text": " panel, locate the associated case.",
                         "type": "text"
                       }
                     ]
@@ -313976,7 +314002,7 @@
                     },
                     "content": [
                       {
-                        "text": "Click the ",
+                        "text": "Click ",
                         "type": "text"
                       },
                       {
@@ -313989,7 +314015,7 @@
                         ]
                       },
                       {
-                        "text": " button.",
+                        "text": ".",
                         "type": "text"
                       }
                     ]
@@ -314036,34 +314062,15 @@
             ]
           },
           {
-            "type": "rule",
+            "type": "heading",
             "attrs": {
-              "localId": "be202f9dbf08"
-            },
-            "marks": [
-              {
-                "type": "breakout",
-                "attrs": {
-                  "mode": "wide",
-                  "width": 760
-                }
-              }
-            ]
-          },
-          {
-            "type": "paragraph",
-            "attrs": {
+              "level": 2,
               "localId": "313440c27cfd"
             },
             "content": [
               {
-                "text": "Related Articles:",
-                "type": "text",
-                "marks": [
-                  {
-                    "type": "strong"
-                  }
-                ]
+                "text": "Related articles",
+                "type": "text"
               }
             ]
           },
@@ -314109,11 +314116,11 @@
     },
     {
       "id": "3881665161",
-      "title": "Troubleshooting \"Unknown Error\" in Jira Cloud Connector for Salesforce Associations",
+      "title": "How to fix \"Unknown Error\" in Jira Cloud Connector for Salesforce associations",
       "parent_id": "3092186916",
       "position": 494349033,
-      "version": 2,
-      "last_updated": "2026-12-15T06:29:10.599Z",
+      "version": 3,
+      "last_updated": "2026-12-29T15:21:55.646Z",
       "adf": {
         "type": "doc",
         "content": [
@@ -314131,70 +314138,64 @@
             ]
           },
           {
-            "type": "bulletList",
+            "type": "paragraph",
             "attrs": {
-              "localId": "99db1b400c7b"
+              "localId": "faa6db8fb5a0"
             },
             "content": [
               {
-                "type": "listItem",
-                "attrs": {
-                  "localId": "4d4d37b76d3a"
-                },
-                "content": [
+                "text": "When you try to view or manage Salesforce associations for a specific Jira issue, the user interface displays an ",
+                "type": "text"
+              },
+              {
+                "text": "Unknown Error",
+                "type": "text",
+                "marks": [
                   {
-                    "type": "paragraph",
-                    "attrs": {
-                      "localId": "faa6db8fb5a0"
-                    },
-                    "content": [
-                      {
-                        "text": "When attempting to view or manage Salesforce associations for a specific Jira issue, the user interface displays an \"Unknown Error.\" ",
-                        "type": "text"
-                      }
-                    ]
+                    "type": "code"
                   }
                 ]
               },
               {
-                "type": "listItem",
-                "attrs": {
-                  "localId": "5dcdfbf182af"
-                },
-                "content": [
+                "text": " message.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "a1798735031d"
+            },
+            "content": [
+              {
+                "text": "This issue typically occurs when the underlying association data contains an invalid Salesforce object ID, such as ",
+                "type": "text"
+              },
+              {
+                "text": "undefined",
+                "type": "text",
+                "marks": [
                   {
-                    "type": "paragraph",
-                    "attrs": {
-                      "localId": "a1798735031d"
-                    },
-                    "content": [
-                      {
-                        "text": "This issue typically occurs when the underlying association data contains an invalid Salesforce object ID, such as an \"undefined\" or malformed ID. ",
-                        "type": "text"
-                      }
-                    ]
+                    "type": "code"
                   }
                 ]
               },
               {
-                "type": "listItem",
-                "attrs": {
-                  "localId": "d95aed73145c"
-                },
-                "content": [
-                  {
-                    "type": "paragraph",
-                    "attrs": {
-                      "localId": "99333dd33eb0"
-                    },
-                    "content": [
-                      {
-                        "text": "This article covers the identification of the invalid ID and the steps to rectify the association using Jira's REST API and the Connector's Associate API.",
-                        "type": "text"
-                      }
-                    ]
-                  }
-                ]
+                "text": " or a malformed ID.",
+                "type": "text"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "localId": "99333dd33eb0"
+            },
+            "content": [
+              {
+                "text": "This article explains how to identify the invalid ID and fix the association using Jira's REST API and the Connector's Associate API.",
+                "type": "text"
               }
             ]
           },
@@ -314243,7 +314244,7 @@
                         ]
                       },
                       {
-                        "text": " panel in a Jira ticket fails to load and displays an ",
+                        "text": " panel in a Jira issue fails to load and displays an ",
                         "type": "text"
                       },
                       {
@@ -314276,7 +314277,7 @@
                     },
                     "content": [
                       {
-                        "text": "Users cannot see, add, or remove associations for the affected issue.",
+                        "text": "You can't see, add, or remove associations for the affected issue.",
                         "type": "text"
                       }
                     ]
@@ -314348,7 +314349,20 @@
             },
             "content": [
               {
-                "text": "The error is caused by a safety check in the Connector's API that validates the length of Salesforce object IDs. If an association record contains an ID that is not exactly 15 or 18 characters, such as the string \"undefined\", the API call fails. This prevents the UI from rendering the associations list.",
+                "text": "A safety check in the Connector's API validates the length of Salesforce object IDs. If an association record contains an ID that isn't exactly 15 or 18 characters, such as the string ",
+                "type": "text"
+              },
+              {
+                "text": "undefined",
+                "type": "text",
+                "marks": [
+                  {
+                    "type": "code"
+                  }
+                ]
+              },
+              {
+                "text": ", the API call fails. This prevents the user interface from displaying the associations list.",
                 "type": "text"
               }
             ]
@@ -314373,7 +314387,7 @@
             },
             "content": [
               {
-                "text": "To resolve this, you must identify the corrupted association data stored in Jira's entity properties and then overwrite it with valid data using the Connector's REST API.",
+                "text": "To resolve this, identify the corrupted association data stored in Jira's entity properties, and then overwrite it with valid data using the Connector's REST API.",
                 "type": "text"
               }
             ]
@@ -314411,7 +314425,7 @@
                     },
                     "content": [
                       {
-                        "text": "Open your web browser and access the following URL directly. Replace ",
+                        "text": "Open your web browser and go to the following URL. Replace ",
                         "type": "text"
                       },
                       {
@@ -314437,7 +314451,7 @@
                         ]
                       },
                       {
-                        "text": " with the right details:",
+                        "text": " with your own values:",
                         "type": "text"
                       }
                     ]
@@ -314471,7 +314485,7 @@
                         }
                       },
                       {
-                        "text": " Do not use the URL above for any other scenario.",
+                        "text": " Don't use this URL for any other scenario.",
                         "type": "text"
                       }
                     ]
@@ -314491,7 +314505,20 @@
                     },
                     "content": [
                       {
-                        "text": "Examine the JSON response. Look for an entry in the associations object where the key is \"undefined\" or does not match a valid 15- or 18-character Salesforce ID.",
+                        "text": "Examine the JSON response. Look for an entry in the associations object where the key is ",
+                        "type": "text"
+                      },
+                      {
+                        "text": "undefined",
+                        "type": "text",
+                        "marks": [
+                          {
+                            "type": "code"
+                          }
+                        ]
+                      },
+                      {
+                        "text": " or doesn't match a valid 15- or 18-character Salesforce ID.",
                         "type": "text"
                       }
                     ]
@@ -314507,13 +314534,8 @@
             },
             "content": [
               {
-                "text": "Example of corrupted data:",
-                "type": "text",
-                "marks": [
-                  {
-                    "type": "strong"
-                  }
-                ]
+                "text": "The following example shows corrupted data:",
+                "type": "text"
               }
             ]
           },
@@ -314547,7 +314569,7 @@
             },
             "content": [
               {
-                "text": "Rectify the associations",
+                "text": "Fix the associations",
                 "type": "text"
               }
             ]
@@ -314559,7 +314581,7 @@
             },
             "content": [
               {
-                "text": "Once you have identified the valid Salesforce IDs from the previous step, use the Connector's Bulk associations API to overwrite the associations and clear the corrupted entry.",
+                "text": "After you identify the valid Salesforce IDs in the previous step, use the Connector's Bulk associations API to overwrite the associations and clear the corrupted entry.",
                 "type": "text"
               }
             ]
@@ -314618,7 +314640,7 @@
                         }
                       },
                       {
-                        "text": " Ensure that ",
+                        "text": " Make sure you use ",
                         "type": "text"
                       },
                       {
@@ -314631,7 +314653,7 @@
                         ]
                       },
                       {
-                        "text": " is used to overwrite the association data, which remove the corrupted association",
+                        "text": " to overwrite the association data, which removes the corrupted association.",
                         "type": "text"
                       }
                     ]
@@ -314660,7 +314682,7 @@
                     },
                     "content": [
                       {
-                        "text": "Use the following JSON payload structure, including only the valid Salesforce IDs found in the previous section:",
+                        "text": "Use the following JSON payload structure, including only the valid Salesforce IDs you found in the previous section:",
                         "type": "text"
                       }
                     ]
@@ -314695,7 +314717,7 @@
           {
             "type": "panel",
             "attrs": {
-              "panelType": "note",
+              "panelType": "info",
               "localId": "eff679dff77a"
             },
             "marks": [
@@ -314728,7 +314750,7 @@
                     ]
                   },
                   {
-                    "text": " (the numeric ID) by looking at the ",
+                    "text": " (the numeric ID) in the ",
                     "type": "text"
                   },
                   {
@@ -314741,7 +314763,7 @@
                     ]
                   },
                   {
-                    "text": " field in the ",
+                    "text": " field of the ",
                     "type": "text"
                   },
                   {
@@ -314784,7 +314806,7 @@
                     },
                     "content": [
                       {
-                        "text": "Execute the Bulk associations REST API.",
+                        "text": "Send the Bulk associations REST API request.",
                         "type": "text"
                       }
                     ]
@@ -314923,12 +314945,6 @@
                 ]
               }
             ]
-          },
-          {
-            "type": "paragraph",
-            "attrs": {
-              "localId": "dbc8e24a375c"
-            }
           }
         ],
         "version": 1
