@@ -30,7 +30,7 @@ The formatting options listed on this page can be defined through the *Column ty
 - [SQL macro](https://appfire.atlassian.net/wiki/spaces/SQL/pages/172458339)
 - [SQL File macro](https://appfire.atlassian.net/wiki/spaces/SQL/pages/172458378)
 - [SQL Query macro](https://appfire.atlassian.net/wiki/spaces/SQL/pages/172458423)
-- [Excel macro](https://appfire.atlassian.net/wiki/spaces/XL/pages/76613631)
+- [Excel macro](https://appfire.atlassian.net/wiki/spaces/XLDC/pages/76613631)
 
 ### Screenshot
 

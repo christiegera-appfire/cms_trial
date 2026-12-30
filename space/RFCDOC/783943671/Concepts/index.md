@@ -62,7 +62,7 @@ The available gadget types are listed below, grouped by category:
   The *Rich Filter Simple Gauges* gadget displays custom proportions derived from issue data, aggregating single or multiple values simultaneously (Issue Count, Story Points, Time Tracking, etc.).
 
 - **Rich Filter Smart Gauges Gadget**  
-  The Rich Filter, Smart Gauges gadget, displays custom proportions derived from issue data grouped by specified criteria. The gadget can compute results based on values (Issue Count, Story Points, Time Tracking, etc.)
+  The *Rich Filter Smart Gauges* gadget, displays custom proportions derived from issue data grouped by specified criteria. The gadget can compute results based on values (Issue Count, Story Points, Time Tracking, etc.)
 
 ---
 
