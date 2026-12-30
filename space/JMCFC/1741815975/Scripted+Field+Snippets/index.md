@@ -18,7 +18,7 @@ The following snippets are available:
 | **Get the members of a group** | Get a collection of User objects. | [getGroupUsers](/cms_trial/space/JMCFC/1740963918/getGroupUsers/) |
 | **Get a project** | Get a project object using the project ID. Update the ID to customize. | [getProject](/cms_trial/space/JMCFC/1741815887/getProject/) |
 | **Get projects** | Get an array of project objects using an array of project IDs. Update the IDs to customize. | [getProjects](/cms_trial/space/JMCFC/1741390062/getProjects/) |
-| **Get a user** | Get a User object with a User ID. Update the ID to customize; see [Determining User IDs](https://appfire.atlassian.net/wiki/spaces/MCFCS/pages/1696235728/Scripted+Field+Snippets#Determining-User-IDs) below for details on how to find Jira User IDs. | [getUser](/cms_trial/space/JMCFC/1740898448/getUser/) |
+| **Get a user** | Get a User object with a User ID. Update the ID to customize; see [Determining User IDs](/cms_trial/space/JMCFC/1741815975/Scripted+Field+Snippets/) below for details on how to find Jira User IDs. | [getUser](/cms_trial/space/JMCFC/1740898448/getUser/) |
 | **Get statuses** | Get an array of status objects using an array of status ID values. Update the IDs to customize; see [Determining status IDs](https://appfire.atlassian.net/wiki/spaces/MCFCS/pages/1696235728/Scripted+Field+Snippets#Determining-status-IDs) below for details on how to find status ID values. | [getStatuses](/cms_trial/space/JMCFC/1741488202/getStatuses/) |
 | **Get all permissions** | Get an array of all permissions as objects. | [getAllPermissions](/cms_trial/space/JMCFC/1742045213/getAllPermissions/) |
 | **Get permissions** |  | [getPermissions](/cms_trial/space/JMCFC/1741750369/getPermissions/) |

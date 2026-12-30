@@ -1,6 +1,6 @@
 # JMWE Logs
 
-**Note**: With the [move to Forge](/cms_trial/space/JMWEC/3765207131/October+5%2C+2026/), log access for all third-party apps has moved to Atlassian Administration. This means a few things for JMWE:
+**Note**: With the [move to Forge](/cms_trial/space/JMWEC/3765207131/Release+notes+-+5.0.0/), log access for all third-party apps has moved to Atlassian Administration. This means a few things for JMWE:
 
 1. It is no longer possible to set the logging level specifically for JMWE.
 2. To access JMWE logs you will need to download and parse Jira logs external to Jira or JMWE.
