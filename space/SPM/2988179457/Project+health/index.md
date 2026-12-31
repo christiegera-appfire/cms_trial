@@ -12,8 +12,7 @@ See the video about the project health report.
 
 The Project health report visualizes project health using the RAG (Red-Amber-Green) system.
 
-Image — asset pipeline pending  
-Project health report.
+![Project health report.](/cms_trial/assets/131085a2-85c0-4500-9862-424455278bc4.png)
 
 It displays a clean, visual status overview with three colors: Green (on track), Amber (caution/risks), and Red (critical issues/immediate action needed).
 
@@ -30,8 +29,7 @@ When a team's workload exceeds the capacity thresholds defined in the *Administr
 
 The color-status thresholds for each indicator can be customized by a Jira Admin and [App Admin](/cms_trial/space/SPM/1918535770/App-level+permissions/) in **App settings** > **Administration** > **Reports**.
 
-Image — asset pipeline pending  
-context-report-project-health-administration.png
+![context-report-project-health-administration.png](/cms_trial/assets/fcbd9c45-2d89-4a53-b951-5b03e74a32b0.png)
 
 ### Change the report view
 
@@ -39,20 +37,17 @@ The Project health report offers two different views you can switch between by c
 
 - **Pie chart**: Shows health statuses for the parent box (based on all child boxes). If the box has no children, no data is displayed.
 
-Image — asset pipeline pending  
-Project health report. Pie chart view.
+![Project health report. Pie chart view.](/cms_trial/assets/d502cf63-aced-429d-805e-8fb22d86dd88.png)
 
 - **Table**: Shows health statuses for the current box.
 
-Image — asset pipeline pending  
-Project health report. Table view.
+![Project health report. Table view.](/cms_trial/assets/037b5fe3-0240-430e-9c2c-76dbcfe174e3.png)
 
 ### Check the health of the sub-boxes
 
 To see which sub-boxes fall within the selected RAG category, click the corresponding color on the pie chart or the status in the pie chart view.
 
-Image — asset pipeline pending  
-Initiatives that are off track.
+![Initiatives that are off track.](/cms_trial/assets/9e71871a-6ffd-4d60-9d0d-9ef336537976.png)
 
 ### Customize the RAG settings
 
@@ -61,8 +56,7 @@ Box Admins and Box Editors can customize the report:
 1. Click the **cog** button on the report.
 2. Select one option in each category:
 
-Image — asset pipeline pending  
-Project health report settings.
+![Project health report settings.](/cms_trial/assets/873a01ef-00e8-428e-8f71-eccd91fc50f0.png)
 
 - **Project health selection mode**:
 
@@ -101,8 +95,7 @@ To manually assign the health status to your project:
    3. **At risk** (amber)
    4. **On track** (green)
 
-Image — asset pipeline pending  
-A dropdown for manual selection of the project health status.
+![A dropdown for manual selection of the project health status.](/cms_trial/assets/381dd94d-e3c2-492b-af26-f2acc39e62c1.png)
 
 ## How is the project's risk health calculated?
 

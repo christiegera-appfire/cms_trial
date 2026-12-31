@@ -21,16 +21,14 @@ Only [permitted users](/cms_trial/space/SPM/1918765815/OKR+module+permissions/) 
 1. On the **Settings** > **OKR types** page, click **+Create new OKR type**.
 2. **Name** your OKR and customize colors.
 
-   Image — asset pipeline pending  
-   Screenshot of creating a new OKR type in the OKR module.
+   ![Screenshot of creating a new OKR type in the OKR module.](/cms_trial/assets/eadcee3f-a871-4bfc-b5de-72881d4744c5.png)
 
 ## Edit OKR type
 
 1. On the **Settings** > **OKR types** page, click **More actions** (**…**) next to the OKR type you want to edit.
 2. Select **Edit**.
 
-   Image — asset pipeline pending  
-   Screenshot of the Edit and Delete buttons in the OKR module.
+   ![Screenshot of the Edit and Delete buttons in the OKR module.](/cms_trial/assets/edfd1783-cfe2-426e-aea3-8a5604f0aa84.png)
 3. Make changes.
 4. **Save** to finish the process.
 
@@ -48,4 +46,4 @@ The colored Objectives are visualized on the [*Overview*](/cms_trial/space/SPM/1
 
 | **Preview of the inherited colors on the Settings > OKR types page** | **Inherited colors on the OKR Overview page** |
 | --- | --- |
-| Image — asset pipeline pending Screenshot of the OKR icons setting in the OKR module. | Image — asset pipeline pending Screenshot of the Dashboard in the OKR module. |
+| Screenshot of the OKR icons setting in the OKR module. | Screenshot of the Dashboard in the OKR module. |

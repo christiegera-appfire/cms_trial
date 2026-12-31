@@ -29,8 +29,7 @@ A workflow post-function that clears the value of the selected field(s) of the i
 5. Selecthe t `Clear field value of linked issues` from the list of post-functions.
 6. Click on `Add` to add the post-function on the transition.
 
-   Image — asset pipeline pending  
-   JMWE for Jira Cloud workflow transition function dialog for clearing linked issue fields
+   ![JMWE for Jira Cloud workflow transition function dialog for clearing linked issue fields](/cms_trial/assets/8276eb9c-241f-4fb6-a479-99bf6f236625.png)
 7. Select the issue link from the `Issue Link` field.
 8. Choose the field(s) that should be cleared from `Fields.`
 9. Click on `Add` to add the post-function to the transition.

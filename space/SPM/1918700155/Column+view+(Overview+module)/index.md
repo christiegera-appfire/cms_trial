@@ -22,14 +22,11 @@ See the list of task-associated columns
 - Story Points (Tasks)
 - Time Spent (Tasks)
 - Time Tracking (Tasks)
-
-Image — asset pipeline pending  
-Screenshot of adding columns to the view in the Overview module.
+![Screenshot of adding columns to the view in the Overview module.](/cms_trial/assets/ae405ada-6827-4c1e-b2d2-33a624b776c5.png)
 
 Task information has to be edited in a module (such as Gantt - the value of the "actual cost" column associated with a particular task can be adjusted). The word "tasks" won't appear in the column name in the modules because data in the modules is associated with tasks only (not boxes):
 
-Image — asset pipeline pending  
-Screenshot of the Actual Cost column added to the Gantt module.
+![Screenshot of the Actual Cost column added to the Gantt module.](/cms_trial/assets/0e642d13-f001-4797-9ba4-148cc24e4b1c.png)
 
 Those columns are based on [built-in fields](/cms_trial/space/SPM/1918832240/Built-in+fields/). Task value fields are available for all tasks (including [BigPicture tasks](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=BigPicture%20tasks&linkCreation=true&fromPageId=1918700155)).
 
@@ -51,8 +48,7 @@ The status-based report is based on the scope of all sub-boxes. It shows issue d
 - In Progress - blue color
 - Done - green color
 
-Image — asset pipeline pending  
-Screenshot of the aggregated box status in the Overview module.
+![Screenshot of the aggregated box status in the Overview module.](/cms_trial/assets/54dd2c55-1c9c-42b9-b198-ccdbaa2005be.png)
 
 If a closed box does not have any aggregation yet, it is calculated once. Aggregations for all closed boxes that already have an aggregation are not calculated.
 
@@ -75,8 +71,7 @@ The calculation is done for:
 
 Manual changes made in the Board module > Capacity planning are **not** included in the calculation.
 
-Image — asset pipeline pending  
-Screenshot of the Capacity column added to the view in the Overview module.
+![Screenshot of the Capacity column added to the view in the Overview module.](/cms_trial/assets/2ada6074-a48d-4809-8595-a22268aeb7bd.png)
 
 ### Customization
 
@@ -87,8 +82,7 @@ You can display data in the following formats:
 - Hours
 - Decimal
 
-Image — asset pipeline pending  
-Capacity column radio buttons.
+![Capacity column radio buttons.](/cms_trial/assets/a3f4906c-fb56-440a-9563-c0a0531383f7.png)
 
 ### Limitations
 
@@ -126,8 +120,7 @@ Columns can be customized, resulting in different aggregations of data:
 - Children status categories
 - Children's status categories in %
 
-Image — asset pipeline pending  
-Aggregation mode chosen
+![Aggregation mode chosen](/cms_trial/assets/50d26851-15f0-443a-8aff-fe992315d114.png)
 
 **Box vs task data columns**
 
@@ -145,13 +138,11 @@ See the corresponding columns in the table. You can adjust the column view by [i
 | **Actual Cost** | N/A | N/A | N/A |
 | **Estimated Cost** | N/A | N/A | N/A |
 
-Image — asset pipeline pending  
-Screenshot of editing the Estimated Cost column in the Board module.
+![Screenshot of editing the Estimated Cost column in the Board module. ](/cms_trial/assets/e74de201-8347-4feb-b847-bb3c21355051.png)
 
 If you want to change the details of already planned tasks (tasks shown as cards assigned to sub-boxes on the left), change the filtering options in the Backlog to display all tasks.
 
-Image — asset pipeline pending  
-Screenshot of the Backlog panel in the Board module.
+![Screenshot of the Backlog panel in the Board module.](/cms_trial/assets/5827e98b-3a51-4db5-b0de-5ce1062b0835.png)
 
 Those columns are based on [built-in fields](/cms_trial/space/SPM/1918832240/Built-in+fields/). Fields are available for all tasks (including [BigPicture tasks](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=BigPicture%20tasks&linkCreation=true&fromPageId=1918700155)).
 
@@ -168,15 +159,13 @@ Additional task calculated fields:
 - Story Points
 - Progress
 
-Image — asset pipeline pending  
-Screenshot of the Story Points and Progress columns added to the view in the Overview module.
+![Screenshot of the Story Points and Progress columns added to the view in the Overview module.](/cms_trial/assets/c30a9110-118d-40bf-91e8-097ee1339512.png)
 
 Details about the box resulting from its box type settings are known to an operational user (for example, Box Editor, Box Admin) as they are visible only in [box type configuration](/cms_trial/space/SPM/1918666176/Box+configuration/), but those settings might affect your work with the boxes.
 
 ### Customization
 
-Image — asset pipeline pending  
-Screenshot of the customization options for the Status column.
+![Screenshot of the customization options for the Status column. ](/cms_trial/assets/d584ed35-aa73-419a-a1cd-a2a71027b8c3.png)
 
 ## Box details
 
@@ -203,8 +192,7 @@ Use case:
 
 You can also add an **Archived**column to the view. [Archived boxes](/cms_trial/space/SPM/1918634657/Archive+box/) are only visible in the following **View** settings.
 
-Image — asset pipeline pending  
-Screenshot of the Archived column added to the view in the Overview module.
+![Screenshot of the Archived column added to the view in the Overview module.](/cms_trial/assets/2e03d9f9-001a-428e-a9f8-e20111f698f1.png)
 
 ## Closed date column
 
@@ -212,8 +200,7 @@ The **closed date** column lets you compare the end date to the actual closing d
 
 The column is not inline-editable and has the same aggregations as other date types, that is, None, Minimum, and Maximum.
 
-Image — asset pipeline pending  
-Screenshot of adding the Closed date column to the view in the Overview module.
+![Screenshot of adding the Closed date column to the view in the Overview module.](/cms_trial/assets/3b1d3817-cd58-4229-b8a7-1769101cea38.png)
 
 ## Inactive for column
 
@@ -226,5 +213,4 @@ This information is useful when:
 
 You can easily [filter data](/cms_trial/space/SPM/1918503449/Filters+and+search/) using the **Inactive for** column.
 
-Image — asset pipeline pending  
-Screenshot of the Inactive For column added to the view in the Overview module.
+![Screenshot of the Inactive For column added to the view in the Overview module.](/cms_trial/assets/0efcd28e-aaee-4db7-ba39-307db82f42e3.png)

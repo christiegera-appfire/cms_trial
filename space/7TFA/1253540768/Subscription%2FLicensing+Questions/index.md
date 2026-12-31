@@ -80,8 +80,7 @@ Unlimited servers (on-premise)
 
 Who sees the "7pace Timetracker Free Trial" countdown, the "Why am I seeing this?" link, along with the "Buy Now" option ribbon in 7pace Timetracker?
 
-Image — asset pipeline pending  
-FAQ\_Subscription.png
+![FAQ_Subscription.png](/cms_trial/assets/0f9cc81f-6322-47b5-a98d-5b7d20f60bc9.png)
 
 ### Answer
 

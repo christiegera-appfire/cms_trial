@@ -16,8 +16,7 @@ On the **Risks** page, you can set up a risk heat map. It displays the risk leve
 
 You can also modify the axis labels and sync Jira fields.
 
-Image — asset pipeline pending  
-Risks configuration page.
+![Risks configuration page.](/cms_trial/assets/4445fa1f-d342-4527-9d6f-2e479e445c68.png)
 
 ### Task sources
 
@@ -50,8 +49,7 @@ How can you tell if the axis value can be synchronized?
 - A red **cross** (❌) mark means the value exists in BigPicture only and **cannot** be synchronized with a task source.
 - A green (✅) checkmark means the value exists for a mapped field and **can** be synchronized.
 
-Image — asset pipeline pending  
-Risk value fefinition on the risks global configuration page.
+![Risk value fefinition on the risks global configuration page.](/cms_trial/assets/406b216c-b886-4134-8a5a-7ba375f7a247.png)
 
 The reason is that the field you have used for mapping can have many values, but only the selected ones will be used on the risk matrix.
 
@@ -65,20 +63,17 @@ To add a new risk value:
 
 1. Click the **plus icon** below the respective axis (named “Probability” and “Consequence” by default). Alternatively, you can add a new risk “Probability”/“Consequence” value inline.
 
-Image — asset pipeline pending  
-Adding new risk value.
+![Adding new risk value.](/cms_trial/assets/bdc0fd0c-03b4-4da2-97ce-0f92e80d268a.png)
 
 1. Name the new value.
 
 You can either type the value name manually (when the toggle switch is "off") or select it from a list (when the toggle switch is "on"). The list is based on the values of the mapped fields.
 
-Image — asset pipeline pending  
-Naming new risk value.
+![Naming new risk value.](/cms_trial/assets/d6b545aa-5915-4b09-9188-bb691d6c3d94.png)
 
 1. **Save** changes to add new values labeled “To be added.”
 
-Image — asset pipeline pending  
-Saving changes.
+![Saving changes.](/cms_trial/assets/3080dcca-0ec3-4b8a-9e19-572f38c99c28.png)
 
 ### Remove a value from an axis
 
@@ -86,20 +81,17 @@ Consequence and probability values set for a risk need to be consistent with the
 
 Click the trash icon on the right:
 
-Image — asset pipeline pending  
-contentId-1918505973
+![contentId-1918505973](/cms_trial/assets/61eb8716-e1e4-4a03-bf02-1766b733838e.png)
 
 Until you hit "Save", changes are indicated with the "To be added" label:
 
-Image — asset pipeline pending  
-contentId-1918505973
+![contentId-1918505973](/cms_trial/assets/e1ca1f4d-e031-47c2-bf15-8f4e7604f223.png)
 
 #### Change axis name
 
 You can also change the name of either axis → this is the name you will see in the Matrix of the Risk module.
 
-Image — asset pipeline pending  
-contentId-1918505973
+![contentId-1918505973](/cms_trial/assets/c02ab4ef-f436-4393-890a-d43706c446d2.png)
 
 ### Order risk values
 
@@ -107,8 +99,7 @@ Use the drag-and-drop mechanism to change the order of items.
 
 Remember to save the changes:
 
-Image — asset pipeline pending  
-save-changes.png
+![save-changes.png](/cms_trial/assets/c544cadb-ea28-4267-a70d-df1c18c07b5e.png)
 
 ### Saving the changes - changelog
 
@@ -116,8 +107,7 @@ New settings have to be saved.
 
 The changelog can be found at the bottom of the page. Review the changelog and confirm by clicking the **Save** button.
 
-Image — asset pipeline pending  
-contentId-1918505973
+![contentId-1918505973](/cms_trial/assets/7009194f-3446-48f3-b7cc-f9a0111dfffe.png)
 
 ## Matrix dimensions
 

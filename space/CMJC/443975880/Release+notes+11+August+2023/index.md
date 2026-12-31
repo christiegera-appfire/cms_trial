@@ -10,18 +10,13 @@ We are happy to announce the release of **Configuration Manager for Jira Cloud 2
 - [Issue type scheme transformations](#IMPROVEMENTS)
 - [Bug fixes](#RESOLVED)
 
-Image — asset pipeline pending  
-contentId-443975880
+![contentId-443975880](/cms_trial/assets/f54812d0-69c3-4adb-99c9-899b92cc26e7.png)
 
 [**Installation instructions**](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=cmjc&title=Installation%20and%20upgrade&linkCreation=true&fromPageId=443975880)
 
 ## Updates and Resolved Issues
 
-Image — asset pipeline pending  
-contentId-443975880
-
-Image — asset pipeline pending  
-contentId-443975880
+![contentId-443975880](/cms_trial/assets/932102ae-4140-410c-ab1c-4805803d8a9d.png)![contentId-443975880](/cms_trial/assets/0471830c-7614-4514-870e-7bc6899ba4a9.png)
 
 #### IMPROVEMENTS
 
@@ -54,13 +49,11 @@ We’ve improved the configuration analysis to suggest an action when you run in
 
 When there is a conflict in the configuration element name, you can use the **Rename** action suggested in the error message (check the image below). This action is available for projects and the other configuration elements that can’t have duplicating names.
 
-Image — asset pipeline pending  
-contentId-443975880
+![contentId-443975880](/cms_trial/assets/b3194a53-8cd8-412e-89e2-efb8d50112fd.PNG)
 
 When there is a project key conflict, you can use the **Change key** action suggested in the error message (check the image below).
 
-Image — asset pipeline pending  
-contentId-443975880
+![contentId-443975880](/cms_trial/assets/10bae399-68ff-4ca1-a448-1d64bca38033.png)
 
 ---
 

@@ -14,8 +14,7 @@ AC version: 1.2.15-AC
 
 The Advanced Tables for Confluence application is updated with the new branding logo.
 
-Image — asset pipeline pending  
-Advanced Tables Cloud global configuration settings
+![Advanced Tables Cloud global configuration settings](/cms_trial/assets/2bb07c2d-fb13-45e9-b501-a6f76b80432d.jpg)
 
 ### Security improvement
 

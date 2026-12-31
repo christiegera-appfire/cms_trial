@@ -31,14 +31,7 @@ This page shows how to use the [JSON Table macro](/cms_trial/space/TBL/74812316/
 
 ### Screenshots
 
-Image — asset pipeline pending  
-Advanced Tables JSON Table macro settings for REST API data
-
-Image — asset pipeline pending  
-Advanced Tables advanced REST API JSON Table macro column settings
-
-Image — asset pipeline pending  
-Advanced Tables JSON macro editor for REST API data
+![Advanced Tables JSON Table macro settings for REST API data](/cms_trial/assets/59cac3de-ba6b-4ab5-acb3-9c5bf04fa9eb.png)![Advanced Tables advanced REST API JSON Table macro column settings](/cms_trial/assets/5a833814-2804-444e-9926-63b533530a8f.png)![Advanced Tables JSON macro editor for REST API data](/cms_trial/assets/8c738201-d648-4d96-8c6c-edb3f272c34d.png)
 
 ## Wiki markup input (Old editor)
 
@@ -65,8 +58,7 @@ autoNumber=true}
 
 ## Example result
 
-Image — asset pipeline pending  
-Advanced Tables Jira versions table rendered from JSON REST data
+![Advanced Tables Jira versions table rendered from JSON REST data](/cms_trial/assets/19f46549-ab4e-4e3b-a421-c8681707b9e3.png)
 
 ## Other examples
 

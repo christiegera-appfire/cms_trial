@@ -123,8 +123,7 @@ This approach simplifies migration while allowing flexibility for future customi
 
 In addition, the workflow visual editor in the Confluence Cloud app now includes an option to add and edit a workflow trigger:
 
-Image — asset pipeline pending  
-contentId-2232485018
+![contentId-2232485018](/cms_trial/assets/3a72e04d-ad8f-4b4f-b68d-fbdc9cc3b556.png)
 
 #### Translation of workflow trigger events
 

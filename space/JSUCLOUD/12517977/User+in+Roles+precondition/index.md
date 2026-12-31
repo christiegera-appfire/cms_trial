@@ -9,8 +9,7 @@ There is a User Is In Role condition in Jira, that only lets you verify the memb
 
 You must specify the roles that are the prerequisite for this transition when configuring the check. For example:
 
-Image — asset pipeline pending  
-Example of User In Roles precondition as described on this page.
+![Example of User In Roles precondition as described on this page.](/cms_trial/assets/c8cc80da-eead-4f77-9f01-9945851fd9ba.png)
 
 ## Example
 

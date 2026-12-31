@@ -4,8 +4,7 @@
 
 Use the Weather Forecast gadget to display the weather forecast for a specific region in your dashboard.
 
-Image — asset pipeline pending  
-Dashboard Hub weather gadget
+![Dashboard Hub weather gadget](/cms_trial/assets/09ff17af-2b28-4789-ab34-1d68c4b27f8a.png)
 
 We are using the Weather API from <https://www.meteomatics.com/en/weather-widget/>.
 

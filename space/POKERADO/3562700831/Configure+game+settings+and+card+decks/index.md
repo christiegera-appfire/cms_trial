@@ -17,13 +17,11 @@ On this page you can:
 
 ## Planning Poker settings
 
-Image — asset pipeline pending  
-Planning Poker Settings page showing default estimation fields, card deck mappings, and extension visibility settings.
+![Planning Poker Settings page showing default estimation fields, card deck mappings, and extension visibility settings.](/cms_trial/assets/f4a4858d-ae71-45d0-a389-7832919ee29d.png)
 
 ## Estimation field and card deck mapping
 
-Image — asset pipeline pending  
-Work item type mapping showing estimation fields and assigned card decks.
+![Work item type mapping showing estimation fields and assigned card decks.](/cms_trial/assets/33c3df18-a557-4d06-b2ed-8139623219e4.png)
 
 For each Azure DevOps work item type in your organization (the exact list depends on your process template, for example User Story, Bug, and Task), you can set:
 

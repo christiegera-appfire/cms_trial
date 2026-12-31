@@ -4,8 +4,7 @@
 
 1. Go to **App settings** > **My settings** > **Profile** to view the user's information.
 
-   Image — asset pipeline pending  
-   Screenshot of the Profile tab in BigPicture.
+   ![Screenshot of the Profile tab in BigPicture.](/cms_trial/assets/3b971ad7-82ce-43d4-8e73-ae2bb3c2bb01.png)
 
 1. The **Profile**tab displays non-editable information pulled from Jira:
 

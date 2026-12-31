@@ -13,8 +13,7 @@ Quick filters are displayed in the header just below the links in the following 
 - [Risks](/cms_trial/space/SPM/1918535629/Resources+module/)
 - [Calendar](/cms_trial/space/SPM/1918699000/Calendar+module/)
 
-Image — asset pipeline pending  
-Screenshot of the Quick filters option in the Gantt module.
+![Screenshot of the Quick filters option in the Gantt module.](/cms_trial/assets/6677a925-e3a8-4f77-ace2-c7105ef33b59.png)
 
 ## Configuration
 
@@ -24,8 +23,7 @@ To learn more about configuring Quick filters, see [the Quick filters (Box types
 
 You can apply filters by checking a box next to a filter name. After activating the filter, you'll see an orange dot next to the button. You can select multiple filters and use the **And** and **Or** operators to combine your queries and create advanced search strings. **Click the checkbox to switch the filter on**.
 
-Image — asset pipeline pending  
-Screenshot of activated quick filters in the Gantt module.
+![Screenshot of activated quick filters in the Gantt module.](/cms_trial/assets/94b3fb2d-212f-4d2a-9838-6711adb393e2.png)
 
 Filters are applied
 
@@ -34,15 +32,13 @@ Filters are applied
 
 If needed, you can **apply active filters to all modules**. This overrides any filters that were active in other modules.
 
-Image — asset pipeline pending  
-Screenshot of the Apply active filters to all modules option in the Gantt module.
+![Screenshot of the Apply active filters to all modules option in the Gantt module.](/cms_trial/assets/70a4c97c-cb5e-44a7-b4c7-88ffec12e004.png)
 
 ### Clear quick filters
 
 To clear all quick filters, click the orange dot or click **Clear Quick Filters** below the filter list.
 
-Image — asset pipeline pending  
-Screenshot of clearing quick filters in the Gantt module.
+![Screenshot of clearing quick filters in the Gantt module.](/cms_trial/assets/b5177471-a252-41b9-875c-2e2ca6734f27.png)
 
 ### Quick filter search
 
@@ -52,8 +48,7 @@ The number of filters you've created can be quite large. To quickly find the fil
 
 To add a quick filter to **favorites**, click the star icon next to a filter name. Shortcuts to your favorite quick filters are visible at the top.
 
-Image — asset pipeline pending  
-Screenshot of adding quick filters to favorite in the Gantt module.
+![Screenshot of adding quick filters to favorite in the Gantt module.](/cms_trial/assets/1ca6ac65-d638-463c-83aa-3864f7600230.png)
 
 ## Limitations
 

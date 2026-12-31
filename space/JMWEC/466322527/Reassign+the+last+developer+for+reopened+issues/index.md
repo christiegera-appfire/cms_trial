@@ -56,5 +56,4 @@ Save your Workflow and publish the changes. To test that the post function is co
 
 Now, when a closed issue is reopened it will automatically be reassigned to the last member of the **Developers** project role to which it was assigned.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud post function configuration for reassigning last developer
+![JMWE for Jira Cloud post function configuration for reassigning last developer](/cms_trial/assets/8e1c8709-fdbb-42ab-8b7d-55fc50a0b670.png)

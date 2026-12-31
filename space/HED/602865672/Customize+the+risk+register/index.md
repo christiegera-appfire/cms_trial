@@ -2,8 +2,7 @@
 
 The Risk Register *General settings* page lets you customize each risk register by editing its name and owner and choosing which projects, issue types, and JQL query define its scope.
 
-Image — asset pipeline pending  
-Risk register settings
+![Risk register settings](/cms_trial/assets/11eef2e7-5567-4bb9-bf35-a4f8d1b51ddb.png)
 
 ## Access general settings from the Risk Register list
 
@@ -19,8 +18,7 @@ Risk register settings
 
 ## Customize your risk register
 
-Image — asset pipeline pending  
-General settings tab
+![General settings tab](/cms_trial/assets/c142487c-cc39-41fe-ab32-5f4eae1141b8.png)
 
 1. In the **General settings** tab, click the Risk Register attribute or field that you want to update and make your desired changes.
 

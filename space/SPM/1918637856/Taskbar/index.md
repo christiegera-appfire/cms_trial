@@ -13,8 +13,7 @@ Each taskbar can immediately provide you with the following information:
 - task start/end dates
 - color (by default, the color is based on the task status)
 
-Image — asset pipeline pending  
-Gantt chart taskbars.
+![Gantt chart taskbars.](/cms_trial/assets/8565266a-7fc1-4f43-a5fe-4fb78fcb35f4.png)
 
 If the task is scheduled or partially scheduled (it has only a start or end date), it will be visualized as a taskbar on the Gantt timeline.
 
@@ -26,8 +25,7 @@ If you cannot see the exact date, [zoom in](/cms_trial/space/SPM/1918701893/Time
 
 You can add an additional layer of information to the Gantt timeline by selecting the relevant option from:
 
-Image — asset pipeline pending  
-Menu options related to the Gantt taskbars.
+![Menu options related to the Gantt taskbars.](/cms_trial/assets/6ef00be1-2a0e-4a02-bd4d-7477f4a8ef09.png)
 
 - **View**
 - **Taskbar**
@@ -48,36 +46,31 @@ Menu options related to the Gantt taskbars.
 
 If you have baselines created for your tasks, they can be displayed as horizontal lines under the taskbars.
 
-Image — asset pipeline pending  
-A baseline under a taskbar.
+![A baseline under a taskbar.](/cms_trial/assets/cee75553-2067-490f-94d5-7a4c48c79a75.png)
 
 ### [Period warnings](/cms_trial/space/SPM/1918832897/Period+warnings+%2F+Parent+task+conflicts/)
 
 The **Period warnings** option adds a yellow overlay to the taskbar to indicate a mismatch between the task's period and that of the child or parent task.
 
-Image — asset pipeline pending  
-Period warning on the taskbar.
+![Period warning on the taskbar.](/cms_trial/assets/307c7c32-5f26-458a-ac2c-1c987ca17ab5.png)
 
 ### Progress
 
 The taskbar color gradually fills up as its progress advances.
 
-Image — asset pipeline pending  
-Progress on the taskbar.
+![Progress on the taskbar.](/cms_trial/assets/2740b3df-9abb-4ad7-838a-700caa38272a.png)
 
 ### [Critical path](/cms_trial/space/SPM/1918405060/Critical+path/)
 
 If you have created dependencies between the tasks, this option will change the color of the tasks on the critical path to red stripes.
 
-Image — asset pipeline pending  
-Taskbar on the critical path.
+![Taskbar on the critical path.](/cms_trial/assets/10caa146-b60c-417d-aa13-d3f656d7de27.png)
 
 ### [Overdue](/cms_trial/space/SPM/1918537803/Overdue+tasks/)
 
 Enable this option to see tasks that were not completed on their due date. The color of the due taskbars changes to red, and the number in a red circle indicates the number of due days.
 
-Image — asset pipeline pending  
-And overdue taskbar.
+![And overdue taskbar.](/cms_trial/assets/a259009b-c47d-4efe-b657-504188bd3623.png)
 
 ## Taskbar (option)
 
@@ -107,15 +100,13 @@ This taskbar indication applies only to boxes of the **Own** [scope type](/cms_t
 
 If a task is in the scope of a sub-box, it belongs to multiple boxes but not multiple Own-scope boxes.
 
-Image — asset pipeline pending  
-An icon indicating the task is in the scope of multiple boxes.
+![An icon indicating the task is in the scope of multiple boxes.](/cms_trial/assets/86aad27c-ca05-46da-bd98-fa7a599c93c1.png)
 
 - Dates
 - Assignee (adds the assignee avatar/icon)
 - Priority (displays the priority icon taken from the built-in Priority field on the left side next to the taskbar)
 
-  Image — asset pipeline pending  
-  Screenshot of the Priority icon next to the taskbar on the Gantt timeline.
+  ![Screenshot of the Priority icon next to the taskbar on the Gantt timeline.](/cms_trial/assets/e8f5c025-781a-4add-9f64-a52301282f85.png)
 - [Scheduling mode](/cms_trial/space/SPM/1918831395/Scheduling+mode/) (displays the scheduling mode icon on the left side next to the taskbar)
 - [Notes](/cms_trial/space/SPM/2372665547/Create+notes/)
 
@@ -154,8 +145,7 @@ Each taskbar can immediately provide you with the following information:
 - Task start/end dates
 - Color (by default, the color is based on the task status)
 
-Image — asset pipeline pending  
-Screenshot of the taskbar in the Gantt module.
+![Screenshot of the taskbar in the Gantt module.](/cms_trial/assets/8345e48b-02fe-46bd-9c0a-743b7d43edd1.png)
 
 If the task is scheduled or partially scheduled (it has only a start or end date), it will be visualized as a taskbar on the Gantt timeline.
 
@@ -167,8 +157,7 @@ If you cannot see the exact date, [zoom in](/cms_trial/space/SPM/1918701893/Time
 
 You can add an additional layer of information to the Gantt timeline by selecting the relevant option from the **View** and **Indicators** menus.
 
-Image — asset pipeline pending  
-Screenshot of the View and Indicators menus highlighted in the Gantt module.
+![Screenshot of the View and Indicators menus highlighted in the Gantt module.](/cms_trial/assets/53429864-6f99-4cb3-b3c1-0c45818ee566.png)
 
 ## Indicators (option)
 
@@ -184,29 +173,25 @@ Screenshot of the View and Indicators menus highlighted in the Gantt module.
 - Critical path
 - Overdue tasks
 
-Image — asset pipeline pending  
-Screenshot of the Indicators menu expanded in the Gantt module.
+![Screenshot of the Indicators menu expanded in the Gantt module.](/cms_trial/assets/9ae5812e-02fb-4d0a-81c4-ccfcf39f6b95.png)
 
 ### [Baselines](/cms_trial/space/SPM/1918404564/Baselines/)
 
 If you have baselines created for your tasks, they can be displayed as horizontal lines under the taskbars.
 
-Image — asset pipeline pending  
-A baseline under a taskbar.
+![A baseline under a taskbar.](/cms_trial/assets/cee75553-2067-490f-94d5-7a4c48c79a75.png)
 
 ### [Markers](/cms_trial/space/SPM/1918699490/Markers/)
 
 Markers highlight important dates, such as events or deadlines.
 
-Image — asset pipeline pending  
-Screenshot of markers in the Gantt module.
+![Screenshot of markers in the Gantt module.](/cms_trial/assets/b2bec379-1ce9-439d-b5fc-1d8b1e84eb14.png)
 
 ### Timeboxes (Sprints, PIs)
 
 Check the option to see timeboxes on the Gantt timeline.
 
-Image — asset pipeline pending  
-Screenshot of enabling timeboxes on the Gantt timeline.
+![Screenshot of enabling timeboxes on the Gantt timeline.](/cms_trial/assets/d07148aa-3335-449c-989f-0325998a502d.png)
 
 ### [Week numbers](/cms_trial/space/SPM/1918801444/Week+numbers+(Gantt+chart)/)
 
@@ -216,29 +201,25 @@ The timeline displays days, months, quarters, and years, but you can also enable
 
 The **Parent task conflicts** option adds a yellow overlay to the taskbar to indicate a mismatch between the task's period and that of the child or parent task.
 
-Image — asset pipeline pending  
-Period warning on the taskbar.
+![Period warning on the taskbar.](/cms_trial/assets/307c7c32-5f26-458a-ac2c-1c987ca17ab5.png)
 
 ### Progress
 
 The taskbar color gradually fills up as the progress advances.
 
-Image — asset pipeline pending  
-Progress on the taskbar.
+![Progress on the taskbar.](/cms_trial/assets/2740b3df-9abb-4ad7-838a-700caa38272a.png)
 
 ### [Critical path](/cms_trial/space/SPM/1918405060/Critical+path/)
 
 If you have created dependencies between the tasks, this option will change the color of the tasks on the critical path to red stripes.
 
-Image — asset pipeline pending  
-Taskbar on the critical path.
+![Taskbar on the critical path.](/cms_trial/assets/10caa146-b60c-417d-aa13-d3f656d7de27.png)
 
 ### [Overdue tasks](/cms_trial/space/SPM/1918537803/Overdue+tasks/)
 
 Enable this option to see tasks that were not completed on their due date. The color of the due taskbars changes to red, and the number in a red circle indicates the number of due days.
 
-Image — asset pipeline pending  
-And overdue taskbar.
+![And overdue taskbar.](/cms_trial/assets/a259009b-c47d-4efe-b657-504188bd3623.png)
 
 ## View > Task labels (option)
 
@@ -294,5 +275,4 @@ The **Dependencies** button controls the visibility of the dependency links on y
 
 Check this option to open the **Dependencies** tab in Gantt’s [**Infobar**](/cms_trial/space/SPM/1918800450/Dependencies+(Infobar)/).
 
-Image — asset pipeline pending  
-Screenshot of the Dependencies menu expanded in the Gantt module.
+![Screenshot of the Dependencies menu expanded in the Gantt module.](/cms_trial/assets/6665b256-9cbe-40d6-b24c-0a7a0248d8c9.png)

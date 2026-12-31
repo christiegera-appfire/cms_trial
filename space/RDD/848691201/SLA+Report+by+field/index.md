@@ -8,8 +8,7 @@ This gadget displays the average SLA time and the percentage of SLAs met, broken
 
 The gadget also displays the Total Resolutions for each value of the selected field.
 
-Image — asset pipeline pending  
-Dashboard Hub sla report by field
+![Dashboard Hub sla report by field](/cms_trial/assets/e67b642f-011b-47b6-88f3-fb5883e43b36.png)
 
 ## Configuration
 

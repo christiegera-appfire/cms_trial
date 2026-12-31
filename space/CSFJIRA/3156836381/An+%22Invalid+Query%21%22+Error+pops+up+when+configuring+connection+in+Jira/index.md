@@ -4,8 +4,7 @@
 
 When configuring a connection in Jira, an error message “Invalid Query!” appears.
 
-Image — asset pipeline pending  
-Connector for Salesforce & Jira Invalid Query error message in connection configuration
+![Connector for Salesforce & Jira Invalid Query error message in connection configuration](/cms_trial/assets/fd3beb96-3885-4689-be06-12e2bd6534c1.png)
 
 ## **Before you start**
 

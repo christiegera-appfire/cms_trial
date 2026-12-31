@@ -8,7 +8,6 @@
 
 With Time to SLA, you can make sure your SLAs are reset when they are reassigned, among many other options. To solve the problem described above, you can add an SLA reset condition to your SLA, configured as shown below:
 
-Image — asset pipeline pending  
-Time to SLA reset when reassigned automation rule configuration
+![Time to SLA reset when reassigned automation rule configuration](/cms_trial/assets/ca6feaaf-f29b-4406-987d-ebc307cc4148.png)
 
 ## Problem solved!

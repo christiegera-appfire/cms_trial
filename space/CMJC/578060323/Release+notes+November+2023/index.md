@@ -9,18 +9,13 @@ We are happy to announce the release of **Configuration Manager for Jira (CMJ) C
 - [Configuration Manager remembers the last used destination Jira Cloud sites](#FEATURES)
 - [Bug fixes](#RESOLVED)
 
-Image — asset pipeline pending  
-contentId-578060323
+![contentId-578060323](/cms_trial/assets/caf35313-09b1-451d-af23-b0b9f6726a6c.png)
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-Image — asset pipeline pending  
-contentId-578060323
-
-Image — asset pipeline pending  
-contentId-578060323
+![contentId-578060323](/cms_trial/assets/86034764-fe10-4af3-9222-93068f19be31.png)![contentId-578060323](/cms_trial/assets/f9519740-161f-4b37-8fee-2c9b6110dfe3.png)
 
 #### FEATURES
 
@@ -54,8 +49,7 @@ Previous Releases...
 
 When you enter a destination Jira Cloud site and trigger the *analysis* of a deployment, CMJ Cloud stores the destination URL. It can remember up to 10 destination Jira Cloud sites. Afterward, when you start a new migration, CMJ Cloud offers you the remembered URLs for ease and convenience.
 
-Image — asset pipeline pending  
-contentId-578060323
+![contentId-578060323](/cms_trial/assets/ae9175a5-275c-47d9-84ae-340546fa9b74.PNG)
 
 ---
 

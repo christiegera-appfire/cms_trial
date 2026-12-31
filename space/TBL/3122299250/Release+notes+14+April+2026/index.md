@@ -21,15 +21,13 @@ The Advanced Table Viewer macro now supports Excel as a data source in addition 
 
 Use an Excel file from your computer as your data source. For more information, refer to [Upload file](/cms_trial/space/TBL/3122888898/Configure+Excel+data+source+in+Advanced+Table+Viewer+macro/).
 
-Image — asset pipeline pending  
-Advanced Tables Excel upload file source in Advanced Table Viewer
+![Advanced Tables Excel upload file source in Advanced Table Viewer](/cms_trial/assets/6f715ad0-8d89-4006-8de8-cd1c46b71851.jpg)
 
 ### Attachment
 
 Use an Excel file attached to the current Confluence page as your data source. For more information, refer to [Attachment](/cms_trial/space/TBL/3122888898/Configure+Excel+data+source+in+Advanced+Table+Viewer+macro/).
 
-Image — asset pipeline pending  
-Advanced Tables Excel attachment source with columns and sheet selection
+![Advanced Tables Excel attachment source with columns and sheet selection](/cms_trial/assets/b4fb51bc-6471-4625-b56b-ff4a93614229.jpg)
 
 ---
 
@@ -41,8 +39,7 @@ The Get Started page has been updated with an improved layout and content for qu
 
 To open the page, navigate to **Apps** > **Advanced Tables for Confluence**.
 
-Image — asset pipeline pending  
-Advanced Tables Get started page screenshot in release notes
+![Advanced Tables Get started page screenshot in release notes](/cms_trial/assets/84da4d12-a121-4612-bbb4-6dbb3b87e499.jpg)
 
 ---
 

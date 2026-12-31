@@ -6,8 +6,7 @@ When using the cloud version of our app, you may encounter the following error:
 
 **To resolve this problem, you must have Jira administrator permissions.**
 
-Image — asset pipeline pending  
-contentId-1918634926
+![contentId-1918634926](/cms_trial/assets/d693cbf4-5926-4718-9faf-15c2db37bb2e.png)
 
 The app is trying to use an issue field and fails because the field is missing from a Jira project screen scheme.
 
@@ -37,12 +36,10 @@ In the example above, the problem concerns:
 
 1. Go to the **Project settings** page.
 
-   Image — asset pipeline pending  
-   contentId-1918634926
+   ![contentId-1918634926](/cms_trial/assets/023fdbdb-adaa-48c9-bbe4-e3c8b9404155.png)
 2. Select **Screens**from the list on the left.
 
-   Image — asset pipeline pending  
-   contentId-1918634926
+   ![contentId-1918634926](/cms_trial/assets/dff4b83c-0e17-4474-924c-aa72f0ac5c86.png)
 
 ### Find the Fields Associated with the Screen
 
@@ -50,20 +47,16 @@ Update the Issue Type Screen Scheme(s)
 
 1. Click the **edit**button on the right.
 
-   Image — asset pipeline pending  
-   contentId-1918634926
+   ![contentId-1918634926](/cms_trial/assets/ecb4e377-5cb6-46cc-88b3-a837d7d62669.png)
 2. Click the name of the screen.
 
-   Image — asset pipeline pending  
-   contentId-1918634926
+   ![contentId-1918634926](/cms_trial/assets/b91b32c6-d7b4-43d3-920d-572cb2b42d40.png)
 3. You will see the list of fields associated with this screen scheme.
 
-   Image — asset pipeline pending  
-   contentId-1918634926
+   ![contentId-1918634926](/cms_trial/assets/7f4c9b90-7237-433b-8abe-10548f166813.png)
 4. Add the missing field (**Start date**) to the screen scheme.
 
-   Image — asset pipeline pending  
-   contentId-1918634926
+   ![contentId-1918634926](/cms_trial/assets/026b9ab2-7a9f-4c37-8d6e-aaef0d282ea1.png)
 
 Once all the issues have been addressed, clear the log by clicking the 'Clear log' button within the 'Program warnings' dialog. Even if issues have been fixed, the dialog box won't disappear until the log has been cleared.
 
@@ -75,13 +68,11 @@ Activate the toggle switch on the **BigPicture configuration > General > Fields*
 
 Keep in mind that the use of team-managed Jira projects is not recommended.
 
-Image — asset pipeline pending  
-contentId-1918634926
+![contentId-1918634926](/cms_trial/assets/6f40f2ed-fe2f-4c11-a81e-a93bbf5687f1.png)
 
 Keep in mind more than one field can be causing an issue.
 
-Image — asset pipeline pending  
-contentId-1918634926
+![contentId-1918634926](/cms_trial/assets/f10ebeed-a051-45fb-aae0-718295fdbe2a.png)
 
 ### Check the Technical Configuration of the App
 
@@ -92,10 +83,8 @@ contentId-1918634926
 5. If the project in question uses **custom mapping settings**, check them specifically. As specified in the warning message, the Jira project in question has the following Key: **NXTGN2022.**
 6. Switch to the **"Custom mapping"** section. Click on the project name or the**Edit**button to see the settings. Scroll down to find the **toggle switch**. Make sure to hit **Save.**
 
-   Image — asset pipeline pending  
-   image-2023-3-22\_8-35-17.png
+   ![image-2023-3-22_8-35-17.png](/cms_trial/assets/6f40f2ed-fe2f-4c11-a81e-a93bbf5687f1.png)
 
 Once all the issues have been addressed, clear the log by clicking the 'Clear log' button within the 'Program warnings' dialog. Even if issues have been fixed, the dialog box won't disappear until the log has been cleared.
 
-Image — asset pipeline pending  
-image2021-2-4\_21-53-40.png
+![image2021-2-4_21-53-40.png](/cms_trial/assets/d693cbf4-5926-4718-9faf-15c2db37bb2e.png)

@@ -6,8 +6,7 @@ Comala Document Management provides robust tools for tracking document workflow,
 
 The **Document Activity** is a report of the workflow-related events and actions for a page or blog post. The workflow state dialog includes a **Document Activity** option in the **Actions** menu that displays the document’s workflow history. Document Activity data can also be exported to CSV.
 
-Image — asset pipeline pending  
-image-20260629-103054.png
+![image-20260629-103054.png](/cms_trial/assets/b047819e-c27d-4286-970f-864ee4474367.png)
 
 Refer to the [Document activity report](/cms_trial/space/CDMC/2193162907/Document+activity+(document-level)/) page for more details.
 
@@ -45,8 +44,7 @@ Confluence provides macros that support CQL filters. These include the [content
 
 For example, the **Comala workflow state**.
 
-Image — asset pipeline pending  
-Comala filter by label macro editor with workflow state filter
+![Comala filter by label macro editor with workflow state filter](/cms_trial/assets/a3eedde6-00d2-44c0-b983-f4b1a80639ad.png)
 
 The state value is case-sensitive
 

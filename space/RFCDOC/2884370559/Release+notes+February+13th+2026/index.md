@@ -21,8 +21,7 @@ Supported chart types:
 - Stacked bar (shows both slice percentages and stack totals)
 - Multi-line
 
-Image — asset pipeline pending  
-Multi-line value display on a chart in Rich Filters for Jira Dashboards gadget.
+![Multi-line value display on a chart in Rich Filters for Jira Dashboards gadget.](/cms_trial/assets/fae32731-568c-4ab1-b02d-37667b278536.png)
 
 **PDF Export:** Exported charts match the displayed state
 

@@ -18,8 +18,7 @@ Explore migration tips, automation ideas, and solutions for real Jira challenges
 
 Look for the question mark button at the bottom right of our app pages: *Get Started, My Workflows, Execution Log, Migration Reports,* and *Settings*.
 
-Image — asset pipeline pending  
-Find JSU Automation Suite Updates and Support.gif
+![Find JSU Automation Suite Updates and Support.gif](/cms_trial/assets/b16259e9-5bad-4cdf-b1f7-beedcce93e9c.gif)
 
 ---
 

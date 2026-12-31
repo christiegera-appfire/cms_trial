@@ -16,8 +16,7 @@ You must write the JQL query and choose one option for the number of issues foun
 
 For tips on using JQL with JSU, see [JQL Reference](/cms_trial/space/JSUCLOUD/12518329/JQL+reference/).
 
-Image — asset pipeline pending  
-Example of the JQL precondition as described on this page.
+![Example of the JQL precondition as described on this page.](/cms_trial/assets/4bbfe4d5-d83d-43d6-8daf-2307fb722c89.png)
 
 ## Examples
 

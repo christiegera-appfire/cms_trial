@@ -27,8 +27,7 @@ Verify that your Jira instance has a custom field that can be used to designate 
 6. Click the **Add** button for **Perform actions** (**Point 2**, **Figure 1**, right).
 7. Select *Create issue(s) (JMWE app)* from the list of post functions and click **Select** at the bottom of the list.
 
-Image — asset pipeline pending  
-Add JMWE Cloud post function to Create transition
+![Add JMWE Cloud post function to Create transition](/cms_trial/assets/a25353fb-f4dd-4475-9743-ac4794790643.png)
 
 ## 3. Configure the post function
 
@@ -80,8 +79,7 @@ You **MUST** update the `<your field id>` placeholder in the scripts above with 
 
 For more information on using Story Points, see <https://support.atlassian.com/jira-software-cloud/docs/estimate-an-issue/>.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud Create issue post function configuration
+![JMWE for Jira Cloud Create issue post function configuration](/cms_trial/assets/b81c4c24-29ec-4478-8169-f52b0aea3260.png)
 
 ## 4. Add the *Field Required* validator
 
@@ -123,5 +121,4 @@ Save your Workflow to apply the changes. To test that the post function is confi
 
 Larger development items will now be guaranteed a review by the Project Lead, and will not be able to start until the Project Lead has approved them!
 
-Image — asset pipeline pending  
-Review task created in JMWE for Jira Cloud requiring Project Lead approval before work starts.
+![Review task created in JMWE for Jira Cloud requiring Project Lead approval before work starts.](/cms_trial/assets/6acc9757-9e2a-4a96-b163-1702b294d4bf.png)

@@ -6,5 +6,4 @@ As a result, Jira task data is overwritten with data from BigPicture.
 
 This action is irreversible.
 
-Image — asset pipeline pending  
-Screenshot of the Additional task settings section in the App Configuration.
+![Screenshot of the Additional task settings section in the App Configuration.](/cms_trial/assets/5f02bcba-2ac2-45b7-8b1f-e261fd64d0cc.png)

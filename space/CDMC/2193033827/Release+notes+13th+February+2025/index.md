@@ -23,8 +23,7 @@ When the workflow is applied in the Cloud on the migrated page, the workflow sta
   - pending
 - the byline link to the last approved version of the page
 
-Image — asset pipeline pending  
-Comala review state dialog with two reviewers and partial approval
+![Comala review state dialog with two reviewers and partial approval](/cms_trial/assets/b8e82e0c-4f0d-4656-a986-7b0efcea92c1.png)
 
 Additionally, all workflow activity entries from the hosted app for the current state are preserved in the **document activity report**, including:
 

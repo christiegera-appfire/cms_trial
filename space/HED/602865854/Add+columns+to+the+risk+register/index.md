@@ -10,5 +10,4 @@ Enhance the Risk register table by choosing additional columns such as status, c
 4. Search for the necessary Jira field you want to use for a column.
 5. Click the checkbox next to the column to add it to the table.
 
-Image — asset pipeline pending  
-Risk Management page with list of risk registers
+![Risk Management page with list of risk registers](/cms_trial/assets/c110b8ae-fad8-48a8-b191-b88bc01ec00d.png)

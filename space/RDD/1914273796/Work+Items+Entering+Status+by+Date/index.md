@@ -8,8 +8,7 @@ Track the number of issues entering specific statuses or group statuses over sel
 - **Bottleneck Detection:** Identify slowdowns or drop-offs in issue flow.
 - **Flexible Visualization:** Choose different type of charts like multi line charts, stacked/grouped bar chars or stacked area charts.
 
-Image — asset pipeline pending  
-Examples of different chart configurations
+![Examples of different chart configurations](/cms_trial/assets/f67a337c-43d9-4bd6-95e7-34f885b54fc3.png)
 
 ---
 
@@ -17,13 +16,11 @@ Examples of different chart configurations
 
 Configure status groups to track when issues **first or last enter selected statuses**. The report counts issues by date based on their first transition or last transition into each group, this option can be configured by status or status group. You can add multiple transition statuses per **Status group**.
 
-Image — asset pipeline pending  
-Dashboard Hub transition fields for work items entering status by date
+![Dashboard Hub transition fields for work items entering status by date](/cms_trial/assets/0bf5fb75-c03f-4630-810a-c40b2d990808.png)
 
 Jira statuses can be entered multiple times during an issue's lifecycle. Use the first-last toggle to calculate time based on either the first or last transition into a status.
 
-Image — asset pipeline pending  
-Dashboard Hub Work Items Entering Status by Date status selector
+![Dashboard Hub Work Items Entering Status by Date status selector](/cms_trial/assets/733f0a4d-c3cc-4142-b0db-30aa66f881e3.png)
 
 ## Report type
 
@@ -33,8 +30,7 @@ Track the number of issues entering specific statuses over selected dates (day, 
 
 Select any of the four **view types**: Multi-Line chart, Stacked Area chart, Stacked Bar chart, or Grouped. Each segment (for example, each line in the multi-line) represents one status transition.
 
-Image — asset pipeline pending  
-Dashboard Hub Work Items Entering Status by Date issue report
+![Dashboard Hub Work Items Entering Status by Date issue report](/cms_trial/assets/dc8b2338-7ecb-4f48-ab4f-4da53e3efe1b.png)
 
 ### Switch Between Chart and Table View
 
@@ -42,8 +38,7 @@ A switch in the gadget header lets users choose to display the chart or a table 
 
 This option is available in the gadget’s main view when the dashboard is in **view mode**.
 
-Image — asset pipeline pending  
-Dashboard Hub Work Items Entering Status by Date date report
+![Dashboard Hub Work Items Entering Status by Date date report](/cms_trial/assets/62069e5c-dbfc-4de1-a654-36385e37fd8b.png)
 
 ---
 
@@ -53,8 +48,7 @@ Dashboard Hub Work Items Entering Status by Date date report
 
 To improve the precision of your report, you can trim the issue history. Thus, you can filter out historical data within a specified timeframe. This involves choosing both a "before" and "after" date to exclude data, ensuring that the time in status of relevant issues during that period is excluded from calculations.
 
-Image — asset pipeline pending  
-Dashboard Hub trim dates setting
+![Dashboard Hub trim dates setting](/cms_trial/assets/ba395746-0198-4e9c-853a-a1b8220e5de5.png)
 
 ### Format
 
@@ -64,8 +58,7 @@ You can display the time in five different formats: days, weeks, months, quarter
 
 You can select which statistics to display in the report. All available statistics are shown by default.
 
-Image — asset pipeline pending  
-Dashboard Hub work items entering status statistics table
+![Dashboard Hub work items entering status statistics table](/cms_trial/assets/c9ada03b-e27d-4d58-86ca-48fa229f8c1d.png)
 
 ## Customizations
 
@@ -73,8 +66,7 @@ Dashboard Hub work items entering status statistics table
 
 The color picker lets you to select the color for each segment or value using hexadecimal code, RGB, or our predefined 24-color palette (selected for optimal contrast and tone).
 
-Image — asset pipeline pending  
-Charts extra settings color configuration panel
+![Charts extra settings color configuration panel](/cms_trial/assets/f2522c8e-cd57-4f45-87cb-6301868180d9.png)
 
 ### Hide segments
 

@@ -10,8 +10,7 @@ Worklog Suggestions are currently accessible using two primary workflows:
 
 ### Add Time Dialog
 
-Image — asset pipeline pending  
-add-time-worklog-suggestions.png
+![add-time-worklog-suggestions.png](/cms_trial/assets/e44cadf9-42b1-4695-bc4e-d36a041e09d0.png)
 
 When the Add Time dialog is initialized, a dedicated suggestions panel appears on the left. This panel contains a list of Jira items the user has likely interacted with recently. Where data is available, the system also pre-populates:
 
@@ -27,40 +26,33 @@ This feature is being rolled out **gradually** (approximately 10% of users per d
 
 In the Weekly view, you can switch the Worklog Suggestions toggle to see suggestions:
 
-Image — asset pipeline pending  
-show-suggestions-toggle.png
+![show-suggestions-toggle.png](/cms_trial/assets/58060e72-06cb-400a-ba0a-6836bb820ac4.png)
 
 Once you do this, suggestions are displayed in the view:
 
-Image — asset pipeline pending  
-weekly-sugesstions.png
+![weekly-sugesstions.png](/cms_trial/assets/9a407563-d14a-473d-9e69-35dd8ba0c273.png)
 
 You can:
 
-Image — asset pipeline pending  
-suggestions-options.png
+![suggestions-options.png](/cms_trial/assets/96cb7eb1-8c7c-4974-a28c-60f99b9a979f.png)
 
 - **Edit** suggestion. Clicking this option opens the Add worklog from suggestion form with date, time, duration, and comment fields filled in. You can save the worklog as it is, or edit details before selecting **Save**.
 
-  Image — asset pipeline pending  
-  edit-suggestions.png
+  ![edit-suggestions.png](/cms_trial/assets/53ccc334-fd85-4306-98b1-41f8cceb7835.png)
 - **Dismiss** suggestion. Choosing this option removes the suggestion from the Weekly view
 - **Accept** suggestion. After doing this, you can add a related work item (or leave it empty) and save the suggested worklog:
 
-  Image — asset pipeline pending  
-  add-missing-information.png
+  ![add-missing-information.png](/cms_trial/assets/66299cc0-e390-4f7b-ba35-f9e13c275716.png)
 
 ### Work item workload suggestion
 
 If a related Jira work item is In Progress, values for some fields in the 7pace Add Time panel are suggested based on workload suggestions.
 
-Image — asset pipeline pending  
-work-item-workload-suggestions.png
+![work-item-workload-suggestions.png](/cms_trial/assets/f27b4d7e-2288-4ec5-9798-c7cec7c5e4f0.png)
 
 ### Timesheet view
 
-Image — asset pipeline pending  
-worklog-suggestions-timesheet.png
+![worklog-suggestions-timesheet.png](/cms_trial/assets/75ba7ff5-be44-4a59-aaba-e58191ab927c.png)
 
 When adding a worklog through Timesheet, the comment and custom field values are suggested based on the previously logged worklogs. The suggestions are marked with the Workload Suggestion icons and can be changed.
 
@@ -80,8 +72,7 @@ To ensure accurate results, the timezone settings in Jira must be configured cor
 
 ## Settings
 
-Image — asset pipeline pending  
-worklog-suggestions.png
+![worklog-suggestions.png](/cms_trial/assets/c0f6c8e4-434b-4865-85d5-b82caf8ce66b.png)
 
 Go to **Settings > Worklog suggestions** to choose preferred worklog suggestion calculation method.
 

@@ -54,8 +54,7 @@ To access the Incoming Mail configuration:
 2. Go to **Power Scripts** > **Configurations** > **Integrations** > **Incoming Mail**.
 3. Use the **Add configuration** button to create your Incoming Mail settings.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud incoming mail settings panel
+![Power Scripts for Jira Cloud incoming mail settings panel](/cms_trial/assets/c152463b-1425-48dd-8720-4120b5fa75a7.png)
 
 ---
 
@@ -83,8 +82,7 @@ Test the connection before saving.
 
 A properly configured *Incoming Mail* setup displays below:
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud incoming mail settings panel
+![Power Scripts for Jira Cloud incoming mail settings panel](/cms_trial/assets/c152463b-1425-48dd-8720-4120b5fa75a7.png)
 
 To manage the *Incoming Mail* configuration, use the available options in the **Operations**column. You can:
 

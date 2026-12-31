@@ -14,8 +14,7 @@ To access the User Properties Editor:
 
 ## Add a User Property
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud user properties editor with property management interface
+![JMWE for Jira Cloud user properties editor with property management interface](/cms_trial/assets/9c290350-c046-4f39-9b52-65db8e6c15bf.png)
 
 To add a user property:
 

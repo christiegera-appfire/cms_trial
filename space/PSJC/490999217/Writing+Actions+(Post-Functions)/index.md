@@ -22,8 +22,7 @@ On the Cloud, the only derived parameter is the action ID. It is passed as the o
 
 An example is below:
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud WSJF calculation interface display
+![Power Scripts for Jira Cloud WSJF calculation interface display](/cms_trial/assets/aff1f236-9e0c-4140-881b-163f8d1c96e4.png)
 
 And the corresponding script:
 

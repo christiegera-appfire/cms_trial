@@ -6,8 +6,7 @@ A project timeline represents visually the overview of a project, when it starts
 
 This gadget displays the timeline of a set of projects, making the sometimes overwhelming duty of handling several deadlines at once, more manageable.
 
-Image — asset pipeline pending  
-Dashboard Hub project timeline
+![Dashboard Hub project timeline](/cms_trial/assets/301611ee-f19c-4883-bb79-e083a14188cf.png)
 
 The representation of the timeline for each project may have peculiarities depending on the existence of dates:
 
@@ -29,8 +28,7 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
 ## Integrations
 
-- Image — asset pipeline pending  
-  contentId-146311445
+- ![contentId-146311445](/cms_trial/assets/1b6c0239-b16c-4346-8559-f51887794ad2.png)
 
 Projectrak
 

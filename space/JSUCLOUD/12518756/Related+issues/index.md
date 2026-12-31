@@ -2,8 +2,7 @@
 
 Most of JSU's workflow post functions have the option to define the scope of related issues. For example, instead of copying a field within an issue for a post function, you can copy it to a subtask.
 
-Image — asset pipeline pending  
-A list of issue relation options in JSU post functions.
+![A list of issue relation options in JSU post functions.](/cms_trial/assets/92eecb57-82a8-49eb-80ba-4a446b9ded7d.png)
 
 ## Types of issue relations
 

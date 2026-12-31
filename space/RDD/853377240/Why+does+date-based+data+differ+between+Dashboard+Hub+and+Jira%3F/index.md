@@ -1,7 +1,6 @@
 # Why does date-based data differ between Dashboard Hub and Jira?
 
-Image — asset pipeline pending  
-Dashboard Hub date filter comparison showing timezone differences between Jira and gadget results
+![Dashboard Hub date filter comparison showing timezone differences between Jira and gadget results](/cms_trial/assets/292b4b86-df83-4f8b-86b7-86d63f882a18.png)
 
 Sometimes, when we try to filter data based on a date range, we receive different results when we apply a filter or JQL query directly in Jira or when we apply the same filter or JQL query in a Dashboard Hub gadget.
 
@@ -11,13 +10,11 @@ This is related to your profile's timezone configuration, which can ultimately b
 
 Navigate to your Atlassian account configuration using this [link](https://id.atlassian.com/manage-profile/profile-and-visibility) and click on the “Account preferences” option at the top of the page. Check your timezone settings. If you haven’t configured it, it’s probably set to the system’s timezone of your instance.
 
-Image — asset pipeline pending  
-Dashboard Hub Atlassian account preferences page with timezone settings
+![Dashboard Hub Atlassian account preferences page with timezone settings](/cms_trial/assets/275b8333-29d9-48db-8714-66cf689e96c6.png)
 
 The other parameter that you should take into account is your timezone visibility. To check that configuration option, click on the “Profile and visibility” option also at the top of the same page and scroll down until you find the “Local time” option.
 
-Image — asset pipeline pending  
-Dashboard Hub Profile and visibility page with Local time settings
+![Dashboard Hub Profile and visibility page with Local time settings](/cms_trial/assets/4bd9432f-e3f6-4bb4-8e5b-3d1b311c0530.png)
 
 You have different options to set the visibility for this value.
 
@@ -31,13 +28,11 @@ If you modify a Jira issue to set a date value to the 31st of December 2023 at 1
 
 If you filter your data taking into account date ranges, you’ll see that range limits differ between different time zones. In the previous example, the same issue could appear in different years depending on the time zone applied.
 
-Image — asset pipeline pending  
-Dashboard Hub video showing how timezone changes affect filter results
+![Dashboard Hub video showing how timezone changes affect filter results](/cms_trial/assets/78d6b611-ea23-41d7-89ed-d925ea9bec4e.mp4)
 
 ## Ways to retrieve data from Dashboard Hub
 
-Image — asset pipeline pending  
-Dashboard Hub video showing how local time visibility affects data
+![Dashboard Hub video showing how local time visibility affects data](/cms_trial/assets/739c451f-ff79-4972-b8b2-bb8a98d348fa.mp4)
 
 In Dashboard Hub, we have different means to access the data from different instances. This time zone discrepancy can affect some of these means in different ways.
 

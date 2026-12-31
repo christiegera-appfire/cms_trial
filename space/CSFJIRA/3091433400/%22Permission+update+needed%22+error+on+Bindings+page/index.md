@@ -4,8 +4,7 @@
 
 When configuring or adding entity mappings in the **Bindings** page, the user gets the "Permission update needed" error message.
 
-Image — asset pipeline pending  
-Permission update needed error on Connector Bindings page entity mapping.
+![Permission update needed error on Connector Bindings page entity mapping.](/cms_trial/assets/2592f2e9-bc9a-4de5-909c-23ff0cdd0f58.png)
 
 ## Environment
 

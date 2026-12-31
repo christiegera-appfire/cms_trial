@@ -22,20 +22,17 @@ We will name it Jira Status and add the following Options(these options are the 
 
 Jira field values
 
-Image — asset pipeline pending  
-List of Jira status field values for mapping in Connector for Salesforce and Jira (Cloud).
+![List of Jira status field values for mapping in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/c7357d54-eac3-47a7-8cb9-6226e8b45117.png)
 
 - Salesforce field values
 
-  Image — asset pipeline pending  
-  Salesforce status field values displayed for field mapping configuration.
+  ![Salesforce status field values displayed for field mapping configuration.](/cms_trial/assets/76ad3332-5837-46ca-af42-0c29f6c97fe4.png)
 
 1. Binding/Mapping
 
 We add the field mapping with Bidirectional Sync
 
-Image — asset pipeline pending  
-Bidirectional Sync field mapping setting in Connector for Salesforce and Jira (Cloud).
+![Bidirectional Sync field mapping setting in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/dd199463-704c-4b96-83d9-3f7d21dc5249.png)
 
 - Value Mapping
 
@@ -43,8 +40,7 @@ If both sides have the same values, there is no need to do the value mapping.
 
 If the values are not the same between Jira Status and Salesforce status, we need to do value mapping. (this is an example)
 
-Image — asset pipeline pending  
-Value mapping example between Jira Status and Salesforce status fields.
+![Value mapping example between Jira Status and Salesforce status fields.](/cms_trial/assets/21151f36-79cb-4dd0-beac-aac21fcf9fcc.png)
 
 1. Automation
 
@@ -56,43 +52,33 @@ First we need to create the rule in the cog icon → System → Automation → G
 
           When : Value changes for Jira Status (Jira Status is the custom field we've created)
 
-Image — asset pipeline pending  
-Jira automation trigger set to monitor Jira Status custom field changes.
+![Jira automation trigger set to monitor Jira Status custom field changes.](/cms_trial/assets/3bec3974-cea9-4698-9e29-0cf223897a5e.png)
 
 Now we add an If block and as many Else-if as necessary. This is per Jira Status value ( in this example we use 4)
 
 The If block condition type should be  "Issue Fields Condition" .
 
-Image — asset pipeline pending  
-Issue Fields Condition block in Jira automation for field value comparison.
+![Issue Fields Condition block in Jira automation for field value comparison.](/cms_trial/assets/a1459aab-22a3-4135-9392-b91795b6eed1.png)
 
 Inside the IF statement we add a THEN: transition the issue to (the first one on this example should be Backlog).
 
-Image — asset pipeline pending  
-Jira automation Then action to transition issue to a specific status.
+![Jira automation Then action to transition issue to a specific status.](/cms_trial/assets/08555226-cc48-43c7-b26d-acc0c45367ce.png)
 
 Another Else-if with Issue fields condition.
 
-Image — asset pipeline pending  
-Else-if condition block in Jira automation with Issue Fields Condition type.
+![Else-if condition block in Jira automation with Issue Fields Condition type.](/cms_trial/assets/be39cf8d-88c5-4c88-83f0-f05ab0a0b577.png)
 
 Inside the Else-IF statement we add another THEN: transition the issue to.
 
-Image — asset pipeline pending  
-Else-if Then action block to transition issue to another status value.
+![Else-if Then action block to transition issue to another status value.](/cms_trial/assets/a1ab56db-46f1-4e56-a557-3a50b81bfc21.png)
 
 Another Else-if with Issue fields condition and another THEN: transition the issue to.
 
-Image — asset pipeline pending  
-Third Else-if condition and Then action for additional status transition.
-
-Image — asset pipeline pending  
-Fourth Else-if condition and Then action block in automation rule.
+![Third Else-if condition and Then action for additional status transition.](/cms_trial/assets/47ea00f3-e23e-4f23-ae53-8d045489802a.png)![Fourth Else-if condition and Then action block in automation rule.](/cms_trial/assets/039b2bf9-8efa-46cb-9737-d5fb680fdff4.png)
 
 Keep adding them till you have all the statuses like this.
 
-Image — asset pipeline pending  
-Complete automation rule with all status transition branches configured.
+![Complete automation rule with all status transition branches configured.](/cms_trial/assets/01db39cc-d5c4-4336-ab3b-b7754bcb30b9.png)
 
 After adding all the else-if blocks we need to turn the automation ON.
 
@@ -104,8 +90,7 @@ Complete the loop (Heading)
 
 To have this automation both ways (Bidirectionally and get the Status field value into Salesforce), you need to change the Mapping sync direction like this:
 
-Image — asset pipeline pending  
-Bidirectional Sync mapping direction option in Connector for Salesforce and Jira (Cloud).
+![Bidirectional Sync mapping direction option in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/121b8962-6d6c-4871-94fa-581b73493d44.png)
 
 With that configuration, the Status from Salesforce will be sent to the intermediary Jira Status field. The automation will match and change the Read-only Status Field to that value.
 
@@ -131,8 +116,7 @@ This could also happen if the Actor is set to someone without the permissions fo
 
 In the Automation click on "Rule Details" and change the Owner.
 
-Image — asset pipeline pending  
-Rule Details panel to change automation rule owner in Jira.
+![Rule Details panel to change automation rule owner in Jira.](/cms_trial/assets/3d42d337-cbcf-4290-9e50-6d34365ecac1.png)
 
 ## Status does not change
 
@@ -142,5 +126,4 @@ Check the Jira issues if a transition to the status is available. If yes, the st
 
 Click "View workflow" to view all available transitions of the statuses in the project's workflow.
 
-Image — asset pipeline pending  
-View Workflow button to display available status transitions in Jira project.
+![View Workflow button to display available status transitions in Jira project.](/cms_trial/assets/bedb53a1-6493-4000-8d3b-af9977b3095b.png)

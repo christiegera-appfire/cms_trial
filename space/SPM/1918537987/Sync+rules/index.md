@@ -1,7 +1,6 @@
 # Sync rules
 
-Image — asset pipeline pending  
-image-20240506-092529.png
+![image-20240506-092529.png](/cms_trial/assets/e0496e7e-6d47-4682-a0d9-304d5f98486d.png)
 
 ## Partial sync
 
@@ -27,8 +26,7 @@ Available settings options:
 
 Jira does not always notify the BigPicture App about changes (for example, no updates are triggered when a project is removed) - **the scheduled synchronization**mechanism assures that the scope of your work is always up to date.
 
-Image — asset pipeline pending  
-contentId-1918537987
+![contentId-1918537987](/cms_trial/assets/c3c3bb5f-d2f7-4533-b3e3-5d1a05d1f0b9.png)
 
 ## Task limit
 
@@ -44,5 +42,4 @@ The performance can also be improved by increasing the synchronization time inte
 
 Set a limit on how many tasks a box will perform grouping for. The maximum number is set to 50000 tasks.
 
-Image — asset pipeline pending  
-contentId-1918537987
+![contentId-1918537987](/cms_trial/assets/91171fe9-4959-401c-9a70-a42abe5dc6a4.png)

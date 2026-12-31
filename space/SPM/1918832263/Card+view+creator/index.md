@@ -26,13 +26,11 @@ To add a new card view:
 4. Optionally, provide a **Description**.
 5. When ready, click **Create**.
 
-   Image — asset pipeline pending  
-   Screenshot of adding a new card view on the box configuration page.
+   ![Screenshot of adding a new card view on the box configuration page.](/cms_trial/assets/d6b38b94-517a-4591-82e4-a303e37b27a9.png)
 6. Once created, the new view appears on the list.
 7. To modify the layout, select the clickable name link in the **Summary** column.
 
-   Image — asset pipeline pending  
-   Screenshot of clicking on the card view name on the box configuration page.
+   ![Screenshot of clicking on the card view name on the box configuration page.](/cms_trial/assets/fb688dfa-7454-44c4-a5df-ac691c5ee02c.png)
 
 ### Card and field dimensions
 
@@ -42,15 +40,13 @@ To add a new row, click the **+** button at the bottom of the card.
 
 To remove the row, click the **bin** icon on the right side of the card.
 
-Image — asset pipeline pending  
-Screenshot of the card view details on the box configuration page.
+![Screenshot of the card view details on the box configuration page. ](/cms_trial/assets/56859f37-3c41-444f-a2bb-56e3aa6eab85.png)
 
 You can also change the dimensions of the field areas on the card.
 
 To change the field area, use the **...** icon, which appears when you click one of the field areas.
 
-Image — asset pipeline pending  
-Video of changing a field area for a card view on the box configuration page.
+![Video of changing a field area for a card view on the box configuration page.](/cms_trial/assets/17adeb37-5740-42b4-8680-acca5ac2c1d3.mp4)
 
 ### Add fields to the card
 
@@ -60,8 +56,7 @@ To add a field, drag it in the green shaded area of the card.
 
 Some fields, such as **Icon**, **Assignee**, or **Priority types**, can be added to the side columns.
 
-Image — asset pipeline pending  
-2024-10-22\_12-45-45.mp4
+![2024-10-22_12-45-45.mp4](/cms_trial/assets/d755541a-5a3c-4fa8-9e6d-d8b417009082.mp4)
 
 ### Field configuration
 
@@ -80,13 +75,11 @@ The **Assignee** field can be displayed as:
 
 To change the display options, click the **cog** icon next to the field.
 
-Image — asset pipeline pending  
-Screenshot of clicking on the cog icon to display field options on the card views page.
+![Screenshot of clicking on the cog icon to display field options on the card views page.](/cms_trial/assets/b86877a1-1091-4a38-85c8-5d93a1819967.png)
 
 Once the card is ready, click the **Save** button.
 
-Image — asset pipeline pending  
-Screenshot of saving the card view on the box configuration page.
+![Screenshot of saving the card view on the box configuration page.](/cms_trial/assets/782e533d-00e8-4415-8b4b-da0f71477fec.png)
 
 ### Active card view
 
@@ -112,15 +105,13 @@ To edit a card view:
 2. Make changes to the **Name**, **Visibility**, or **Description** fields.
 3. To apply changes, click **Save**.
 
-Image — asset pipeline pending  
-Screenshot of editing a card view in the box configuration.
+![Screenshot of editing a card view in the box configuration.](/cms_trial/assets/1750a2c7-48cd-49c8-a96b-5e3a76deace5.png)
 
 ## Duplicate card views
 
 You can duplicate an existing layout and adjust it to your needs. Click the **Duplicate** button, and BigPicture will create a copy of a selected view.
 
-Image — asset pipeline pending  
-Screenshot of duplicating a card view in the box configuration.
+![Screenshot of duplicating a card view in the box configuration.](/cms_trial/assets/ac9d2435-e686-4a52-a81d-b9463f9350fb.png)
 
 ## Delete card views
 
@@ -131,5 +122,4 @@ To delete a card view:
 1. Click the **Delete** button next to a card view you want to delete.
 2. To confirm, click **Delete**.
 
-   Image — asset pipeline pending  
-   box-config-risks-delete.png
+   ![box-config-risks-delete.png](/cms_trial/assets/a38fa125-5332-431b-acbd-23955b99a29d.png)

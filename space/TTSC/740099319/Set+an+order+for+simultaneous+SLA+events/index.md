@@ -12,8 +12,7 @@ You must use recalculation for this to take effect on your old SLAs.
 2. Locate the **Default Event Order** option.
 3. Use the drag-and-drop functionality to arrange the events in the order you want.
 
-   Image — asset pipeline pending  
-   Time to SLA Advanced Settings page with Default Event Order drag-and-drop list
+   ![Time to SLA Advanced Settings page with Default Event Order drag-and-drop list](/cms_trial/assets/2fd9fd80-bbad-4221-bcbf-804c91ea0411.png)
 4. Click **Save** to apply the changes.
 
 This default order will be applied to all SLAs in your environment unless overridden.
@@ -27,8 +26,7 @@ If you'd like to set a different order to the simultaneous events per SLA, follo
 3. Scroll down and click **Event Order**.
 4. Enable the **Override Default Event Order** option.
 
-   Image — asset pipeline pending  
-   Time to SLA SLA configuration with Override Default Event Order toggle enabled
+   ![Time to SLA SLA configuration with Override Default Event Order toggle enabled](/cms_trial/assets/1f779713-6462-459d-a4e2-da5bd079811c.png)
 5. Use the drag-and-drop functionality to reorder the events for this specific SLA.
 6. Click **Save** to apply the changes.
 
@@ -46,8 +44,6 @@ In a scenario where the `Status is changed to DONE` and `Status is changed from 
 
 To modify this behavior, you can edit the SLA and reorder the events. For example, changing the order to `Start > Resume > Pause > Reset > Stop` would prioritize the `Reset` condition over the `Stop` condition.
 
-Image — asset pipeline pending  
-Time to SLA event order showing Start, Resume, Pause, Stop, Reset sequence
+![Time to SLA event order showing Start, Resume, Pause, Stop, Reset sequence](/cms_trial/assets/fbb5aab9-2989-4f8c-b76b-8acf41552076.png)
 
-Image — asset pipeline pending  
-Time to SLA event order showing Start, Resume, Pause, Reset, Stop sequence
+![Time to SLA event order showing Start, Resume, Pause, Reset, Stop sequence](/cms_trial/assets/dade5692-12c7-4bf2-82a1-8b5863039ffb.png)

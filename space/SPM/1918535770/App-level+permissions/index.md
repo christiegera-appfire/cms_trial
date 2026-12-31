@@ -9,13 +9,11 @@ Only Jira and App Admins can access global security settings.
 1. Click the **App settings** button.
 2. Select **Administration** > **Security** from the dropdown.
 
-Image — asset pipeline pending  
-Screenshot of the Security tab under Administration.
+![Screenshot of the Security tab under Administration.](/cms_trial/assets/709d48b0-7854-403c-913f-cc158d8c7289.png)
 
 You are now on the **Administration** > **Security** page.
 
-Image — asset pipeline pending  
-Screenshot of the App roles.
+![Screenshot of the App roles.](/cms_trial/assets/80bcc510-66cd-4407-8cd2-83bfd121a2c7.png)
 
 ## App Security (page)
 
@@ -23,8 +21,7 @@ Screenshot of the App roles.
 
 This toggle switch changes permissions in BigPicture only. It doesn't affect user permissions in Jira.
 
-Image — asset pipeline pending  
-Screenshot of the Every user is the App Admin toggle switch.
+![Screenshot of the Every user is the App Admin toggle switch.](/cms_trial/assets/68fc289b-1053-4a80-a8d8-6a7ec51b708a.png)
 
 #### Toggle switched ON
 
@@ -39,7 +36,7 @@ Likewise, this toggle disables [box-level security settings](/cms_trial/space/SP
 
 | **App** ***Security*** **page** | **Box** ***Security*** **page** |
 | --- | --- |
-| Image — asset pipeline pending Screenshot of the settings when the Every user is the App Admin toggle is enabled. | Image — asset pipeline pending Box security page. The box-level security roles cannot be assigned due to the permissions for everyone option being active. |
+| Screenshot of the settings when the Every user is the App Admin toggle is enabled. | Box security page. The box-level security roles cannot be assigned due to the permissions for everyone option being active. |
 
 The **Every user is the App Admin** option is useful for small teams or when you're testing the app. It helps you quickly see how things work. But in a live environment, you may need more advanced access controls to keep things secure.
 
@@ -87,7 +84,7 @@ When a Jira Admin grants someone the App Admin role, that user can manage the ap
 
 | **App** ***Security*** **page** | **Box** ***Security*** **page** |
 | --- | --- |
-| Image — asset pipeline pending App security page. | Image — asset pipeline pending Box security page. |
+| App security page. | Box security page. |
 
 ### App User
 
@@ -111,8 +108,7 @@ A Jira user was not assigned the App User role. As a result, they:
 
 - Can't see BigPicture under Jira’s **Apps**
 
-Image — asset pipeline pending  
-A spalsh screen informing about insufficient permission to access BigPicture.
+![A spalsh screen informing about insufficient permission to access BigPicture.](/cms_trial/assets/7d41a8dd-5e4e-4fbf-91e1-b9f54a35e9f9.png)
 
 A Jira user was assigned the App User role, but not a box-level security role to any of the boxes. As a result, they:
 
@@ -120,8 +116,7 @@ A Jira user was assigned the App User role, but not a box-level security role to
 - Can open BigPicture
 - Can't access any box data in BigPicture
 
-Image — asset pipeline pending  
-A spalsh screen informing about insufficient permission to see box data BigPicture.
+![A spalsh screen informing about insufficient permission to see box data BigPicture.](/cms_trial/assets/ca67bad0-283b-47ec-8bec-2ef527cdf0d3.png)
 
 ### App Resource Admin
 
@@ -141,12 +136,10 @@ Jira and App Admins can grant global roles in BigPicture in the following ways:
 1. On the *Security* page, find the security role you want to assign.
 2. Click **Manage assignments** next to the role.
 
-   Image — asset pipeline pending  
-   Screenshot of the Manage assignments button.
+   ![Screenshot of the Manage assignments button.](/cms_trial/assets/aa8bd9ff-4558-44ba-98a4-ee3c1e2d241a.png)
 3. From the dropdown, under **Users**, select a Jira user or multiple users in one go; if you want to add a Jira group or groups to a specific role, select them from the list under **Groups**.
 
-   Image — asset pipeline pending  
-   Screenshot of the Manage assignments window.
+   ![Screenshot of the Manage assignments window.](/cms_trial/assets/85339c68-de20-4eeb-a6b4-44cb342c7549.png)
 
 The roles are assigned, and you don't need to confirm them with any additional buttons.
 
@@ -155,8 +148,7 @@ Alternatively:
 1. Click the **+Assign role** button.
 2. A dialog appears. Select whether you want to assign a user or a group.
 
-   Image — asset pipeline pending  
-   Screenshot of the Assign security role window.
+   ![Screenshot of the Assign security role window.](/cms_trial/assets/f645f83d-0cb1-47a0-b727-7ae2416a2a58.png)
 
 1. Next, select the global role from the list.
 

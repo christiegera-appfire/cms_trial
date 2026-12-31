@@ -9,8 +9,7 @@ This guide explains how to create and configure both report types in Time to SLA
 1. In Time to SLA, go to **Reports**.
 2. Select **Scatterplot** from the reports gallery, or open **Scatterplot reports** from the sidebar and click **Generate report**.
 
-   Image — asset pipeline pending  
-   A workflow-based Scatterplot configuration.
+   ![A workflow-based Scatterplot configuration.  ](/cms_trial/assets/088e312a-d0fe-41ee-a923-99236c2fe635.png)
 3. Enter a descriptive **Name** for your report.
 4. Under **Report type**, select one of the following:
 
@@ -40,8 +39,7 @@ This guide explains how to create and configure both report types in Time to SLA
       You can select individual statuses or Jira status categories. For example, select **All In Progress statuses** and **All Done statuses** to measure how long work items take to complete after work begins.
 11. **For SLA-based reports:**
 
-    - Image — asset pipeline pending  
-      An SLA-based Scatterplot configuration.
+    - ![An SLA-based Scatterplot configuration.  ](/cms_trial/assets/4783b4ba-8dd9-4a77-a364-077f65fc5a67.png)
 
       Under **SLAs**, use **Include SLAs** to select the SLAs you want to analyze. By default, all SLAs are included.
 

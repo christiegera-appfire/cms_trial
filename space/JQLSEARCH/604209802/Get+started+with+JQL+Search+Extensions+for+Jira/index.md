@@ -2,8 +2,8 @@
 
 JQL Search Extensions (JSE) expands Jira's search capabilities with additional JQL keywords and functions, allowing you to find work items using criteria that aren't available through standard JQL. JSE remembers your queries and delivers fast, precise search results. You can save your queries as filters for future searches and reuse them across other Appfire apps. This guide helps you with the following:
 
-- [Install JQL Search Extensions and prepare your Jira data for searching](/cms_trial/space/JQLSEARCH/3677651309/Copy+-+Install+JQL+Search+Extensions+and+start+indexing/)
-- [Run your first extended JQL search](/cms_trial/space/JQLSEARCH/3680174082/Run+an+extended+JQL+search/)
+- [Install JQL Search Extensions and prepare your Jira data for searching](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/3677651309)
+- [Run your first extended JQL search](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/3680174082)
 - [Search related issues with a JSE function](/cms_trial/space/JQLSEARCH/3680174342/Find+work+items+linked+to+epics/)
 - [Save and reuse an extended search](/cms_trial/space/JQLSEARCH/3680174212/Save+and+reuse+an+extended+search/)
 
@@ -15,9 +15,9 @@ If you are new to JQL queries, please review [this Atlassian Support page.](http
 
 Follow the guides in this section to:
 
-- [Install and prepare JQL Search Extensions](/cms_trial/space/JQLSEARCH/3677651309/Copy+-+Install+JQL+Search+Extensions+and+start+indexing/)  
+- [Install and prepare JQL Search Extensions](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/3677651309)  
   Install JSE and make sure your Jira data is ready to search.
-- [Run your first extended JQL search](/cms_trial/space/JQLSEARCH/3680174082/Run+an+extended+JQL+search/)  
+- [Run your first extended JQL search](https://appfire.atlassian.net/wiki/spaces/JQLSEARCH/pages/3680174082)  
   Use a JSE keyword to find issues based on information that isn't available through standard JQL.
 - [Search related issues with a JSE function](/cms_trial/space/JQLSEARCH/3680174342/Find+work+items+linked+to+epics/)  
   Use a JSE function to perform a more advanced search across related issues.

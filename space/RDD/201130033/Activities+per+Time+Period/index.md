@@ -8,8 +8,7 @@ This gadget displays all relevant activities performed over a specific period.
 
 This gadget only works with [monday.com](http://monday.com) Sales CRM.
 
-Image — asset pipeline pending  
-Dashboard Hub Actitivies per time period
+![Dashboard Hub Actitivies per time period](/cms_trial/assets/bee6bd56-39f4-4c2d-ba91-4ec783a860fc.png)
 
 ## Configuration
 
@@ -20,8 +19,7 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
   - The **filter** for the board items. You can filter the items of the Activities board using the filtering mechanism, the selected values will be the ones displayed in the chart.
 
-Image — asset pipeline pending  
-Dashboard Hub Activities per Time Period filter configuration
+![Dashboard Hub Activities per Time Period filter configuration](/cms_trial/assets/bcbace81-81da-4d15-b63c-7170b975d097.png)
 
 - The **View Type**, select between two different charts: Grouped bar chart or Stacked bar chart.
 - The **Filter by activity date**, select the period of time where the activities to be displayed occurred.

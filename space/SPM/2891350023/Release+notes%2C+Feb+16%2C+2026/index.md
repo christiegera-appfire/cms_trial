@@ -19,16 +19,11 @@ Use custom filters to filter tasks based on:
 - Strategic Theme
 - OKR type (strategic theme, objective, key result
 
-Image — asset pipeline pending  
-image-20260216-144447.png
-
-Image — asset pipeline pending  
-image-20260216-144739.png
+![image-20260216-144447.png](/cms_trial/assets/cb9117d9-dc92-4f7f-8050-935f71158309.png)![image-20260216-144739.png](/cms_trial/assets/02e24c37-a7dc-442f-ac73-9c072f967c0f.png)
 
 **Note**: Only values associated with tasks in the box are on the list. For example, if a Key Result isn’t linked to any tasks, the Key Result can’t be used to filter tasks.
 
-Image — asset pipeline pending  
-image-20260216-145120.png
+![image-20260216-145120.png](/cms_trial/assets/a57a3030-5e28-404b-9844-741c630940ad.png)
 
 ## Scope definition
 
@@ -36,8 +31,7 @@ image-20260216-145120.png
 
 rolling out
 
-Image — asset pipeline pending  
-image-20260216-135215.png
+![image-20260216-135215.png](/cms_trial/assets/31f79319-8ed5-4ac3-8671-e884959b1797.png)
 
 ## New homepage
 
@@ -51,8 +45,7 @@ The buttons for switching between the new and old homepages have been removed.
 
 ### The new feedback button has been added to all modules
 
-Image — asset pipeline pending  
-image-20260216-135948.png
+![image-20260216-135948.png](/cms_trial/assets/52d2deab-5552-4424-a92a-bea00691d8a1.png)
 
 ---
 

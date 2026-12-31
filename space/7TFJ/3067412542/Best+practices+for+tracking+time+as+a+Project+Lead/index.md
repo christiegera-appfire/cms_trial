@@ -1,7 +1,6 @@
 # Best practices for tracking time as a Project Lead
 
-Image — asset pipeline pending  
-TryItButton (2).png
+![TryItButton (2).png](/cms_trial/assets/cdc03811-b00f-4291-8c7f-faa9a86534c4.png)
 
 The number of tasks for a Project Lead in a typical day are many:
 
@@ -23,8 +22,7 @@ Only 7pace Timetracker Managers and Administrators are able to log time for othe
 
 To log time for another user:
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira Add time dialog with user selection
+![7pace Timetracker for Jira Add time dialog with user selection](/cms_trial/assets/df72d2eb-9aae-4f33-8ba9-ca407d52a8e0.png)
 
 1. From the main project page, scroll down in the left-hand column and click **7pace Timetracker**.
 2. In the left-hand panel, click **Times Explorer**.

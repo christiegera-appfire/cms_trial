@@ -1,7 +1,6 @@
 # My Custom Fields
 
-Image — asset pipeline pending  
-My Custom Fields page
+![My Custom Fields page](/cms_trial/assets/2b12fd83-cc64-4072-ab68-223afc69e805.png)
 
 The **My custom fields** page (Figure 1, right) displays a paginated table listing all custom fields created using **JMCF for Jira Cloud**. The page includes, from top to bottom:
 
@@ -51,8 +50,7 @@ There are two ways to open a custom field for editing. In addition to the **Edit
 
 ## Edit a custom field
 
-Image — asset pipeline pending  
-Edit Custom Field Screen
+![Edit Custom Field Screen](/cms_trial/assets/40dcfa7e-efe9-4c2f-9cdf-70fdd2935fa7.png)
 
 When you select **Edit**, the **Edit custom field** window (Figure 2, right) will open.
 

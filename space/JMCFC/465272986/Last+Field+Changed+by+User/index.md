@@ -55,8 +55,7 @@ When selecting fields in **Fields to watch**, other JMCF fields will not be list
 
 You are viewing the documentation for **Jira Cloud**.
 
-Image — asset pipeline pending  
-Last Field Changed by User Screen
+![Last Field Changed by User Screen](/cms_trial/assets/150c6dbb-0b08-49e5-9099-e5e34913b94e.png)
 
 ## Edit a custom field
 

@@ -6,8 +6,7 @@ You can add fields as columns easily in Foxly.
 
 In the Priorities table, click **Columns** and select the **field** you want to add as a column.
 
-Image — asset pipeline pending  
-Foxly app with custom field drop-down selector window
+![Foxly app with custom field drop-down selector window](/cms_trial/assets/8ac1d158-213a-41af-aa59-6c7e7f4656b2.png)
 
 Fields available in Foxly:
 

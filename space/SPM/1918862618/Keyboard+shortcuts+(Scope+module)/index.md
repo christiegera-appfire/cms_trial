@@ -8,8 +8,7 @@ Click to expand the guide
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/568730fb-c6c6-4921-ae98-8c11cbe62929.png)
 
 ## Scope module shortcuts
 
@@ -17,8 +16,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Scope module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of keyboard shortcuts in the Gantt module.
+![A list of keyboard shortcuts in the Gantt module.](/cms_trial/assets/af7768f3-3ee9-4ecb-9ce0-30a0725d4f4e.png)
 
 ### Navigation
 
@@ -81,8 +79,7 @@ Click to expand the guide
 
 Click the **Get help** button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Screenshot of additional info in the Scope module.
+![Screenshot of additional info in the Scope module.](/cms_trial/assets/0dc5c009-783a-4728-b0d6-c7a6f3ff2c90.png)
 
 ## Scope module shortcuts
 
@@ -90,8 +87,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Scope module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-image-20260601-080525.png
+![image-20260601-080525.png](/cms_trial/assets/bde458b8-bf7c-41fd-8f58-f2255030815a.png)
 
 ### Navigation
 

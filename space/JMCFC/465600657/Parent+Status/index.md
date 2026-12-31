@@ -51,8 +51,7 @@ Follow the steps above to add a custom field to your Jira instance, then follow 
 
 You are viewing the documentation for **Jira Cloud**.
 
-Image — asset pipeline pending  
-Parent Status Screen
+![Parent Status Screen](/cms_trial/assets/266f2449-d8cf-4201-91cb-d3c48db44cde.png)
 
 ## Edit a custom field
 

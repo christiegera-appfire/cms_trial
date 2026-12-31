@@ -24,22 +24,19 @@ Here's how:
 
 Close the gap between the platforms you love to increase productivity and transparency across teams.
 
-Image — asset pipeline pending  
-Connector for Salesforce and Jira icon representing supplier or business integration.
+![Connector for Salesforce and Jira icon representing supplier or business integration.](/cms_trial/assets/85fcbaf9-df74-43da-b043-83fe0b5301bc.png)
 
 **Demo**
 
 Want to see how Connector for Salesforce & Jira can help you? Schedule a demo!
 
-Image — asset pipeline pending  
-Demo icon for Connector for Salesforce and Jira product information.
+![Demo icon for Connector for Salesforce and Jira product information.](/cms_trial/assets/0e9261df-7704-4d35-ab2a-2b29ed9d932d.png)
 
 **Support**
 
 Stuck with something? Raise a ticket with our support team
 
-Image — asset pipeline pending  
-Support icon for raising a ticket with the Connector for Salesforce and Jira team.
+![Support icon for raising a ticket with the Connector for Salesforce and Jira team.](/cms_trial/assets/49054dc4-968d-47e5-8ca6-5890ef2bdf56.png)
 
 **Review**
 

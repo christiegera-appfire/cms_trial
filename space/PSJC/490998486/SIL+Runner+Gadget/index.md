@@ -2,8 +2,7 @@
 
 Another useful feature of Power Scripts™ for Jira is the ability to randomly run SIL™ scripts on demandusing the SIL Runner Gadget. This enables you to configure a list of scripts that can be run at any time directly from your Dashboard.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud gadget settings panel
+![Power Scripts for Jira Cloud gadget settings panel](/cms_trial/assets/c64b186e-970e-4c5c-82eb-393b2e91dbb9.png)
 
 ### Important!
 

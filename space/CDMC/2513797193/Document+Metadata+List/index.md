@@ -32,14 +32,11 @@ To add the Document Metadata List macro:
 
 1. On a draft page, type `/document metadata List`.
 
-   Image — asset pipeline pending  
-   Comala Document Metadata List macro output on a page
+   ![Comala Document Metadata List macro output on a page](/cms_trial/assets/b6bd2873-6e83-4bc3-97fe-0d7d97c77979.png)
 2. Choose the **Document Metadata List** macro. Click the macro to edit and choose the orientation of the table.
 
-   Image — asset pipeline pending  
-   Comala Document Metadata List macro with metadata entries displayed
+   ![Comala Document Metadata List macro with metadata entries displayed](/cms_trial/assets/4cdf612f-e09e-4d7e-b012-6ab2a3acfbf6.png)
 
 1. **Publish** or **update** the page to retrieve and render the metadata value on the page.
 
-   Image — asset pipeline pending  
-   Comala Document Metadata List macro configuration settings
+   ![Comala Document Metadata List macro configuration settings](/cms_trial/assets/febfe1d4-1617-4a91-923c-292501624214.png)

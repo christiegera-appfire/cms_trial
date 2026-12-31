@@ -21,8 +21,7 @@ For this use case to function as designed, it is best to configure the **Done** 
 
 [Unmapped macro: multiexcerpt-include-macro — no content to fall back on]
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud event selection interface for duplicate work item management
+![JMWE for Jira Cloud event selection interface for duplicate work item management](/cms_trial/assets/9daa1645-ffb9-4896-a067-3a93348242fb.png)
 
 ## 2. Add the *Comment issue(s)* post-function
 
@@ -60,8 +59,4 @@ In the main Event-based Action editor, click **Save** to complete the configurat
 
 ### Congratulations!
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud comment configuration for duplicate work item closure
-
-Image — asset pipeline pending  
-JMWE for Jira Cloud transition post function setup for duplicate issue management
+![JMWE for Jira Cloud comment configuration for duplicate work item closure](/cms_trial/assets/560aedfc-c95e-4312-8ce1-be7a633a258d.png)![JMWE for Jira Cloud transition post function setup for duplicate issue management](/cms_trial/assets/87a3d0ef-10fd-4e88-aa5d-dc4e1fd7b0f4.png)

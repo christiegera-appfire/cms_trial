@@ -15,14 +15,12 @@ There are four predefined templates available:
 
 From the project menu, navigate to the *Priorities*tab.
 
-Image — asset pipeline pending  
-Foxly Priorities tab with the Customize button in the top-right corner
+![Foxly Priorities tab with the Customize button in the top-right corner](/cms_trial/assets/62e2fd97-de01-4cb2-8e20-09dad52c2507.png)
 
 1. Click **Customize** in the top-right corner.
 2. Click the **Select prioritization template** drop-down and select the template you want to use for this project.
 3. Click **Save Changes.**
 
-Image — asset pipeline pending  
-Foxly template selection dropdown showing available prioritization templates
+![Foxly template selection dropdown showing available prioritization templates](/cms_trial/assets/410536c5-2c2f-4e6e-955b-226cd374fc27.png)
 
 The new template is now applied to your project, and it's ready to use.

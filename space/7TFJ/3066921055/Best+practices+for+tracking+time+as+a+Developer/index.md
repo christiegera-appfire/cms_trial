@@ -1,7 +1,6 @@
 # Best practices for tracking time as a Developer
 
-Image — asset pipeline pending  
-TryItButton (2).png
+![TryItButton (2).png](/cms_trial/assets/4bdf8e93-5135-4998-a930-f55ab526143f.png)
 
 Consider some common daily tasks for a developer:
 
@@ -21,8 +20,7 @@ You are a developer on one of several product teams. Your week consists of progr
 
 The standard method of capturing time in **7pace Timetracker** is to use the app’s panel in Jira’s *Issue view*. This method only requires that you add one extra step to your standard process of working issues through your team’s workflow. The panel enables you to add time directly while working inside the issue itself. To add time to an issue:
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira worklog entry panel
+![7pace Timetracker for Jira worklog entry panel](/cms_trial/assets/5a246842-332d-400b-8c65-b414ec219199.png)
 
 1. Open the issue as you would for any other updates.
 2. In the right-hand panel, scroll down to the **7pace Timetracker** panel (pictured, right).
@@ -34,8 +32,7 @@ Image — asset pipeline pending
 
 ### Capture time in bulk
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira diary view for developer time tracking
+![7pace Timetracker for Jira diary view for developer time tracking](/cms_trial/assets/7d3b01ed-f695-42de-b642-a6b200d603b2.jpg)
 
 **Weekly view** is a good tool if you use methods such as time blocking - where you reserve time in your schedule for specific tasks, or track retroactively by creating meetings for specific tasks. If you are recording time outside of Jira - on paper or in a calendar app, for example - this view lets you enter all of your time for the week in one session.
 
@@ -54,15 +51,13 @@ To enter time using the **Weekly view**:
 
 ### Capturing ad-hoc time and meetings
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira calendar view for developer time tracking
+![7pace Timetracker for Jira calendar view for developer time tracking](/cms_trial/assets/ac49f5d5-2bd5-4876-8c91-0ab61ae63f9c.jpg)
 
 Lastly, if your team’s policies for time capture are more relaxed, you could use **Monthly view** to enter time for multiple weeks in a single session. Monthly view is also a great tool for capturing ad-hoc work that your team has determined as necessary for capture but that may not be related to specific issues. Recurring meetings, client consultations, or other such meetings would fall into this category.
 
 To enter time using the **Monthly view**:
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira Add time dialog
+![7pace Timetracker for Jira Add time dialog](/cms_trial/assets/a1f13a88-e0ea-482c-bc2f-27d3aa1f9a59.png)
 
 1. From the main project page, scroll down in the left-hand column and click **7pace Timetracker**.
 2. In the left-hand panel, select **Monthly**.

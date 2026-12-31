@@ -35,8 +35,7 @@ You can import and format the comma-separated values (CSV) using one of the foll
 
 To configure the CSV data source, refer to [Configure CSV data source in Advanced Table Viewer macro](/cms_trial/space/TBL/1782972884/Configure+CSV+data+source+in+Advanced+Table+Viewer+macro/).
 
-Image — asset pipeline pending  
-Advanced Tables CSV data source dialog with Upload file and column selection
+![Advanced Tables CSV data source dialog with Upload file and column selection](/cms_trial/assets/994a0b02-146a-49bc-bb7b-7274fa3004d2.jpg)
 
 ### Format table data
 

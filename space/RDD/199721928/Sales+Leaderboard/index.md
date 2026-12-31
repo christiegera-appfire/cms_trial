@@ -10,8 +10,7 @@ Additionally, the Leaderboard can help identify trends and areas for improvement
 
 This gadget shows the ranking of sales representatives based on the total value and number of deals they have closed, and how it compares to the previous period.
 
-Image — asset pipeline pending  
-Dashboard Hub Leaderboard
+![Dashboard Hub Leaderboard](/cms_trial/assets/d81904b6-9391-4ce3-9778-74ebc9547909.png)
 
 ## Configuration
 
@@ -22,8 +21,7 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
   - The **filter** for the board items. You can filter the items of the Deals board using the filtering mechanism, the selected values will be the ones displayed in the chart.
 
-Image — asset pipeline pending  
-Dashboard Hub Sales Leaderboard filter configuration
+![Dashboard Hub Sales Leaderboard filter configuration](/cms_trial/assets/7feef309-ea85-4bc1-afa5-8e7c62a8e161.png)
 
 - The **Filter by deal date**, select the period of time during which the deals to be displayed occurred.
 - The **Sales goal**, to set the *value of closed deals* that each sales rep has to hit in the selected period of time.

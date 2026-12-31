@@ -4,8 +4,7 @@ Let's say you want to implement a workflow which should let the user select an a
 
 To do this, add and configure a wizard.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud forms and wizards configuration interface
+![Power Scripts for Jira Cloud forms and wizards configuration interface](/cms_trial/assets/9386c726-d99c-4994-a062-f1ef05802f6d.png)
 
 In this case, all screens should be visible, and thus – all condition scripts should return `ENABLED`.
 
@@ -33,8 +32,7 @@ string country = getSingleValue(argv, "Country");
 setAttribute("country", country);
 ```
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud assignee selection form example
+![Power Scripts for Jira Cloud assignee selection form example](/cms_trial/assets/745d03ff-fe0e-470b-8744-ce84e91937e8.png)
 
 After a user selects a country, they should be selecting a further filtering parameter – department. In this case, the Screen script should look like this:
 
@@ -94,8 +92,8 @@ For this example, in the issue view, you will get a succession of the following 
 
 |  |
 | --- |
-| Image — asset pipeline pending Power Scripts for Jira Cloud form field selection interface |
-| Image — asset pipeline pending Power Scripts for Jira Cloud form configuration dialog |
-| Image — asset pipeline pending Power Scripts for Jira Cloud form validation settings |
+| Power Scripts for Jira Cloud form field selection interface |
+| Power Scripts for Jira Cloud form configuration dialog |
+| Power Scripts for Jira Cloud form validation settings |
 
 After the last screen executes, the assignee of the current issue will be set to the value selected in the **User** field - "Josh" in this case.

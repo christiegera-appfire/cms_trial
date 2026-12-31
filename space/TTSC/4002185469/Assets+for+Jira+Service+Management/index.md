@@ -11,8 +11,7 @@ Whether you manage IT infrastructure, business services, or physical equipment, 
 
 Use Assets attributes to dynamically determine SLA targets and calendars. Instead of defining fixed targets in Time to SLA, you can store your service requirements in Assets and apply them to work items based on the selected asset.
 
-Image — asset pipeline pending  
-image-20261209-132859.png
+![image-20261209-132859.png](/cms_trial/assets/9c556e95-8d57-4869-aef6-d98232b02749.png)
 
 For example, an organization operating data centers across multiple regions can manage different resolution targets and support hours within a single SLA configuration.
 
@@ -35,8 +34,7 @@ With Assets-based SLA goals, you can:
 
 Traditional SLAs measure how effectively your team responds to and resolves work items. Asset commitments measure how well the underlying assets perform over time.
 
-Image — asset pipeline pending  
-Time Resolution and Asset Reliability Dashboard.png
+![Time Resolution and Asset Reliability Dashboard.png](/cms_trial/assets/080b97e5-3d77-4e21-854d-dabdec905349.png)
 
 For example, your team may consistently resolve incidents within its SLA targets, while the affected server continues to experience frequent outages. Asset commitments help you identify this difference by measuring the server's operational performance independently of individual incident resolution times.
 

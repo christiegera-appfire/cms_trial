@@ -70,8 +70,7 @@ In this example:
 4. This message will appear at the top of the screen as a general error notice.
 5. The action execution will stop at this point and return to the screen.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud thread pool configuration interface
+![Power Scripts for Jira Cloud thread pool configuration interface](/cms_trial/assets/f8fbcf17-fcea-4e0c-8cf6-00477b523a9f.png)
 
 ### Field validation errors
 
@@ -113,8 +112,7 @@ In this example:
 6. Each error will appear next to its corresponding field on the screen (see screenshot below).
 7. Multiple validation errors can be displayed simultaneously.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud time configuration settings
+![Power Scripts for Jira Cloud time configuration settings](/cms_trial/assets/45b4ba46-0bd7-407f-af4f-0592b8af3941.png)
 
 ## Advanced return features
 

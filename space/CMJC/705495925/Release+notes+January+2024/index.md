@@ -9,18 +9,13 @@ We are happy to announce the release of **Configuration Manager for Jira Cloud**
 - [Jira Service Management fields are treated as managed fields](#IMPROVEMENTS)
 - [Bug fixes](#RESOLVED)
 
-Image — asset pipeline pending  
-contentId-705495925
+![contentId-705495925](/cms_trial/assets/b0ffa5bc-fe35-43e7-b0f9-aeaf6bb64961.png)
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-Image — asset pipeline pending  
-contentId-705495925
-
-Image — asset pipeline pending  
-contentId-705495925
+![contentId-705495925](/cms_trial/assets/3b5c8ad0-af7c-4870-84b3-4f12615858e7.png)![contentId-705495925](/cms_trial/assets/7f36335b-c8d5-48c3-8361-307aa32f7d37.png)
 
 #### IMPROVEMENTS
 

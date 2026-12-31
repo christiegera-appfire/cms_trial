@@ -4,8 +4,7 @@
 
 This gadget displays the number of issues resolved in a specific period in a sprint. It also compares the number of resolved issues in the previous sprint, indicating the change percentage: red if the number of resolved issues is lower than the previous period, and green when there are more resolved issues than the previous sprint.
 
-Image — asset pipeline pending  
-Dashboard Hub resolved issues dashboard gadget
+![Dashboard Hub resolved issues dashboard gadget](/cms_trial/assets/383a613c-67b8-435b-9f58-4ea0aeecc20e.png)
 
 ## Configuration
 

@@ -21,8 +21,7 @@ The OKR widget on the Jira work item details screen provides a direct view into 
 - OKR progress (for an Objective and Key Result)
 - OKR key (for an Objective and Key Result); click it to open the OKR details page
 
-Image — asset pipeline pending  
-OKR widget on the Jira work item details screen.
+![OKR widget on the Jira work item details screen.](/cms_trial/assets/24aff37d-fe05-402c-b41f-98f72fbac034.png)
 
 Make sure to enable the widget [OKR widget](/cms_trial/space/SPM/2576875874/OKR+widget/).
 
@@ -40,8 +39,7 @@ For example, the SAFe ART (Smart house) box shown below will contain tasks from 
 
 Multiple labels can be used at the same time.
 
-Image — asset pipeline pending  
-image-20251201-122901.png
+![image-20251201-122901.png](/cms_trial/assets/fa4bb7c5-8381-40ac-8220-d6bc862b1f18.png)
 
 ## Task structure
 
@@ -49,15 +47,13 @@ image-20251201-122901.png
 
 The combined use of built-in and link-based structure builders allows for setting up a multi-level structure of similar items (for example, nesting stories under tasks, without the need to create sub-tasks).
 
-Image — asset pipeline pending  
-image-20251201-123758.png
+![image-20251201-123758.png](/cms_trial/assets/532f21cc-aee3-48ea-9c25-13f1d5611ec9.png)
 
 With the task structure set up as shown above, when you manually change the task nesting in the tree, the change is allowed. The items are linked with the “relates” link in Jira, while all items keep the same epic as their parent.
 
 If a built-in builder cannot be used due to its limitations (eg, Epic under Epic, Story under Story), then a Link-based builder is used.
 
-Image — asset pipeline pending  
-Task structure based on built-in and link-based.mp4
+![Task structure based on built-in and link-based.mp4](/cms_trial/assets/15e6ce69-08bd-4980-94c3-d075292bea2d.mp4)
 
 **Note**: In the situation below, the built-in builder takes priority despite its second position on the list.
 
@@ -70,8 +66,7 @@ Task structure based on built-in and link-based.mp4
 
 With the **Share view** functionality, you can generate a link and send it to other users. The link opens the app view you had when generating it (for example, the selected filters remain active).
 
-Image — asset pipeline pending  
-image-20251201-131014.png
+![image-20251201-131014.png](/cms_trial/assets/c386c1ce-3cfa-4d6f-9bb0-129e2e3903ad.png)
 
 [Unmapped macro: button-handy — no content to fall back on]
 
@@ -81,18 +76,15 @@ image-20251201-131014.png
 
 To align with Jira changes, we have replaced “projects” with “spaces” in our user interface.
 
-Image — asset pipeline pending  
-image-20251201-125954.png
+![image-20251201-125954.png](/cms_trial/assets/c51236d2-a92a-4c48-bc70-18a6fb0a1a81.png)
 
 ### In the scope definition, the “Narrow down” section has been renamed to “Additional filters for work items”
 
-Image — asset pipeline pending  
-image-20251201-130253.png
+![image-20251201-130253.png](/cms_trial/assets/510678c3-7674-4331-b09f-d8006855d44d.png)
 
 ### In the scope definition, the “Additional filters for work items” section was moved above the “OKR linked work” section
 
-Image — asset pipeline pending  
-image-20251201-130147.png
+![image-20251201-130147.png](/cms_trial/assets/296aaaef-4263-417e-987a-4420a0e3febb.png)
 
 ---
 

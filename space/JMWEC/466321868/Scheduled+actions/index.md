@@ -6,8 +6,7 @@ A **Scheduled action** is a series of one or more JMWE post functions that run a
 - Create a new subtask every week
 - Update issue with information from another Jira instance every hour
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud scheduled actions administration with action management tools
+![JMWE for Jira Cloud scheduled actions administration with action management tools](/cms_trial/assets/49ab0f9a-2783-41e0-90d3-2ab86daed470.png)
 
 To access **Schedule actions**:
 
@@ -37,8 +36,7 @@ The Scheduled Actions page (Figure 1, right) lists all Scheduled Actions that ha
     - **ID** - The Jira ID of the Scheduled Action. Click the menu option to copy the ID value to your clipboard. This value can be used in the [JMWE Logs](/cms_trial/space/JMWEC/466321741/JMWE+Logs/) page to filter the logs by **Action ID**.
     - **Delete** - Permanently delete the Scheduled Action.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud scheduled action summary interface with action overview
+![JMWE for Jira Cloud scheduled action summary interface with action overview](/cms_trial/assets/0163c04a-6282-4c65-a2eb-b4b7080c140d.png)
 
 ## Show obsolete only
 
@@ -57,8 +55,7 @@ Nearly every column in the table of actions includes tools for sorting the list 
 
 ## Configure a Scheduled Action
 
-Image — asset pipeline pending  
-Scheduled Action Editor configuration screen
+![Scheduled Action Editor configuration screen](/cms_trial/assets/a2de5a3a-d937-4f4c-b0df-bf9f8ae5775c.png)
 
 When you create or edit a Scheduled Action, the Scheduled Action Editor will open (Figure 3, right). The Scheduled Action Editor uses the [JMWE Automation Rule Builder](/cms_trial/space/JMWEC/768573574/JMWE+Automation+Rule+Builder/), consisting of two side-by-side panels; the left panel has buttons for selecting each configuration category (e.g. **When** for the Scheduled Action schedule), and the right panel includes specific configuration options for the selected category.
 
@@ -99,8 +96,7 @@ The available values for the **Schedule** will change based on the increment tha
    1. Hours are set using a 24 hour clock.
    2. Multiple hours or minute values can be selected. For example, to run an action every day at 6 AM and 3 PM every day, set the field as pictured below.
 
-      Image — asset pipeline pending  
-      JMWE for Jira Cloud scheduled action time configuration with hour settings
+      ![JMWE for Jira Cloud scheduled action time configuration with hour settings](/cms_trial/assets/95d5feaf-445f-4ba9-8a2d-b2f81b96bcd6.png)
 3. **Day of the Week** - *Available when the increment is set to* ***week****.* Set the day or days of the week (Monday through Sunday) when the action will run.
 4. **Day of the Month** - *Available when the increment is set to* ***month*** *or* ***year****.* Set the date or dates of the month when the action will run.   
    ⚠️ **Please note**, the default value for this field is ‘Every day of the month’. To set this field back to the default value, deselect all of the specific dates.
@@ -109,8 +105,7 @@ The available values for the **Schedule** will change based on the increment tha
 
 ## Target issues
 
-Image — asset pipeline pending  
-Scheduled Action Target Issues configuration screen
+![Scheduled Action Target Issues configuration screen](/cms_trial/assets/a02a2cba-8bca-46d4-b581-101b30c3ac85.png)
 
 Target issues for the Scheduled Action are determined by a JQL search that returns the issue or issues on which the action should run. For more information on creating JQL queries, see [Constructing JQL Queries](https://support.atlassian.com/jira-software-cloud/docs/what-is-advanced-searching-in-jira-cloud/#Advancedsearching-ConstructingJQLqueries).
 
@@ -143,8 +138,7 @@ Select one of the following to set the creator of the issue:
 
 ## Post-functions
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud scheduled action post functions configuration panel
+![JMWE for Jira Cloud scheduled action post functions configuration panel](/cms_trial/assets/f5299732-8cdc-4205-a1d3-a616e120daea.png)
 
 For each issue returned by the JQL search (detailed above), the configured post functions will run *in the order in which they are listed*.
 
@@ -207,11 +201,7 @@ You can mark errors are resolved for each column; individual errors can be marke
 
 **Note**: If one of the post functions fails with an error, the remaining post functions in the sequence will still run. To stop the execution of subsequent post functions after an error occurs, select the option “Skip subsequent post functions if a post function encounters an error” under **Then** in the left-hand panel.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud scheduled action post functions in simple view mode
-
-Image — asset pipeline pending  
-JMWE for Jira Cloud scheduled action post functions in advanced view mode
+![JMWE for Jira Cloud scheduled action post functions in simple view mode](/cms_trial/assets/14a9937b-b2c4-4ce1-b0da-9e3c54126ed5.png)![JMWE for Jira Cloud scheduled action post functions in advanced view mode](/cms_trial/assets/384ddce8-66a0-47eb-998c-469b9bea2d29.png)
 
 ## Passing variables within a sequence
 

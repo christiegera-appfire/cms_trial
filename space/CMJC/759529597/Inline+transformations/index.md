@@ -24,8 +24,7 @@ The projects and configuration elements **remain unchanged** in the source Jira 
 
 Let’s say you have a workflow scheme with the same name on source and destination. If you don’t want to modify or interfere with the current configuration of that workflow scheme on destination, then you can rename it to inform CMJ Cloud that you want to deploy it as a new scheme. Once renamed, if there isn’t another workflow scheme with the same name on your destination Jira site, then it will be set to be deployed as new.
 
-Image — asset pipeline pending  
-image (8).png
+![image (8).png](/cms_trial/assets/582451c0-c7ce-451a-a7ed-1734f683c279.png)
 
 Similarly, changing a project's key allows CMJ Cloud to upload it as a new project instead of merging it with an existing one in the destination Jira Cloud site.
 

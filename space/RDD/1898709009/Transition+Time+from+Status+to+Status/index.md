@@ -8,8 +8,7 @@ The Transition Time from Status to Status gadget lets you measure and optimize t
 - **Bottleneck Detection**: Identify stages in your workflow where work items get stuck or take too long to progress between statuses.
 - **Flexible Filtering**: Generate reports by date, by work item, and by time intervals, for example, daily, weekly, or monthly.
 
-Image — asset pipeline pending  
-A dashboard displaying the Transition Time from Status to Status gadget through different report and view types.
+![A dashboard displaying the Transition Time from Status to Status gadget through different report and view types.](/cms_trial/assets/1cb1d6f8-aec2-440a-8197-223ec22e27a6.jpg)
 
 ---
 
@@ -38,8 +37,7 @@ This section explains how to add and configure the gadget. For more details on t
 
 Select which status transitions to include in the report. You can include any number of From/To transition statuses with pauses in specific statuses. The transitions can be either the first transition to a status or the last transition to a status. You can also configure the gadget to use **Direct transitions only**. This option counts only transitions that move directly between the selected statuses.
 
-Image — asset pipeline pending  
-The tranisiton configuration options in the gadget confiration page.
+![The tranisiton configuration options in the gadget confiration page.](/cms_trial/assets/ce625276-cc81-45c5-9f9e-79fecbe014c3.png)
 
 **Pause count on**
 
@@ -49,8 +47,7 @@ You can **add multiple statuses to the pause count** for a specific transition.
 
 Jira statuses can be entered multiple times during an issue's lifecycle. Use the first-last toggle to calculate time based on either the first or last transition into a status.
 
-Image — asset pipeline pending  
-contentId-1898709009
+![contentId-1898709009](/cms_trial/assets/3164b579-cece-48f7-b7f6-1f5d5adcb97c.png)
 
 ## Report types
 
@@ -58,8 +55,7 @@ contentId-1898709009
 
 Dive deep into individual work items to understand their progression through the lifecycle and identify areas for improvement. Select any number of status transitions and their pauses to display a list of work items with their transition times.
 
-Image — asset pipeline pending  
-The Transition Time from Status to Status gadget rendered in a table view.
+![The Transition Time from Status to Status gadget rendered in a table view.](/cms_trial/assets/a84c91d0-afcd-4d24-a5fa-914e300a7d01.png)
 
 ### Report by date
 
@@ -67,8 +63,7 @@ Track how long work items have stayed in each status over a specific period of t
 
 Select any of the three **view types**: Multi-Line chart, Stacked Area chart, or Stacked Bar chart. Each segment, for example, each line in the multi-line chart, represents one status transition.
 
-Image — asset pipeline pending  
-The Transition Time from Status to Status gadget rendered as bar chart by date report.
+![The Transition Time from Status to Status gadget rendered as bar chart by date report.](/cms_trial/assets/bb8999fb-bed7-4f81-9cbc-02508de271de.png)
 
 ### Switch between chart and table view
 
@@ -76,8 +71,7 @@ A selector in the gadget header lets users choose to display the chart or a tabl
 
 This option is available in the gadget’s main view when the dashboard is in **view mode**.
 
-Image — asset pipeline pending  
-transition\_time\_date\_data.png
+![transition_time_date_data.png](/cms_trial/assets/c3e8a3f2-ce12-4744-9945-c4c0c540c6fa.png)
 
 ---
 
@@ -87,8 +81,7 @@ transition\_time\_date\_data.png
 
 To enhance the precision of your report, you can **trim the history of your issues**. Thus, you can filter out historical data within a specified timeframe. This involves choosing both a "before" and "after" date to exclude data, ensuring that the time in status of relevant issues during that period are disregarded in calculations.
 
-Image — asset pipeline pending  
-Time\_in\_status\_trim\_dates.png
+![Time_in_status_trim_dates.png](/cms_trial/assets/a01e0656-4f32-4a88-b16a-c69b93d1dbaf.png)
 
 ### Format
 
@@ -107,8 +100,7 @@ You can decide how to calculate the time in each status:
 
 You can select which statistics to display in the report. All available statistics are shown by default.
 
-Image — asset pipeline pending  
-The Show statistics option with four statistics selected.
+![The Show statistics option with four statistics selected.](/cms_trial/assets/13f9385c-6310-4e4a-87fd-6a92704e9e09.png)
 
 ## Customizations
 
@@ -116,8 +108,7 @@ The Show statistics option with four statistics selected.
 
 The color picker lets you choose the color for each segment or value using hexadecimal code, RGB, or our predefined 24-color palette (selected for optimal contrast and tone).
 
-Image — asset pipeline pending  
-The color selector in the gadget configuration.
+![The color selector in the gadget configuration.](/cms_trial/assets/36f58bbd-1a9a-43ef-8397-5472282bcd70.png)
 
 ### Hide segments
 

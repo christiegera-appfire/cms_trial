@@ -55,8 +55,7 @@ You are viewing the documentation for **Jira Cloud**.
 | On This Page |
 | --- |
 
-Image — asset pipeline pending  
-Status Entered Time Screen
+![Status Entered Time Screen](/cms_trial/assets/80ed4c66-d1fb-49fb-8c0a-5c4571fd6320.png)
 
 ## Edit a custom field
 

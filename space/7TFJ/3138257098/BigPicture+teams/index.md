@@ -16,8 +16,7 @@ You have to have an [Admin or Manager role](https://appfire.atlassian.net/wiki/x
 4. Choose one or more teams by checking the required checkbox. You can also filter the team list by text.
 5. Now the table has only entries by the users from the chosen team or teams.
 
-Image — asset pipeline pending  
-teams-approval-periods.png
+![teams-approval-periods.png](/cms_trial/assets/eb6aa989-c628-4941-83a8-a562e6bc1b42.png)
 
 ## Time Explorer
 
@@ -27,5 +26,4 @@ teams-approval-periods.png
 4. Choose one or more teams by checking the required checkbox. You can also filter the team list by text.
 5. Now the table has only entries by the users from the chosen team or teams.
 
-Image — asset pipeline pending  
-times-explorer-teams.png
+![times-explorer-teams.png](/cms_trial/assets/d0faaab5-4ef6-4999-a74e-0aaae5d48165.png)

@@ -28,11 +28,7 @@ Confluence is more limited on parameter values. Thus, **|** (pipe - used for reg
 
 ### Parameters set in the macro editor
 
-Image — asset pipeline pending  
-Advanced Tables Attachment Table macro regex selection settings
-
-Image — asset pipeline pending  
-Advanced Tables Attachment Table macro regex output settings
+![Advanced Tables Attachment Table macro regex selection settings](/cms_trial/assets/79b79f17-7bb7-4330-8f34-4f751e2cf90b.png)![Advanced Tables Attachment Table macro regex output settings](/cms_trial/assets/7b5cc8cf-05d6-4382-8455-24117e9c0971.png)
 
 ## Wiki markup input (Old editor)
 
@@ -42,8 +38,7 @@ Advanced Tables Attachment Table macro regex output settings
 
 ## Example result
 
-Image — asset pipeline pending  
-Advanced Tables attachment table example for a space using regex selection
+![Advanced Tables attachment table example for a space using regex selection](/cms_trial/assets/7457085d-9f40-4c5e-8282-619212c815f4.png)
 
 ### Selecting attachments based on matching on more than one label
 

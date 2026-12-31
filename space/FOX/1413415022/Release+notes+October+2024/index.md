@@ -23,8 +23,7 @@ The Saved Views feature allows users to quickly switch between views with a defi
 
 Saved views can be shared with colleagues and are stored per project.
 
-Image — asset pipeline pending  
-Saved views selector in the Foxly priority table
+![Saved views selector in the Foxly priority table](/cms_trial/assets/c6b27547-4930-492d-9879-9a3579fcd4d4.png)
 
 The Saved views selector is located at the top right of the Priority table and Priority matrix pages.
 
@@ -54,8 +53,7 @@ When sorting the Priority table by Score, a Jira custom field, or a metric align
 
 The *Custom field* and *Metrics* selectors have been merged into a single **Columns** selector. Selected items now appear at the top for easier access.
 
-Image — asset pipeline pending  
-Columns selector showing selected custom fields and metrics at the top
+![Columns selector showing selected custom fields and metrics at the top](/cms_trial/assets/76b7960a-6a6f-4e50-969b-eccdf1f71e00.png)
 
 Less commonly used basic filters are now hidden under the **More filters** selector.
 
@@ -71,8 +69,7 @@ The *More actions* menu on the Priority table page now includes:
 - Open in Jira
 - Clear all metrics
 
-Image — asset pipeline pending  
-More actions menu showing History, Open in Jira, and Clear all metrics options
+![More actions menu showing History, Open in Jira, and Clear all metrics options](/cms_trial/assets/176d0461-6a51-4a73-ac08-87c7c1b79c70.png)
 
 ---
 

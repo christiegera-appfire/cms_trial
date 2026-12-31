@@ -20,21 +20,17 @@ Once SLA tracking has started for a work item, you'll see an **Extend SLA** icon
 
 1. Click the **Extend SLA** icon.
 
-   Image — asset pipeline pending  
-   Time to SLA SLA contract extension configuration page
+   ![Time to SLA SLA contract extension configuration page](/cms_trial/assets/5d46cd45-1b74-4dce-a008-cd93ac2e5966.png)
 2. The **Extend SLA** modal will appear. Fill out the form:
 
    - **Extend SLA by:**
 
-     Image — asset pipeline pending  
-     Time to SLA SLA contract extension rule dialog
+     ![Time to SLA SLA contract extension rule dialog](/cms_trial/assets/b087d213-15e4-4ba3-abf7-b296bcf2a921.png)
 
      Enter how much more time is needed (for example, `2d 5h`).
    - **Extension starts –** Depending on your selection and the extension duration you’ve entered, you’ll see the target date in the New SLA Target Date section.
 
-     Image — asset pipeline pending  
-     Time to SLA SLA contract extension duration field
-
+     ![Time to SLA SLA contract extension duration field](/cms_trial/assets/f0a7d25a-f126-46f9-a37d-9fc565dc3ea1.png)
      - **After original SLA target date (default):** Adds the entered time to the previous SLA target.  
        *Example: SLA was due at 3 PM; adding 1h moves the deadline to 4 PM.*
      - **From now:** Adds the time from the current moment.  
@@ -59,8 +55,7 @@ The SLA panel will update to show:
 
 - The new target date
 
-  Image — asset pipeline pending  
-  Time to SLA SLA contract extension settings with date range
+  ![Time to SLA SLA contract extension settings with date range](/cms_trial/assets/ce9f208d-dc4a-42fd-95b6-b348ab0c1ccc.png)
 - Extended status label
 - Remaining time under *Extended Remaining*
 
@@ -79,8 +74,7 @@ After extension:
 
 A tooltip in the SLA panel will show the target date before the extension happened, the reason for the extension, and any attached files.
 
-Image — asset pipeline pending  
-Time to SLA SLA contract extension confirmation message
+![Time to SLA SLA contract extension confirmation message](/cms_trial/assets/a3919c05-6882-4554-b001-632e175b098f.png)
 
 ## Undoing an SLA extension
 
@@ -89,8 +83,7 @@ You can revert an SLA extension if needed.
 1. Click the **Extend SLA** button on the SLA panel again.
 2. Confirm your choice in the **Undo Extend SLA** dialog.
 
-   Image — asset pipeline pending  
-   Time to SLA SLA contract extension configuration with trigger details
+   ![Time to SLA SLA contract extension configuration with trigger details](/cms_trial/assets/eaf8c87a-fa42-4365-8b33-aae25c95ad5e.png)
 
 The SLA will revert to its original configuration and timeline.
 
@@ -100,8 +93,7 @@ All SLA extension activity is recorded in the **SLA History** tab:
 
 - You’ll see when the SLA was started, entered critical zone, breached, extended, and by whom.
 
-  Image — asset pipeline pending  
-  Time to SLA SLA contract extension final settings review
+  ![Time to SLA SLA contract extension final settings review](/cms_trial/assets/b47c1bea-742a-4982-b8a5-8dbc59e9ce6a.png)
 
 ## Extend an SLA through the REST API
 

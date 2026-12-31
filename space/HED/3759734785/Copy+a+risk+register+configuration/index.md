@@ -12,8 +12,7 @@ When you create a risk register in Hedge, you can copy settings from an existing
 
 Selecting a source register is optional. If you don't select one, the standard risk register creation process applies.
 
-Image — asset pipeline pending  
-Risk register creation screen showing the Copy configuration from another register option.
+![Risk register creation screen showing the Copy configuration from another register option.](/cms_trial/assets/948e525e-3f6b-40ed-bee2-2f6dad0b0c18.png)
 
 ## Settings copied to the new risk register
 

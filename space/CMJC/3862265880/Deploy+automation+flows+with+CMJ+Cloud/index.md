@@ -23,8 +23,7 @@ During analysis, CMJ Cloud compares the automation flows in the snapshot with th
 
 To review the changes, open the **Detailed View** and go to the **Changes** tab. Here, you can inspect which automation flows will be added or modified on the destination site.
 
-Image — asset pipeline pending  
-CMJ Cloud Detailed View showing automation flow changes identified during deployment analysis.
+![CMJ Cloud Detailed View showing automation flow changes identified during deployment analysis.](/cms_trial/assets/a2c47980-d102-4b1e-b794-0b6cc72c0159.png)
 
 If CMJ Cloud detects problems with an automation flow, review the reported warnings or errors before proceeding with the deployment.
 

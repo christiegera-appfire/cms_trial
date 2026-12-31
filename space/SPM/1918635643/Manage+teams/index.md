@@ -16,8 +16,7 @@ Depending on [resources configuration](/cms_trial/space/SPM/1918764262/Resource+
 
 You can use these fields in your JQL to create quick filters or a Jira board dedicated to a specific team.
 
-Image — asset pipeline pending  
-teams-code-color.png
+![teams-code-color.png](/cms_trial/assets/0246ac29-6eb4-4b46-91b7-681c11d76316.png)
 
 Team codes are usually displayed next to the team name. For example, when you switch to the **Team** **view** in the Resources module, the team code is displayed next to each team name and in the task details dialog.
 
@@ -27,8 +26,7 @@ Labels are very convenient but prone to typos. BigPicture can automatically gene
 
 For example, Team Saphire uses the "SAPH" team code. The team label is added when you assign the team to a task.
 
-Image — asset pipeline pending  
-Screenshot of a Jira issue page with the team label field.
+![Screenshot of a Jira issue page with the team label field.](/cms_trial/assets/87f5b4b8-86c0-4afe-8984-6eaa36392d92.png)
 
 ### Select list
 
@@ -36,8 +34,7 @@ Screenshot of a Jira issue page with the team label field.
 
 In the example below, the custom field labeled **Team code custom field** is populated with the Quality Assurance Team's code (QA).
 
-Image — asset pipeline pending  
-Screenshot of a Jira issue page with the Select list type field.
+![Screenshot of a Jira issue page with the Select list type field.](/cms_trial/assets/ac6368c9-b65f-4922-8a32-ff0d29eb4874.png)
 
 ### Team board link
 
@@ -47,8 +44,7 @@ Use the **board link** to specify which Jira boards your teams use. This way, Bi
 
 To learn more about synchronization, see the [the Work items from Jira](/cms_trial/space/SPM/1918766444/Work+items+from+Jira+elements+and+actions/).
 
-Image — asset pipeline pending  
-teams-board.png
+![teams-board.png](/cms_trial/assets/6c393cf5-cb9e-4438-a7e9-9aeb63c4a3b7.png)
 
 #### Add Jira board link
 
@@ -59,6 +55,5 @@ To add a Jira board link to a selected team:
 3. Go to the **Details** tab.
 4. Select a Jira board from the drop-down menu. The drop-down shows a list of previously created [Jira Scrum boards](https://support.atlassian.com/jira-software-cloud/docs/create-a-board/).
 
-   Image — asset pipeline pending  
-   Screenshot of all Jira boards.
+   ![Screenshot of all Jira boards.](/cms_trial/assets/ca53eed0-ae80-4d21-a96c-42a423cf44b1.png)
 5. Click **Save**.

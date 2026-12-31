@@ -4,8 +4,7 @@
 
 Using the **send-email action** in a workflow trigger lets you send customized emails. The trigger action sends a custom email when a chosen workflow event occurs, such as a change of workflow state or the expiration of a state due date.
 
-Image — asset pipeline pending  
-Comala visual editor sendemail trigger action with recipients configured
+![Comala visual editor sendemail trigger action with recipients configured](/cms_trial/assets/854cf86d-999e-4a16-92f7-adf6fb803778.png)
 
 You must add at least one recipient to the custom email. This must be at least one value from any of the following:
 

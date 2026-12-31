@@ -1,7 +1,6 @@
 # Time approvals for Managers
 
-Image — asset pipeline pending  
-TryItButton (2).png
+![TryItButton (2).png](/cms_trial/assets/43d358e9-dfac-4c33-bc19-149c68454be7.png)
 
 Managers and Global Approval Managers can approve team members' time in the first phase of time approvals in 7pace Timetracker for Jira. Benefits for this feature include:
 
@@ -12,8 +11,7 @@ Managers and Global Approval Managers can approve team members' time in the firs
 
 ## Verify and approve time
 
-Image — asset pipeline pending  
-Approval Periods function opened in 7pace.
+![Approval Periods function opened in 7pace.](/cms_trial/assets/75afeba6-ec7c-4dbf-b02d-698ab1651d7b.png)
 
 After team members create worklogs in 7pace Timetracker for Jira, managers can:
 
@@ -26,8 +24,7 @@ After team members create worklogs in 7pace Timetracker for Jira, managers can:
   - Green - the capacity is OK
   - Gray - capacity is 0.
 
-    Image — asset pipeline pending  
-    Approval capacity for a single user in Approval Periods.
+    ![Approval capacity for a single user in Approval Periods.](/cms_trial/assets/e7faba60-8d75-4913-b154-bb34c3fc2cbb.png)
 
     The capacity can be changed only in BigPicture - not in 7pace.
 - Lock/Unlock period

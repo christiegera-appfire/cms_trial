@@ -8,13 +8,11 @@ The [workflow state dialog](/cms_trial/space/CDMC/2193129918/Workflow+state+dial
 
 In the *Workflow State* dialog, click the **three-dot (…) menu** > **Document Activity** to view the activity report.
 
-Image — asset pipeline pending  
-Workflow State dialog with the Document Activity option selected from the More actions menu.
+![Workflow State dialog with the Document Activity option selected from the More actions menu.](/cms_trial/assets/b6f342a0-15f2-45e8-9372-232cc9443d1e.png)
 
 The Document Activity report is displayed, showing the document's workflow history.
 
-Image — asset pipeline pending  
-Document Activity report
+![Document Activity report](/cms_trial/assets/5628b2b3-8356-45aa-a0d3-2c0987507020.png)
 
 ## Activity events
 
@@ -36,12 +34,10 @@ You can view the Document Activity report in a full Confluence page, making it e
 
 1. To navigate to the full Confluence page, click **Open in full page**.
 
-   Image — asset pipeline pending  
-   Document Activity\_full page view.png
+   ![Document Activity_full page view.png](/cms_trial/assets/06dc3c67-1715-4e3d-980c-c452b1926ba4.png)
 2. This opens the Document Activity in a new browser tab. To return to the original Confluence content page, click **Back to page**.
 
-   Image — asset pipeline pending  
-   Document Activity\_Full page view\_Back to page.png
+   ![Document Activity_Full page view_Back to page.png](/cms_trial/assets/3c074062-ae12-450c-a58b-d43a4701223b.png)
 
 ## Export to CSV
 
@@ -49,8 +45,7 @@ Document Activity can be exported as a CSV file for offline analysis or reportin
 
 Click the **Export to CSV** button in the Document Activity dialog to download the full activity log for the document.
 
-Image — asset pipeline pending  
-Document Activity\_Export to CSV.png
+![Document Activity_Export to CSV.png](/cms_trial/assets/afc522df-b105-4fa7-a6b0-74308d6ab69f.png)
 
 ## View historical activity (migrated pages)
 

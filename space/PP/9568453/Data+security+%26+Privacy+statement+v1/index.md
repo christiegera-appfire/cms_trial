@@ -151,8 +151,7 @@ Planning Poker API stores the following data:
 
 These IDs are used for the following:
 
-Image — asset pipeline pending  
-contentId-9568453
+![contentId-9568453](/cms_trial/assets/dfc5518d-1919-4e8d-828b-110391f89351.jpg)
 
 - When the user loads the game from the Planning Poker API, they receive all relevant Game Session information represented by the IDs (issue IDs and user IDs). After that, JavaScript code in the user's browser executes a call to the Jira REST API to fetch all the information about the Issue and to populate it into the Number 1 on the screenshot. This communication happens only between the user browser and the Jira REST API.
 - Same logic applies to the population of Game Players section — Number 2  on the screenshot
@@ -164,5 +163,4 @@ Therefore, the only outgoing information from Jira is the anonymized IDs, the r
   
 A rough illustration of this communication is attached below.
 
-Image — asset pipeline pending  
-contentId-9568453
+![contentId-9568453](/cms_trial/assets/68cbeed0-8383-4756-935f-91178105020e.jpg)

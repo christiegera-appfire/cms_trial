@@ -26,8 +26,7 @@ This example shows how to add wiki links and images to CSV data produced by othe
 
 ### Screenshot
 
-Image — asset pipeline pending  
-Advanced Tables CSV data with links and image paths
+![Advanced Tables CSV data with links and image paths](/cms_trial/assets/789d7664-fd00-4b85-9f7e-785469d420e9.jpg)
 
 ## Wiki markup input (Old editor)
 
@@ -43,8 +42,7 @@ Advanced Tables CSV data with links and image paths
 
 ## Example result
 
-Image — asset pipeline pending  
-Advanced Tables space permissions for links and images augments
+![Advanced Tables space permissions for links and images augments](/cms_trial/assets/86dbce11-b73b-4a43-89bc-dd9a7c98aa24.png)
 
 ## Other examples
 

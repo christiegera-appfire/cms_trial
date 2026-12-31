@@ -6,8 +6,7 @@ The changes affect features related to Jira user field types, e.g. Reporter, Ass
 
 An affected setup will typically look like this:
 
-Image — asset pipeline pending  
-Diagram showing typical affected setup for Connector user mapping changes.
+![Diagram showing typical affected setup for Connector user mapping changes.](/cms_trial/assets/32f98606-45b3-4cec-a250-da72e2ef6937.png)
 
 ### Change 1: Value mapping will no longer accept text input
 
@@ -15,7 +14,7 @@ The value mapping screen will now show a dropdown menu to select Jira users. You
 
 | Before | After |
 | --- | --- |
-| Image — asset pipeline pending Entity Mapping interface after GDPR-related changes to Connector. | Image — asset pipeline pending Value mapping interface after GDPR update showing dropdown instead of text input. |
+| Entity Mapping interface after GDPR-related changes to Connector. | Value mapping interface after GDPR update showing dropdown instead of text input. |
 
 This change has already taken effect for any new creation of such mapping.
 
@@ -23,8 +22,7 @@ This change has already taken effect for any new creation of such mapping.
 
 For existing mappings, you may come across users which have different user keys and usernames. If you have a user who has a different user key and username, you will come across an issue similar to the following:
 
-Image — asset pipeline pending  
-Error message for conflicting user keys and usernames in Connector mapping.
+![Error message for conflicting user keys and usernames in Connector mapping.](/cms_trial/assets/47ecb376-9a39-4994-9708-462161159502.png)
 
 To resolve this, you will need to delete the value mapping and manually recreate it using the user picker.
 
@@ -36,13 +34,13 @@ If you don’t specify any value mappings, Salesforce will now display the user 
 
 | Before | After |
 | --- | --- |
-| Image — asset pipeline pending User key field displayed after sync in Connector for Salesforce and Jira (Cloud). | Image — asset pipeline pending Jira user key format displayed in Connector for Salesforce and Jira. |
+| User key field displayed after sync in Connector for Salesforce and Jira (Cloud). | Jira user key format displayed in Connector for Salesforce and Jira. |
 
 If you specify a value mapping, Salesforce will display the corresponding mapped value as usual:
 
 | Before | After |
 | --- | --- |
-| Image — asset pipeline pending User key field displayed after sync in Connector for Salesforce and Jira (Cloud). | Image — asset pipeline pending User key field displayed after sync in Connector for Salesforce and Jira (Cloud). |
+| User key field displayed after sync in Connector for Salesforce and Jira (Cloud). | User key field displayed after sync in Connector for Salesforce and Jira (Cloud). |
 
 ### Impact on bindings without existing value mappings
 

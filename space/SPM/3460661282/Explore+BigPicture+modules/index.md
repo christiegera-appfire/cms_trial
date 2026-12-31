@@ -184,7 +184,7 @@ The Financials module is designed to help manage the financial aspects of your p
 - [Cost calculation](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=OLD%20Cost%20calculation&linkCreation=true&fromPageId=3460661282) per box (project, program, portfolio)
 - [Interactive visual charts](/cms_trial/space/SPM/1918633194/Financials+management/) in various formats (charts, graphs)
 - Detailed [cost distribution](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=OLD%20Actual%20vs%20Planned&linkCreation=true&fromPageId=3460661282) by task and initiative
-- Box and team [hourly rates](https://appfire.atlassian.net/wiki/spaces/SPMDRAFT/pages/1673756779/Onboarding+-+Portfolio#Which-hourly-rate-should-we-use?)
+- Box and team [hourly rates](https://appfire.atlassian.net/wiki/spaces/SPMDRAFT/pages/1673756779)
 
 See the video
 

@@ -2,8 +2,7 @@
 
 You can save a Workflow Intelligence report to return to the same point-in-time results later. Saved reports are kept for one year and can be organized into personal folders for easier access.
 
-Image — asset pipeline pending  
-image-20260915-002449.png
+![image-20260915-002449.png](/cms_trial/assets/a95983e7-d9e8-4638-9f03-e71cdf55b3fd.png)
 
 ## 1. Customize the report display
 
@@ -12,8 +11,7 @@ You can change how durations appear in the report and add color thresholds that 
 1. Click the **Display** button (1) in the upper-right corner.
 2. Under **Duration format**, choose how duration values are displayed.
 
-   Image — asset pipeline pending  
-   Screenshot 2026-09-08 at 12.01.05.png
+   ![Screenshot 2026-09-08 at 12.01.05.png](/cms_trial/assets/10ae8376-cce1-402e-a869-13ef7fcb9b2b.png)
 3. To apply colors based on duration, check **Cell coloring**.
 4. Under *Cells*, define the ranges used for individual duration cells. Enter a label and duration limit for each range.
 
@@ -34,8 +32,7 @@ Click the **Duplicate** button (2) to open the report configuration with the cur
 
 This generates a new report with the updated configuration. It doesn’t update or replace the existing report.
 
-Image — asset pipeline pending  
-Screenshot 2026-09-15 at 02.21.17.png
+![Screenshot 2026-09-15 at 02.21.17.png](/cms_trial/assets/cfdb6188-562c-4ed9-8f1b-cb48ac0474d7.png)
 
 ## 3. Export a report
 
@@ -48,8 +45,7 @@ You can save a Workflow Intelligence report to keep a snapshot of the report dat
 1. After generating a report, click **Save report** next to the *Unsaved* label. The *Save report* dialog appears.
 2. Enter a **Report name**.
 
-   Image — asset pipeline pending  
-   Screenshot 2026-09-08 at 12.06.39.png
+   ![Screenshot 2026-09-08 at 12.06.39.png](/cms_trial/assets/82fa5c12-e8da-4e48-89aa-da16cab1625f.png)
 3. Optional: Under **Viewers**, select the users or groups who can view the saved report.
 4. Optional: Under **Editors**, select the users or groups who can edit the report.
 5. Click **Save**.
@@ -62,8 +58,7 @@ The saved report appears on the **Workflow Intelligence reports** page.
 
 Go to **Reports** > **Workflow Intelligence** to view your saved reports.
 
-Image — asset pipeline pending  
-Screenshot 2026-09-15 at 02.19.09.png
+![Screenshot 2026-09-15 at 02.19.09.png](/cms_trial/assets/098c77f4-2a30-43c3-ac4b-de4a8b3c534f.png)
 
 The list includes each report’s:
 
@@ -83,8 +78,7 @@ Use folders to group related reports, such as reports for a particular team, pro
 1. Go to **Reports** > **Workflow Intelligence**.
 2. Open the **More actions** menu beside a report.
 
-   Image — asset pipeline pending  
-   Screenshot 2026-09-15 at 02.29.36.png
+   ![Screenshot 2026-09-15 at 02.29.36.png](/cms_trial/assets/46043cc9-12b2-4d68-89a1-76f8fdcb6dc4.png)
 3. Click **Move to folder**.
 4. Create a new folder or select an existing one.
 

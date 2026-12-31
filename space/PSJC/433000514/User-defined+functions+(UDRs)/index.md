@@ -99,8 +99,7 @@ runnerLog("Area of radius " + (r + i) + " is " + circleArea(r));  // returns Are
 
 Running the above code in SIL Manager returns the following (in the Editor console):
 
-Image — asset pipeline pending  
-The screenshot shows the results in the Editor console after the code is executed.
+![The screenshot shows the results in the Editor console after the code is executed.](/cms_trial/assets/b6c765c2-5cec-45a9-888a-2e9b1de56442.png)
 
 ---
 

@@ -26,8 +26,7 @@ Before you start, make sure that:
 
    Select the transition into *Done* (1) and click Add Rule (2).
 
-   Image — asset pipeline pending  
-   Add a JSU Automation rule to the Done transition.
+   ![Add a JSU Automation rule to the Done transition. ](/cms_trial/assets/9264d3d9-08fb-48e2-be3d-3b8e51788618.png)
 3. 3
 
    Select the **Linked Transition (JSU)** post function and click **Select**.
@@ -37,10 +36,7 @@ Before you start, make sure that:
 
    1. 1. Select **Parent/Subtask** then select *The subtask(s) of a parent.*
       2. Select the workflow for your sub-tasks and the transition into *Done*.
-      3. Click **Add**.
-
-   Image — asset pipeline pending  
-   Configure the JSU Automation post function Linked Transition
+      3. Click **Add**.![Configure the JSU Automation post function Linked Transition](/cms_trial/assets/fbbe974c-d260-465a-ba3b-b39bc91c3613.png)
 5. 5
 
    Click **Add** to save the post function. Click **Update workflow** to save your workflow.

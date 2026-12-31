@@ -19,8 +19,7 @@ To apply formatting to a JMCF custom field:
 
 ## Formatters window
 
-Image — asset pipeline pending  
-Jira Misc Custom Fields (JMCF) Cloud formatters configuration page
+![Jira Misc Custom Fields (JMCF) Cloud formatters configuration page](/cms_trial/assets/0ffcf487-0f73-4524-b270-8a57e99dc510.png)
 
 The Formatters window consists of two panels. Specific formatting options for the selected field type are on the left, with a preview of the selected formatting on the right. Additionally, you can preview how the field will display for a specific issue by entering an issue ID or key and clicking **Preview**.
 

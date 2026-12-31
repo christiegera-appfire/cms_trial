@@ -10,5 +10,4 @@ The Dashboard Hub for Confluence custom chart macro empowers you to insert a who
 
 Learn more about the [Dashboard Hub macro](/cms_trial/space/RDD/146309543/Gadget+macro+for+Confluence/).
 
-Image — asset pipeline pending  
-Dashboard Hub custom chart macro embedded in a Confluence page
+![Dashboard Hub custom chart macro embedded in a Confluence page](/cms_trial/assets/9dea7d6a-967e-4b08-b663-eceb10979ba4.png)

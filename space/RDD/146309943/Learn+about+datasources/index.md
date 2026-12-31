@@ -40,15 +40,13 @@ The gadget always uses the credentials configured by the user who created this d
 
 Datasources configured with specific authentication credentials will always use those credentials to display data, regardless of who is viewing the dashboard.
 
-Image — asset pipeline pending  
-Datasource token permissions tooltip.
+![Datasource token permissions tooltip.](/cms_trial/assets/e83de2de-a916-4d29-95ea-705c46202846.png)
 
 **Viewer**
 
 The gadget displays data according to the user's permissions. Users without access to certain fields/projects will not see restricted data.
 
-Image — asset pipeline pending  
-Dashboard Hub viewer permissions setting
+![Dashboard Hub viewer permissions setting](/cms_trial/assets/add81193-1fa2-4c2d-ae98-0b3ed63e05fe.png)
 
 Datasources created using Connector apps or local instances using the default datasources “My Jira instance” or “My Confluence instance” can use Viewermodeor Owner mode**.**
 
@@ -58,8 +56,7 @@ The gadget uses the dashboard owner’s permissions to load data, ensuring a con
 
 The Owner Mode can be disabled by admins; select the global setting: **Restrict Owner View Mode**
 
-Image — asset pipeline pending  
-Datasource permissions tooltip for dashboard owner.
+![Datasource permissions tooltip for dashboard owner.](/cms_trial/assets/6f304521-4aa0-42bc-bddc-ba5e5e7cde36.png)
 
 | **Datasource** | **How the data can be displayed** |
 | --- | --- |

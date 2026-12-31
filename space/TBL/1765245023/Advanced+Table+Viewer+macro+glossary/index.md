@@ -12,8 +12,7 @@ This page provides definitions for key terms used in the Advanced Table Viewer m
   - No configuration changes: *Setup mode active. You are now editing the table.*
   - With configuration changes: *Some changes added. Click Save to apply.*
 
-    Image — asset pipeline pending  
-    Advanced Table Viewer in setup mode with status bar and Save button
+    ![Advanced Table Viewer in setup mode with status bar and Save button](/cms_trial/assets/01d6680b-293b-4069-9730-3f9c7e2ac3d3.jpg)
 
 [Unmapped macro: refined-tab — no content to fall back on]
 
@@ -35,12 +34,10 @@ The **Full screen** feature lets you view the macro with the table data and all 
 - You can switch to **Full screen** view from the Confluence page view mode. To view the data in full screen, click **Full screen**.
 - To exit the **Full screen** view, click **Close**.
 
-  Image — asset pipeline pending  
-  Advanced Table Viewer in page view mode with Full Screen button
+  ![Advanced Table Viewer in page view mode with Full Screen button](/cms_trial/assets/826e913d-973e-4332-aa79-531c9baefc30.jpg)
 - The full screen view displays the contextual message:
 
   - *View mode. You are now viewing the table.*
 - You can interact with your data, but you cannot save changes while in full screen view. To exit the **Full screen** view, click **Close**.
 
-  Image — asset pipeline pending  
-  Advanced Table Viewer in full screen view with Close button
+  ![Advanced Table Viewer in full screen view with Close button](/cms_trial/assets/dae063a3-e0fe-4699-83c4-e0e4495a94cd.jpg)

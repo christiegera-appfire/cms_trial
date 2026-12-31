@@ -10,8 +10,7 @@ Regular users are unable to view configuration options:
 
 On the Connector for Salesforce & Jira configuration window. As such:
 
-Image — asset pipeline pending  
-Connector for Salesforce and Jira configuration window showing unavailable settings.
+![Connector for Salesforce and Jira configuration window showing unavailable settings.](/cms_trial/assets/b6aac30d-691b-414c-92e0-79ead2b635d5.png)
 
 ## FAQ
 
@@ -19,13 +18,11 @@ Only Administrators are able to access the configuration settings for the Connec
 
 You need to be a Jira administrator to access the settings as such:
 
-Image — asset pipeline pending  
-Jira administrator access requirement notice for Connector configuration settings.
+![Jira administrator access requirement notice for Connector configuration settings.](/cms_trial/assets/15777438-723f-407b-9e96-5e18bf305c0c.png)
 
 Another example from individual user details
 
-Image — asset pipeline pending  
-Individual user details showing restricted Connector for Salesforce and Jira access.
+![Individual user details showing restricted Connector for Salesforce and Jira access.](/cms_trial/assets/29bb02b3-023c-4f4d-956f-c8661376936e.png)
 
 ## For non-administrator users
 

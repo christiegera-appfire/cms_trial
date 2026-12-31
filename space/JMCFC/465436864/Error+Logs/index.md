@@ -1,7 +1,6 @@
 # Error Logs
 
-Image — asset pipeline pending  
-contentId-465436864
+![contentId-465436864](/cms_trial/assets/9707f9ab-1fec-47cc-8e87-b8f83aa603ff.png)
 
 The **Error logs** page (Figure 1, right) displays a paginated list of any errors that have occurred with **JMCF for Jira Cloud** custom fields. Potential errors could include:
 

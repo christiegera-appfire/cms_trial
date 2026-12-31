@@ -116,8 +116,7 @@ After selecting an issue against which the JQL expression should be tested, clic
 - Click on `Test.`
 - The following result is displayed:
 
-  Image — asset pipeline pending  
-  JMWE for Jira Cloud JQL expression editor showing query configuration options
+  ![JMWE for Jira Cloud JQL expression editor showing query configuration options](/cms_trial/assets/2352cfa1-2b27-4a07-86e2-1abc4427012c.png)
 
 #### **Debugging your JQL expression**
 
@@ -131,8 +130,7 @@ project = TEST and reporter == {{currentUser.accountId}}
 
 - **Test the JQL expression,** as explained above. The following result will be displayed.
 
-  Image — asset pipeline pending  
-  JMWE for Jira Cloud JQL testing interface with query validation
+  ![JMWE for Jira Cloud JQL testing interface with query validation](/cms_trial/assets/3a87b8df-94f5-4f41-bb95-e9fe7f6937c2.png)
 - **Identify the problem**, from the `Message` that displayed an error that, there is an error in the JQL query
 - **Correct the problem**, by modifying the expression
 
@@ -141,5 +139,4 @@ project = TEST and reporter == {{currentUser.accountId}}
   ```
 - **Retest the expression,** by clicking on `Test again` and verify the result in the template test panel.
 
-  Image — asset pipeline pending  
-  JMWE for Jira Cloud JQL expression editor showing query configuration options
+  ![JMWE for Jira Cloud JQL expression editor showing query configuration options](/cms_trial/assets/2352cfa1-2b27-4a07-86e2-1abc4427012c.png)

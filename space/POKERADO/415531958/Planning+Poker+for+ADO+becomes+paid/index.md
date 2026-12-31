@@ -18,20 +18,17 @@ An organization admin (member of the **Project Collection Administrators** group
 
 - Organization admins will see the following banner in the app:
 
-  Image — asset pipeline pending  
-  Banner shown to organization admins when Planning Poker for Azure DevOps trial activation is required.
+  ![Banner shown to organization admins when Planning Poker for Azure DevOps trial activation is required.](/cms_trial/assets/659e5abb-8a87-42d9-bc82-d309fed2db38.png)
 - Other users will see the following message:
 
-  Image — asset pipeline pending  
-  Message displayed to non-admin users when Planning Poker for Azure DevOps trial activation is required.
+  ![Message displayed to non-admin users when Planning Poker for Azure DevOps trial activation is required.](/cms_trial/assets/6e2a9274-5b8d-4706-ba11-3e4cd4a5fa6f.png)
 - Starting the trial creates an organization-wide subscription on annual billing in trial status. No purchase is required to begin the trial.
 - Every ADO instance user will be able to use the trial.
 - The organization admin who started the trial receives email updates 7 days before the trial ends and when it ends.
 
 Once the trial is activated, the information about the days left is displayed in the app:
 
-Image — asset pipeline pending  
-Planning Poker for Azure DevOps app showing trial status with remaining days displayed.
+![Planning Poker for Azure DevOps app showing trial status with remaining days displayed.](/cms_trial/assets/ea97c051-c718-4928-a75d-a35912bb4b36.png)
 
 The Buy subscription button is available for admins only.
 
@@ -49,8 +46,7 @@ After the purchase, manage your subscription (seats, tier, renewal, cancellation
 
 Only **one subscription** exists per Azure DevOps organization.
 
-Image — asset pipeline pending  
-Purchase subscription screen for Planning Poker for Azure DevOps with pricing and options.
+![Purchase subscription screen for Planning Poker for Azure DevOps with pricing and options.](/cms_trial/assets/f29db56f-dedd-4926-a3ca-20f958aeb254.png)
 
 ### Team plan
 

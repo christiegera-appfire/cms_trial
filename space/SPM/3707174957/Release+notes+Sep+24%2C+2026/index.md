@@ -16,8 +16,7 @@ This page outlines the updates included in the latest release of BigPicture.
 
 OKR Milestones break down long-term goals into time-bound checkpoints between your start and target values. They let teams to measure incremental progress, flag trajectory risks early with automated status updates (Upcoming, Achieved, or Missed), and keep OKRs on track well before the final deadline.
 
-Image — asset pipeline pending  
-OKR milestones on the progress chart.
+![OKR milestones on the progress chart.](/cms_trial/assets/72a5d3d6-5969-4e60-b498-5217670495e9.png)
 
 [Unmapped macro: refined-button — no content to fall back on]
 
@@ -29,33 +28,27 @@ The assistant **does NOT** modify your data.
 
 It only provides answers based on the state of your work.
 
-Image — asset pipeline pending  
-image-20260925-145653.png
+![image-20260925-145653.png](/cms_trial/assets/02597833-34e1-4435-9342-c37e8e2c8a94.png)
 
 Check the token limits at the top of the chat.
 
-Image — asset pipeline pending  
-image-20260925-150908.png
+![image-20260925-150908.png](/cms_trial/assets/37f59eaf-a2a1-44f5-8651-9171280b920a.png)
 
 If a request can be completed using BigPicture features, the assistant explains how to do it.
 
-Image — asset pipeline pending  
-image-20260925-151600.png
+![image-20260925-151600.png](/cms_trial/assets/8e206f3d-8ab9-43e0-b5a9-6082b9dad775.png)
 
 You can run multiple chats simultaneously. Go back to the chat list to see all chats.
 
-Image — asset pipeline pending  
-image-20260925-151954.png
+![image-20260925-151954.png](/cms_trial/assets/046a14c6-8556-4e6d-a8de-2705a7c95728.png)
 
 Switch between existing chats or start a new chat.
 
-Image — asset pipeline pending  
-image-20260925-152050.png
+![image-20260925-152050.png](/cms_trial/assets/9f015848-77ac-4ea7-ab5a-cef88178f858.png)
 
 Clear the chat history as needed.
 
-Image — asset pipeline pending  
-image-20260925-152204.png
+![image-20260925-152204.png](/cms_trial/assets/524e32a3-1e04-4257-ad30-a2c6f67b37ce.png)
 
 ## Enhancements
 
@@ -63,8 +56,7 @@ image-20260925-152204.png
 
 The **Show on Gantt** button in the WBS widget on a Jira work item page is now greyed out when the Gantt module is disabled for the box.
 
-Image — asset pipeline pending  
-Screenshot of the Show on Gantt button that is greyed out on a Jira work item page.
+![Screenshot of the Show on Gantt button that is greyed out on a Jira work item page.](/cms_trial/assets/9f9b7a6c-f58d-4626-910c-b3c2c7235733.png)
 
 ## Predefined end date = start date
 
@@ -72,8 +64,7 @@ When editing a task’s end date, the date picker now opens on the start date if
 
 If no start date is provided, the date picker opens on today’s date.
 
-Image — asset pipeline pending  
-Screenshot of the date picker in the Gantt module.
+![Screenshot of the date picker in the Gantt module.](/cms_trial/assets/47c9b257-d9ab-4c51-9ec6-10afe3d71b20.png)
 
 ## Reminder about the old navigation deprecation
 
@@ -81,8 +72,7 @@ A new banner will appear at the top of the page to remind users that the old nav
 
 The banner can be closed. If closed, it will appear again two weeks before the deprecation date as a final reminder. To learn more, see the [New navigation](/cms_trial/space/SPM/2897150073/New+navigation/) page.
 
-Image — asset pipeline pending  
-BigPicture\_December\_1.png
+![BigPicture_December_1.png](/cms_trial/assets/88eb8f63-4498-4d46-b872-ab55239da5d7.png)
 
 ## OKRs
 
@@ -90,8 +80,7 @@ BigPicture\_December\_1.png
 
 A cleaner, structured view of OKR status, strategic alignment, ownership, dates, contributors, and custom fields.
 
-Image — asset pipeline pending  
-image-20260928-085907.png
+![image-20260928-085907.png](/cms_trial/assets/4924cbd4-30dc-4a66-ac7d-66e4cd5f8eac.png)
 
 ---
 

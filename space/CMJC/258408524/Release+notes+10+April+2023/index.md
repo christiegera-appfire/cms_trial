@@ -10,15 +10,13 @@ Upgrading to Configuration Manager for Jira Cloud 2.0.0 is free for all customer
 
 - [Cloud-to-cloud is live now! Deploy project configurations between Jira Cloud](#FEATURES) [sites](#FEATURES)
 
-Image — asset pipeline pending  
-contentId-258408524
+![contentId-258408524](/cms_trial/assets/a397b50f-e48e-4a0a-92b2-128898a35b6d.png)
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-Image — asset pipeline pending  
-contentId-258408524
+![contentId-258408524](/cms_trial/assets/f8b41aeb-8671-4ce8-af2b-805b5c359176.png)
 
 #### FEATURES
 
@@ -58,8 +56,7 @@ if they refer to project configurations that will be deployed.
 
 **Service Management** projects can't be added to a deployment as they aren’t supported yet.
 
-Image — asset pipeline pending  
-contentId-258408524
+![contentId-258408524](/cms_trial/assets/4cedf9b6-e43a-4789-9477-3f6900c3b7ad.PNG)
 
 ### Installation & prerequisites
 

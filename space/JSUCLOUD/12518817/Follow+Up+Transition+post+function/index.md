@@ -12,8 +12,7 @@ The Follow Up Transition post function has no additional parameters to configure
 
 ## Use case
 
-Image — asset pipeline pending  
-An example Jira workflow that includes a junction status that leads to three different follow-up transitions depending on the condition that is met.
+![An example Jira workflow that includes a junction status that leads to three different follow-up transitions depending on the condition that is met.](/cms_trial/assets/a8b752e2-380d-46e2-b93c-268f15a714ae.png)
 
 - Our issue has a mandatory number custom field.
 - At the end of the *Go* transition, we have configured a Follow Up Transition post function.
@@ -34,18 +33,15 @@ Use conditions to ensure that only one transition is possible for the follow-up 
 
 #### Under Five
 
-Image — asset pipeline pending  
-The Under Five condition.
+![The Under Five condition.](/cms_trial/assets/8dcbaa10-c366-44f0-9332-f9f44d562fe9.png)
 
 #### Exactly Five
 
-Image — asset pipeline pending  
-The Exactly Five condition.
+![The Exactly Five condition.](/cms_trial/assets/df472d58-bdbe-42f1-8cd1-f5dc16a0a02f.png)
 
 #### Over Five
 
-Image — asset pipeline pending  
-The Over Five condition.
+![The Over Five condition.](/cms_trial/assets/9360b367-a49e-4be8-ad67-4207d5cd91eb.png)
 
 #### Simple *Yes / No* example
 
@@ -55,8 +51,7 @@ A simpler use case occurs when there are only two transitions leading from a sta
 
 You can use Jira’s Value Field condition for this setup.
 
-Image — asset pipeline pending  
-Example Jira workflow with a junction status with only one condition that determines the follow up transition.
+![Example Jira workflow with a junction status with only one condition that determines the follow up transition.](/cms_trial/assets/83e855ca-0957-4bb5-9669-d7d61c2009ea.png)
 
 - Check it: Follow Up Transition post function.
 - Yes: Condition a == b?
@@ -66,8 +61,7 @@ Example Jira workflow with a junction status with only one condition that determ
 
 Some extra steps in your workflow might only be necessary if a specific condition is not met. Otherwise, that step could be skipped.
 
-Image — asset pipeline pending  
-Example Jira workflow that uses a condition to bypass a step.
+![Example Jira workflow that uses a condition to bypass a step.](/cms_trial/assets/c8e91a0f-1bf0-4c64-8a76-5701fd32f48f.png)
 
 #### Management approval
 

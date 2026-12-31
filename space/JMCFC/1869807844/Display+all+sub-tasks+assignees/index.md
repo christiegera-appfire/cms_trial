@@ -57,5 +57,4 @@ You are viewing the documentation for **Jira Cloud**.
 
 Open a Story issue that has sub-tasks assigned to other team members. All team members working on any part of a Story should be displayed!
 
-Image — asset pipeline pending  
-Jira Misc Custom Fields (JMCF) Cloud story team scripted field configuration
+![Jira Misc Custom Fields (JMCF) Cloud story team scripted field configuration](/cms_trial/assets/5ea5425d-181f-4208-b230-660201a14579.png)

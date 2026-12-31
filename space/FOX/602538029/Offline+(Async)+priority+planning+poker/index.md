@@ -6,8 +6,7 @@ By choosing Asynchronous Planning Poker, you allow your team to vote calmly and 
 
 To create a new priority planning poker game, access Foxly by clicking the *Priorities* tab in the Project menu.
 
-Image — asset pipeline pending  
-Create asynchronous priority poker with Foxly for Jira
+![Create asynchronous priority poker with Foxly for Jira](/cms_trial/assets/a2b349ee-3352-492f-9ecc-270dc802bd68.png)
 
 1. Click **Priority poker** in the top right corner.
 2. Click **Create a new game**.
@@ -28,8 +27,7 @@ Once you’ve created a new game as admin, you are taken to the *Game Admin View
 
 From the *Admin* page, you can invite other players, close voting, and review results.
 
-Image — asset pipeline pending  
-How to manage async poker game in Foxly for Jira
+![How to manage async poker game in Foxly for Jira](/cms_trial/assets/8f75ff8d-a3c3-487b-ad86-9d0d6e3cd102.png)
 
 Review the [roles](/cms_trial/space/FOX/602538203/Store+metric+in+a+custom+field/) in priority planning poker.
 
@@ -41,8 +39,7 @@ Once you’ve joined the game you are taken to the voting screen, where you can 
 2. Filter issues by *voted* and *pending*.
 3. Click **Submit my vote** after you finished voting on the issues.
 
-Image — asset pipeline pending  
-How to vote on Jira issues in async Poker game in Foxly for Jira
+![How to vote on Jira issues in async Poker game in Foxly for Jira](/cms_trial/assets/a034e5e9-4016-40d7-9520-295b1cf1d9f5.png)
 
 ## How to review and accept voting results
 
@@ -52,8 +49,7 @@ After you, as admin, close the voting - you are directed to the *Game Results* s
 2. Inspect voting statistics in the report section.
 3. Close the game by clicking **Accept results**.
 
-Image — asset pipeline pending  
-How to review async poker game results in Foxly for Jira
+![How to review async poker game results in Foxly for Jira](/cms_trial/assets/48886600-1b0b-4973-abf5-38301a0c0cd4.png)
 
 Learn more about:
 

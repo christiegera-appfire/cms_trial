@@ -52,7 +52,7 @@ Jira DC
    	at com.servicerocket.jira.salesforce.Plugin$AsJiraUser$$anon$1.run(Plugin.scala:90)
    	at java.base/java.lang.Thread.run(Thread.java:834)
    ```
-2. Try associating the Jira ticket manually as in ["Associating a Salesforce Object from Jira"](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/470754430/Associating+a+Salesforce+Object+from+Jira).
+2. Try associating the Jira ticket manually as in ["Associating a Salesforce Object from Jira"](https://appfire.atlassian.net/wiki/spaces/CSFJIRA/pages/470754430).
 3. Using the affected user, do the same and check if it is possible to associate a Jira ticket.
 4. If not, check if the affected user has the **"Edit Issue"**permission with the ["Jira Permission Helper"](https://support.atlassian.com/jira-cloud-administration/docs/use-the-jira-admin-helper/?__hstc=72543820.ab19c70c621fe76686456a1bcc7fc053.1629983345841.1643094732368.1643096677240.351&__hssc=72543820.46.1643096677240&__hsfp=3471989517).
 
@@ -72,8 +72,7 @@ Update the necessary user to have **"Edit Issue"** permission in the project.
 4. Click on **Actions > Edit Permissions**.
 5. Find **Edit Issues** and click **Edit**.
 
-   Image — asset pipeline pending  
-   Jira permission dialog showing Edit Issues option with Edit button.
+   ![Jira permission dialog showing Edit Issues option with Edit button.](/cms_trial/assets/85c46353-2127-4067-9d66-db6a85435c7e.png)
 6. Add the necessary user into the permission.
 
 For example:

@@ -20,8 +20,7 @@ To delete or edit an update:
    1. **Edit**.
    2. **Delete**.
 
-Image — asset pipeline pending  
-Contextual menu for the OKR update.
+![Contextual menu for the OKR update.](/cms_trial/assets/39aa5a26-b627-4eeb-a66a-2f25c618196c.png)
 
 #### Edit
 
@@ -41,8 +40,7 @@ You can add a new [OKR update](/cms_trial/space/SPM/1918637972/Update+OKR/) (sta
 2. The OKR update modal displays. Update your OKR.
 3. Click **Submit** to finish.
 
-Image — asset pipeline pending  
-add-new-okr-update.png
+![add-new-okr-update.png](/cms_trial/assets/496b7d4e-d870-46a2-b99d-4a7445d2a0f6.png)
 
 ## Filter OKR updates
 
@@ -60,5 +58,4 @@ Visit the [Comment OKR update](/cms_trial/space/SPM/1918670327/Comment+OKR+updat
 
 Click the **Pin** icon to pin any activity entry so that it stays visible at the top of the list.
 
-Image — asset pipeline pending  
-Two entries in the Acvitivity section. The pin icon is highlighted.
+![Two entries in the Acvitivity section. The pin icon is highlighted.](/cms_trial/assets/74779c98-1d57-4840-9e78-fa6c66277601.png)

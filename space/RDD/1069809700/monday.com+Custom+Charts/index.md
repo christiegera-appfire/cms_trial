@@ -10,8 +10,7 @@ You can visualize all of your team’s work creating and customizing tables and 
 
 View the results of your filtered items as a table from the selected board and workspace, where you can select which columns are displayed.
 
-Image — asset pipeline pending  
-monday.com Custom Charts table
+![monday.com Custom Charts table](/cms_trial/assets/8fa63495-6ccc-4b1f-8e2d-c9c278389b1e.png)
 
 ### Group results
 
@@ -19,8 +18,7 @@ monday.com Custom Charts table
 
 If you are familiar with the `GROUP BY` statement in SQL, you’ll quickly find interesting uses to group the results of your filter. If you select to group the results by the previously selected columns, **the result rows will be split into groups based on their values**. Only one row will be displayed for each group, so be careful because this implies constraints on the columns.
 
-Image — asset pipeline pending  
-monday.com group chart results
+![monday.com group chart results](/cms_trial/assets/67653e9b-0efa-458d-9ed7-142817a9a857.png)
 
 The grouping of columns is combined with aggregations.
 
@@ -34,8 +32,7 @@ Aggregations are also common in the SQL domain. These functions get the values o
 - **Max**: Returns the largest value of the range of values of the group.
 - **Mean**: Adds the values of the grouped rows and divides the result by the number of rows being averaged.
 
-Image — asset pipeline pending  
-a screenshot of the configuration of Dashboard Hub for monday.com
+![a screenshot of the configuration of Dashboard Hub for monday.com](/cms_trial/assets/c038cb42-aea4-40e3-ba96-1bdb2bbd0c91.png)
 
 ---
 
@@ -49,8 +46,7 @@ The 1D pivot table view shows a perspective on your data in a single dimension (
 
 Users can select a specific attribute or field to act as the basis for organizing and aggregating data. The resulting table presents a clear representation of the chosen dimension, summarizing key metrics and allowing for efficient analysis.
 
-Image — asset pipeline pending  
-monday.com 1D pivot table
+![monday.com 1D pivot table](/cms_trial/assets/ff147823-3db9-40ea-a853-c9e937d24f84.png)
 
 The elements of the 1D pivot table are as follows:
 
@@ -62,8 +58,7 @@ The elements of the 1D pivot table are as follows:
 
 The 2D pivot table view introduces a second dimension (2D) to expand on the capabilities of the 1D Pivot Table. Select two different fields (rows and columns) to cross-tabulate data to analyze data across both dimensions simultaneously.
 
-Image — asset pipeline pending  
-2d pivot table
+![2d pivot table](/cms_trial/assets/0f07d327-fc78-4581-8840-9cea7838fdcf.png)
 
 The elements of the 2D pivot table are as follows:
 
@@ -86,22 +81,19 @@ Remember that:
 
 A line chart represents the results of your filter as a series of data points connected by a straight line. It’s common to visualize trends over periods or dates in the x-axis.
 
-Image — asset pipeline pending  
-line chart
+![line chart](/cms_trial/assets/f042f224-383a-413a-a63e-5f9fcdbe7faa.png)
 
 ### Multi line chart
 
 This chart is a line chart with more than one line, which is useful when we need to compare data in a time series or trends.
 
-Image — asset pipeline pending  
-line chart
+![line chart](/cms_trial/assets/28380f5b-f289-4c41-a2ad-d01372b1fabf.png)
 
 ### Tile chart
 
 This visual representation presents the information in a set of tiles. You can display the result of your filter and apply aggregations. For example, you can display the number of requests of each request type of your monday.com instance, or display the sum of all the original estimates of the assigned items, by assignee.
 
-Image — asset pipeline pending  
-tile chart
+![tile chart](/cms_trial/assets/904cc1a0-ddb7-4e3c-b3bf-9c7fcdc589c1.png)
 
 ### Bar chart
 
@@ -109,22 +101,19 @@ A bar chart represents the results of your filter as a series of rectangular bar
 
 For example, **Chart by** **type** **count***,* and **field** **status** would display a chart where each status would display the number of assigned items:
 
-Image — asset pipeline pending  
-bar chart
+![bar chart](/cms_trial/assets/e5166afe-a1a7-4209-b8ea-0ef979df95ec.png)
 
 ### Grouped bar chart
 
 We can perform more complex comparisons of the information returned by our filter by grouping by specific fields. In the previous example, we could add a **Group by status**, and we’d see the number of items by assignee grouped by the item status:
 
-Image — asset pipeline pending  
-group by status
+![group by status](/cms_trial/assets/f81f1b29-5676-4b87-8d6b-3f06e872f57b.png)
 
 ### Stacked bar chart
 
 Similar to the grouped bar chart, but in this case, the combined results of the groups are on top of each other. The height is the combined result, making it not appropriate for cases with negative values.
 
-Image — asset pipeline pending  
-stacked bar chart
+![stacked bar chart](/cms_trial/assets/cb311223-d370-469a-81ba-a801a0ef4261.png)
 
 ### Show trend line for bar charts and stacked bar charts
 
@@ -136,36 +125,31 @@ Users can select a custom color for the trend line.
 
 Trend lines are only available for bar charts and stacked bar charts.
 
-Image — asset pipeline pending  
-Dashboard Hub monday.com custom chart configuration screen
+![Dashboard Hub monday.com custom chart configuration screen](/cms_trial/assets/957405fa-b5a6-4923-9807-5ed9fcfaa791.png)
 
 ### Pie chart
 
 A pie chart is a visualization of your data in a circular graph, where each slice indicates the quantity of the result of your filter. When a pie chart has several sections or slices, it’s difficult to compare one with another. To overcome this inconvenience, the pie chart comes with a table indicating the values of each slice and the % it represents.
 
-Image — asset pipeline pending  
-pie chart
+![pie chart](/cms_trial/assets/4c3b8aae-7590-4228-a97b-3c4284e89ffa.png)
 
 ### Multi pie chart
 
 This chart adds one more dimension to the pie chart, so users can compare sets of information within a single chart. Just add a new field to the **Group By** to display the values in the second ring.
 
-Image — asset pipeline pending  
-monday.com multi pie chart
+![monday.com multi pie chart](/cms_trial/assets/3dcb47b8-ce1f-4ac8-9204-8599363ff671.png)
 
 ### Area chart
 
 An area chart is a visualization that represents the results of your filter as a series of data points connected by a straight line and filled with color beneath it, which can help emphasize the magnitude of the values being represented. An area chart is often used to show trends over time or categories, as well as to compare multiple series of data.
 
-Image — asset pipeline pending  
-area chart
+![area chart](/cms_trial/assets/5e1fab95-7285-4ddd-b52e-0bdbfa1dcb92.png)
 
 ### Stacked area chart
 
 A stacked area chart is a variation of the area chart where the areas are stacked on top of each other instead of being overlaid. Each stack represents a category or a group, and the height of the stack represents the total value of the group. It's useful for showing the relative contribution of each group to the total, as well as for tracking changes in the total over time. However, stacked area charts may not be suitable for displaying negative values, as they can become difficult to read.
 
-Image — asset pipeline pending  
-stacked area chart
+![stacked area chart](/cms_trial/assets/836022b4-2b5b-469f-a370-57ab3e488057.png)
 
 ### Switch Between Chart and Table View
 
@@ -173,8 +157,7 @@ A switch in the gadget header lets users choose to display the chart or a table 
 
 This option is available in the gadget’s main view when the dashboard is not in **edit mode**.
 
-Image — asset pipeline pending  
-Dashboard Hub monday.com Custom Charts configuration row
+![Dashboard Hub monday.com Custom Charts configuration row](/cms_trial/assets/72077e54-bfae-494a-b7e5-6b75e549c05b.png)
 
 ---
 
@@ -186,8 +169,7 @@ Not all the results are needed when communicating information in a chart, someti
 
 Clicking on the [eye icon] eye icon, the corresponding segment is hidden (or shown) in the chart:
 
-Image — asset pipeline pending  
-pie chart with customizations
+![pie chart with customizations ](/cms_trial/assets/da170a8d-d4db-4239-9017-311ae5527da9.png)
 
 ### Reorder segments
 
@@ -195,8 +177,7 @@ In the same line of hiding segments or customizing the colors of our charts, rea
 
 Just drag and drop any segment or value from the six dots on the left side of the segments and move it upwards or downwards to the correct place, and the chart will be updated accordingly.
 
-Image — asset pipeline pending  
-pie chart reordered segments
+![pie chart reordered segments ](/cms_trial/assets/2dc76722-5ce5-4a2f-9d33-818b454935ad.jpg)
 
 ### Limit the Number of Segments on the X-Axis
 
@@ -208,15 +189,13 @@ You can limit the number of segments displayed on the X-axis in charts.
 
 This helps simplify visualizations by focusing on the most relevant data.
 
-Image — asset pipeline pending  
-Dashboard Hub monday.com custom chart example with configured data
+![Dashboard Hub monday.com custom chart example with configured data](/cms_trial/assets/8f1f9982-1799-4445-a032-96b098d04c07.png)
 
 ### Normalized charts
 
 Normalized charts adjust data for fair comparisons, ensuring that segments are proportionate relative to 100%, facilitating accurate insights across varying scales or sizes.
 
-Image — asset pipeline pending  
-chart view types
+![chart view types](/cms_trial/assets/9b614ec0-a264-4bfe-b5b7-84ee4fca984f.png)
 
 ### Cumulative charts
 

@@ -2,8 +2,7 @@
 
 The **set-expiration** trigger action is used to add or update the due date for a workflow state.
 
-Image — asset pipeline pending  
-Comala visual editor setexpiration trigger with due date period options
+![Comala visual editor setexpiration trigger with due date period options](/cms_trial/assets/dcfdc977-078d-4af2-a73a-ecbce66ca145.png)
 
 The expiration is set for the workflow state specified in the workflow trigger condition. If no condition is set, the expiration is set for the workflow state when the event occurs.
 
@@ -19,13 +18,11 @@ When the workflow trigger event occurs, it checks that any required conditions a
 
 In some Cloud instances, you can only use the code editor to set the due date to a specific date and time.
 
-Image — asset pipeline pending  
-Comala code editor setexpiration trigger with fixed date value
+![Comala code editor setexpiration trigger with fixed date value](/cms_trial/assets/b54b390d-f3fa-4465-bbd2-01709cb9c03c.png)
 
 After adding it, you can switch to the visual editor to modify the fixed date.
 
-Image — asset pipeline pending  
-Comala visual editor setexpiration trigger with calendar date picker
+![Comala visual editor setexpiration trigger with calendar date picker](/cms_trial/assets/30ea5e0d-4ece-4c52-99f3-033eb4cd58a9.png)
 
 If you change the **Due Date** to a duration in the visual editor, the **Fixed Date** will be removed. You must then add a new **Fixed Date** value using the code editor.
 
@@ -33,8 +30,7 @@ If you change the **Due Date** to a duration in the visual editor, the **Fixed D
 
 A **Set Expiration** workflow trigger action added using the [visual editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/) is automatically displayed in the workflow [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/) as a `“set-expiration”` trigger action.
 
-Image — asset pipeline pending  
-Comala visual editor setexpiration trigger action settings
+![Comala visual editor setexpiration trigger action settings](/cms_trial/assets/fb17d71b-2152-4dea-98bc-bc0f5cdcf4ea.png)
 
 You can also use the code editor to add the workflow trigger and the `“set-expiration”` action.
 

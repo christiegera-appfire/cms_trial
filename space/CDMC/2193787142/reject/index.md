@@ -4,8 +4,7 @@
 
 You can use this action in a workflow trigger to reject a workflow approval. This action completes the approval (as a rejection) even if there are pending assigned reviewer decisions or a reviewer approval decision.
 
-Image — asset pipeline pending  
-Comala reject trigger action configuration dialog
+![Comala reject trigger action configuration dialog](/cms_trial/assets/445e2f8f-15d6-4870-9948-e3e1e4ab10f9.png)
 
 The **reject action** requires that you specify a user. This user is logged in the document activity report as the rejecting reviewer.
 
@@ -55,5 +54,4 @@ The **default approval** is the approval in the state named in the trigger eve
 
 The Atlassian user Identification Number (`userId`) is visible in the URL when viewing the **User Profile**.
 
-Image — asset pipeline pending  
-Comala reject trigger action code example
+![Comala reject trigger action code example](/cms_trial/assets/04726d98-dd67-4b16-9623-314c8c4e2554.png)

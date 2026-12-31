@@ -4,8 +4,7 @@
 
 The **Quality Management System (QMS) Workflow** is a four-state, compliance-review-focused workflow. Reviewers are managed in the app space settings and automatically assigned to each approval.
 
-Image — asset pipeline pending  
-Comala QMS workflow state diagram
+![Comala QMS workflow state diagram](/cms_trial/assets/dfa7a657-df6e-41d2-a77c-69b6daaa3fbd.png)
 
 ## Workflow states
 
@@ -17,8 +16,7 @@ This workflow is ideal for teams that need to demonstrate compliance with guidel
 - If a user has assigned reviewers, only those users can approve or reject.
 - All reviewers must authenticate their identity using an [e-signature](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) before approving or rejecting content.
 
-Image — asset pipeline pending  
-Draft workflow state showing the approval controls and reviewer actions.
+![Draft workflow state showing the approval controls and reviewer actions.](/cms_trial/assets/a9ac0e19-be3c-4a7a-809d-945a890cb6dd.png)
 
 All reviewers must have **edit** permissions on the Confluence page.
 

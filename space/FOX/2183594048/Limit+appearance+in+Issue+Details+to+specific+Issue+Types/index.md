@@ -1,7 +1,6 @@
 # Limit appearance in Issue Details to specific Issue Types
 
-Image — asset pipeline pending  
-Foxly project settings with option to limit Issue Details to specific issue types
+![Foxly project settings with option to limit Issue Details to specific issue types](/cms_trial/assets/bc588c11-c220-422e-95bb-d35b03172f9e.png)
 
 1. Navigate to:
 

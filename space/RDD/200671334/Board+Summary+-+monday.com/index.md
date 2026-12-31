@@ -12,8 +12,7 @@ It automatically calculates the summaries, but you can decide which columns to d
 
 This gadget automatically displays the summary of all your columns in a board, **any board from any workspace**.
 
-Image — asset pipeline pending  
-Dashboard Hub board summary gadget
+![Dashboard Hub board summary gadget](/cms_trial/assets/3512a141-48e0-4cfb-a3ad-ec2d85253238.png)
 
 ## Configuration
 

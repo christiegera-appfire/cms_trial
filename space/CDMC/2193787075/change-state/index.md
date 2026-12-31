@@ -2,13 +2,11 @@
 
 You can use the **Change State** action in a trigger to automatically update the workflow state in response to a workflow event.
 
-Image — asset pipeline pending  
-Comala visual editor changestate trigger with named state condition
+![Comala visual editor changestate trigger with named state condition](/cms_trial/assets/47c7a876-20f2-481f-9c73-cff719ef094d.png)
 
 For example, it can be used to fast-track a single reviewer’s rejection decision when multiple reviewers are assigned to an approval.
 
-Image — asset pipeline pending  
-Comala visual editor changestate trigger on reviewer rejected event
+![Comala visual editor changestate trigger on reviewer rejected event](/cms_trial/assets/9b632005-f792-4eb9-aa46-026081d96a1e.png)
 
 ## Change State action parameters
 
@@ -24,8 +22,7 @@ This lets you respond flexibly to workflow events, such as when a single reviewe
 
 A **Change State** workflow trigger action added using the [visual editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/) is automatically displayed as the `“change-state”` trigger action in the workflow code editor.
 
-Image — asset pipeline pending  
-Comala code editor changestate trigger on rejected event
+![Comala code editor changestate trigger on rejected event](/cms_trial/assets/3fb32a3a-17a2-4ce6-a61b-c6466a24be72.png)
 
 You can also use the code editor to add the workflow trigger and the `“change-state”` action.
 

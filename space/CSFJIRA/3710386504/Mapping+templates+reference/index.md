@@ -27,8 +27,7 @@ Tracks unresolved bugs and brings cases from Salesforce to your engineering team
 | Priority | ← → Bidirectional | Priority |
 | Description | ← → Bidirectional | Description |
 
-Image — asset pipeline pending  
-Bug escalation template showing Jira Bug to Salesforce Case field mappings.
+![Bug escalation template showing Jira Bug to Salesforce Case field mappings.](/cms_trial/assets/3a84a2dc-20f9-4ff0-8659-5e3fc15dce48.png)
 
 ## Feature requests
 
@@ -45,8 +44,7 @@ Sends customer feature requests from Salesforce into Jira and tracks them as the
 | Priority | ← → Bidirectional | Priority |
 | Status | ← → Bidirectional | Status |
 
-Image — asset pipeline pending  
-Feature requests template showing Jira Story to Salesforce Case field mappings.
+![Feature requests template showing Jira Story to Salesforce Case field mappings.](/cms_trial/assets/be2ec6a5-c717-4812-af95-50db27770c6e.png)
 
 ## Deal enablement
 
@@ -61,8 +59,7 @@ Connects Salesforce opportunities to Jira work items. The template maps the Jira
 | Summary | ← → Bidirectional | Name |
 | Description | ← → Bidirectional | Description |
 
-Image — asset pipeline pending  
-Deal enablement template showing Jira Epic to Salesforce Opportunity field mappings.
+![Deal enablement template showing Jira Epic to Salesforce Opportunity field mappings.](/cms_trial/assets/7ad43834-fa24-4a7c-8ef5-de83ca36a081.png)
 
 ## Deal & feature sync
 

@@ -4,8 +4,7 @@
 
 When accessing a Salesforce Record, the **Jira Issues** and **Comments** components are shown blank. The usual **Create**/**Associate** buttons are also not available.
 
-Image — asset pipeline pending  
-Blank Jira Issues and Comments components in Salesforce record view.
+![Blank Jira Issues and Comments components in Salesforce record view.](/cms_trial/assets/05b7bec7-5e83-458c-a063-f86eff3c3990.png)
 
 ## Environment
 
@@ -43,5 +42,4 @@ Disable the update with the steps below:
 
 An example screenshot after disabling:
 
-Image — asset pipeline pending  
-Jira Issues and Comments components displaying content after disabling a setting.
+![Jira Issues and Comments components displaying content after disabling a setting.](/cms_trial/assets/0e1c37b0-5f78-4522-be71-1305f4067dcb.png)

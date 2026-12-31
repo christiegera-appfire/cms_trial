@@ -14,15 +14,13 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 The [Add Restrictions trigger action](https://appfire.atlassian.net/wiki/spaces/CDMCD/pages/1731526706) lets you add page-level **view** or **edit** restrictions to a document. It can be used to add, view, or edit permissions for one or more Confluence users or groups.
 
-Image — asset pipeline pending  
-Comala visual editor add view restrictions trigger with recipient examples
+![Comala visual editor add view restrictions trigger with recipient examples](/cms_trial/assets/5c490026-77a1-4be8-82b7-729fc5295174.png)
 
 #### Set Restrictions action
 
 The [Set Restrictions trigger action](https://appfire.atlassian.net/wiki/spaces/CDMCD/pages/1775730689) removes existing page-level **view** or **edit** restrictions for a document before adding new page-levelrestrictions **of the same type** for one or more Confluence users or Confluence groups.
 
-Image — asset pipeline pending  
-Comala visual editor set view restrictions trigger with recipient examples
+![Comala visual editor set view restrictions trigger with recipient examples](/cms_trial/assets/8c504daf-9bf8-46e6-9af3-2b64154dd5bf.png)
 
 ---
 
@@ -32,8 +30,7 @@ Comala visual editor set view restrictions trigger with recipient examples
 
 The **Labels** column is now always displayed in the app space settings. Previously, it was only displayed when at least one workflow included a label condition.
 
-Image — asset pipeline pending  
-Comala space settings with one custom workflow and label column shown
+![Comala space settings with one custom workflow and label column shown](/cms_trial/assets/99354490-adb9-4f04-8fd8-a7b71496d623.png)
 
 This update ensures consistency in the settings interface.
 

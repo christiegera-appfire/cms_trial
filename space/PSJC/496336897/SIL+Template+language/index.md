@@ -66,8 +66,7 @@ These two use cases are represented below:
 
 You can access your templates from the **SIL Manager** page, by selecting the Kepler Home tree view:
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud SQL datasource configuration interface
+![Power Scripts for Jira Cloud SQL datasource configuration interface](/cms_trial/assets/ba49e214-4d0f-4caa-9ad2-aa3ee095cd6d.png)
 
 As of now, the SIL Manager does not have proper support for checking the STL syntax. We're working on it, but it may take a while
 

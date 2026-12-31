@@ -8,8 +8,7 @@ You can import Microsoft Project tasks into BigPicture and decide how they shoul
 
 BigPicture tasks are stored only in BigPicture and are not synchronized with Jira. This option gives you a safe workspace to review and refine imported tasks, and [convert them to Jira work items](/cms_trial/space/SPM/1918863006/Convert+basic+task+to+Jira+work+item+%2F+Convert+BigPicture+task+to+Jira+work+item/) when you’re ready.
 
-Image — asset pipeline pending  
-A gif of the Import from file screen in BigPicture.
+![A gif of the Import from file screen in BigPicture.](/cms_trial/assets/cbb75dd1-7bcf-48d8-9434-8db4e2fa40e7.gif)
 
 ## Preconditions
 
@@ -32,8 +31,7 @@ To import tasks:
 1. Expand the **Tasks** menu.
 2. Select **Import from file**.
 
-   Image — asset pipeline pending  
-   Screenshot of the Import from file option.
+   ![Screenshot of the Import from file option.](/cms_trial/assets/72f27ce2-cbc9-4fea-90d9-e4a70bef3dd9.png)
 3. Upload a file.
 4. Select how the tasks should be converted:
 
@@ -46,8 +44,7 @@ To import tasks:
 8. Decide whether the [ASAP mode](/cms_trial/space/SPM/1918865340/Strong+dependencies+(App+configuration)/) for dependencies should be on or off.
 9. When ready, click **Import**.
 
-   Image — asset pipeline pending  
-   Screenshot of importing a Microsoft Project file with tasks in the Gantt module.
+   ![Screenshot of importing a Microsoft Project file with tasks in the Gantt module.](/cms_trial/assets/b1c045ba-380e-4f89-9937-ae59a9a68c53.png)
 
 Note that sub-tasks will be imported as default work item types.
 

@@ -17,8 +17,7 @@ You can source issues with:
 
 It’s possible, for example, to have a box with a subset of initiatives or epics and their children.
 
-Image — asset pipeline pending  
-Screenshot of a BigPicture box.
+![Screenshot of a BigPicture box.](/cms_trial/assets/14e882b4-ffcd-4df4-aaa9-da4e0f7693a9.png)
 
 You will typically create the [Extended Search](/cms_trial/space/JQLSEARCH/604209464/Extended+Search/) filter for the board and reuse it in the box.
 
@@ -41,13 +40,11 @@ You can use JQL Search Extensions keywords and [filters](/cms_trial/space/JQLSEA
 
 Create a quick filter that uses the JQL extensions:
 
-Image — asset pipeline pending  
-Screenshot of a list of quick filters in BigPicture.
+![Screenshot of a list of quick filters in BigPicture.](/cms_trial/assets/2fc1db45-2f9f-4efb-a8ab-5167030f0d71.png)
 
 Use the quick filter that highlights the matching issues:
 
-Image — asset pipeline pending  
-Screenshot of a list of matching issues in BigPicture quick filters.
+![Screenshot of a list of matching issues in BigPicture quick filters.](/cms_trial/assets/69ba7e4b-049c-4b23-ae47-873364b121b6.png)
 
 Be sure to review the examples in the Use Cases section on this page.
 
@@ -55,8 +52,7 @@ Be sure to review the examples in the Use Cases section on this page.
 
 You can use JQL Search Extensions keywords and filters in the quick search bar.
 
-Image — asset pipeline pending  
-contentId-604209543
+![contentId-604209543](/cms_trial/assets/7f382f3e-daad-408b-934b-fe8ed0806eea.png)
 
 1. In the box view, click the **Search** icon (🔍).
 2. If not in JQL mode, click the **ABC** icon to change to JQL.

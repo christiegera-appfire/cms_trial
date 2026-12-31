@@ -1,7 +1,6 @@
 # BigPicture integration
 
-Image — asset pipeline pending  
-Dashboard Hub BigPicture custom charts shown in a dashboard gadget
+![Dashboard Hub BigPicture custom charts shown in a dashboard gadget](/cms_trial/assets/bf26e800-25e3-4350-8cc8-639194dfc921.png)
 
 ## What is the integration with BigPicture?
 

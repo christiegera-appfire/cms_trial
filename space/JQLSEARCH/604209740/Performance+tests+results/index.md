@@ -75,10 +75,7 @@ The following tests were executed with Jira.search. max clause limit of 65,000. 
 
 The following chart shows the CPU and memory footprint on the JVM that Jira was running on.
 
-Image — asset pipeline pending  
-CPU and Memory impact on the JVM running Jira
-
-See time results for jira.search.maxclause limit of 500k
+![CPU and Memory impact on the JVM running Jira](/cms_trial/assets/368b5bc1-d1b9-48d8-bf12-f585248e7868.png)See time results for jira.search.maxclause limit of 500k
 
 | **Query** | **Min** | **Max** | **Avg** |
 | --- | --- | --- | --- |

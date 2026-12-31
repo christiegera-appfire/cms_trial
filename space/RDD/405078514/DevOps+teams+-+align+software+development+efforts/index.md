@@ -2,8 +2,7 @@
 
 Create centralized dashboards that align software development and operations to elevate your data game. Stay on top of everything that is going on with advanced metrics that centralize data from all your relevant products into one place.
 
-Image — asset pipeline pending  
-Dashboard Hub DevOps teams align software development efforts template preview
+![Dashboard Hub DevOps teams align software development efforts template preview](/cms_trial/assets/8926d281-f042-4ca9-9c52-902c74512658.png)
 
 ## Benefits for DevOps teams
 

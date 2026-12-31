@@ -31,13 +31,11 @@ Use the following steps to add time to a Jira issue:
 4. Specify the date and then either enter the amount of time spent on the issue or click one of the default time buttons, for example, 1 hour.
 5. Add a time tracking comment, if required, and click **Save**.
 
-Image — asset pipeline pending  
-The Add Time window in 7pace Timetracker for Jira. Enter a data, duration, and comment, if necessary.
+![The Add Time window in 7pace Timetracker for Jira. Enter a data, duration, and comment, if necessary.](/cms_trial/assets/4f17030a-329d-4f0d-8622-97a789c4cf7d.png)
 
 1. The newly added time displays in the *Time tracking* summary.
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira's Time tracking summary. See who logged the time and how much
+![7pace Timetracker for Jira's Time tracking summary. See who logged the time and how much](/cms_trial/assets/6255f3f1-4908-47e8-948b-22410b5c7e13.png)
 
 ### Use a shortcut for adding time - 7pace Timetracker for Jira timepicker buttons
 
@@ -70,21 +68,18 @@ You can log time directly from 7pace by choosing **Add Time** in:
 
 The option is available in the header of these views and in the time tables:
 
-Image — asset pipeline pending  
-add-time-from-views.png
+![add-time-from-views.png](/cms_trial/assets/6e5fdf9b-885d-4fd1-86bf-7c21b2679e06.png)
 
 When you choose Add Time, the Add Time window is opened:
 
-Image — asset pipeline pending  
-add-time-view.png
+![add-time-view.png](/cms_trial/assets/066b567d-d5d5-41e3-bdd9-c5162d063e74.png)
 
 1. Search for a Jira issue for which you want to log time. You can also use the [Worklog suggestions](https://appfire.atlassian.net/wiki/x/VYE7rg) to find an issue.
 2. Choose date. To create worklog for multiple days in bulk, switch the Select multiple days toggle. Now you can select more than one day to create the same worklog in many days. Creating multiple worklog in advance is restricted to 7 days in the future.
 
 The multiple day selector feature is being rolled out **gradually** (approximately 10% of users per day) to ensure stability. It will be available to all users soon. If you require immediate access, please **contact our** [**support team**](https://appfire.atlassian.net/servicedesk/customer/portal/11).
 
-Image — asset pipeline pending  
-add-time-multiple.png
+![add-time-multiple.png](/cms_trial/assets/eab18a2b-9463-462b-bc52-1d7bb7a2012d.png)
 
 1. Choose start and end date (when the Timeframe toggle is switched on). You can choose duration manually or by clicking time periods (when the Timeframe toggle is switched off).  
    Under the date there is information about already logged time. If you have the [BigPicture integration](/cms_trial/space/7TFJ/2106556524/BigPicture+integration/) enabled, there is also information about remaining capacity.

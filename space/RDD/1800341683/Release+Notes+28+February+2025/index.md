@@ -14,15 +14,13 @@ Our team is thrilled to announce the latest release of the Dashboard Hub family 
 
 Update your datasources in case your credentials changed, the domain was updated or a token expired.
 
-Image — asset pipeline pending  
-Dashboard Hub release notes example screenshot
+![Dashboard Hub release notes example screenshot](/cms_trial/assets/9fad22fb-69b2-4afa-8be0-0526b8e7d239.png)
 
 ## Dashboard drafts
 
 We are keeping your drafts, so you won’t accidentally lose the configuration of your gadgets again.
 
-Image — asset pipeline pending  
-Dashboard Hub Release Notes 28 February 2025 page example
+![Dashboard Hub Release Notes 28 February 2025 page example](/cms_trial/assets/731b614d-af8c-4e90-8013-7839f5fa18d6.png)
 
 ---
 

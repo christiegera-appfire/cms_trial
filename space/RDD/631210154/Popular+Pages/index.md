@@ -4,8 +4,7 @@
 
 Use the Popular Pages gadget to display the most popular pages as a list. It lets you display the same content as shown on the right side of the default dashboard of Confluence.
 
-Image — asset pipeline pending  
-Dashboard Hub Popular pages
+![Dashboard Hub Popular pages](/cms_trial/assets/62cfa558-3ceb-44d6-bd5d-fbe38c6cc42c.png)
 
 ## Configuration
 

@@ -29,8 +29,7 @@ All panel settings are available above the panel:
 - Aggregations - Daily, Weekly, Monthly, Quarterly, Yearly, By timeboxes
 - Switch to Resources - selec this option to switch to the Resources module
 
-Image — asset pipeline pending  
-resources-panel-options.png
+![resources-panel-options.png](/cms_trial/assets/c7b9ad50-1ac7-498d-9c03-5200a1f15792.png)
 
 ### Resize
 
@@ -42,15 +41,13 @@ Thanks to the workload details dialog, you can better understand what data is pr
 
 Click a colored tile to open the dialog:
 
-Image — asset pipeline pending  
-Screenshot of the Workload details window in the Gantt module.
+![Screenshot of the Workload details window in the Gantt module.](/cms_trial/assets/02404028-bc52-4602-899a-b206147bcb81.png)
 
 ### Individual and team capacity
 
 You can switch between the individual’s and the team’s capacity.
 
-Image — asset pipeline pending  
-resources-panel-individuals.png
+![resources-panel-individuals.png](/cms_trial/assets/dee5cdb3-089e-4988-b64a-51363c528d2f.png)
 
 ### Effort modes
 
@@ -64,8 +61,7 @@ See the table to learn more about each mode.
 | Remaining Estimate | Use this mode to monitor the project's execution. In this case, the Remaining Estimate of time tracking is used. The remaining effort is evenly distributed starting from the current date.  In this mode, the Remaining duration is evenly distributed over the remaining task duration, starting from the current date, and the Spent time is evenly distributed over the past duration. |
 | Story Points | This mode monitors the project’s execution in Story Points. To use this mode, ensure the story points value has been specified for tasks. |
 
-Image — asset pipeline pending  
-resources-panel-effort-modes.png
+![resources-panel-effort-modes.png](/cms_trial/assets/9400320a-36f9-4c63-8bbc-cbf9e837d0b6.png)
 
 ### Display settings
 
@@ -78,8 +74,7 @@ The capacity can be displayed in:
 
 The available display settings depend on the selected effort mode. Not all display settings are available for every effort mode.
 
-Image — asset pipeline pending  
-resources-module-time.png
+![resources-module-time.png](/cms_trial/assets/02a04b1b-1eeb-4b60-8dc7-015ac39e143f.png)
 
 ### Aggregations
 
@@ -92,25 +87,21 @@ Display the workload as aggregated values in the following intervals:
 - Yearly
 - By timeboxes
 
-Image — asset pipeline pending  
-resources-module-weekly.png
+![resources-module-weekly.png](/cms_trial/assets/2610236b-9dd7-4ca2-b520-8d5026031a5e.png)
 
 If a box contains multiple levels of timeboxes, you can choose which level is used to calculate the aggregations. Click a timebox name above the Gantt chart to view the aggregations calculated only for that specific timebox level.
 
-Image — asset pipeline pending  
-resources-panel-levels.png
+![resources-panel-levels.png](/cms_trial/assets/819283b3-da90-48d8-82f1-a2b6baa3c60c.png)
 
 By default, the longest aggregation is yearly. However, in a portfolio box, you can have timeboxes that are own-scope boxes, which can span longer than one year. This lets you achieve aggregations beyond a single year, covering the full date range of the timebox and enabling long-term planning.
 
-Image — asset pipeline pending  
-tasks-longer-than-year.png
+![tasks-longer-than-year.png](/cms_trial/assets/09cef8ea-230e-4712-8b93-aef054033101.png)
 
 ### Switch to the Resources module
 
 Click the **Switch to Resources** button to be redirected to the Resources module.
 
-Image — asset pipeline pending  
-switch-to-resources.png
+![switch-to-resources.png](/cms_trial/assets/a85fa95d-1b9c-45fa-bd10-87723167f937.png)
 
 ## Workload vs capacity thresholds
 
@@ -118,8 +109,7 @@ The same rules for calculating and [displaying resources workload](https://appfi
 
 Factors such as issue type (for example, an epic) and issue relationships (links, dependencies) have no impact on resource workload and capacity.
 
-Image — asset pipeline pending  
-overloaded-resources.png
+![overloaded-resources.png](/cms_trial/assets/8b5da8e2-1f8c-4919-9c65-5a021fd70261.png)
 
 ### Coloring rules
 
@@ -143,5 +133,4 @@ In the example below:
 
 When the total availability of a resource exceeds 100%, a warning is displayed.
 
-Image — asset pipeline pending  
-resources-panel-warning.png
+![resources-panel-warning.png](/cms_trial/assets/8ecd0909-9bb3-405a-ad94-244a8850f3eb.png)

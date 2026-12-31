@@ -189,8 +189,7 @@ JSON response
 }
 ```
 
-Image — asset pipeline pending  
-random\_users-table.png
+![random_users-table.png](/cms_trial/assets/913f4223-f1b2-4951-8f9c-728bc7526f9b.png)
 
 ## Add a Datasource
 
@@ -203,11 +202,7 @@ random\_users-table.png
 
 If you need to learn more about datasources in Dashboard Hub, see [Learn about datasources](/cms_trial/space/RDD/146309943/Learn+about+datasources/).
 
-Image — asset pipeline pending  
-DH-more-actions-add-datasource.png
-
-Image — asset pipeline pending  
-add\_datasource\_random\_user.png
+![DH-more-actions-add-datasource.png](/cms_trial/assets/87055a83-5c16-4a9a-92ed-80291efc6a75.png)![add_datasource_random_user.png](/cms_trial/assets/76b24b68-2cce-4e36-927f-e5c06ea97583.png)
 
 ## Add the Custom Reports gadget
 
@@ -223,8 +218,7 @@ add\_datasource\_random\_user.png
 6. Locate the **Custom Reports** gadget, then click **Add**.
 7. Click **Open Editor**.
 
-Image — asset pipeline pending  
-add\_custom\_report\_gadget.jpg
+![add_custom_report_gadget.jpg](/cms_trial/assets/a4c8548b-8149-42d8-a46c-87d64b102321.jpg)
 
 ## Example: random users in a table
 
@@ -244,8 +238,7 @@ The uri section starts with **datasource://random\_DS**, which is the name we us
 
 Then we use a query param `?results=3` to return three random users from that API.
 
-Image — asset pipeline pending  
-datasource.png
+![datasource.png](/cms_trial/assets/4efea46d-19e4-4aa3-9666-d86200a36155.png)
 
 1. **Data Parsing and display**
 
@@ -324,8 +317,7 @@ The dot notation is used to traverse paths in the JSON response.
 
 Download this JSON response here:
 
-Image — asset pipeline pending  
-contentId-1528825149
+![contentId-1528825149](/cms_trial/assets/5dd71262-68f1-4f94-af27-79089714cb92.json5)
 
 1. **Style**
 

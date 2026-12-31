@@ -4,8 +4,7 @@
 
 The Board module visualizes project [timeboxes](/cms_trial/space/SPM/1918766987/Timeboxes/) (Program Increments, Sprints, or Iterations) on a horizontal timeline. You can add date markers to the timeline to highlight important events on your timeline, like milestones or stakeholder meetings.
 
-Image — asset pipeline pending  
-Timeline and markers in the board module.
+![Timeline and markers in the board module.](/cms_trial/assets/d432fd85-015e-4747-ba68-1ce1e8e166aa.png)
 
 ## Timeline
 
@@ -34,5 +33,4 @@ You can perform the following actions on the board timeline:
 - Edit the existing marker
 - Delete the existing marker
 
-Image — asset pipeline pending  
-A context menu for an existing marker with the list of actions you can carroy out on that marker.
+![A context menu for an existing marker with the list of actions you can carroy out on that marker.](/cms_trial/assets/63178fb3-da67-4f32-8713-198ca6870ff8.png)

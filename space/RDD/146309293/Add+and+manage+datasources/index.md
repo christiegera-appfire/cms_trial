@@ -12,8 +12,7 @@ The **default** datasource is called “This Jira/Confluence/Bitbucket instance�
 
 In the main dashboard view, access to the dashboard actions in the “**…**” menu, in the right top navigation bar. Select **Add datasource** and you’ll be able to select among all the available source products.
 
-Image — asset pipeline pending  
-Dashboard Hub Add datasource dialog
+![Dashboard Hub Add datasource dialog](/cms_trial/assets/17dbea1b-9590-4c1a-a07c-c8f48e86bf6d.png)
 
 The instructions for connecting to the different products are detailed on the next screen. See [Product and data connections](/cms_trial/space/RDD/146310010/Product+and+data+connections/) for more information on datasource types.
 
@@ -23,5 +22,4 @@ Access to the dashboard actions in the “**…**” menu, in the right top navi
 
 The Actions “**…**” menu displays options to delete and update the corresponding datasource.
 
-Image — asset pipeline pending  
-Dashboard Hub Manage datasources page
+![Dashboard Hub Manage datasources page](/cms_trial/assets/fb4c873a-81d9-4320-a7dc-163f8e6f0757.jpg)

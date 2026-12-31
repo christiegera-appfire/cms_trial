@@ -19,19 +19,16 @@ Now you can perform column calculations at the group level and display summarize
 - To apply group calculations, you must first group the required columns.
 - To configure group calculation for any column, navigate to **Edit column** > **Edit group calculation**.
 
-  Image — asset pipeline pending  
-  Edit column with Edit group calculation selected.
+  ![Edit column with Edit group calculation selected.](/cms_trial/assets/4c5f0a3b-6a2e-4211-b4f5-108fe872e44a.jpg)
 - Select the calculation type. You can apply only one calculation type for each ungrouped column.
 
-  Image — asset pipeline pending  
-  Edit group calculation dialog with None option selected.
+  ![Edit group calculation dialog with None option selected.](/cms_trial/assets/1c3b7f93-8c9c-4728-8b13-61b087dea70e.png)
 - The group calculation appears as follows:
 
   - For example, Average is applied to the **Unit Price** column, and Minimum is applied to the **Stock Qty** column.
   - The average unit price and the minimum stock quantity roll up from individual product rows to their Stock Status, Supplier group, and further to the top-level category.
 
-    Image — asset pipeline pending  
-    Advanced Table View macro showing Group calculation.
+    ![Advanced Table View macro showing Group calculation.](/cms_trial/assets/a78b91e8-814a-4f5c-aa1e-70d15299e535.jpg)
 - For more information, refer to [Column group calculation with Advanced Table Viewer macro](/cms_trial/space/TBL/3219587079/Column+group+calculation+with+Advanced+Table+Viewer+macro/).
 
 ---

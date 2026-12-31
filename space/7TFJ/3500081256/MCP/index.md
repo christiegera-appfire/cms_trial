@@ -11,8 +11,7 @@ Before individual users can connect their AI clients, MCP must be enabled at the
 3. Locate the **MCP Integration** section.
 4. Click **Enable MCP** and acknowledge the administrative agreements and permission requirements.
 
-Image — asset pipeline pending  
-enable-mcp.png
+![enable-mcp.png](/cms_trial/assets/448781b7-6e02-4722-aac8-137248ead227.png)
 
 The following acknowledges and administrative agreements are required to enable the MCP option:
 
@@ -31,8 +30,7 @@ The following acknowledges and administrative agreements are required to enable 
 
 In **7pace Settings** navigate to personal Settings, next **MCP / API Tokens.**
 
-Image — asset pipeline pending  
-mcp-tokens.png
+![mcp-tokens.png](/cms_trial/assets/59424b18-85ef-4660-a584-f51d02b086c7.png)
 
 ### Step 1: Generate an API token
 
@@ -40,15 +38,13 @@ Click **Create Token** to generate a new personal token for MCP access. Choose a
 
 Select **Create**.
 
-Image — asset pipeline pending  
-create-token-1.png
+![create-token-1.png](/cms_trial/assets/29207f90-d593-45ca-b01d-8e7c23b0d7f4.png)
 
 Now you can copy the token.
 
 Copy and save the token. You **CANNOT** recover the token after this step is finished.
 
-Image — asset pipeline pending  
-create-token-2.png
+![create-token-2.png](/cms_trial/assets/597a9539-9d31-4c0b-a878-7e48915ed138.png)
 
 ### Step 2: Configure your client
 

@@ -4,8 +4,7 @@
 
 This gadget displays the members of a specific response team together with their roles.
 
-Image — asset pipeline pending  
-Dashboard Hub Operations Team
+![Dashboard Hub Operations Team](/cms_trial/assets/4d952732-7e4f-473f-8e72-27cfcd160cd9.png)
 
 ## Configuration
 

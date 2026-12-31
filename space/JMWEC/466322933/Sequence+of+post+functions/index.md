@@ -10,8 +10,7 @@ After adding the post function, move it to the appropriate position according to
 
 JMWE shows an error message on the issue view if any error occurs during the execution of the post function. This message is only displayed if the current user is a Jira administrator.
 
-Image — asset pipeline pending  
-Sequence of Post Functions configuration screen
+![Sequence of Post Functions configuration screen](/cms_trial/assets/2cda2cc0-0f54-4de1-8f1a-c8fa91ddcd91.png)
 
 ## Issue(s) to operate on
 
@@ -49,8 +48,7 @@ Select the issues on which the sequence of post functions should be run.
 
 ## Post functions
 
-Image — asset pipeline pending  
-JMWE post function configuration with included post function.
+![JMWE post function configuration with included post function.](/cms_trial/assets/7f16cac5-315f-4bc7-ac40-2f6cbcc84b97.png)
 
 Create the ordered list of post functions to be run against the selected issue. The following controls are available:
 

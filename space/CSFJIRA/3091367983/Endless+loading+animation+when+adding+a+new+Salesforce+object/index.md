@@ -4,8 +4,7 @@
 
 The load animation spins endlessly when adding the Salesforce objects and fails to complete the action.
 
-Image — asset pipeline pending  
-Loading animation error when adding Salesforce objects in Connector for Salesforce and Jira (Cloud).
+![Loading animation error when adding Salesforce objects in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/53c8e002-24ea-4d2d-a162-be866814be5a.png)
 
 ## Environment
 

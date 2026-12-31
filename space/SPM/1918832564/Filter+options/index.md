@@ -4,8 +4,7 @@
 
 The table below presents the filter options and their availability in modules.
 
-Image — asset pipeline pending  
-Screenshot of the filter options available when using filters in the Gantt module.
+![Screenshot of the filter options available when using filters in the Gantt module.](/cms_trial/assets/19c891cc-dc19-4511-a76d-1ea4b6627180.png)
 
 | **Module** | **Show BigPicture tasks when using Jira filters** | **Show all children tasks in results** | **Hide parent tasks in the results** | **Apply active filters to all modules** |
 | --- | --- | --- | --- | --- |
@@ -27,8 +26,7 @@ When the **Show BigPicture tasks when using Jira filters** option is selected, a
 
 When this checkbox is checked, the filtered tasks (those that meet the filtering criteria) are displayed along with their child tasks and any lower-level tasks (that do not meet the filtering criteria).
 
-Image — asset pipeline pending  
-Video presenting hoe to use the Show all children tasks in result filter option in the Gantt module.
+![Video presenting hoe to use the Show all children tasks in result filter option in the Gantt module.](/cms_trial/assets/ae42353c-93d3-4bfd-8a66-19f189a62265.mp4)
 
 ### Hide parent tasks in the results
 
@@ -37,13 +35,11 @@ When parent tasks are **NOT** hidden, the results contain:
 - the tasks that match the search conditions
 - greyed out parent tasks of the matches
 
-Image — asset pipeline pending  
-Screenshot of using the search box when the Hide parent tasks in results option is disabled.
+![Screenshot of using the search box when the Hide parent tasks in results option is disabled.](/cms_trial/assets/92e08507-5104-4953-ac72-ed6dae61f6ee.png)
 
 When you select the **Hide parent tasks in results** checkbox, the parent tasks (greyed-out) are **NOT** displayed.
 
-Image — asset pipeline pending  
-Screenshot of using the search box when the Hide parent tasks in results option is enabled.
+![Screenshot of using the search box when the Hide parent tasks in results option is enabled.](/cms_trial/assets/78573ef6-6b6e-46d2-940a-028cabe23985.png)
 
 **Note**: Task tree structure changes (move up, move down, indent, outdent, drag-and-drop) are unavailable when the **Hide parent tasks in results** checkbox is selected.
 
@@ -66,8 +62,7 @@ This option clears all active filters in the current module.
 
 In the Overview module, the following **FILTER OPTIONS** are available:
 
-Image — asset pipeline pending  
-Screenshot of the Filter options in the Overview module.
+![Screenshot of the Filter options in the Overview module.](/cms_trial/assets/8195ad0e-9114-446f-951c-cbbe17190954.png)
 
 ### Hide parent boxes in results
 
@@ -82,13 +77,11 @@ When parent boxes are **NOT** hidden, the results contain:
 - boxes that match the search conditions
 - greyed out parent boxes of the matches
 
-Image — asset pipeline pending  
-Screenshot of using the serach box when the Hide parent boxes in results option in disabled in the Overview module.
+![Screenshot of using the serach box when the Hide parent boxes in results option in disabled in the Overview module.](/cms_trial/assets/b094fd71-5169-48ca-969d-432ffb2aa013.png)
 
 When you select the **Hide parent boxes in results** checkbox, the parent boxes (greyed-out) are **NOT** displayed.
 
-Image — asset pipeline pending  
-Screenshot of using the serach box when the Hide parent boxes in results option in enabled in the Overview module.
+![Screenshot of using the serach box when the Hide parent boxes in results option in enabled in the Overview module.](/cms_trial/assets/980b374d-79db-43eb-b0de-64818924cfc7.png)
 
 ### Clear all active filters
 

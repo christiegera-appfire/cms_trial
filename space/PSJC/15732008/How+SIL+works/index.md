@@ -6,8 +6,7 @@ Simple Issue Language (SIL) functions as a standalone scripting language that ca
 
 The SIL architecture consists of multiple layers.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud SIL architecture diagram
+![Power Scripts for Jira Cloud SIL architecture diagram](/cms_trial/assets/c4b1b05e-070e-437f-b519-ec76618d5c91.png)
 
 | **See also:**   - [Background and design philosophy of SIL](/cms_trial/space/PSJC/15731838/Background+and+design+philosophy+of+SIL/) |
 | --- |

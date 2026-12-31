@@ -55,8 +55,7 @@ Follow the steps above to add a custom field to your Jira instance, then follow 
 
 You are viewing the documentation for **Jira Cloud**.
 
-Image — asset pipeline pending  
-Transition Time Screen
+![Transition Time Screen](/cms_trial/assets/62343ee5-bc86-425c-8f22-41fe9e76c439.png)
 
 ## Edit a custom field
 

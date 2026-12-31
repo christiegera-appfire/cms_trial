@@ -33,19 +33,16 @@ To add a parameter to your workflow:
 1. Log in to your Confluence space.
 2. Choose **Comala document management** under *Space Apps*.
 
-   Image — asset pipeline pending  
-   Comala Document Management listed under Space apps.
+   ![Comala Document Management listed under Space apps.](/cms_trial/assets/d1b6f2e9-e764-4069-9f29-defcd8347ab4.png)
 3. Click **Create new workflow** or edit an existing custom workflow. For example, when editing an existing workflow, click the **Edit** icon next to the workflow you want to edit.
 
-   Image — asset pipeline pending  
-   Workflow list with the Edit option for an existing workflow.
+   ![Workflow list with the Edit option for an existing workflow.](/cms_trial/assets/3254e819-5a50-453c-befb-557327ee749f.png)
 
    This opens the [visual builder editor](/cms_trial/space/CDMC/2193162438/Visual+builder+editor/).
 4. In the visual builder editor, click **Parameters** to add or edit a parameter.
 5. You can click the existing parameter value and edit it, or click **+ Add Parameter** to create a new parameter.
 
-   Image — asset pipeline pending  
-   Parameters panel in the visual builder editor showing existing parameters.
+   ![Parameters panel in the visual builder editor showing existing parameters.](/cms_trial/assets/5009bd7f-4a09-4119-a5a3-659880e7a5f1.png)
 6. In the **Add parameter** dialog, enter the following details.
 
    - **Name:** Enter a unique name for your parameter.
@@ -55,8 +52,7 @@ To add a parameter to your workflow:
    - **Description:** Enter a description for your parameter.
    - **Scope**: The `scope` attribute defines where a parameter’s value is accessible. This allows greater flexibility and control over how workflow parameters behave across a space or a specific page. See [scope options](#Scope-options) below for more details.
 
-     Image — asset pipeline pending  
-     Add parameter dialog showing the Name, Type, Label, Initial value, Description, and Scope fields.
+     ![Add parameter dialog showing the Name, Type, Label, Initial value, Description, and Scope fields.](/cms_trial/assets/9cad3604-dc0a-413e-b1c9-503d24ceb01e.png)
 
 ### **Scope options**
 
@@ -89,8 +85,7 @@ See [Manage workflow parameters](#Manage-workflow-parameters) for more details.
 
 Page parameters with `scope=page` are not displayed in the **Workflow Parameters** form within **Space Settings**. You can only edit them at the individual page level.
 
-Image — asset pipeline pending  
-Workflow Parameters page in Space Settings displaying page-level parameter values.
+![Workflow Parameters page in Space Settings displaying page-level parameter values.](/cms_trial/assets/1c58203e-ce71-404c-8d1c-e1e0ada933dc.png)
 
 ### **Initializing page parameters**
 
@@ -100,8 +95,7 @@ This message includes:
 - A brief prompt explaining that the parameters need to be set.
 - A **Page Parameters** button to begin initialization.
 
-  Image — asset pipeline pending  
-  Workflow dialog with the Page Parameters button.
+  ![Workflow dialog with the Page Parameters button.](/cms_trial/assets/b9f83086-e310-498d-a0b9-b02e89e8b52e.png)
 
 ### **Setting Page Parameters values**
 
@@ -111,8 +105,7 @@ After clicking the **Parameters** button:
 - If initialization values are defined in the workflow, they will be pre-filled in the form.
 - Users can review and customize these values before the workflow proceeds.
 
-Image — asset pipeline pending  
-Page Parameters dialog with Document Group Reviewers field and the Save Parameters button.
+![Page Parameters dialog with Document Group Reviewers field and the Save Parameters button.](/cms_trial/assets/17d40f85-5f89-4ed8-a8b9-f94dd3f8885b.png)
 
 ## Manage workflow parameters
 
@@ -132,8 +125,7 @@ To manage workflow parameters on the page workflow
 1. In the *Workflow Parameters* dialog box, the current parameters values are displayed. Edit the required values for the applied workflow.
 2. Click **Save Parameters**.
 
-   Image — asset pipeline pending  
-   Page Parameters option selected from the Workflow dialog and the Page Parameters dialog underneath.
+   ![Page Parameters option selected from the Workflow dialog and the Page Parameters dialog underneath.](/cms_trial/assets/e8b8b410-5cfc-4371-b9ae-eee638718d8e.png)
 
    **Related topics**
 

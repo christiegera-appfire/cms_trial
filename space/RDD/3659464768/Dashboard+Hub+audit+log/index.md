@@ -52,8 +52,7 @@ The audit log tracks 18 events related to five object types. Each entry is tagge
 
 ## Read the audit log
 
-Image — asset pipeline pending  
-The Audit Log in Dashboard Hub Pro
+![The Audit Log in Dashboard Hub Pro](/cms_trial/assets/8fa12613-7c96-4815-8b4f-3591f7c2af37.png)
 
 A row of quick filter cards at the top of the page shows how many events have been recorded, grouped by object type. Below the summary cards, the audit log table lists each event in six columns.
 

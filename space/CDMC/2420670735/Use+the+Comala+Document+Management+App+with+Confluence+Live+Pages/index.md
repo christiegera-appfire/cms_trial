@@ -11,8 +11,7 @@ When a Confluence Live Page is in edit mode, you will see the following message:
 > "Live Editing  
 > Interaction with Comala Document Management is disabled in edit mode."
 
-Image — asset pipeline pending  
-Comala Document Management with Confluence Live Pages enabled
+![Comala Document Management with Confluence Live Pages enabled](/cms_trial/assets/a99a7496-df25-4044-a4dd-13b99c789db9.png)
 
 This means:
 

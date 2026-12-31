@@ -8,8 +8,7 @@ The User in Field precondition checks that the current user is in the specified 
 
 You must specify the field that is the prerequisite for this transition, and whether the user must be in the field or not, when configuring the check. For example:
 
-Image — asset pipeline pending  
-Example of User in Field precondition as described on this page.
+![Example of User in Field precondition as described on this page.](/cms_trial/assets/2182a405-6d3e-465f-98bf-4a7600beac4e.png)
 
 ## Example
 

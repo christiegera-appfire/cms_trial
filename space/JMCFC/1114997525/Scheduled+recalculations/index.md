@@ -52,5 +52,4 @@ You are viewing the documentation for **Jira Cloud**.
 | On This Page |
 | --- |
 
-Image — asset pipeline pending  
-Jira Misc Custom Fields (JMCF) Cloud schedule calculation button
+![Jira Misc Custom Fields (JMCF) Cloud schedule calculation button](/cms_trial/assets/641b4f81-4324-4685-b865-4a9123b2c494.png)

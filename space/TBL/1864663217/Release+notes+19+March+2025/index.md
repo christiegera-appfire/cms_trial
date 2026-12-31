@@ -22,8 +22,7 @@ The Advanced Table Viewer macro Beta now includes the row styling feature to app
   - **Row coloring** enables you to define the colors for the table header, odd, and even rows.
   - **Row highlighting** enables you to define a hover color for table rows.
 
-Image — asset pipeline pending  
-Advanced Tables row styling in Advanced Table Viewer
+![Advanced Tables row styling in Advanced Table Viewer](/cms_trial/assets/3a4d88ca-6934-4597-ac56-bb933ad71848.jpg)
 
 ---
 

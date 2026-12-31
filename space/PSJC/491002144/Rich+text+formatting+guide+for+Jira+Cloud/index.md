@@ -243,8 +243,7 @@ description += "</table>\n";
 
 This example code renders the following table:
 
-Image — asset pipeline pending  
-Jira table showing three columns, multiple data rows, and a merged final row.
+![Jira table showing three columns, multiple data rows, and a merged final row.](/cms_trial/assets/fc47c4fe-db6a-4537-b0d4-adb14724da6d.png)
 
 ### Decorated (styled) tables
 

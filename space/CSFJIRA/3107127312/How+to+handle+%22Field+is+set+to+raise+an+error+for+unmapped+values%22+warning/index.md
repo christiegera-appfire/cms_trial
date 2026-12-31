@@ -4,8 +4,7 @@
 
 You see the **Field is set to raise an error for unmapped values** warning message when creating a new Jira issue in Salesforce. Despite the warning, you can still create the Jira issue, but you won’t be able to synchronize it between Jira and Salesforce because the provided values are not mapped.
 
-Image — asset pipeline pending  
-Warning dialog showing 'Field is set to raise an error for unmapped values' message in Jira issue creation.
+![Warning dialog showing 'Field is set to raise an error for unmapped values' message in Jira issue creation.](/cms_trial/assets/56cc2141-c141-4787-9e1a-941eae5d53a4.png)
 
 ## Cause
 

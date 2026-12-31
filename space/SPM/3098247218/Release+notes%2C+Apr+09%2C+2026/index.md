@@ -14,8 +14,7 @@ Our team is thrilled to announce the latest release of BigPicture Enterprise Clo
 
 To differentiate the OKR module from the Objectives module, the module name has been changed. The box-specific items created within the module have been renamed to ‘goals’.
 
-Image — asset pipeline pending  
-image-20260407-040015.png
+![image-20260407-040015.png](/cms_trial/assets/9595ab42-8993-441e-8632-04f7dc7505b5.png)
 
 [Unmapped macro: 77d58a55-29d9-4a5b-ae34-e0dcd3a651b5/fd0291d6-3ad7-4323-8f13-318aa97391c8/static/button-handy — no content to fall back on]
 
@@ -25,13 +24,11 @@ image-20260407-040015.png
 
 Navigation between module screens has been moved to the dropdown at the top left.
 
-Image — asset pipeline pending  
-image-20260331-081042.png
+![image-20260331-081042.png](/cms_trial/assets/124958a2-2cf2-4355-bd18-23a9e5a0b4ba.png)
 
 Settings have tabs alowing you to easily switch between them.
 
-Image — asset pipeline pending  
-image-20260331-081215.png
+![image-20260331-081215.png](/cms_trial/assets/fed60701-7010-47ea-8e28-5f535fa64554.png)
 
 ---
 
@@ -45,13 +42,11 @@ If a resource has multiple skills assigned, the app doesn’t assume equal distr
 
 For example, if a developer has both frontend and backend skills assigned, 100% of his time counts as potential backend and frontend capacity.
 
-Image — asset pipeline pending  
-image-20260407-035706.png
+![image-20260407-035706.png](/cms_trial/assets/9d5dd669-ced1-42b2-ad6c-8849988cb36d.png)
 
 If they have remaining capacity left, all of it counts as potential frontend and backend developer capacity. The app doesn’t assume the time will be equally divided across skills.
 
-Image — asset pipeline pending  
-image-20260407-035833.png
+![image-20260407-035833.png](/cms_trial/assets/deb21646-12e5-4e00-8f29-ff0ad114ac67.png)
 
 ## Task status change
 
@@ -67,8 +62,7 @@ The new project health (RAG) report gives you a clear, visual overview of projec
 
 The color-status thresholds for each indicator can be customized by a Jira Admin.
 
-Image — asset pipeline pending  
-image-20260309-130533.png
+![image-20260309-130533.png](/cms_trial/assets/82b564b8-7d80-4513-82c1-cdd760bd3618.png)
 
 ## New navigation
 
@@ -79,8 +73,7 @@ When enabled, the favorites filter shows only starred boxes:
 - with their parents as greyed out rows
 - the child boxes which are not starred are hidden
 
-Image — asset pipeline pending  
-image-20260331-081745.png
+![image-20260331-081745.png](/cms_trial/assets/4597cf9a-6dd3-4edb-98e1-56cce61256d1.png)
 
 ---
 

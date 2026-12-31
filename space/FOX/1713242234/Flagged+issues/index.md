@@ -2,8 +2,7 @@
 
 Foxly supports flagged issues created in Jira’s backlog experience.
 
-Image — asset pipeline pending  
-Foxly window showing flagged issues
+![Foxly window showing flagged issues](/cms_trial/assets/674faf27-1a8d-469b-b33a-e98e68c963c1.png)
 
 ### To flag an issue
 

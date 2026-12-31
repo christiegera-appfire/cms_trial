@@ -25,5 +25,4 @@ For more information about these new settings have a look at the [Configuring vi
 
 Example of configuration for a column based on a numeric field named Story Points:
 
-Image — asset pipeline pending  
-Rich Filters for Jira Dashboards column configuration dialog with options for a Story Points numeric field.
+![Rich Filters for Jira Dashboards column configuration dialog with options for a Story Points numeric field.](/cms_trial/assets/695d48e0-6376-4f4f-acf9-90df3c8d5238.png)

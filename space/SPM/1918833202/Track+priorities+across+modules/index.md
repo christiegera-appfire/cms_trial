@@ -19,8 +19,7 @@ Recommended use of the Priority score column in the Gantt module:
 
 You can track prioritized boxes by adding the **Priority score** column to the Overview module.
 
-Image — asset pipeline pending  
-image-20250710-083841.png
+![image-20250710-083841.png](/cms_trial/assets/42c343ba-d9a1-4ab5-b13f-413574780bc2.png)
 
 ## Predefined Priorities column view
 
@@ -30,19 +29,16 @@ To enable the predefined **Priorities** column view in the Gantt module:
 2. Expand the column view dropdown menu.
 3. Select **Priorities**.
 
-   Image — asset pipeline pending  
-   Screenshot of switching to the Priorities view in the Gantt module.
+   ![Screenshot of switching to the Priorities view in the Gantt module.](/cms_trial/assets/26233749-0395-40ec-b3c2-37f61e69f6af.png)
 4. Once applied, you can track priorities using the Gantt module.
 
-   Image — asset pipeline pending  
-   Screenshot of the Priorities column view enabled in the Gantt module.
+   ![Screenshot of the Priorities column view enabled in the Gantt module.](/cms_trial/assets/43f8bfee-96bd-43a2-a32d-a242b4be9ab6.png)
 
 ## Priority score column
 
 You can add the **Priority score** field to a column view in the Overview, Gantt, Scope, Board Backlog, and Risks modules.
 
-Image — asset pipeline pending  
-Screenshot of adding the Priority score to the column view in the Gantt module.
+![Screenshot of adding the Priority score to the column view in the Gantt module.](/cms_trial/assets/367cffe3-5608-4650-a376-c4690b50b1f5.png)
 
 ### Inline edit Priority score details
 
@@ -51,12 +47,10 @@ To inline edit Priority score details:
 1. Click the **Priority score value**.
 2. Inline edit values in a new window.
 
-   Image — asset pipeline pending  
-   Screenshot of inline editing a priority values in the Gantt module.
+   ![Screenshot of inline editing a priority values in the Gantt module.](/cms_trial/assets/23ac8ea5-243e-4266-b26e-9b1d6a9faac9.png)
 3. Click the **Go to priorities** button to move to the **Priorities** **module**.
 
-   Image — asset pipeline pending  
-   Screenshot of the Go to priorities button when editing priority values in the Gantt module.
+   ![Screenshot of the Go to priorities button when editing priority values in the Gantt module.](/cms_trial/assets/9758412c-8867-4be9-b895-ebc51f3a0ad1.png)
 
 ### Customize the Priority score column in Gantt and Scope
 
@@ -68,15 +62,13 @@ When you add the **Priority score** column in the Gantt and Scope modules, you c
 - Resize all columns to fit
 - Remove column
 
-Image — asset pipeline pending  
-Screenshot of customizing the Priority score column in the Gantt module
+![Screenshot of customizing the Priority score column in the Gantt module](/cms_trial/assets/61712ca5-9276-4470-b301-b05ea98029fb.png)
 
 #### Sort by the Priority score column
 
 Sort tasks and initiatives by the Priority score column to see the most important tasks at the top of the Gantt structure.
 
-Image — asset pipeline pending  
-Screenshot of sorting tasks and initiatives by the Priority score column in the Gantt module.
+![Screenshot of sorting tasks and initiatives by the Priority score column in the Gantt module.](/cms_trial/assets/6077c46d-1966-4ec9-a3c0-5d3a02ea5ad6.png)
 
 ### Jira Priority column
 

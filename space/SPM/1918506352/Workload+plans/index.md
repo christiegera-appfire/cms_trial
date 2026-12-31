@@ -8,8 +8,7 @@ On the **Workload plans** page, you can see a list of available workload plans.�
 - Code
 - Description
 
-Image — asset pipeline pending  
-image-20240703-072010.png
+![image-20240703-072010.png](/cms_trial/assets/b70f7d0b-b14d-4732-a756-fca9e13a7cc6.png)
 
 ## Security and access
 
@@ -21,8 +20,7 @@ The default workload plan can't be removed.
 
 When a task is added to the scope of a box or when the currently assigned plan is deleted, the task assignee is automatically assigned to the default workload plan.
 
-Image — asset pipeline pending  
-image2022-1-26\_15-47-53.png
+![image2022-1-26_15-47-53.png](/cms_trial/assets/95254f90-f656-4197-95a9-e9a53884c152.png)
 
 ### Work items without assignees
 

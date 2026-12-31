@@ -18,8 +18,7 @@ Map a custom expense to an existing Jira number-type custom field, to pull cost 
 
 For example, work items could have the custom fields "Hardware spendings”, and "Software spendings". Adjust the settings of the Financials to differentiate these cost types from the already existing personnel costs in the module's charts.
 
-Image — asset pipeline pending  
-image-20260601-123504.png
+![image-20260601-123504.png](/cms_trial/assets/8922b75f-5db0-460a-a041-338989d7ceef.png)
 
 ## Public API
 
@@ -28,8 +27,7 @@ image-20260601-123504.png
 Update OKRs automatically using API. Adjust the visibility of the automated updates using the   
 ”Show automated updates” toggle switch.
 
-Image — asset pipeline pending  
-image-20260601-085710.png
+![image-20260601-085710.png](/cms_trial/assets/f39c47db-e111-4fc3-950a-5f2f96f13886.png)
 
 **Note**: Historical API records cannot be hidden. Only the updates added after this release are affected.
 
@@ -39,8 +37,7 @@ Visit the developer portal to view API documentation for [objectives](https://de
 
 You can now create a task structure based on teams assigned to tasks. It is always the last structure builder (lowest level), to avoid conflicts.
 
-Image — asset pipeline pending  
-image-20260601-115613.png
+![image-20260601-115613.png](/cms_trial/assets/db564085-e2a8-404d-bb50-2e3c6f44685c.png)
 
 ---
 
@@ -52,8 +49,7 @@ image-20260601-115613.png
 
 Now you have the ability to view Financials settings on both Portfolio and timebox levels. Information is read-only - settings have to be adjusted directly in an initiative.
 
-Image — asset pipeline pending  
-image-20260601-120458.png
+![image-20260601-120458.png](/cms_trial/assets/d56a9d63-f5b0-4fcb-ab27-372eaf879990.png)
 
 ## Public API
 
@@ -73,13 +69,11 @@ Endpoint <https://developer.bigpicture.one/reference/getresourcetaskassignment-1
 
 - Hinde invalid API tokens
 
-Image — asset pipeline pending  
-image-20260601-130557.png
+![image-20260601-130557.png](/cms_trial/assets/32d34ff6-7e1c-4477-afce-f924432340fe.png)
 
 - New shortcut for Gantt and Scope modules (Shift + S) opens the scope definition modal.
 
-Image — asset pipeline pending  
-image-20260601-130914.png
+![image-20260601-130914.png](/cms_trial/assets/06d9b9fb-5536-4b7c-92b7-64eba0212c5d.png)
 
 ---
 

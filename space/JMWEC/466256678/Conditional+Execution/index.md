@@ -1,7 +1,6 @@
 # Conditional Execution
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud conditional execution configuration panel with rule settings
+![JMWE for Jira Cloud conditional execution configuration panel with rule settings](/cms_trial/assets/3da6856e-2564-4a91-9a76-3d5e3d413bc4.png)
 
 Most post-functions include an option for **Conditional execution**. Aside from the transition in which you include a post-function, this enables you greater control over the specific circumstances for when a post-function will (or will not) trigger. To configure Conditional Execution, you use the **Condition** field (Figure 1, right) with Nunjucks templates; create a Nunjucks template that evaluates to `true` (or a truthy value) and the post-function will be executed (or skipped, if you choose the Reverse option).
 

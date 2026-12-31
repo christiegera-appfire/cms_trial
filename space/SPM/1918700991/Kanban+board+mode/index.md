@@ -16,8 +16,7 @@ Unlike in other view modes, in the Kanban mode, only sub-boxes directly under th
 
 The name of the parent box is always shown in the [box switcher](/cms_trial/space/SPM/1918667414/Navigate+between+boxes+(box+switcher)/), regardless of the view mode or module.
 
-Image — asset pipeline pending  
-Overview module, kanban board mode.
+![Overview module, kanban board mode.](/cms_trial/assets/d53fd381-afd5-4a96-9725-80893062afd9.png)
 
 ## Actions in the Kanban board mode
 
@@ -32,8 +31,7 @@ Jira/App/Box Admins can manage the [lifecycle of the boxes](/cms_trial/space/SPM
 
 In addition, you can change the [box status](https://appfire.atlassian.net/wiki/spaces/DLPDRAFT/pages/297763919) by moving the card (box) from one board (status) to another.
 
-Image — asset pipeline pending  
-Overview module, kanban mode with the context menu prompted.
+![Overview module, kanban mode with the context menu prompted.](/cms_trial/assets/efa216f7-27bf-46ce-9451-d49db963f8e5.png)
 
 ### Manage boxes (context menu)
 
@@ -64,22 +62,19 @@ In the example below, a portfolio box holds multiple projects that have their ow
 
 For that reason, in this example, if you search boxes by *Iteration,* the filters will not return any results.
 
-Image — asset pipeline pending  
-Portfolio box in the Overview module, Kanban board mode.
+![Portfolio box in the Overview module, Kanban board mode.](/cms_trial/assets/84cd3b9b-a437-4d39-8199-ba809c7fd049.png)
 
 ### Copy child box ID
 
 Mouse over the box and copy its ID. You can later use it with your JQL queries or configure the box synchronization.
 
-Image — asset pipeline pending  
-Copy box id in the kanban board mode in the overview module.
+![Copy box id in the kanban board mode in the overview module.](/cms_trial/assets/101fd0b1-01bd-4699-9bdb-a7087d5d15ef.png)
 
 ### Track time-based box progress
 
 You can see a progress bar at the bottom of a box card. Mouse over it to see the progress % that is based on the box duration and is displayed regardless of the box status.
 
-Image — asset pipeline pending  
-Box progress bar in the Kanban board mode in the overview module.
+![Box progress bar in the Kanban board mode in the overview module.](/cms_trial/assets/0faada07-7c48-42db-bb9d-26edc6586f29.png)
 
 The progress is calculated according to the following formula:
 
@@ -108,8 +103,7 @@ Unlike in other view modes, in the Kanban mode, only sub-boxes directly under th
 
 The name of the parent box is always shown in the [box switcher](/cms_trial/space/SPM/1918667414/Navigate+between+boxes+(box+switcher)/), regardless of the view mode or module.
 
-Image — asset pipeline pending  
-Screenshot of the Kanban mode in the Overview module.
+![Screenshot of the Kanban mode in the Overview module.](/cms_trial/assets/f0b036c3-dd6e-4b27-8377-898f580cda5b.png)
 
 ## Actions in the Kanban board mode
 
@@ -124,8 +118,7 @@ Jira/App/Box Admins can manage the [lifecycle of the boxes](/cms_trial/space/SPM
 
 In addition, you can change the [box status](https://appfire.atlassian.net/wiki/spaces/DLPDRAFT/pages/297763919) by moving the card (box) from one board (status) to another.
 
-Image — asset pipeline pending  
-Screenshot of right-clicking the box in the Kanban mode in the Overview module.
+![Screenshot of right-clicking the box in the Kanban mode in the Overview module.](/cms_trial/assets/1cec6ac6-b9b3-4916-8022-5cab1abc31e5.png)
 
 ### Manage boxes (context menu)
 
@@ -156,15 +149,13 @@ In the Kanban board view mode, only the parent boxes that are sub-boxes to the s
 
 Mouse over the box and copy its ID. You can later use it with your JQL queries or configure the box synchronization.
 
-Image — asset pipeline pending  
-Copy box id in the kanban board mode in the overview module.
+![Copy box id in the kanban board mode in the overview module.](/cms_trial/assets/101fd0b1-01bd-4699-9bdb-a7087d5d15ef.png)
 
 ### Track time-based box progress
 
 You can see a progress bar at the bottom of a box card. Mouse over it to see the progress % that is based on the box duration and is displayed regardless of the box status.
 
-Image — asset pipeline pending  
-Box progress bar in the Kanban board mode in the overview module.
+![Box progress bar in the Kanban board mode in the overview module.](/cms_trial/assets/0faada07-7c48-42db-bb9d-26edc6586f29.png)
 
 The progress is calculated according to the following formula:
 

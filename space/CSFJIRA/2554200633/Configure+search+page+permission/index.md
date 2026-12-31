@@ -16,8 +16,7 @@ Make sure that:
 3. Under *Connector for Salesforce*, select **Settings**.
 4. In the **Search Page Permission** section, select the Jira groups you want to grant access to.
 
-   Image — asset pipeline pending  
-   Search Page Permission section
+   ![Search Page Permission section](/cms_trial/assets/1e5a6151-b3e5-40a7-b9bc-e98c8441fcc7.png)
 5. Click **Apply Changes**.
 
 Users in the selected groups can now search for Salesforce records from within Jira.

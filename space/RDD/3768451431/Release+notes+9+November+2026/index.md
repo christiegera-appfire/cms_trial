@@ -12,8 +12,7 @@ This page outlines the updates included in the latest release of the Dashboard H
 
 Insights is your guide to Dashboard Hub. It explains your data, suggests improvements, and answers your questions, right on your dashboard.
 
-Image — asset pipeline pending  
-Example of dashboard insights in Dashboard Hub
+![Example of dashboard insights in Dashboard Hub](/cms_trial/assets/c18f928e-64e4-4065-ad2d-b0ba3d723c97.png)
 
 - Spot trends, changes, and anything unusual, so you can act on problems early.
 - Get tips to improve your data visualizations.

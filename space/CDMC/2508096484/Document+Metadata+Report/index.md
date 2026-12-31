@@ -31,11 +31,9 @@ To add the Document Metadata Report macro:
 
 1. On a draft page, type `/document metadata report`**.** 
 
-   Image — asset pipeline pending  
-   The Document mMetadata Report macro.
+   ![The Document mMetadata Report macro.](/cms_trial/assets/55b5abc4-4807-497e-a9c1-6ea0fb11ad0f.png)
 2. Click the **Document Metadata Report** macro to edit and enter the required values.
 
-Image — asset pipeline pending  
-The Insert Document Metadata Report window.
+![The Insert Document Metadata Report window.](/cms_trial/assets/5679bde9-d903-4006-b155-a9a764560fb5.png)
 
 1. Click **Insert** to insert the macro in your page.

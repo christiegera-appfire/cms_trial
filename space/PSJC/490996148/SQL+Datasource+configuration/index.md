@@ -20,8 +20,7 @@ To access the Datasources configuration:
 1. Click **Settings** > **Marketplace Apps**.
 2. Go to **Power Scripts** > **Configurations** > **Integrations** > **Datasources**.
 
-   Image — asset pipeline pending  
-   Power Scripts for Jira Cloud comment synchronization configuration
+   ![Power Scripts for Jira Cloud comment synchronization configuration](/cms_trial/assets/908df257-355c-44d4-9a95-3d27cc92fe37.png)
 3. Click **Add Datasource**.
 
 ---

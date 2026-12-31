@@ -14,5 +14,4 @@ You can download a JSON file containing the list of services and their IP addres
 
 Download the JMWE IP address file here:
 
-Image — asset pipeline pending  
-contentId-465241826
+![contentId-465241826](/cms_trial/assets/c900cc62-739f-4f2e-9890-4838dc755678.json)

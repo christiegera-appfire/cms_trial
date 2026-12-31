@@ -7,5 +7,4 @@ Define rules to filter which dashboard is shown to either all users or a specifi
 
 Learn more about [Filter Rules](/cms_trial/space/RDD/146309478/Filter+Rules%3A+Display+Dashboards+by+Redirecting+Users+and%2For+Groups/).
 
-Image — asset pipeline pending  
-Dashboard Hub filter rules configuration showing user and group redirect settings
+![Dashboard Hub filter rules configuration showing user and group redirect settings](/cms_trial/assets/4e980968-819a-4469-b091-a12b122c4407.png)

@@ -20,8 +20,7 @@ In the Priorities module, you can prioritize these key elements:
 
 You can easily switch between the tabs to manage the priorities of different items.
 
-Image — asset pipeline pending  
-image-20250707-091126.png
+![image-20250707-091126.png](/cms_trial/assets/c21a9ea5-ea34-4bee-b01b-f9af075d3a82.png)
 
 [Unmapped macro: button-handy — no content to fall back on]
 
@@ -37,8 +36,7 @@ rolling out
 
 You can turn your existing boxes into a reusable schedule.
 
-Image — asset pipeline pending  
-convert-timeboxes-button.png
+![convert-timeboxes-button.png](/cms_trial/assets/a8dfb29b-c3ac-4f79-b48a-46021bb512f4.png)
 
 [Unmapped macro: button-handy — no content to fall back on]
 
@@ -48,8 +46,7 @@ rolling out
 
 A user without admin permissions can click **Preview details of the timebox schedules** to open a modal with the list of existing timebox schedules. Click the name of a schedule to see more details.
 
-Image — asset pipeline pending  
-image-20250714-123935.png
+![image-20250714-123935.png](/cms_trial/assets/20762c38-acf8-4fb7-8be1-746cd0e395d4.png)
 
 **Limitations of the preview:**
 
@@ -63,8 +60,7 @@ A local team with a unique code (no global team with the same code) can be conve
 
 rolling out
 
-Image — asset pipeline pending  
-image-20250714-130643.png
+![image-20250714-130643.png](/cms_trial/assets/f7e5bfe7-7cd1-454d-a7e3-f81982c9913b.png)
 
 ### Manage timebox schedules from BigPicture modules
 
@@ -72,11 +68,7 @@ rolling out
 
 The timebox schedule can be accessed and managed from the Overview module, Board module, and Objectives module.
 
-Image — asset pipeline pending  
-Timebox schedule modal.mp4
-
-Image — asset pipeline pending  
-image-20250714-132821.png
+![Timebox schedule modal.mp4](/cms_trial/assets/6e6e3a8d-7335-45e3-bde2-b7061dd0e263.mp4)![image-20250714-132821.png](/cms_trial/assets/9d9fa5f1-c306-467c-9312-f98a8e8a297f.png)
 
 **Note**: Admin permissions required.
 
@@ -100,8 +92,7 @@ We’re excited to roll out the brand-new OKR Overview experience! This update b
 
 Plus, the OKR details page now has an improved view of higher-level objectives, making parent-child relationships more visible at a glance.
 
-Image — asset pipeline pending  
-OKR column layout with options.
+![OKR column layout with options.](/cms_trial/assets/a575519d-1803-42ac-a403-a5df31039b0d.png)
 
 | **New experience (view)** |
 | --- |
@@ -116,8 +107,7 @@ OKR column layout with options.
 
 ### Data residency can be changed to Canada.
 
-Image — asset pipeline pending  
-image-20250714-120623.png
+![image-20250714-120623.png](/cms_trial/assets/ba65edae-5eeb-4a93-9082-e7d1fbdda319.png)
 
 ---
 

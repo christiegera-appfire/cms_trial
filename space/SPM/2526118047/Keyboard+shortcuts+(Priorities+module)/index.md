@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/c9818c02-8d23-4d1d-9836-7895f2c4bc20.png)
 
 ## Priorities module shortcuts
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Priorities module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of shortcuts in the Priorities module.
+![A list of shortcuts in the Priorities module.](/cms_trial/assets/a0c2bbd3-e0dc-4d44-a432-173ad64e0272.png)
 
 ### Others
 

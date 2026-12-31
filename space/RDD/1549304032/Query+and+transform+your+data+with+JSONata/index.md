@@ -48,11 +48,9 @@ Therefore, we can display the entire JSON response from the REST API in our repo
 
 Download the JSON descriptor here:
 
-Image — asset pipeline pending  
-contentId-1549304032
+![contentId-1549304032](/cms_trial/assets/4d422c84-1084-478b-8429-6cb5b7da221b.json5)
 
-Image — asset pipeline pending  
-Dashboard Hub Query and transform your data with JSONata report preview
+![Dashboard Hub Query and transform your data with JSONata report preview](/cms_trial/assets/a6bf6e39-047a-46d2-be5e-e6e0f5cbd274.png)
 
 1. Determine the new data you want to calculate, such as the decade of birth, based on the date of birth.
 2. Use JSONata functions to perform the necessary calculations. The `map` function is commonly used to iterate over each record in the `results` array.
@@ -83,8 +81,7 @@ Note that the API returns random users, so the results will change in each itera
 }
 ```
 
-Image — asset pipeline pending  
-Dashboard Hub JSONata transformed custom report preview
+![Dashboard Hub JSONata transformed custom report preview](/cms_trial/assets/a49a78d9-0eab-438c-8e09-8109145580e8.png)
 
 ### Add a chart
 
@@ -184,8 +181,7 @@ Full descriptor that displays a bar chart counting the number of males and femal
 }
 ```
 
-Image — asset pipeline pending  
-Dashboard Hub Query and transform your data with JSONata chart preview
+![Dashboard Hub Query and transform your data with JSONata chart preview](/cms_trial/assets/e79964e5-3ceb-4cb0-b2f2-a88391ffff77.png)
 
 ---
 
@@ -193,8 +189,7 @@ Dashboard Hub Query and transform your data with JSONata chart preview
 
 1. Turn on **Debug mode** to view additional buttons for inspecting the report context.
 
-   Image — asset pipeline pending  
-   Dashboard Hub JSONata query result table
+   ![Dashboard Hub JSONata query result table](/cms_trial/assets/8aeb6c92-e144-46bb-9b07-0805d68a9a8e.png)
 2. Right-click in the *Report Description Editor* and select **Inspect** to access the console.
 3. Explore the JSON context at various levels:
 
@@ -212,8 +207,7 @@ Dashboard Hub Query and transform your data with JSONata chart preview
 - **Utilize functions:** JSONata provides a wide range of built-in functions for advanced data manipulation.
 - **Reuse and optimize:** Store reusable queries in variables to simplify and optimize transformations.
 
-  Image — asset pipeline pending  
-  Diagram illustrating the process described on this page.
+  ![Diagram illustrating the process described on this page.](/cms_trial/assets/d9771dc7-a963-4f1d-9dcb-ca744208494c.png)
 
 ---
 

@@ -26,8 +26,7 @@ This article provides the code snippet to copy attachment(s) that have a specifi
 
 With this, the attachment(s) that contain the word `test` (modify it) in the filename are copied from the current issue to the configured target issue(s)
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud attachment copying configuration with filename filtering options
+![JMWE for Jira Cloud attachment copying configuration with filename filtering options](/cms_trial/assets/aaaaddbb-7898-4578-99b8-2a55c9ce452a.png)
 
 If this post-function is added on the create transition, select the checkbox *“Delay the execution of this post-function”* under *“Delayed execution”* and select a delay of 3 seconds.
 

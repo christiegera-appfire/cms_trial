@@ -21,8 +21,7 @@ For more information, refer to the [Settings documentation](/cms_trial/space/PP/
 2. Find Planning Poker in the apps list, and click **Configure**.
 3. Select the deck type and the estimation field you want to save the estimates to. For more details, refer to this [documentation](/cms_trial/space/PP/9568359/Game+configuration+(Cloud)/).
 
-   Image — asset pipeline pending  
-   Screenshot 2024-07-29 at 14.58.01.png
+   ![Screenshot 2024-07-29 at 14.58.01.png](/cms_trial/assets/16011858-e2a3-479e-a8f6-74b474a71071.png)
 4. Click **Save**.
 
 Then, you can continue creating the game itself. Here is how:
@@ -32,8 +31,7 @@ Then, you can continue creating the game itself. Here is how:
 3. To get the estimation process started, open the first issue.
 4. Click the **Planning Poker** tab on the right side of the screen.
 
-   Image — asset pipeline pending  
-   image-20240729-112000.png
+   ![image-20240729-112000.png](/cms_trial/assets/cadf701f-91d4-40ae-ad8d-6b76d489b5ae.png)
 
 This will reveal the card deck and start the initial voting phase.
 
@@ -42,8 +40,7 @@ This will reveal the card deck and start the initial voting phase.
 1. In the Planning Poker tab, participants vote using a deck of cards to estimate the issue.
 2. To view results, refresh the page and click **Reveal**.
 
-   Image — asset pipeline pending  
-   5fb8ab42-2ad3-4df7-9b7a-c37f6438f88c.png
+   ![5fb8ab42-2ad3-4df7-9b7a-c37f6438f88c.png](/cms_trial/assets/f43152df-d0f7-4147-a695-7448a549cb13.png)
 
 ### Summary phase
 
@@ -51,8 +48,7 @@ The summary of all estimates from all users will be grouped by the Story Points 
 
 1. Reach a consensus and click the suggested card to assign the estimation value.
 
-   Image — asset pipeline pending  
-   03bfee05-3ded-41f2-bbe3-5816e6e9941e.png
+   ![03bfee05-3ded-41f2-bbe3-5816e6e9941e.png](/cms_trial/assets/5ca0a04a-fd6d-4140-8f09-f43d18e9298f.png)
 2. Pick the final estimate, or set the final estimate and click **Save estimate**.
 3. To start fresh, you can use the **Reset** button, which clears previous estimates and restarts the estimation.
 

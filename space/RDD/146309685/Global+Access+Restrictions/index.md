@@ -6,8 +6,7 @@ This page explains how to configure global access restrictions for Dashboard Hub
 
 To configure the Global Access Restrictions, go to **App settings** > **Global Access Restrictions**.
 
-Image — asset pipeline pending  
-Dashboard Hub Global Settings
+![Dashboard Hub Global Settings](/cms_trial/assets/08a45f74-4c86-4a47-aa51-4f366629883c.png)
 
 ### Restrict Global Access
 

@@ -4,8 +4,7 @@
 
 I am receiving a message saying "Error calling DevOps API. Provided application token signature is not present or is invalid". What does this mean?
 
-Image — asset pipeline pending  
-Error\_Call\_DevOps.png
+![Error_Call_DevOps.png](/cms_trial/assets/92f8d0a4-c520-4ca5-8e6b-e0facbe84f04.png)
 
 ### Answer
 

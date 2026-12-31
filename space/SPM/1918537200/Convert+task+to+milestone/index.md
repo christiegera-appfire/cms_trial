@@ -15,16 +15,14 @@ After the conversion, the task’s end date becomes the milestone’s date.
 1. **Right-click** on a task or taskbar you want to convert (anywhere but the issue Key link) to prompt the context menu.
 2. From the menu, select **Convert to milestone**.
 
-Image — asset pipeline pending  
-Context menu that you can use to convert a task to a milestone.
+![Context menu that you can use to convert a task to a milestone.](/cms_trial/assets/7a2588c6-d28a-43ae-9621-c0bf86e8f709.png)
 
 ## Editor slider
 
 1. Select a task to highlight it and prompt the editor slider.
 2. From the [editor slider](/cms_trial/space/SPM/1918635307/Editor+slider/), select **More actions** (**…**) > **Convert to milestone**.
 
-Image — asset pipeline pending  
-A menu for converting a task to a milestone.
+![A menu for converting a task to a milestone.](/cms_trial/assets/53cbbd5f-459e-45e7-a967-cf9672663275.png)
 
 ## Inline edit
 
@@ -33,8 +31,7 @@ A menu for converting a task to a milestone.
 3. Add the column.
 4. To [edit the field inline](/cms_trial/space/SPM/1918637324/Inline+edit/), click the milestone field and select a milestone from the dropdown.
 
-Image — asset pipeline pending  
-Milestone column being inline edited.
+![Milestone column being inline edited.](/cms_trial/assets/dd8917f6-970c-4f88-a519-aa44e44e0143.png)
 
 ## Convert task to milestone (new navigation)
 
@@ -51,16 +48,14 @@ After the conversion, the task’s end date becomes the milestone’s date.
 1. **Right-click** on a task or taskbar you want to convert (anywhere but the work item Key link) to prompt the context menu.
 2. From the menu, select **Convert to milestone**.
 
-Image — asset pipeline pending  
-Context menu that you can use to convert a task to a milestone.
+![Context menu that you can use to convert a task to a milestone.](/cms_trial/assets/7a2588c6-d28a-43ae-9621-c0bf86e8f709.png)
 
 ## Editor slider
 
 1. Select a task to highlight it and prompt the editor slider.
 2. From the [editor slider](/cms_trial/space/SPM/1918635307/Editor+slider/), select **More actions** (**…**) > **Convert to milestone**.
 
-Image — asset pipeline pending  
-Screenshot of the Convert to milestone option in the Gantt module.
+![Screenshot of the Convert to milestone option in the Gantt module.](/cms_trial/assets/763e916c-0fa9-4024-bb88-9f76a53db753.png)
 
 ## Inline edit
 
@@ -69,5 +64,4 @@ Screenshot of the Convert to milestone option in the Gantt module.
 3. Add the column.
 4. To [edit the field inline](/cms_trial/space/SPM/1918637324/Inline+edit/), click the milestone field and select a milestone from the dropdown.
 
-Image — asset pipeline pending  
-Milestone column being inline edited.
+![Milestone column being inline edited.](/cms_trial/assets/dd8917f6-970c-4f88-a519-aa44e44e0143.png)

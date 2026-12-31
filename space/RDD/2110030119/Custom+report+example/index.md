@@ -12,8 +12,7 @@ The following training video uses the code snippets below to introduce many of D
 
 Use the following code snippets to follow along with the training video. For the best results, exit the code editor after every example and discard any existing drafts.
 
-Image — asset pipeline pending  
-Discard drafts in between examples.
+![Discard drafts in between examples.](/cms_trial/assets/c5985e77-0d70-4e4d-bf58-247520140d5e.png)
 
 ### Add text to the report
 

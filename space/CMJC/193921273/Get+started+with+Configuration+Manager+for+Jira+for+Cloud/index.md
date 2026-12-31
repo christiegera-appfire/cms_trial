@@ -6,8 +6,7 @@ This space brings together the resources you need to get started with Configurat
 
 Start with the interactive demo below to see how to get up and running with CMJ Cloud in three simple steps.
 
-Image — asset pipeline pending  
-contentId-193921273
+![contentId-193921273](/cms_trial/assets/d41d8e8a-73a0-42c3-82fb-786d8131e1af.png)
 
 <https://demo.arcade.software/OgaZBgrDTsJ7C9pAnQvn?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true>
 

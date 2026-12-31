@@ -1,7 +1,6 @@
 # Jira use cases (Dashboard Hub Pro)
 
-Image — asset pipeline pending  
-Dashboard-Hub-Pro-long-logo (1).png
+![Dashboard-Hub-Pro-long-logo (1).png](/cms_trial/assets/14a41a57-629b-4e86-8858-f334895b2d8a.png)
 
 These pages outline the additional use cases that apply to **Dashboard Hub Pro** users.
 

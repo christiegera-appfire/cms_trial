@@ -26,8 +26,7 @@ This article explains how to link the parent of the current sub-task to the new 
 
 Now, when the transition is executed on the sub-task, a new issue is created with your configured details and then linked to the current subtask's parent.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud create issues post function with parent subtask linking
+![JMWE for Jira Cloud create issues post function with parent subtask linking](/cms_trial/assets/51ca7110-c97c-4527-8b21-bba34aa2a079.png)
 
 ## \uD83D\uDCCB Related articles
 

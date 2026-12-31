@@ -47,8 +47,7 @@ Available actions:
 
 Use the *Business Hours* tab to define the days and hours during which SLAs count working time.
 
-Image — asset pipeline pending  
-Calendar configuration screen with Business hours tab, working days grid, working hours dropdown, and Break time option.
+![Calendar configuration screen with Business hours tab, working days grid, working hours dropdown, and Break time option.](/cms_trial/assets/52f753df-e712-4d79-b60a-e70f6bf00a33.png)
 
 **Set working days**
 
@@ -83,8 +82,7 @@ You can configure holidays as whole-day or partial-day events and set them to re
 2. Enter a name for the holiday.
 3. Select the holiday date or date range.
 
-   Image — asset pipeline pending  
-   Add holiday dialog with date picker, custom hours option, and time range fields for defining holiday duration.
+   ![Add holiday dialog with date picker, custom hours option, and time range fields for defining holiday duration.](/cms_trial/assets/e556870e-cd31-41ef-980a-767b869ac930.png)
 4. Choose the holiday type:
 
    - **Whole day:** Excludes the entire day from working time.
@@ -97,8 +95,7 @@ You can configure holidays as whole-day or partial-day events and set them to re
 
 The holiday appears in the calendar's holiday list. You can review and manage existing holidays from this list. Shared holidays apply across calendars, so changes to shared holiday configurations can affect SLA calculations in multiple calendars.
 
-Image — asset pipeline pending  
-Holidays tab listing shared and recurring holidays with start date, end date, and action options.
+![Holidays tab listing shared and recurring holidays with start date, end date, and action options.](/cms_trial/assets/8de93c23-b404-4e97-8989-bfe342db4fd6.png)
 
 ### Exceptions
 
@@ -112,8 +109,7 @@ Exceptions can be one-time or recurring, and you can share them across calendars
 
 1. Open the **Exceptions** tab.
 
-   Image — asset pipeline pending  
-   Exceptions tab with fields to define exception name, date, working hours, break times, and sharing options.
+   ![Exceptions tab with fields to define exception name, date, working hours, break times, and sharing options.](/cms_trial/assets/67bc8a3e-89b9-4a85-a829-3e933a34f0ee.png)
 2. Enter an **Exception name**.
 3. Define the exception's working hours:
 
@@ -137,8 +133,7 @@ Additionally, you can use the **SLA calculation behavior on exceptions** setting
 
 When an SLA is calculated during an exception, an indicator appears in the SLA panel to show that the SLA is running under an exception.
 
-Image — asset pipeline pending  
-SLA panel showing active SLA, elapsed and remaining time, and indicator that SLA is running under an exception.
+![SLA panel showing active SLA, elapsed and remaining time, and indicator that SLA is running under an exception.](/cms_trial/assets/a73bf1fc-2a02-4de1-a9b9-9e3b7b4afbbe.png)
 
 This helps agents understand why an SLA is progressing outside normal business hours.
 
@@ -171,8 +166,7 @@ In this case, the exception hours are merged first, and then the break time is r
 
 Expand the **Advanced** section to customize how Time to SLA interprets the length of a business day.
 
-Image — asset pipeline pending  
-Advanced tab showing Length of Business Day setting with default and custom duration options.
+![Advanced tab showing Length of Business Day setting with default and custom duration options.](/cms_trial/assets/756dd81f-9bba-423b-a5f8-3317cf5d33a9.png)
 
 By default, Time to SLA calculates the length of a business day from your calendar and uses this information to format SLA durations, such as remaining time and overdue. However, if you want the dedicated work time to differ from your actual working hours, you can define a custom duration. The new duration will be equivalent to 1 day. Refer to [this page](/cms_trial/space/TTSC/35881031/FAQ%3A+Calendars/) for an example.
 

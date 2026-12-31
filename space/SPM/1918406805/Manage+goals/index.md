@@ -30,34 +30,29 @@ When you hover the mouse over an goal, six dots appear on the left of it. Click 
 - move an goal to a different swim lane
 - move an goal to a different column
 
-Image — asset pipeline pending  
-Objective page, move button highlighted
+![Objective page, move button highlighted](/cms_trial/assets/b6386326-91df-462d-9986-73177fee4fab.png)
 
 ## Right-click dialog menu
 
 Right-click on an existing goal to see a list of available operations:
 
-Image — asset pipeline pending  
-Context menu when clicking on an objective
+![Context menu when clicking on an objective](/cms_trial/assets/5ccb1e7b-4c31-411b-b085-245f67af39e6.png)
 
 ## Adding goals
 
 To add an goal, click the + in one of the TImeboxes:
 
-Image — asset pipeline pending  
-The plus icon for adding objectives
+![The plus icon for adding objectives](/cms_trial/assets/98254cff-82a0-45a7-bf6e-1ee5bb40f976.png)
 
 goal name can consist of up to 255 characters:
 
-Image — asset pipeline pending  
-Objective with a long name is highlighted
+![Objective with a long name is highlighted](/cms_trial/assets/728d9c9d-baf1-4117-98d0-915d911e9f50.png)
 
 ### Closed Boxes
 
 goals can't be added to closed Boxes.
 
-Image — asset pipeline pending  
-The plus icon for adding objective is greyed-out
+![The plus icon for adding objective is greyed-out](/cms_trial/assets/ce614b51-fc22-4ec5-9ad4-8e82c8ac6b19.png)
 
 ## Basic and Task-Based goals
 
@@ -74,8 +69,7 @@ To add a task-based goal:
 3. Click the **toggle switch** next to the goal name field
 4. Search for a task
 
-Image — asset pipeline pending  
-Searching for task drop-down list
+![Searching for task drop-down list](/cms_trial/assets/91cdccaa-ac67-41f7-a003-df9201f36534.png)
 
 ### Basic goals
 
@@ -83,11 +77,7 @@ Basic goals are added manually directly in the app. They don't correspond to any
 
 Just like with BigPicture tasks, such goals will be only visible via the app and not in the Host Platform (your Jira Instance)
 
-Image — asset pipeline pending  
-Objective, basic objective toggle switch
-
-Image — asset pipeline pending  
-Objective based on Jira issue is highlighted
+![Objective, basic objective toggle switch](/cms_trial/assets/5d12853e-a80b-4f26-bd06-4c834513ee2d.png)![Objective based on Jira issue is highlighted](/cms_trial/assets/c03da45b-b063-4b6a-a96c-2fe62c8197d3.png)
 
 #### Associated work
 
@@ -95,38 +85,31 @@ Associated work can be added to all goals (basic goals and task-based goals).
 
 Basic goals cannot be added as associated work - only tasks can be nested under goals.
 
-Image — asset pipeline pending  
-Add associated work window, drop-down list
+![Add associated work window, drop-down list](/cms_trial/assets/84ced26f-74cc-44c5-8548-1a43e25816e6.png)
 
 ### goal Owner
 
 You can associate resources with goals. User avatar will be shown next to an goal.
 
-Image — asset pipeline pending  
-Objective owner highlighted
+![Objective owner highlighted](/cms_trial/assets/b94d509d-7912-4870-bf56-504424d6b248.png)
 
 **Steps**
 
 1. Double left-click on a given goal. An editing box will open.
 
-   Image — asset pipeline pending  
-   Details window for objective
+   ![Details window for objective](/cms_trial/assets/9aed7363-3c67-4bc6-9f08-d5105c271a96.png)
 2. Click on 'Positions' to expand.
 
-   Image — asset pipeline pending  
-   Objective details window, Position option
+   ![Objective details window, Position option](/cms_trial/assets/d28456a8-0a62-4bac-92f1-7bde245d8381.png)
 3. Click the 'Select user' drop-down.
 
-   Image — asset pipeline pending  
-   Objective details, Owner selection
+   ![Objective details, Owner selection](/cms_trial/assets/d49a24a2-dce8-4c7b-8ad5-e2fc1baf3719.png)
 4. Use the search box to find a user. Click on the user to select them.
 
-   Image — asset pipeline pending  
-   Objective Details, starting typing name
+   ![Objective Details, starting typing name](/cms_trial/assets/f31ea5fe-ad71-4f9f-8e45-587bcf80535f.png)
 5. Hit 'Save' to confirm.
 
-   Image — asset pipeline pending  
-   Objective details, save button
+   ![Objective details, save button](/cms_trial/assets/2d50ff34-5fb8-49e2-9dd3-e365fd618480.png)
 
 ## Manage goals (new navigation)
 
@@ -156,29 +139,25 @@ When you hover the mouse over a goal, six dots appear on the left of it. Click t
 - Move a goal to a different swim lane
 - Move a goal to a different column
 
-Image — asset pipeline pending  
-Screenshot of moving goals in the Goals module.
+![Screenshot of moving goals in the Goals module.](/cms_trial/assets/b5d8f21b-5ed8-4c0d-9025-a8e85353b6ba.png)
 
 ## Right-click dialog menu
 
 Right-click on an existing goal to see a list of available operations.
 
-Image — asset pipeline pending  
-Screenshot of right-clicking the goal's dialog menu.
+![Screenshot of right-clicking the goal's dialog menu.](/cms_trial/assets/f9888920-2835-4677-9cca-7cdf811214b6.png)
 
 ## Add goals
 
 To add a goal, click the + in one of the timeboxes. A goal name can consist of up to 255 characters.
 
-Image — asset pipeline pending  
-Screenshot of the Add goals button.
+![Screenshot of the Add goals button.](/cms_trial/assets/deddea83-c711-4cae-828f-1d98d65db1ae.png)
 
 ### Closed boxes
 
 Goals can't be added to closed boxes.
 
-Image — asset pipeline pending  
-Screenshot of the closed box in the Goals module.
+![Screenshot of the closed box in the Goals module.](/cms_trial/assets/771fae6c-c2e5-47dd-91bc-2a9fa45beddc.png)
 
 ## Basic and task-based goals
 
@@ -195,8 +174,7 @@ To add a task-based goal:
 3. Click the **toggle switch** next to the goal name field.
 4. Search for a task.
 
-Image — asset pipeline pending  
-Screenshot of adding a task-based goals.
+![Screenshot of adding a task-based goals.](/cms_trial/assets/e1e84073-a522-4686-ac5c-0464275ed5a7.png)
 
 ### Basic goals
 
@@ -204,22 +182,19 @@ Basic goals are added manually directly in the app. They don't correspond to any
 
 Just like with BigPicture tasks, such goals will be only visible via the app and not in the host platform (your Jira instance).
 
-Image — asset pipeline pending  
-image-20260420-095132.png
+![image-20260420-095132.png](/cms_trial/assets/39009054-4a3d-45c8-8101-29b27482075f.png)
 
 #### Associated work
 
 Associated work can be added to all goals (basic goals and task-based goals). Basic goals cannot be added as associated work - only tasks can be nested under goals.
 
-Image — asset pipeline pending  
-Screenshot of associate work for a goal in the Goals module.
+![Screenshot of associate work for a goal in the Goals module.](/cms_trial/assets/890b3ca0-2fb8-4e8c-9df3-9dfc5fc62168.png)
 
 ### Goal owner
 
 You can associate resources with goals. User avatar will be shown next to a goal.
 
-Image — asset pipeline pending  
-Screenshot of the goal owner in the Goals module.
+![Screenshot of the goal owner in the Goals module.](/cms_trial/assets/4a6bc82c-44dd-49cd-a0a1-5710360a840a.png)
 
 **Steps**
 
@@ -229,5 +204,4 @@ Screenshot of the goal owner in the Goals module.
 4. Use the search box to find a user. Click on the user to select them.
 5. Click **Save** to confirm.
 
-Image — asset pipeline pending  
-Screenshot of assigning a goal owner in the Goals module.
+![Screenshot of assigning a goal owner in the Goals module.](/cms_trial/assets/b0fc9c3a-c225-4a15-83a9-90b2e35970e0.png)

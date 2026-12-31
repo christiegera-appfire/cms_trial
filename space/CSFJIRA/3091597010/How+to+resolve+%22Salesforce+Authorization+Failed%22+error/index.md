@@ -4,8 +4,7 @@
 
 A "Salesforce authorization failed" error is generated while trying to integrate Salesforce and Jira.
 
-Image — asset pipeline pending  
-Salesforce authorization failed error message in Connector integration.
+![Salesforce authorization failed error message in Connector integration.](/cms_trial/assets/42e74fe2-38a4-4ee4-9e01-afc6041d5fc9.png)
 
 ## Environment
 

@@ -10,8 +10,7 @@ By grouping related items together, you can easily manage complex portfolios and
 
 The diagram below shows an example of the Box hierarchy created using the default configuration.
 
-Image — asset pipeline pending  
-Screenshot showing the Box hierarchy in the BigPicture
+![Screenshot showing the Box hierarchy in the BigPicture](/cms_trial/assets/4d8841b7-09cc-4a18-8861-d7fa67631b04.png)
 
 ## Portfolio
 
@@ -30,20 +29,17 @@ To create an Agile project, follow the steps below:
 1. Click the icon **'+ Add new'**.
 2. Select the 'AGILE - Agile Project' from the drop-down.
 
-Image — asset pipeline pending  
-Screen showing how to set up Agile project with plus icon in the Overview module
+![Screen showing how to set up Agile project with plus icon in the Overview module](/cms_trial/assets/bad71b01-7497-4312-8688-b502b7e5ab01.png)
 
 1. Enter the Box name together with the Start and End date.
 
-Image — asset pipeline pending  
-Screenshot showing setting up the start and end date for Agile box type in BigPicture
+![Screenshot showing setting up the start and end date for Agile box type in BigPicture](/cms_trial/assets/6b996ac9-a5c0-4ba2-84ad-012e4f9df4bd.png)
 
 ### Adjust dates on [Timeline mode](/cms_trial/space/SPM/1918538282/Timeline+mode/)
 
 Switch to the Timeline mode to adjust the dates directly on the timeline.
 
-Image — asset pipeline pending  
-Screen showing how to change start and end date by drag and drop
+![Screen showing how to change start and end date by drag and drop](/cms_trial/assets/87136b04-5cca-404e-ac9a-017ccb5a2703.png)
 
 ## Box hierarchy (new navigation)
 
@@ -55,8 +51,7 @@ By grouping related items together, you can easily manage complex portfolios and
 
 The diagram below shows an example of the Box hierarchy created using the default configuration.
 
-Image — asset pipeline pending  
-Screenshot showing the Box hierarchy in the BigPicture
+![Screenshot showing the Box hierarchy in the BigPicture](/cms_trial/assets/4d8841b7-09cc-4a18-8861-d7fa67631b04.png)
 
 ## Portfolio
 
@@ -78,14 +73,12 @@ To create an Agile project box, follow the steps below:
 2. Click the **Create new** button.
 3. Select **AGILE - Agile Project** from the dropdown under **Type**.
 
-Image — asset pipeline pending  
-A modal for creating a new box i nthe Overview module. The box type dropdown lists various box types.
+![A modal for creating a new box i nthe Overview module. The box type dropdown lists various box types.](/cms_trial/assets/58238ba6-88c4-4208-b563-121099f9526e.png)
 
 1. Name your box.
 2. Enter start and end dates.
 
-Image — asset pipeline pending  
-Screenshot showing setting up the start and end date for Agile box type in BigPicture.
+![Screenshot showing setting up the start and end date for Agile box type in BigPicture.](/cms_trial/assets/d5251acb-4f94-43c4-b612-b6a47b00c841.png)
 
 1. Click **Create**.
 
@@ -93,5 +86,4 @@ Screenshot showing setting up the start and end date for Agile box type in BigPi
 
 In the Overview module (Main box), switch to the [Timeline mode](/cms_trial/space/SPM/1918538282/Timeline+mode/) to adjust the dates directly on the timeline.
 
-Image — asset pipeline pending  
-Overview module, Main box, timeline mode.
+![Overview module, Main box, timeline mode.](/cms_trial/assets/f31babf5-bde6-468f-bde7-3aff177260ba.png)

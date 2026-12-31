@@ -20,12 +20,10 @@ You need edit permissions to access the setup mode.
 2. Enable the **Column filtering** (▢).
 3. Once you enable the column filtering, the **Column filters** feature panel appears on the right side of the configuration screen.
 
-   Image — asset pipeline pending  
-   Advanced Table Viewer - Enable column filtering
+   ![Advanced Table Viewer - Enable column filtering](/cms_trial/assets/edf02908-8d5d-4ee7-9f52-2e2bdc5ca5a4.jpg)
 4. Turn on the **Column filters** toggle. You will see a list of column names, with filter options for each column. You can select the filter types for each column and **Save** the changes.
 
-   Image — asset pipeline pending  
-   Table Viewer showing the column filter options.
+   ![Table Viewer showing the column filter options.](/cms_trial/assets/353350dc-0360-4b94-99e6-b5b68fe3b87e.jpg)
 
 To disable column filtering, click the column filtering icon(▢).
 
@@ -33,8 +31,7 @@ To disable column filtering, click the column filtering icon(▢).
 
 - The column filters available are based on the column datatype and value.
 
-  Image — asset pipeline pending  
-  Filters with number
+  ![Filters with number](/cms_trial/assets/c53030aa-e990-4502-8d14-4435a819a378.jpg)
 - The available column filters are:
 
 | **Column filter type** | **Description** |
@@ -57,8 +54,7 @@ To disable column filtering, click the column filtering icon(▢).
    - The **Date of birth** displays the **From** and **To** date fields.
 3. Apply filters, and the table updates dynamically to show only the matching rows. For example, the table data is filtered by the **Sex** and **Date of Birth** column values.
 
-   Image — asset pipeline pending  
-   Advanced Tables filtered table data with multiple column filters
+   ![Advanced Tables filtered table data with multiple column filters](/cms_trial/assets/c7fcc0b4-23ad-4da1-b851-6edf9f7fbae6.jpg)
 
 [Unmapped macro: refined-tab — no content to fall back on]
 
@@ -78,9 +74,7 @@ The date range filter is available only for columns containing dates. This enabl
   - The **Date format** drop-down displays the formats that you can use to filter the dates.
 - Select the required **Date format** to filter the dates. The chosen format is displayed in the **From** and **To** date fields.
 
-  Image — asset pipeline pending  
-  Advanced Tables date format dropdown in filter settings
+  ![Advanced Tables date format dropdown in filter settings](/cms_trial/assets/c6d48c6a-3c50-4f90-ad53-35572eefb106.jpg)
 - To filter the table data, enter the date range in the **From** and **To** fields in the chosen format, and the table filters dynamically.
 
-  Image — asset pipeline pending  
-  Advanced Tables table data filtered by date range
+  ![Advanced Tables table data filtered by date range](/cms_trial/assets/9d9e9b92-c9f2-4a7e-9651-8b6724b7fb91.jpg)

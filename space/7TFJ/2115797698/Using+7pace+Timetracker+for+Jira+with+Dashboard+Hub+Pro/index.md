@@ -1,7 +1,6 @@
 # Using 7pace Timetracker for Jira with Dashboard Hub Pro
 
-Image — asset pipeline pending  
-TryItButton (2).png
+![TryItButton (2).png](/cms_trial/assets/6bd642a7-9b6f-4b3c-86d3-72a34d329076.png)
 
 ## **Introduction**
 

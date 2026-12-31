@@ -22,8 +22,7 @@ To create a new template:
 
 1. In the **Priorities module**, click **Configure** from the drop-down menu.
 
-   Image — asset pipeline pending  
-   Screenshot of the Configure button in the Priorities module.
+   ![Screenshot of the Configure button in the Priorities module.](/cms_trial/assets/31a75cd1-2864-422e-8cfe-5d35acd5f848.png)
 
 1. Click the **Select prioritization template** drop-down menu.
 2. Select **+ Create a new template** option.
@@ -32,8 +31,7 @@ To create a new template:
    1. App-level (global, available in all boxes)
    2. Box-level (local, available only in the box where it was created)
 
-      Image — asset pipeline pending  
-      Selecting template type in the Priorities module.
+      ![Selecting template type in the Priorities module.](/cms_trial/assets/db118df1-9558-44b9-b411-36c54e75f8a2.png)
 4. Provide a **Template name**.
 5. Add at least one metric using the **+ Add new metric** option.
 6. Create a scoring formula.
@@ -62,8 +60,7 @@ To create a new template:
 
 1. In the **Priorities module**, click **Configure** from the drop-down menu.
 
-   Image — asset pipeline pending  
-   Screenshot of the Configure button in the Priorities module.
+   ![Screenshot of the Configure button in the Priorities module.](/cms_trial/assets/31a75cd1-2864-422e-8cfe-5d35acd5f848.png)
 
 1. Click the **Select prioritization template** drop-down menu.
 2. Select **+ Create a new template** option.
@@ -72,8 +69,7 @@ To create a new template:
    1. App-level (global, available in all boxes)
    2. Box-level (local, available only in the box where it was created)
 
-      Image — asset pipeline pending  
-      Selecting template type in the Priorities module.
+      ![Selecting template type in the Priorities module.](/cms_trial/assets/db118df1-9558-44b9-b411-36c54e75f8a2.png)
 4. Provide a **Template name**.
 5. Add at least one metric using the **+ Add new metric** option.
 6. Create a scoring formula.

@@ -11,11 +11,7 @@ Foxly offers multiple filter views:
 1. To use the basic filters in Foxly, select **Basic Filters** from the drop-down on the left.
 2. Click **More Filters** on the right and select a field to filter on.
 
-Image — asset pipeline pending  
-Foxly filter bar with Basic Filters selected and More Filters option
-
-Image — asset pipeline pending  
-Foxly priority table filtered by label showing matching issues
+![Foxly filter bar with Basic Filters selected and More Filters option](/cms_trial/assets/f00b731f-9189-4cc7-a7ea-37e22594695d.png)![Foxly priority table filtered by label showing matching issues](/cms_trial/assets/71fed3bf-395c-44ce-810c-a61fae97baa1.png)
 
 ## Advanced Filters (JQL)
 
@@ -24,8 +20,7 @@ Foxly priority table filtered by label showing matching issues
 3. From the drop-down, click **Advanced Filters.**
 4. Enter your desired **JQL query** in the search field. Hints will appear as you're entering your query.
 
-Image — asset pipeline pending  
-Foxly filter bar showing filter type dropdown options
+![Foxly filter bar showing filter type dropdown options](/cms_trial/assets/f00b731f-9189-4cc7-a7ea-37e22594695d.png)
 
 **New to JQL? Here are some useful links 🤓**
 
@@ -39,5 +34,4 @@ Foxly filter bar showing filter type dropdown options
 1. From the Filters drop-down, select **Saved Filters**.
 2. Click **Saved Filters** to see a list of the filters that have been saved in this Jira project.
 
-Image — asset pipeline pending  
-Foxly Saved Filters dropdown listing available Jira saved filters
+![Foxly Saved Filters dropdown listing available Jira saved filters](/cms_trial/assets/91f6180c-7a54-4f1c-a21f-159966317587.png)

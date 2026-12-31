@@ -105,8 +105,7 @@ The Gantt module includes four key elements:
 - (**C**) [Infobar](/cms_trial/space/SPM/1918799264/Infobar+(Gantt)/) that highlights the most important information related to your project, such as overdue tasks, critical path, dependencies, milestones, and change history.
 - (**D**) [Resource panel](/cms_trial/space/SPM/1918798033/Resources+panel+in+Gantt+module/) that shows your resources’ workload.
 
-Image — asset pipeline pending  
-Screenshot of the Gantt module.
+![Screenshot of the Gantt module.](/cms_trial/assets/4f0f133c-0294-4e75-a990-29a3a528b74d.png)
 
 See the video to learn more.
 
@@ -143,8 +142,7 @@ The table below lists the main features of the Gantt module:
 
 Select **Edit** from the menu.
 
-Image — asset pipeline pending  
-Screenshot of the context menu in the Gantt module.
+![Screenshot of the context menu in the Gantt module.](/cms_trial/assets/c8050fd8-a5be-46a7-bd0a-a19c522272c6.png)
 
 When you click **Edit**, a Jira work item screen appears, allowing you to modify the selected task.
 
@@ -152,15 +150,13 @@ If the task is based on a Jira work item, you will see the **Configure Fields** 
 
 The task details screen looks different for a BigPicture task. On that screen, you can update only the task summary and (optionally) start/end dates.
 
-Image — asset pipeline pending  
-Screenshot of the details window for a BigPicture task in the Gantt module.
+![Screenshot of the details window for a BigPicture task in the Gantt module.](/cms_trial/assets/6ed72179-91e5-4be2-9f9d-ab96973fdbf6.png)
 
 ### Redirection to a connected tool
 
 When you click the Jira work item **Key** (either in the column view or on a Gantt timeline), you will be taken to the connected tool (for Jira, it will be the Jira work item detail screen).
 
-Image — asset pipeline pending  
-Screenshot of the work item Key in the Gantt module.
+![Screenshot of the work item Key in the Gantt module.](/cms_trial/assets/0c30f507-98b9-4a1e-b7df-9a48e2ea69b5.png)
 
 #### Limitations
 

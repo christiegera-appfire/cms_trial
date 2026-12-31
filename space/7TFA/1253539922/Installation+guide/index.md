@@ -41,15 +41,13 @@ Log in to <https://dev.azure.com/> using your valid Microsoft DevOps Services or
 
 After logging in, access the [Visual Studio Marketplace](https://marketplace.visualstudio.com/) and locate and click the 7pace Timetracker icon.
 
-Image — asset pipeline pending  
-Install\_DevOps.png
+![Install_DevOps.png](/cms_trial/assets/5a6ab5fe-8edd-43ca-a88e-9b299350a7b7.png)
 
 On the Timetracker app page, click **Get**.
 
 The browser displays the organization page.
 
-Image — asset pipeline pending  
-Browser\_Org\_Page.png
+![Browser_Org_Page.png](/cms_trial/assets/a3bb437f-f975-4cca-b0df-9337037980a1.png)
 
 Click the drop-down list and select your DevOps Services organization, then follow the prompts to install.
 
@@ -91,26 +89,22 @@ All necessary software will be checked for presence.
 
 The system will display the Welcome page.
 
-Image — asset pipeline pending  
-Install\_Setup.png
+![Install_Setup.png](/cms_trial/assets/f9f1d1c5-c798-40cc-967d-d4b9ce8b8a50.png)
 
 1. Click **Next**.  
    The system displays the "End User License Agreement" page.
 
-Image — asset pipeline pending  
-End\_User\_License\_Agreement.png
+![End_User_License_Agreement.png](/cms_trial/assets/861c4848-3a23-4b21-a91c-f2fad1180a6c.png)
 
 5. Accept the agreement and click the "Next" button.
 
-Image — asset pipeline pending  
-Destination\_Folder.png
+![Destination_Folder.png](/cms_trial/assets/2e8cd76d-537d-4ea2-a829-c32921957252.png)
 
 The Destination Folder window displays.
 
 6. Choose the destination folder where you want to install 7pace Timetracker (click "Change" if you want to select somewhere other than the default folder) and click "Next".
 
-Image — asset pipeline pending  
-Install.png
+![Install.png](/cms_trial/assets/1b700d0a-1a4f-4113-a064-a08a2a0ab701.png)
 
 The "Ready to install 7pace Timetracker" page displays.
 
@@ -118,8 +112,7 @@ The "Ready to install 7pace Timetracker" page displays.
 
 8. After copying the files for 7pace Timetracker Server, the installer applies the necessary configurations to the system. The system then displays the Windows Security dialog box for you to enter your username and password to connect to DevOps Server. After you provide valid credentials, the installer completes the remaining installation process and displays the page, below.
 
-Image — asset pipeline pending  
-Setup\_Complete.png
+![Setup_Complete.png](/cms_trial/assets/ceaabf09-5e48-4333-864d-43358ab1debe.png)
 
 1. Click the **Finish** button.
 
@@ -139,15 +132,13 @@ The wizard allows you to configure Timetracker installed locally with DevOps Ser
 
 After installation is complete, the "Welcome!" page of the 7pace Timetracker Configuration wizard displays.
 
-Image — asset pipeline pending  
-Welcome\_Message.png
+![Welcome_Message.png](/cms_trial/assets/0ed0c91d-7c7d-4525-adf7-178d4fdc8e33.png)
 
 1. Click the **Next** button to continue.
 
 The wizard detects the local DevOps Server on which you have installed 7pace Timetracker and displays your DevOps URL.
 
-Image — asset pipeline pending  
-DevOps\_Server\_Settings.png
+![DevOps_Server_Settings.png](/cms_trial/assets/6e09d2f1-c26e-48a8-88f4-a8cb1a3fefca.png)
 
 1. Choose one of the required options from the following selections:
 
@@ -158,8 +149,7 @@ DevOps\_Server\_Settings.png
 
 The system displays the "Database Settings (Microsoft SQL Server)" page.
 
-Image — asset pipeline pending  
-Database\_Settings\_MS\_SQL\_Server.png
+![Database_Settings_MS_SQL_Server.png](/cms_trial/assets/920d6310-c0f7-4f9d-b28e-fa9c4663c8a9.png)
 
 ***Note:*** *On the "Database Settings (Microsoft SQL Server)" page, the option to select the same Microsoft SQL Server as DevOps Server is disabled if you are configuring your 7pace Timetracker with a remote DevOps Server. In that case, you will need to specify the SQL Server details. Also, please note that only general Latin collations in the SQL Server database (for example: SQL\_Latin1\_General\_CP1\_CI\_AS) are supported.*
 
@@ -167,8 +157,7 @@ Database\_Settings\_MS\_SQL\_Server.png
 
 The system displays the "Internet Information Server (IIS) Settings" page.
 
-Image — asset pipeline pending  
-Internet\_information\_Server\_Settings.png
+![Internet_information_Server_Settings.png](/cms_trial/assets/ccf12d4e-6163-46c0-82ca-4ebd44d74c9f.png)
 
 ***Note:*** *7pace Timetracker is using the same technology as DevOps Server, and we put a security cookie into every request. This cookie can, in some cases, interfere with the DevOps Server cookie. Having Timetracker on the same domain as DevOps Server can cause cookies to be overridden. The solution is to change the address of Timetracker to something distinct/different from the DevOps Server address.*
 
@@ -182,8 +171,7 @@ Internet\_information\_Server\_Settings.png
 
 The system displays the "Service Account" page.
 
-Image — asset pipeline pending  
-Service\_Account.png
+![Service_Account.png](/cms_trial/assets/22c73ae2-227e-4025-a1f9-5593393cbecf.png)
 
 Here, you can configure the "Service Account" (found within the "Settings" page of 7pace Timetracker -> "Service Account") to display data that is usually not visible to all users. You can either enter the details for a "Custom Service Account" (we recommend that you use a team member who belongs to the Project Collection "Administrators" user group, since this has the highest permission level), or use the same account that you configured as the Application Pool Account. **Important: The Service Account is required in order for server-side tracking and Work Item Automation to work. You can read more about it here:** [**What is the Service Account used for?**](/cms_trial/space/7TFA/1253540352/What+is+the+Service+Account+used+for%3F/)
 
@@ -193,8 +181,7 @@ Here, you can configure the "Service Account" (found within the "Settings" page 
 
 The **Email Settings** page displays.
 
-Image — asset pipeline pending  
-Email\_Settings.png
+![Email_Settings.png](/cms_trial/assets/ef45f238-8dff-4faf-b51a-42e5abb83c14.png)
 
 If you "Enable Email Alerts", the users will receive an email notification when tracking was stopped by the system due to no response from the user during activity checks. Under "Authentication", most mail servers require authorization in order to send emails. Please enter your credentials here.
 
@@ -202,8 +189,7 @@ If you "Enable Email Alerts", the users will receive an email notification when 
 
 The **Installing Work Item Form Contributions** page displays.
 
-Image — asset pipeline pending  
-Install\_Work\_Item\_Form\_Contributions.png
+![Install_Work_Item_Form_Contributions.png](/cms_trial/assets/195da576-0312-4231-a306-5728d1f07504.png)
 
 This window allows you to select the Project Collections to which you want the 7pace Timetracker tab and "Start Tracking" button on the work item form to be installed.
 
@@ -211,8 +197,7 @@ This window allows you to select the Project Collections to which you want the 7
 
 The tool starts applying the settings.
 
-Image — asset pipeline pending  
-Apply\_Settings.png
+![Apply_Settings.png](/cms_trial/assets/b49512ee-41b6-4678-880f-5241d4b9a488.png)
 
 1. Click **Next**.
 
@@ -230,8 +215,7 @@ You can find the 7pace Timetracker Configuration tool in the Tools directory at 
 
 7pace Timetracker Configuration Tool
 
-Image — asset pipeline pending  
-Configuration\_Tool.png
+![Configuration_Tool.png](/cms_trial/assets/63b3c345-2a0c-4e6d-95e5-7f8eee7c5282.png)
 
 #### Starting and Stopping 7pace Timetracker
 
@@ -240,13 +224,11 @@ With the 7pace Timetracker configuration tool, you can start and stop the 7pace 
 1. From the Windows start menu, run the 7pace Timetracker Configuration tool.
 2. In the **7pace** **Timetracker Status** field, check the current status of 7pace Timetracker (if it is running or stopped).
 
-Image — asset pipeline pending  
-Status\_Running.png
+![Status_Running.png](/cms_trial/assets/8d8ed184-579b-4f6c-b705-1998eb804d45.png)
 
 1. In the **7pace Timetracker Status** field, click the **Start/Stop Application** link.
 
-Image — asset pipeline pending  
-Start\_Stop\_Application\_Pool.png
+![Start_Stop_Application_Pool.png](/cms_trial/assets/2cc61ee2-d376-462e-9846-edbc90c5da8e.png)
 
 The "Start/Stop Application Pool" window displays.
 
@@ -262,13 +244,11 @@ With the 7pace Timetracker DevOps Server configuration tool, you can "Change IIS
 1. From the Windows start menu, run the 7pace Timetracker Configuration tool.
 2. In the **Application Pool Account** field, check the current application pool configuration.
 
-Image — asset pipeline pending  
-Change\_IIS\_Settings.png
+![Change_IIS_Settings.png](/cms_trial/assets/b83496d3-bcdd-4a09-8cf2-59414b186a6f.png)
 
 1. In the **Application Pool Account** field, click the **Change IIS Settings** link.
 
-Image — asset pipeline pending  
-IIS\_Settings.png
+![IIS_Settings.png](/cms_trial/assets/18bca49a-0ea8-4acd-bb27-d05dc1045ab3.png)
 
 The system displays the IIS Settings window.
 
@@ -288,13 +268,11 @@ From the DevOps Server Timetracker configuration tool, you can change the DevOps
 1. From the Windows start menu, run the 7pace Timetracker (on-prem) Configuration tool.
 2. In the **DevOps Server URL** field, you can see the DevOps Server URL that is currently configured.
 
-Image — asset pipeline pending  
-DevOps\_Server\_URL.png
+![DevOps_Server_URL.png](/cms_trial/assets/f127f40d-1b20-435e-9212-c072c456a1f5.png)
 
 1. In the DevOps **Server URL** field, click the **Change DevOps Server URL** link:
 
-Image — asset pipeline pending  
-Change\_DevOps\_Server\_URL.png
+![Change_DevOps_Server_URL.png](/cms_trial/assets/72f9810d-6be5-49aa-97ca-4d67261a5994.png)
 
 1. In the **DevOps Server URL** field, enter a valid DevOps Server URL.
 
@@ -309,13 +287,11 @@ From the 7pace Timetracker configuration tool, you can change the SQL Server set
 1. From the Windows start menu, run the 7pace Timetracker Configuration tool.
 2. In the **SQL Server** field, you can see the SQL Server that is currently configured.
 
-Image — asset pipeline pending  
-Change\_SQL\_Settings.png
+![Change_SQL_Settings.png](/cms_trial/assets/09b5f797-aad3-4a72-9f6e-c58d179f56cb.png)
 
 1. In the **SQL Server** field, click the **Change SQL Settings** link.
 
-Image — asset pipeline pending  
-Change\_SQL\_Settings\_Link.png
+![Change_SQL_Settings_Link.png](/cms_trial/assets/3f700bdc-d0c6-45dc-a541-4369e5ac1422.png)
 
 The Database Settings window displays.
 
@@ -329,8 +305,7 @@ The Database Settings window displays.
 1. From the Windows start menu, run the 7pace Timetracker Configuration tool.
 2. In the **Service Account** field, you can see the Service Account that is currently configured.
 
-Image — asset pipeline pending  
-Change\_Service\_Account.png
+![Change_Service_Account.png](/cms_trial/assets/9781c535-a8f0-4e7e-9658-241bbe7d695f.png)
 
 ***Note:*** *A blank status indicates that the Service Account has not been configured.*
 
@@ -340,8 +315,7 @@ Change\_Service\_Account.png
 
 7pace Timetracker Service Account Window
 
-Image — asset pipeline pending  
-Change\_Service\_Account\_Link.png
+![Change_Service_Account_Link.png](/cms_trial/assets/461ef5bd-df8f-4660-bd56-c9035b3dc23c.png)
 
 ***Note:*** *Users don't have the option to not use the Service Account when configuring Timetracker, as it is required for server-side tracking to work.*
 
@@ -356,13 +330,11 @@ From the 7pace Timetracker configuration tool, you can change Email Settings.
 1. From the Windows start menu, run the 7pace Timetracker Configuration tool.
 2. 2. In the **Email Settings** field, you can see the email account that is currently configured.
 
-Image — asset pipeline pending  
-Change\_Email\_Settings.png
+![Change_Email_Settings.png](/cms_trial/assets/b48683bb-fb48-4a00-8ce6-645588945daa.png)
 
 1. In the **Email Settings** field, click the **Change Email Settings** link.
 
-Image — asset pipeline pending  
-Change\_Email\_Settings\_Enable\_Email\_Alerts.png
+![Change_Email_Settings_Enable_Email_Alerts.png](/cms_trial/assets/ec6f04fa-ece9-43aa-81b5-be4e9d7366cb.png)
 
 The Email Settings window displays.
 
@@ -373,8 +345,7 @@ The Email Settings window displays.
 
 From the 7pace Timetracker configuration tool, you can update the "7pace Timetracker" tab and "Start Tracking" button (added to the work item form) settings.
 
-Image — asset pipeline pending  
-Update\_Availability.png
+![Update_Availability.png](/cms_trial/assets/68bc081f-b8d0-4e04-b4c0-38b23a533617.png)
 
 Clicking the "Update availability" link allows you to reinstall the WiT "7pace Timetracker" tab and "Start Tracking" button (added to the work item form) to existing collections. If you create a new collection, you can navigate to the configuration tool and manually apply the "7pace Timetracker" tab and "Start Tracking" button here.
 
@@ -400,15 +371,13 @@ We recommend online activation of your license because of the following benefits
 
 1. On the "Settings" page, select "Subscription" or follow the direct path Organization Settings -> Extensions -> 7pace Timetracker -> Subscription.
 
-Image — asset pipeline pending  
-Extension\_Subscription.png
+![Extension_Subscription.png](/cms_trial/assets/864ecbd9-266a-41a0-85fe-0e7fd690d6e9.png)
 
 1. On the "Subscription" page, you can click "Buy Now" if your trial has expired or under "Do you have an existing subscription?" copy and paste your subscription ID into the "Subscription ID" field and click the "Apply" button.
 
 The page refreshes, displaying subscription info.
 
-Image — asset pipeline pending  
-Subscription\_Current\_Plan.png
+![Subscription_Current_Plan.png](/cms_trial/assets/2114605c-71da-424f-aba3-40277bedb2d0.png)
 
 #### Applying your license offline
 
@@ -417,8 +386,7 @@ If your server cannot connect to the Internet, please contact us at [support@7pa
 1. On the 7pace Timetracker menu bar, click **Settings** - > Subscription or follow the direct path Organization Settings -> Extensions -> 7pace Timetracker -> Subscription.
 2. Click the **Enforce offline validation** **mode** hyperlink.
 
-Image — asset pipeline pending  
-Enforce\_Offline\_Activation.png
+![Enforce_Offline_Activation.png](/cms_trial/assets/f56dbc4e-69a8-40ec-bafa-e3c7ab04e478.png)
 
 1. The file dialog box opens.
 2. Click the **Continue to enforce Offline Activation** link to select the license file.  
@@ -432,20 +400,17 @@ When you use an online subscription ID to activate your 7pace Timetracker for De
 
 1. On the "Settings" page of the 7pace Timetracker menu, click on "Subscription" and follow the hyperlink or access directly from path Organization Settings -> Extensions -> 7pace Timetracker -> Subscription.
 
-Image — asset pipeline pending  
-Enable\_Proxy\_Server\_Settings.png
+![Enable_Proxy_Server_Settings.png](/cms_trial/assets/0cf1e91d-213a-42d4-8873-29b159a216ee.png)
 
 1. Click the **Proxy settings** link.
 
 The Proxy Settings for the License dialog box opens.
 
-Image — asset pipeline pending  
-Proxy\_Settings.png
+![Proxy_Settings.png](/cms_trial/assets/7c6e5749-11d7-43f5-a441-d5d10f4c2dad.png)
 
 1. Click the **Enable proxy** check box.
 
-Image — asset pipeline pending  
-Proxy\_Settings\_for\_License.png
+![Proxy_Settings_for_License.png](/cms_trial/assets/e6022b64-2da4-4586-9dfa-309d43f012d4.png)
 
 1. In the **Server address and port** field, specify the correct proxy server address with the port number.  
    (Optional) Click the **Use PROXY authentication** checkbox if your proxy server requires authentication.
@@ -476,8 +441,7 @@ Read and/or subscribe to the [7pace Blog](https://www.7pace.com/blog/) for the m
 
 1. Ensure that DevOps Server is updated to the latest supported version. On your DevOps Server, open the Administration Console and check the current DevOps Server version in **Application Tier Summary**.
 
-Image — asset pipeline pending  
-Update\_DevOps\_Server\_Version.png
+![Update_DevOps_Server_Version.png](/cms_trial/assets/738e2b7c-6691-487c-8787-af6a9597a0f7.png)
 
 1. Access the Microsoft Visual Studio website (<https://www.visualstudio.com/>) and download the required update for your DevOps Server version (refer to the [Microsoft MSDN](https://www.visualstudio.com/news/tfs2015-update2-vs) website for information on the latest DevOps Server update).
 2. 3. After completing the update, check that you can successfully access DevOps Server. If it is running properly after the update, you are now ready to upgrade your version of 7pace Timetracker.
@@ -537,15 +501,13 @@ Starting with Azure DevOps Server 2019, the Inheritance Process Model configurat
 
 Upon creating a new collection in your Azure DevOps Server 2019 and newer, you will be asked to choose the process model for the new collection (see screenshot below).
 
-Image — asset pipeline pending  
-Create\_Team\_Project\_Collection.png
+![Create_Team_Project_Collection.png](/cms_trial/assets/d8940592-ad16-483f-afdb-574c52b6f7fb.png)
 
 The main difference for 7pace Timetracker (and the end user) is that to add Work Item Contributions (the additional "7pace Timetracker" tab and "Start Tracking" button on the work item form) for an XML-based collection, it is required to modify all Work Item types' XML and upload modified XML definitions back to DevOps server.
 
 In the Inheritance Process Model, this is no longer required and supported, and extensions will work out-of-the-box after installation. In this case, the 7pace Configuration Tool will display a disabled checkbox on the "Installing Work Item Form Contributions" window:
 
-Image — asset pipeline pending  
-Installing\_Work\_Item\_Form\_Contributions.png
+![Installing_Work_Item_Form_Contributions.png](/cms_trial/assets/2f63fb0f-581b-4cc0-a9df-40ae938d073c.png)
 
 To configure visibility in the inherited processes, you can navigate to the Process Customization page and change the visibility of Timetracker contributions (see details [here](https://docs.microsoft.com/en-us/azure/devops/organizations/settings/work/custom-controls-process?view=azure-devops)).
 
@@ -557,15 +519,13 @@ To configure visibility in the inherited processes, you can navigate to the Proc
 
 1. On the Windows system where you installed the 7pace Timetracker Server, open the **Windows Event Viewer** application.
 
-Image — asset pipeline pending  
-Windows\_Event\_Viewer.png
+![Windows_Event_Viewer.png](/cms_trial/assets/fdbfebb7-b060-447c-bf7b-83073f189048.png)
 
 1. In the left pane, click **Event Viewer (Local)** -> **Windows Logs** -> **Application**.
 2. In the applications list, search for **Error** in the **Level** column.
 3. Select the **Error** level.
 
-Image — asset pipeline pending  
-Select\_Error\_Level.png
+![Select_Error_Level.png](/cms_trial/assets/652ab7da-3f97-4754-9af4-6cf4666521d6.png)
 
 The General tab displays the error details.
 
@@ -635,8 +595,7 @@ For example, int-vacation, int-leaves, int-travel, int-daily scrum, int-sprint r
 
 After performing these steps, the Azure DevOps project (with 'Scrum' template) structure will look something like this:
 
-Image — asset pipeline pending  
-Internal\_Team\_Tasks.png
+![Internal_Team_Tasks.png](/cms_trial/assets/d53b8866-7136-45cd-ac19-9ed8c2c41eae.png)
 
 1. **(Optional) Create a new budget and assign the PBIs and tasks for internal targets to the budget.**
 

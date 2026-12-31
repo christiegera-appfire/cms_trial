@@ -20,8 +20,7 @@ Based on the API results, this template displays a pie chart showing the number 
 
 See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) a video walkthrough for how to customize your reports.
 
-Image — asset pipeline pending  
-Dashboard Hub advanced pie chart with random users grouped by country
+![Dashboard Hub advanced pie chart with random users grouped by country](/cms_trial/assets/968689e4-9bc0-4837-8bac-f7026b42eb42.png)
 
 ## Related pages
 

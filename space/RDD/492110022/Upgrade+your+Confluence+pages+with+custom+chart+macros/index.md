@@ -2,8 +2,7 @@
 
 Level up your Confluence documents with custom dashboard and chart macros that display dynamic and live data.
 
-Image — asset pipeline pending  
-Dashboard Hub custom chart macro embedded in a Confluence page
+![Dashboard Hub custom chart macro embedded in a Confluence page](/cms_trial/assets/4072e56f-e98f-409c-8eaf-0c404a8f4590.png)
 
 ## Benefits of Custom Chart macros
 

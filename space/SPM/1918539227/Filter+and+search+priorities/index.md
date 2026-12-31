@@ -34,22 +34,19 @@ With basic filters, you can filter tasks by:
   - Status category
   - Versions
 
-Image — asset pipeline pending  
-image-20250708-081907.png
+![image-20250708-081907.png](/cms_trial/assets/d0e00eeb-338c-4574-9f34-00722471b306.png)
 
 ### Advanced filters
 
 Advanced filters allow you to enter a JQL query in the search field. Hints will appear when you enter your query.
 
-Image — asset pipeline pending  
-image-20250708-082041.png
+![image-20250708-082041.png](/cms_trial/assets/a8ce6ba0-fc23-40fa-97c0-9dad51ecbdf5.png)
 
 ### Saved filters
 
 Click **Saved Filters** to see a list of the filters saved in Jira projects. If you have private filters saved, they will be visible only to you.
 
-Image — asset pipeline pending  
-image-20250708-082243.png
+![image-20250708-082243.png](/cms_trial/assets/63c90caf-9d69-4a23-accf-2678af1fecc9.png)
 
 ## Boxes
 
@@ -59,8 +56,7 @@ You can filter boxes by:
 - Box type
 - Parent box
 
-Image — asset pipeline pending  
-image-20250708-074838.png
+![image-20250708-074838.png](/cms_trial/assets/6acab925-a041-40fb-825d-e5f5c6b492cf.png)
 
 ## Goals
 
@@ -73,8 +69,7 @@ You can filter goals by:
 - OKR type
 - Goal type
 
-Image — asset pipeline pending  
-image-20250708-075049.png
+![image-20250708-075049.png](/cms_trial/assets/d3d1d134-7215-40fb-814a-180255fbdc68.png)
 
 ## Filter by name
 
@@ -83,12 +78,10 @@ You can filter tasks, boxes, and goals by name.
 1. Type a name.
 2. Click **Enter** to see the results.
 
-Image — asset pipeline pending  
-image-20250708-075314.png
+![image-20250708-075314.png](/cms_trial/assets/53fed738-f47b-4ae4-9725-a51d8401d6cb.png)
 
 ## Clear filters
 
 To clear applied filters, click the **Clear filters** button.
 
-Image — asset pipeline pending  
-image-20250708-075448.png
+![image-20250708-075448.png](/cms_trial/assets/da42b27c-dc5b-43fb-aed3-6ec5f6ef5b4e.png)

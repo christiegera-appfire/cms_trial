@@ -10,15 +10,13 @@ To find the settings:
 2. In the sidebar, use **Quick Find,** type *Package,* and go to **Installed Packages**.
 3. Look for *Jira Cloud for Salesforce* (for Jira Cloud) and click **Configure**.
 
-   Image — asset pipeline pending  
-   Configure button for Jira Cloud for Salesforce package.
+   ![Configure button for Jira Cloud for Salesforce package.](/cms_trial/assets/9ca0eb3d-b610-475a-93ce-6df5586cfa3d.png)
 
 ## Feature Toggles
 
 **Feature Toggles** allow the administrator to disable product features that are available to users.
 
-Image — asset pipeline pending  
-Feature Toggles page on Salesforce
+![Feature Toggles page on Salesforce](/cms_trial/assets/e40ffcb0-5ad9-4a9a-a42b-674624c7b616.png)
 
 The following features can be toggled on or off:
 
@@ -36,8 +34,7 @@ Attachments can still sync even if you disable this feature because of Salesforc
 
 This allows the administrator to specify which Jira fields should appear in the Jira issues Visualforce pages.
 
-Image — asset pipeline pending  
-Available Fields section on Salesforce
+![Available Fields section on Salesforce](/cms_trial/assets/379b2d45-4f2e-4eb6-a440-14bf26457e8d.png)
 
 Click **+ Add Jira Fields** to add more Jira fields.
 
@@ -45,8 +42,7 @@ Click **+ Add Jira Fields** to add more Jira fields.
 
 This allows the administrator to configure the **Project Filter**.
 
-Image — asset pipeline pending  
-Issue Creation section on Salesforce
+![Issue Creation section on Salesforce](/cms_trial/assets/db9362cf-6fb7-4c5c-8ed6-b3dbb7a96dc2.png)
 
 Use the **Project Filter** to filter which Jira projects are shown in the **Create Jira Issue** dialog box. However, only projects with a binding in Jira can be selected.
 
@@ -56,8 +52,7 @@ For more information, see [Filtering Projects in the Create Jira Issue dialog bo
 
 This section controls how synchronized Jira comments and Salesforce native comments are handled and displayed in Salesforce.
 
-Image — asset pipeline pending  
-Comment configuration
+![Comment configuration](/cms_trial/assets/42ccf6ce-9c82-4d09-bcd8-483b0433e79b.png)
 
 ### Comment privacy
 

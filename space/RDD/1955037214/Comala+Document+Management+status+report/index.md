@@ -54,8 +54,7 @@ To connect Confluence page data with Dashboard Hub you need to configure a REST 
 6. (Optional) To customize the report layout, fields, icons, or styling, click **Open Editor**.
 7. Click **Add**.
 
-Image — asset pipeline pending  
-Dashboard Hub Comala Document Management status report example
+![Dashboard Hub Comala Document Management status report example](/cms_trial/assets/fb69c986-f203-4340-8949-de36e304dc66.png)
 
 See [Custom report example](/cms_trial/space/RDD/2110030119/Custom+report+example/) for a video walkthrough of how to configure your report.
 

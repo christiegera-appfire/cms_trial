@@ -11,8 +11,7 @@ For each risk register, you can configure the following settings:
 - Risk register frameworks, where you can add new risk calculations or edit existing ones.
 - General settings, where you can edit the risk register attributes.
 
-Image — asset pipeline pending  
-Risk Register frameworks Settings, General settings page.
+![Risk Register frameworks Settings, General settings page.](/cms_trial/assets/49fba6bb-8d83-46f3-a46c-128c4aeb4a41.png)
 
 ## Access
 
@@ -20,15 +19,13 @@ Risk Register frameworks Settings, General settings page.
 
 1. Click the **… More actions** menu > **Register settings**.
 
-   Image — asset pipeline pending  
-   Risk Register screen showing the Register settings button.
+   ![Risk Register screen showing the Register settings button.](/cms_trial/assets/8ea0af72-c208-4a22-ba96-ad751caffd43.png)
 
 ### From the risks table
 
 1. On the selected risk register screen, click the **Settings** button in the top-right corner.
 
-   Image — asset pipeline pending  
-   Risk register screen showing the Settings button.
+   ![Risk register screen showing the Settings button.](/cms_trial/assets/11cdc2e3-9e1c-461c-a679-3537d47433f3.png)
 
 See the next pages:
 
@@ -46,8 +43,7 @@ For each risk register, you can configure the following settings:
 - Risk register frameworks, where you can add new risk calculations or edit existing ones.
 - General settings, where you can edit the risk register attributes.
 
-Image — asset pipeline pending  
-Screenshot of the Configuration section in the Risk Management module.
+![Screenshot of the Configuration section in the Risk Management module.](/cms_trial/assets/e0573d48-4f0d-4f28-b71f-10054e065024.png)
 
 ## Access
 
@@ -55,15 +51,13 @@ Screenshot of the Configuration section in the Risk Management module.
 
 1. Click the **… More actions** menu > **Register settings**.
 
-   Image — asset pipeline pending  
-   Screenshot of the Register settings button in the More actions menu.
+   ![Screenshot of the Register settings button in the More actions menu.](/cms_trial/assets/f91a731e-72d3-4310-a134-0f1c186b570b.png)
 
 ### From the risks table
 
 1. On the selected risk register screen, select **Configuration** from the drop-down menu.
 
-   Image — asset pipeline pending  
-   image-20260326-125530.png
+   ![image-20260326-125530.png](/cms_trial/assets/2fd38022-44d1-4ccd-8a81-ad1b5a79c104.png)
 
 See the next pages:
 

@@ -4,8 +4,7 @@ The Foxly *Prioritization* tab is enabled by default in each project, but there 
 
 ## How to disable Foxly Prioritization tab from the project menu
 
-Image — asset pipeline pending  
-Foxly project settings page with the EnableDisable prioritization app checkbox
+![Foxly project settings page with the EnableDisable prioritization app checkbox](/cms_trial/assets/38e91a16-f54e-4526-b678-7e9d5de8c958.png)
 
 1. Navigate to:
 

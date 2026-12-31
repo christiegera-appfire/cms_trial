@@ -26,8 +26,7 @@ A **free 28-day trial** is available for the entire team.
 - Plans, users, billing, payment, and invoices are managed directly within the 7pace Timetracker app.
 - When your trial is nearing completion, administrators will see the *7pace Timetracker Free Trial* countdown.
 
-Image — asset pipeline pending  
-Buy\_Now\_Option.png
+![Buy_Now_Option.png](/cms_trial/assets/2b02dbcb-1a37-4d74-a146-36129058d827.png)
 
 ## Billing terms
 

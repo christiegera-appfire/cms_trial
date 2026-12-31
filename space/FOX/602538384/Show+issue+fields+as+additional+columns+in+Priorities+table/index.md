@@ -6,8 +6,7 @@ This is especially useful if you want to see more information in one view when p
 
 ## How to add additional Jira Issue information to the Priorities table
 
-Image — asset pipeline pending  
-How to add additional Jira Issue information to the Foxly Priorities table
+![How to add additional Jira Issue information to the Foxly Priorities table](/cms_trial/assets/2eab0f5e-e9ea-44e2-aee2-b36ff5816071.png)
 
 1. Open the Foxly Priorities table by clicking the *Priorities* tab in the Project menu.
 2. In the *Show/Hide* section, click **Columns**.

@@ -14,8 +14,7 @@ Manage your documentation by automating approvals, notifications, and deadlines,
 - Set expiry dates for the content to be reviewed.
 - Track all document changes for better visibility.
 
-Image — asset pipeline pending  
-example of a Comala Document Management workflow.
+![example of a Comala Document Management workflow.](/cms_trial/assets/bf30dbd3-5c1c-4e84-8c1f-fbfb6f394a9a.png)
 
 ---
 
@@ -25,11 +24,7 @@ example of a Comala Document Management workflow.
 
 Use *workflow triggers* to monitor specific events and automatically perform actions, such as sending custom email notifications, displaying on-screen alerts, setting expiry dates, or removing page restrictions.
 
-Image — asset pipeline pending  
-image-20260629-052927.png
-
-Image — asset pipeline pending  
-image-20260629-053111.png
+![image-20260629-052927.png](/cms_trial/assets/64cc6709-0bdb-42ec-aadc-7e28fc5058ea.png)![image-20260629-053111.png](/cms_trial/assets/c2524e36-63ff-46f8-ac99-4c2f265e6580.png)
 
 ---
 
@@ -37,8 +32,7 @@ image-20260629-053111.png
 
 Workflow states are displayed to add transparency to your documents. Your team will always be informed of a document's current stage in its lifecycle, reducing the risk of errors and ensuring everyone is aligned.
 
-Image — asset pipeline pending  
-image-20260616-132413.png
+![image-20260616-132413.png](/cms_trial/assets/5c6a78d4-3137-42f5-bbbb-881ec81649c1.png)
 
 ---
 
@@ -46,8 +40,7 @@ image-20260616-132413.png
 
 Track version history and revert changes for [Global Workflows](/cms_trial/space/CDMC/2276786309/Global+workflows/). Every edit is saved as a new version. View any previous version’s definition and revert to it if needed; no history is lost.
 
-Image — asset pipeline pending  
-image-20260616-135105.png
+![image-20260616-135105.png](/cms_trial/assets/09070646-734b-44d8-8a21-52b35f588119.png)
 
 ---
 
@@ -55,8 +48,7 @@ image-20260616-135105.png
 
 All views, including the Workflow Builder, fully adapt to Confluence’s dark mode theme.
 
-Image — asset pipeline pending  
-image-20260617-083155.png
+![image-20260617-083155.png](/cms_trial/assets/9dcbd1d2-bf7e-41ae-a194-50a1c928c7e4.png)
 
 ---
 
@@ -69,8 +61,7 @@ For example,
 - Assignees are notified when assigned to review a page or blog
 - Notifications are sent when the expiry date is reached for content with the *Content Expiry workflow*.
 
-Image — asset pipeline pending  
-CDM workflow notifications.
+![CDM workflow notifications.](/cms_trial/assets/cf062da0-a550-4630-af45-442018f336f5.png)
 
 [Learn more](/cms_trial/space/CDMC/2193001238/Notifications/)
 
@@ -80,8 +71,7 @@ CDM workflow notifications.
 
 Require reviewers to authenticate their decisions using e-signature capabilities to ensure secure and verifiable approvals. This keeps everything digital: compliance, access control, security, and more for seamless management and efficiency. [Learn more](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/)
 
-Image — asset pipeline pending  
-image-20260625-091940.png
+![image-20260625-091940.png](/cms_trial/assets/bd022b3f-5e95-4f1d-af0f-ccc451f2db45.png)
 
 ---
 
@@ -91,8 +81,4 @@ Track and report on changes, reviews, and approvals with Comala Document Managem
 
 You can also export both Document Report and Document Activity data to CSV for custom dashboards and cross-space reporting.
 
-Image — asset pipeline pending  
-image-20260622-181436.png
-
-Image — asset pipeline pending  
-image-20260629-053807.png
+![image-20260622-181436.png](/cms_trial/assets/408577e2-b4c0-4dd9-bff2-0fa384338b36.png)![image-20260629-053807.png](/cms_trial/assets/289deb01-dc12-4a64-948a-8f3d05ea8337.png)

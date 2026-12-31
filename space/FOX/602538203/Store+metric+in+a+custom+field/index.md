@@ -23,8 +23,7 @@ To identify which fields will be removed, go to:
 1. **Jira admin settings** > **Work items** > **Fields** > **type “Foxly” in the search box**.
 2. Look for Foxly-created dynamic fields with the locked label. **Only these fields will be deleted.**
 
-Image — asset pipeline pending  
-Jira admin Fields settings filtered by Foxly showing dynamic fields marked as locked
+![Jira admin Fields settings filtered by Foxly showing dynamic fields marked as locked](/cms_trial/assets/f3df4f34-8efa-4f11-8bee-9ab91b6820ed.png)
 
 ### **Recommended action**
 
@@ -47,8 +46,7 @@ The [4 ways to automate your Jira backlog prioritization](https://jexo.io/blog/a
 
 The column under **Label name** is the metric label, and the column under **Value** is the metric value.
 
-Image — asset pipeline pending  
-Effort metric Label name and Value image
+![Effort metric Label name and Value image](/cms_trial/assets/87208473-9c1d-4fd5-8b76-131670d16cac.png)
 
 Metric custom fields are created in the following format:
 
@@ -78,7 +76,6 @@ You can enable custom fields for up to 50 Foxly Metrics.
 3. Select the checkbox **Store values in custom field***.*
 4. Click **Save changes** and **Save in all projects** to enable the custom field in all projects that use this template.
 
-Image — asset pipeline pending  
-Effort metrich showing the Store values in custom field option selected.
+![Effort metrich showing the Store values in custom field option selected.](/cms_trial/assets/a980006e-d0b2-4857-9c07-0c8dafadcb23.png)
 
 If you’re using **Next-gen projects,** you need to follow the steps in Atlassian’s [Announcing support for app issue fields in next-gen projects](https://community.atlassian.com/t5/Jira-articles/Announcing-support-for-app-issue-fields-in-next-gen-projects/ba-p/1431506) page to enable custom fields in them.

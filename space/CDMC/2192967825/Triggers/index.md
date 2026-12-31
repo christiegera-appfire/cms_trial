@@ -33,29 +33,24 @@ A space administrator can add one or more workflow triggers to a custom workflow
 
 - Use the **Add trigger** dialog box in the visual editor.
 
-Image — asset pipeline pending  
-image-20260625-144910.png
+![image-20260625-144910.png](/cms_trial/assets/2a7f1e29-baa8-4554-8c67-37ff2700b2d5.png)
 
 The event and condition are chosen from a drop-down list of available options.
 
 You can then include one or more **Actions** for the trigger using the **Add Action** option, such as the **Set Message** action.
 
-Image — asset pipeline pending  
-image-20260625-145046.png
+![image-20260625-145046.png](/cms_trial/assets/1aeaa7f7-f87c-4487-8485-218f99aeead3.png)
 
 The added trigger is automatically updated in the [code editor](/cms_trial/space/CDMC/2192837873/JSON+code+editor/).
 
-Image — asset pipeline pending  
-Comala code editor with saved trigger configuration
+![Comala code editor with saved trigger configuration](/cms_trial/assets/8c8008cc-2a1f-45fd-8db2-ff3394f33444.png)
 
 You can also add a workflow trigger in the code editor, which includes a JSON schema to help you.
 
-Image — asset pipeline pending  
-Comala code editor JSON schema help for trigger events
+![Comala code editor JSON schema help for trigger events](/cms_trial/assets/749e2492-eee8-42bd-83ec-fc7919e387bf.png)
 
 You can toggle between the code editor and the visual editor. Changes made in one editor are automatically updated in the other editor.
 
 The workflow triggers added to a workflow are listed in the visual builder.
 
-Image — asset pipeline pending  
-image-20260625-145231.png
+![image-20260625-145231.png](/cms_trial/assets/38e9d749-2b68-4c8d-be1a-2dfdf96f8382.png)

@@ -34,7 +34,6 @@ BA_createTextArea("text 2", "mini textarea", false , 2, false, "description 2");
 BA_createTextArea("text 3", "maxi textarea", true , 10, false, "description 3");
 ```
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud textarea form field
+![Power Scripts for Jira Cloud textarea form field](/cms_trial/assets/dfc90342-3197-46c3-83e8-acdade5267af.PNG)
 
 ## See also

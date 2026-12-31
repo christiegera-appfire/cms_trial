@@ -16,22 +16,18 @@ Establish the initial authorization between Jira and Salesforce.
 1. Select **Apps** from the left sidebar in Jira.
 2. Next to *Connector for Salesforce and Jira,* click **Menu** (▢) > **App settings**.
 
-   Image — asset pipeline pending  
-   App settings option in the Connector menu.
+   ![App settings option in the Connector menu.](/cms_trial/assets/e8968385-0970-4ffa-9544-95be1ca105c8.png)
 3. Under *Connector for Salesforce and Jira*, click **Connections**.
 4. Click **+Connection**.
 
-   Image — asset pipeline pending  
-   Connections page showing the Connection button.
+   ![Connections page showing the Connection button.](/cms_trial/assets/023e9cd0-3568-4865-8c91-4ae70cea2582.png)
 5. Enter a **Connection name** (for example, *My connection*).
 
-   Image — asset pipeline pending  
-   Connection name field in the new connection form.
+   ![Connection name field in the new connection form.](/cms_trial/assets/3698e10b-5f65-4413-8c44-97d8f74fe97f.png)
 6. Select **Production** or **Sandbox** as your Salesforce environment.
 7. Click **Authorize and continue** to authenticate with Salesforce.
 
-   Image — asset pipeline pending  
-   Salesforce connection form showing the authorize and continue button.
+   ![Salesforce connection form showing the authorize and continue button.](/cms_trial/assets/bd05d1f1-dd1d-43a4-90f4-518fbbc300c1.png)
 
    If you're not logged into Salesforce, the browser loads a new Salesforce login page and prompts you to enter your Salesforce credentials.  
    When the authorization is successful, the *Status* changes to authorized.
@@ -44,13 +40,11 @@ Once authorization is complete, the *Importing* step opens. Here, you can import
 
 1. Select the checkboxes for the Salesforce object types you want to import (for example, Case, Account, and Opportunity).
 
-   Image — asset pipeline pending  
-   Salesforce object types available for import.
+   ![Salesforce object types available for import.](/cms_trial/assets/7c6173e2-a071-4fa9-9414-4064398639c1.png)
 2. Click **Save and continue** to finalize the setup.  
    Your new connection now appears in your *Connections* list with the authorized status.
 
-   Image — asset pipeline pending  
-   Authorized Connection
+   ![Authorized Connection](/cms_trial/assets/c138fc66-5cb3-4631-b88e-27a56eeee466.png)
 
 Later, you can always add more Salesforce objects and configure details for your connection (notifications, attachments, comments, query, presets, rich text). For details, see [Configure connection settings](/cms_trial/space/CSFJIRA/1853653945/Configure+connection+settings/).
 

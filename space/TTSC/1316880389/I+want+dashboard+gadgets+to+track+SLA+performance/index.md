@@ -10,12 +10,10 @@ You can make use of Time to SLA for Jira Cloud’s gadgets to help you track tre
 
 #### [Periodic Met vs. Exceeded SLA Chart gadget](/cms_trial/space/TTSC/35815718/Periodic+Met+vs.+Breached+SLA+gadget/)
 
-Image — asset pipeline pending  
-Time to SLA dashboard gadgets page with SLA performance dashboard
+![Time to SLA dashboard gadgets page with SLA performance dashboard](/cms_trial/assets/1910429d-112f-428b-a154-972d32b2b9f6.png)
 
 #### [SLA/Assignee Performance gadget](/cms_trial/space/TTSC/182780060/SLA%2FAssignee+Performance+gadget/)
 
-Image — asset pipeline pending  
-Time to SLA dashboard gadget configuration panel
+![Time to SLA dashboard gadget configuration panel](/cms_trial/assets/f9f5f59c-589b-41d4-85cf-5b19c49e0404.png)
 
 ## Problem solved!

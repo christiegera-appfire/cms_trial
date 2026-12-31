@@ -24,27 +24,23 @@ You can access the *OKR details* page through the:
 1. On the **OKR details side panel**, click the **More actions** (**…**) button.
 2. Select **Details** from the dropdown.
 
-Image — asset pipeline pending  
-OKR details side panel. The additional menu is opened.
+![OKR details side panel. The additional menu is opened.](/cms_trial/assets/aa996847-a8c5-4b76-9c37-56185f540ad0.png)
 
 ### OKR key link
 
 Similar to the Jira work item key link, the OKR key link is unique and opens the details page for the selected OKR.
 
-Image — asset pipeline pending  
-OKR key link on the progress dashboard page.
+![OKR key link on the progress dashboard page.](/cms_trial/assets/2cee3587-bda3-48c8-a1fe-307df418e060.png)
 
 ## OKR details page
 
 Below, you can find a quick guide through the main sections and tabs, helping you understand how to use them to stay on top of your goals.
 
-Image — asset pipeline pending  
-OKR Details page (Progress tab).
+![OKR Details page (Progress tab).](/cms_trial/assets/235811be-5169-4b03-9313-7f576c9da25e.png)
 
 ### OKR key, status, name, and description
 
-Image — asset pipeline pending  
-OKR details page showing the breadcrumb navigation, OKR name, description, and management controls.
+![OKR details page showing the breadcrumb navigation, OKR name, description, and management controls.](/cms_trial/assets/90fe5069-07da-4661-b911-38fa77931c5b.png)
 
 #### 1. Breadcrumbs
 
@@ -74,15 +70,13 @@ The **Details** section displays all [OKR attributes](/cms_trial/space/SPM/23247
 
 You can edit all fields inline except **Last updated**. If the item you are viewing is a Strategic theme, you cannot edit its **Type**.
 
-Image — asset pipeline pending  
-Details section on the OKR details page.
+![Details section on the OKR details page.](/cms_trial/assets/f5a4a5a6-6dc0-478b-85ca-25abe640bc5d.png)
 
 ### Progress (tab)
 
 The *Progress* tab displays details about the selected OKR and its progress.
 
-Image — asset pipeline pending  
-Progress chart, milestones, and the activity section on the OKR details page.
+![Progress chart, milestones, and the activity section on the OKR details page.](/cms_trial/assets/795de7a5-01ce-4ebe-8fca-d8f5787aa918.png)
 
 #### 1. Progress chart
 
@@ -94,8 +88,7 @@ If you are viewing a Strategic theme or Objective, the chart displays status tag
 
 If the OKR you are viewing is a Key Result, the chart displays Start, Current, and Target values.
 
-Image — asset pipeline pending  
-Key Result values on the progress chart.
+![Key Result values on the progress chart.](/cms_trial/assets/265286b0-fcf7-4d84-a34b-241d160d5d98.png)
 
 #### 3. Milestones
 
@@ -125,15 +118,13 @@ In this section, you can:
 - Edit and delete activities.
 - Sort activities A-Z/Z-A.
 
-Image — asset pipeline pending  
-OKR Activity section on the OKR details page.
+![OKR Activity section on the OKR details page.](/cms_trial/assets/0ef50fde-c7cc-4b9b-854e-9eb4ebf0e94b.png)
 
 ### Child OKRs (tab)
 
 The *Child OKRs* tab is available only for Strategic themes and Objectives. It displays all direct child items for the selected OKR.
 
-Image — asset pipeline pending  
-Child OKRs tab.
+![Child OKRs tab.](/cms_trial/assets/ce1cc7b5-8569-4f15-b90b-ea1adf5199bd.png)
 
 In this tab, you can:
 
@@ -146,8 +137,7 @@ In this tab, you can:
 
 The *Linked work* tab displays all work items and boxes connected directly to the Key Result (KR). For Strategic Themes or Objectives, the tab aggregates all work items linked to their child KRs.
 
-Image — asset pipeline pending  
-The Linked Work tab.
+![The Linked Work tab.](/cms_trial/assets/2e9460cc-2f4f-43d0-8ac3-3825ca688320.png)
 
 #### 1. Jira work items
 
@@ -191,8 +181,7 @@ The *Linked OKRs* tab lists OKR dependencies, contributions, and copies of the O
 - Dependency and contribution links do not affect OKR progress.
 - Dependencies and contributions created between two OKRs can be viewed and tracked on the [*Dependencies*](/cms_trial/space/SPM/3850666100/OKR+Dependencies/) page.
 
-Image — asset pipeline pending  
-The Linked OKRs tab.
+![The Linked OKRs tab.](/cms_trial/assets/90c3eaa6-0c16-4391-bd33-3dc2ebcf0e44.png)
 
 #### 1. Dependencies
 

@@ -12,8 +12,7 @@ Follow the interactive demo setup below for an example of how to configure the C
 
 ## Configuration
 
-Image — asset pipeline pending  
-Configuration page for the Copy Value From Other Field post function.
+![Configuration page for the Copy Value From Other Field post function.](/cms_trial/assets/4f361dd0-2dc6-4ecf-bcfa-0a56beb27c6c.png)
 
 ### Precondition
 
@@ -31,8 +30,7 @@ The precondition setting is available on our post function configuration pages, 
 
 Most of JSU's workflow post functions have the option to define the scope of related issues. For example, instead of copying a field within an issue for a post function, you can copy it to a subtask.
 
-Image — asset pipeline pending  
-A list of issue relation options in JSU post functions.
+![A list of issue relation options in JSU post functions.](/cms_trial/assets/92eecb57-82a8-49eb-80ba-4a446b9ded7d.png)
 
 ## Types of issue relations
 
@@ -64,8 +62,7 @@ While we try to execute as many configurations as possible, you should keep some
 
 Choose the user account that runs the post function. The specified account must have the permissions to perform the actions, such as creating an issue or adding a comment.
 
-Image — asset pipeline pending  
-The Perform as User options for JSU post functions.
+![The Perform as User options for JSU post functions.](/cms_trial/assets/c05cec1b-93f4-4c92-9248-e9e7df71ba36.png)
 
 If JSU can’t impersonate the specified user, it executes the rule using the JSU Add-on user. This is displayed in the Execution Log as a success and includes a warning.
 
@@ -79,8 +76,7 @@ If you don't specify a different option, the transition on the related issue is 
 
 When the JSU Add-On User makes changes to issues, you can see the changes in the *Activity* section of the issue:
 
-Image — asset pipeline pending  
-Jira issue history showing an automation was run as the JSU add-on user.
+![Jira issue history showing an automation was run as the JSU add-on user.](/cms_trial/assets/fd0be499-77d3-40b7-b614-4e9400e1db4e.png)
 
 ### **Initiating User**
 
@@ -112,8 +108,7 @@ If the selected Perform As User is deactivated after you configure a post functi
 
 ### Copy fields
 
-Image — asset pipeline pending  
-Copy Value From Other Field post function configuration showing source field, destination field, and copy action options in JSU Automation Suite.
+![Copy Value From Other Field post function configuration showing source field, destination field, and copy action options in JSU Automation Suite.](/cms_trial/assets/fbdd2287-3d9c-4591-9663-a312ed64e809.png)
 
 Specify which field to copy (source field) and where to copy it to (destination field). Additionally, set the copy action:
 

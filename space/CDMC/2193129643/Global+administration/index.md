@@ -15,8 +15,7 @@ Global settings are organized into five tabs:
 - **Global Settings**: Configure content restriction controls and other global preferences.
 - **OTP Administration** (**E-Signatures)**: Manage signing tokens for all reviewers in the instance. See [E-signatures](/cms_trial/space/CDMC/2192903044/E-signatures+(credentials)/) for details.
 
-Image — asset pipeline pending  
-image-20261023-055355.png
+![image-20261023-055355.png](/cms_trial/assets/fdf81029-4ba1-49e6-ada2-e61a98414b23.png)
 
 Comala Document Management updates automatically. However, when an update introduces new app permissions, a Confluence site administrator must approve them before the app can use them. Until approval, features that depend on these permissions may be unavailable or have limited functionality.
 
@@ -39,19 +38,16 @@ The screen displays the following:
 - Last token usage attempt by each user
 - Number of failed token authentication attempts by each user
 
-Image — asset pipeline pending  
-image-20261023-111439.png
+![image-20261023-111439.png](/cms_trial/assets/396eb6ef-9964-457d-8e8b-2d4671909088.png)
 
 As a global administrator, you can also set an expiry date for a user token or remove the token.
 
 - **Set expiry date**: To amend a token's expiration date. Click the **X** icon to clear the existing expiration value. However, *the token expiration date* *can't be blank*.
 
-  Image — asset pipeline pending  
-  image-20261023-111745.png
+  ![image-20261023-111745.png](/cms_trial/assets/e93fdd81-7e1d-4a3a-b29b-5642e5b6e6ab.png)
 - **Remove token:** To remove the user’s approval signing token from the site. When a user’s signing token is removed, they must set up a new token using a third-party authentication app.
 
-Image — asset pipeline pending  
-image-20261023-111901.png
+![image-20261023-111901.png](/cms_trial/assets/2501c82f-dbd1-4e2e-be59-5378408d55d6.png)
 
 ### Content restriction settings
 
@@ -60,8 +56,7 @@ image-20261023-111901.png
 - **Grant Automatic Add-on User Access**: Automatically grants the add-on edit access when users restrict a document. Turn this off to prevent the add-on from accessing restricted pages (workflows stop functioning on those pages).
 - **Enforce & Lock Space-Level Override**: Enforces the above setting globally and locks it for space admins, preventing them from overriding it at the space level.
 
-Image — asset pipeline pending  
-image-20261023-112007.png
+![image-20261023-112007.png](/cms_trial/assets/c4fe0a88-a366-431e-abde-32e1b5e04961.png)
 
 Settings visibility is based on user permissions. Each tab in *Space Settings* and *Global Settings* is shown or hidden depending on the user’s role:
 

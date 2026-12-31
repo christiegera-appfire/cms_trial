@@ -25,12 +25,10 @@ Appfire will provide you with these tokens upon purchase.
 2. From Jira's top navigation bar, choose **Settings > Apps**.
 3. In the **Find new apps** page, search by the **Configuration Manager for Jira Cloud** name.
 
-   Image — asset pipeline pending  
-   contentId-194183182
+   ![contentId-194183182](/cms_trial/assets/e5edb924-e1d7-48da-b51b-23486ba7e3f9.PNG)
 4. Try the app with a **Free trial** for 30 days orenter a license token in the **Access token** field in the app space.
 
-   Image — asset pipeline pending  
-   contentId-194183182
+   ![contentId-194183182](/cms_trial/assets/25b3e70d-7ac8-4309-9009-f21f6ed9fc49.PNG)
 
 After installing CMJ Cloud, you can visit its Get Started page under **Apps > Configuration Manager**. The page contains information about the cloud-to-cloud configuration deployment and the server-to-cloud migration use cases.
 

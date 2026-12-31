@@ -1,7 +1,6 @@
 # Worklog changes
 
-Image — asset pipeline pending  
-TryItButton (2).png
+![TryItButton (2).png](/cms_trial/assets/66cec0cc-104a-417c-9351-acb912bc7c6b.png)
 
 ## Endpoint specification
 

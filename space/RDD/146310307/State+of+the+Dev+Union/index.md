@@ -4,8 +4,7 @@
 
 This gadget displays the number of developers involved in your repositories, the number of repositories they work on, and the PRs merged.
 
-Image — asset pipeline pending  
-Dashboard Hub State of the Dev Union
+![Dashboard Hub State of the Dev Union](/cms_trial/assets/ec4d0b2b-a3bf-4e42-8e90-4fb4e93824b1.png)
 
 ## Configuration
 

@@ -9,8 +9,7 @@ To import tasks from a file:
 1. Expand the **Tasks** menu.
 2. Select **Import from file**.
 
-Image — asset pipeline pending  
-Screenshot of the Import from file option in the Gantt module.
+![Screenshot of the Import from file option in the Gantt module.](/cms_trial/assets/b55a7e60-d50f-4c51-befa-940bbd9f2e8e.png)
 
 ## Upload a file
 
@@ -45,8 +44,7 @@ To import tasks:
 8. Decide whether the [ASAP mode](/cms_trial/space/SPM/1918865340/Strong+dependencies+(App+configuration)/) for dependencies should be on or off.
 9. When ready, click **Import**.
 
-Image — asset pipeline pending  
-Screenshot of importing a Microsoft Project file with tasks in the Gantt module.
+![Screenshot of importing a Microsoft Project file with tasks in the Gantt module.](/cms_trial/assets/597442f6-bb2c-4b28-9199-e72a56d45cb5.png)
 
 Note that sub-tasks will be imported as default work item types.
 
@@ -74,8 +72,7 @@ To import tasks:
 8. Match the columns from the selected file to the corresponding task fields. You can set the relationships between tasks (**Parent row** and **Link** columns).
 9. When ready, click **Import**.
 
-Image — asset pipeline pending  
-Screenshot of importing an Excel file with tasks in the Gantt module.
+![Screenshot of importing an Excel file with tasks in the Gantt module.](/cms_trial/assets/1c2cdd33-65d3-4baa-bdb9-66f697cd4c0b.png)
 
 ## Import tasks without dates
 
@@ -113,17 +110,14 @@ Expand to see the steps
 2. Click **Create Space**.
 3. Click **Create with shared configuration**.
 
-   Image — asset pipeline pending  
-   Screenshot of creating a project with shared configuration.
+   ![Screenshot of creating a project with shared configuration.](/cms_trial/assets/af352d11-2c48-4b6d-8116-2e908bbe2824.png)
 4. Choose a space.
 
-   Image — asset pipeline pending  
-   Screenshot of creating a project with shared configuration.
+   ![Screenshot of creating a project with shared configuration.](/cms_trial/assets/b899ee26-a614-45cd-b1d7-020791e53345.png)
 5. Provide the name and key.
 6. Click **Submit**.
 
-   Image — asset pipeline pending  
-   Screenshot of creating a project with shared configuration.
+   ![Screenshot of creating a project with shared configuration.](/cms_trial/assets/1576d1b3-4fe9-48d2-9331-b6924db4a047.png)
 
 ## XLSX data format
 
@@ -131,8 +125,7 @@ If the .xlsx file has been created by exporting BigPicture data, it can be easil
 
 Otherwise, ensure that data is formatted in the following way:
 
-Image — asset pipeline pending  
-Screenshot of an XLSX file.
+![Screenshot of an XLSX file.](/cms_trial/assets/2e1e1170-f883-420c-b630-6e2d255a5ffa.png)
 
 **Start date, End date** - can be read in the following formats:
 
@@ -142,11 +135,7 @@ Screenshot of an XLSX file.
 
 **Parent Row** - the Excel row in which the parent of the task is
 
-Image — asset pipeline pending  
-Screenshot of a parent row in an imported file.
-
-Image — asset pipeline pending  
-Screenshot of the parent task on the task tree.
+![Screenshot of a parent row in an imported file.](/cms_trial/assets/fd0406b6-1e33-46aa-bfed-a384a5db415a.png)![Screenshot of the parent task on the task tree.](/cms_trial/assets/07d1f7bc-c63d-4d0e-b17f-7aa84635e7be.png)
 
 **Link** - a cell with dependencies/links, for example, 16FS-1 or 21SS+1, where:  
 16, 21 - pointer to Excel's row with the linked task;  
@@ -158,8 +147,7 @@ FS, SS - link type:
 - SF - start to finish.
 - -1/+1 - link lag in days.
 
-Image — asset pipeline pending  
-Screenshot with an example of a link cell.
+![Screenshot with an example of a link cell.](/cms_trial/assets/352abadc-f909-4194-ae86-d7553087010c.png)
 
 In this case:
 
@@ -167,11 +155,7 @@ In this case:
 - Start to finish link
 - 0 lag days
 
-Image — asset pipeline pending  
-Screenshot with an example of an imported file.
-
-Image — asset pipeline pending  
-Screenshot with an example of the task tree before exporting.
+![Screenshot with an example of an imported file.](/cms_trial/assets/b6cfc44f-67a7-4366-b450-acfdeffc0841.png)![Screenshot with an example of the task tree before exporting.](/cms_trial/assets/60b36116-3708-402d-ad7e-17df432129c9.png)
 
 ## Possible problems and solutions
 
@@ -194,39 +178,31 @@ To copy the existing configuration:
 1. Go to **Jira** > **Work items** > **View Field Configuration Schemes**.
 2. Click **Copy**.
 
-   Image — asset pipeline pending  
-   Screenshot of copying a field configuration scheme in Jira.
+   ![Screenshot of copying a field configuration scheme in Jira.](/cms_trial/assets/47d8b450-cb93-4085-b9bb-0bfe36bf79f4.png)
 3. Provide a name and description.
 
-   Image — asset pipeline pending  
-   Screenshot of providing a name and description for a field configuration scheme in Jira.
+   ![Screenshot of providing a name and description for a field configuration scheme in Jira.](/cms_trial/assets/c4f6824c-dae9-4abd-b8f7-daf9d7456866.png)
 4. Click on the field configuration name and change all items to **optional** within it.
 
-   Image — asset pipeline pending  
-   Screenshot of changing fields to optional in Jira.
+   ![Screenshot of changing fields to optional in Jira.](/cms_trial/assets/3ed8a3d7-d35e-4913-a543-1da9b70a2978.png)
 5. Return to **Jira** > **Work items** > **View Field Configuration Schemes**.
 6. Click the **Add field configuration scheme**.
 
-   Image — asset pipeline pending  
-   Screenshot of adding a new field configuration scheme in Jira.
+   ![Screenshot of adding a new field configuration scheme in Jira.](/cms_trial/assets/47f03b9b-d376-483e-8e32-ebc372baca3e.png)
 7. Provide a name and description.
 8. Make sure that the correct **Field Configuration** is associated with the scheme. To make changes, click the **Edit** button.
 
-   Image — asset pipeline pending  
-   Screenshot of the Field Configuration column.
+   ![Screenshot of the Field Configuration column.](/cms_trial/assets/254c9c6b-905f-4790-ac40-a8325d795590.png)
 9. Go to the Jira space that is added to the box scope (the space Jira issues will be copied to).
 10. Under the **Fields** tab, click **System Default Field Configuration**.
 
-    Image — asset pipeline pending  
-    Screenshot of the System Default Field Configuration section in a Jira project.
+    ![Screenshot of the System Default Field Configuration section in a Jira project.](/cms_trial/assets/2d7fa1b7-8bec-48d9-9b90-2e8ad158e53b.png)
 11. Expand the **Actions** drop-down menu and select **Use a different scheme**.
 
-    Image — asset pipeline pending  
-    Screenshot of the Actions menu under the Fields tab in a Jira project.
+    ![Screenshot of the Actions menu under the Fields tab in a Jira project.](/cms_trial/assets/d71db1e4-40ed-49e7-9268-638fb853c8b3.png)
 12. Select the Scheme from the drop-down menu and click Associate to confirm.
 
-    Image — asset pipeline pending  
-    Screenshot of changing the field layout configuration association in a Jira project.
+    ![Screenshot of changing the field layout configuration association in a Jira project.](/cms_trial/assets/b69f4df0-638f-4341-9a54-7e7b8a982893.png)
 
 ### Mapping task assignee
 

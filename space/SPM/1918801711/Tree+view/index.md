@@ -10,8 +10,7 @@ This is the final page you land on when you finish creating an OKR. You can revi
 
 When you are done creating your OKRs, you can revisit this page and continue building the structure for the selected OKR.
 
-Image — asset pipeline pending  
-Tree view page.
+![Tree view page.](/cms_trial/assets/f3921aee-3257-4693-bae9-1f4797e79cab.png)
 
 1. OKR hierarchy. Review the closest hierarchy for the selected OKR (immediate parent and children). Click the OKR key to open the OKR details page.
 2. [Create OKR](/cms_trial/space/SPM/2324726248/Create+OKR/). Click the **plus** (**+**) icon to create a new child item.

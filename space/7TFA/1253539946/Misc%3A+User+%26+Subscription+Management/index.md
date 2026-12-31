@@ -6,8 +6,7 @@ Add new users, change user roles, buy Timetracker after your trial ends, change 
 
 **User Management** resides under the *Settings* page of 7pace Timetracker or from *Azure DevOps Organization settings*/*(Extensions) 7pace Timetracker / Permissions*).
 
-Image — asset pipeline pending  
-Permissions.png
+![Permissions.png](/cms_trial/assets/196a8e5b-dd1e-4bb4-884a-7ad3dfbb68f8.png)
 
 If you are a project collection administrator, you can assign any of your DevOps users the permissions and user roles they require. If you have a dedicated administrator of a system, that person is no longer required to have an administrator role (or a license) in 7pace Timetracker, but can still manage users.
 
@@ -26,13 +25,11 @@ Keep in mind the following points when assigning permissions/user roles to your 
 
 Clicking the blue path link, as depicted in the above screenshot, brings you to the *Permissions* page, defaulting to show licensed users of 7pace Timetracker.
 
-Image — asset pipeline pending  
-Licensed\_User\_View\_Change\_Role.png
+![Licensed_User_View_Change_Role.png](/cms_trial/assets/f49b786c-cc0e-4fa3-a1d1-92498a804b7c.png)
 
 Selecting a user causes their current role to display (**Administrator**, in the example below) and a list of assignable roles to display on the right.
 
-Image — asset pipeline pending  
-Permissions\_Administrator.png
+![Permissions_Administrator.png](/cms_trial/assets/27d80006-5476-4c0f-ad81-63215f666698.png)
 
 You can select multiple licensed users or click **Select all** and assign them to a new role all at once (helpful for larger teams).
 
@@ -40,18 +37,15 @@ When you select a user in the left panel and then click a corresponding **Role**
 
 ### Unlicensed users - adding new users
 
-Image — asset pipeline pending  
-Unlicensed\_User\_Add\_New.png
+![Unlicensed_User_Add_New.png](/cms_trial/assets/f8038629-2e83-49c6-95b3-3cfdb68d7aa3.png)
 
 Clicking the blue **+ Add Users** button causes a separate window to open, displaying unlicensed users.
 
-Image — asset pipeline pending  
-Add\_Users\_Unlicensed.png
+![Add_Users_Unlicensed.png](/cms_trial/assets/43b7c8a2-e53b-49d1-ab05-4a7821bc5f4e.png)
 
 Select a user or multiple users, if applicable, and then click the **Assign Role** dropdown arrow on the right panel.
 
-Image — asset pipeline pending  
-Add\_Users\_Unlicensed\_Assign\_Role.png
+![Add_Users_Unlicensed_Assign_Role.png](/cms_trial/assets/98ab71bc-ca62-4cdb-80da-c015c99f4a26.png)
 
 To save your changes, click the blue **Add users** button at the bottom-right of the window. The window is closed and the unassigned user is now displayed in the licensed window.
 
@@ -85,8 +79,7 @@ As a project collection administrator, you can select the **Default** role that 
 
 From the **Default Role** dropdown, select the role that best suits the desired permission level for your **Default** role.
 
-Image — asset pipeline pending  
-Set\_Default\_Role.png
+![Set_Default_Role.png](/cms_trial/assets/b8767df2-7545-4af8-b942-be33edea708a.png)
 
 Page refreshes and a *Role was successfully changed* message displays at the top of the page.
 
@@ -100,8 +93,7 @@ For a quick reference on plan tiers, pricing, and trial rules, see [7pace Timetr
 
 1. To change your current 7pace Timetracker subscription, navigate to *Settings* in **7pace Timetracker** > **Subscription** (users do not have access to the *Subscription* page of 7pace Timetracker). The plan selection page displays. Depending on the number of users selected in the **Users Assignable** dropdown, the plans applicable to the number of users displays. In the example, because you have less than 20 assignable users selected, the Ultimate plan is not available as a selection. Because you have more than three assignable users selected, the Free plan is also not available.
 
-Image — asset pipeline pending  
-Change\_Subscription\_Plan.png
+![Change_Subscription_Plan.png](/cms_trial/assets/3d9efe26-ff53-47ff-a3ca-cb9b2de2df33.png)
 
 1. Click the blue **Upgrade** button under **Team**. The order details page displays. Because you already had an existing Start annual plan, the difference in price between the two plans is computed and shown in the **Billed immediately** field. Because the Team plan is an upgrade from the Start plan, the cost of the original plan is deducted from what you are about to pay for your original plan. Likewise, if you decide to downgrade your plan, any overage remains as a credit on your account to be applied to your next invoice.
 2. Click **Buy Now**. The *Activation Information* page displays the updated plan and relevant information.
@@ -119,35 +111,30 @@ Change\_Subscription\_Plan.png
 2. In the *Users* section, click **Change**.
 3. In the *Users Assignable* section, use the up and down arrows to change the number of users to the new amount. The plan dollar amount changes to reflect the new number of users.
 
-Image — asset pipeline pending  
-Users\_Assignable.png
+![Users_Assignable.png](/cms_trial/assets/e1ffac90-93a4-466a-bace-2f00c413c698.png)
 
 1. Click the blue **Continue** button on the applicable plan. The *Your Order* page displays, showing final dollar amounts.
 2. Click **Buy Now** to finalize the change.
 
 To decrease the number of users on your subscription to less than the number of users you currently have assigned to 7pace Timetracker, navigate to **Settings** > **User Management** (**Organization Settings** > **Extensions** > **7pace Timetracker** > **Permissions**). Change the user roles of the appropriate number of users to **None**.
 
-Image — asset pipeline pending  
-Choose\_Number\_of\_Users.png
+![Choose_Number_of_Users.png](/cms_trial/assets/8a2850db-e90f-4a86-af2b-3bf1b39203b1.png)
 
 ### Change the billing address of your subscription
 
 1. To change your 7pace Timetracker billing address, navigate to *Settings* in **7pace Timetracker** > **Subscription** (users do not have access to the *Subscription* page of 7pace Timetracker):
 
-Image — asset pipeline pending  
-Change\_Subscription\_Bill\_Address.png
+![Change_Subscription_Bill_Address.png](/cms_trial/assets/e981abd2-9997-40d8-8e92-1710b332ed7d.png)
 
 2. At the top of the page, click *Billing*.
 
-Image — asset pipeline pending  
-Manage\_Billing\_Address\_Window.png
+![Manage_Billing_Address_Window.png](/cms_trial/assets/35dd7dbb-9906-4f31-8375-b6fafe0f7763.png)
 
 3. In the *Billing Address* section, click **Manage Billing Address**.
 
 1. A popup window displays, allowing you to edit your billing address.
 
-Image — asset pipeline pending  
-Edit\_Bill\_Address.png
+![Edit_Bill_Address.png](/cms_trial/assets/d09bf6b3-26e1-4ca5-99d2-e6915d6b9ea8.png)
 
 Make desired changes and then click the **Update** button.
 
@@ -155,18 +142,15 @@ Make desired changes and then click the **Update** button.
 
 1. To change your 7pace Timetracker payment details, navigate to *Settings* in **7pace Timetracker** > **Subscription** (users do not have access to the *Subscription* page of 7pace Timetracker):
 
-Image — asset pipeline pending  
-Change\_Payment\_Details.png
+![Change_Payment_Details.png](/cms_trial/assets/7cadf3f5-2c84-4936-a8e9-1db680f3b674.png)
 
 2. At the top of the page, click *Billing*.
 
-Image — asset pipeline pending  
-Adjust\_Payment\_Details.png
+![Adjust_Payment_Details.png](/cms_trial/assets/1d933bef-21ed-456b-a9be-5b62e16307cc.png)
 
 3. In the *Payment Details* section, select **Adjust Payment Details**.
 
-Image — asset pipeline pending  
-Add\_Payment\_Details\_New.png
+![Add_Payment_Details_New.png](/cms_trial/assets/a82ba855-54fc-4d37-a4f2-597ea46ce464.png)
 
 4. Type in your payment details in the required fields and click **Add**.
 
@@ -174,18 +158,15 @@ Add\_Payment\_Details\_New.png
 
 1. To change your 7pace Timetracker contact information, navigate to *Settings* in **7pace Timetracker** > **Subscription** (users do not have access to the Subscription page of 7pace Timetracker):
 
-Image — asset pipeline pending  
-Change\_Contact\_Information.png
+![Change_Contact_Information.png](/cms_trial/assets/e41683e7-18c8-4572-a3e4-631187afcc5d.png)
 
 2. At the top of the page, click *Billing*.
 
-Image — asset pipeline pending  
-Manage\_Contact.png
+![Manage_Contact.png](/cms_trial/assets/7361466d-15cc-4012-93c5-f0a01a863052.png)
 
 3. In the *Contact Info* section, select **Manage Contact**.
 
-Image — asset pipeline pending  
-Update\_Contact\_Details.png
+![Update_Contact_Details.png](/cms_trial/assets/a8181962-e914-4073-801d-7313f0072108.png)
 
 4. In the resulting popup window, make any necessary changes and click **Update**.
 
@@ -193,13 +174,11 @@ Update\_Contact\_Details.png
 
 1. To view 7pace Timetracker invoices, navigate to *Settings* in **7pace Timetracker** > **Subscription** (users do not have access to the *Subscription* page of 7pace Timetracker):
 
-Image — asset pipeline pending  
-Find\_Invoices.png
+![Find_Invoices.png](/cms_trial/assets/506e18a7-1f7b-411a-8b67-d4e5ef8a4f7f.png)
 
 2. Click *Invoices*.
 
-Image — asset pipeline pending  
-Invoices\_Tab.png
+![Invoices_Tab.png](/cms_trial/assets/a9a836eb-b478-44f9-bd0b-deb464b76424.png)
 
 All invoices and credit notes display. You can click each invoice or credit note to download and/or print.
 
@@ -209,43 +188,37 @@ To apply the Free plan (maximum of three users), if you are not currently on a t
 
 1. To cancel your current 7pace Timetracker subscription to switch to the Free plan, navigate to *Settings* in **7pace Timetracker** > **Subscription** or from *Azure DevOps Organization settings*/*(Extensions) 7pace Timetracker*/*Permissions*). Please note that you must be a project collection administrator to have access to the *Subscription* page of 7pace Timetracker.
 
-Image — asset pipeline pending  
-Subscription\_Free.png
+![Subscription_Free.png](/cms_trial/assets/9a1d6cad-a099-4e56-a745-8d6b8597d5fe.png)
 
 The *Activation Information* page displays. You can see that 13 users are currently assigned a license in the above example.
 
 2. Click the blue *Cancel Subscription* link.
 
-Image — asset pipeline pending  
-Cancel\_Subscription\_Link.png
+![Cancel_Subscription_Link.png](/cms_trial/assets/32050af5-c297-4b3f-ba7a-fb6f93250e5b.png)
 
 The cancel subscription confirmation popup window displays with **Cancel Immediately** (selected by default).
 
 3. Click the **Confirm Cancellation** button.
 
-Image — asset pipeline pending  
-Confirm\_Cancellation.png
+![Confirm_Cancellation.png](/cms_trial/assets/cd2566df-a92e-4c11-b0ad-ba18b91e5876.png)
 
 Page refreshes, and **Current Plan** displays as **Cancelled**.
 
 4. Click the blue **Buy Now** button.
 
-Image — asset pipeline pending  
-Buy\_Now\_Button.png
+![Buy_Now_Button.png](/cms_trial/assets/5c0b326b-39d1-446c-8a25-dce99eb68284.png)
 
 The plan selection page displays, and because in this example there are more than three users assigned to 7pace Timetracker, the Free plan is grayed out and unavailable as a selection.
 
 5. Close out the window and click *Permissions*.
 
-Image — asset pipeline pending  
-Permissions\_Tab.png
+![Permissions_Tab.png](/cms_trial/assets/d93d3f47-4cfc-4379-af02-2a31f514c1a1.png)
 
 The organization users who are licensed and unlicensed to 7pace Timetracker are displayed.
 
 6. Click a user's or multiple users' name(s).
 
-Image — asset pipeline pending  
-Permissions\_Administrator\_Users.png
+![Permissions_Administrator_Users.png](/cms_trial/assets/287448f3-0d3a-4940-ad8f-ccf3fe7249e4.png)
 
 The various user roles are displayed on the right side of the screen.
 
@@ -255,8 +228,7 @@ The various user roles are displayed on the right side of the screen.
 
 9. Click **Subscription** again.
 
-Image — asset pipeline pending  
-Free\_Plan\_Available.png
+![Free_Plan_Available.png](/cms_trial/assets/91514d2e-c56c-4617-b013-945e28043d92.png)
 
 The Free plan option now displays as available.
 

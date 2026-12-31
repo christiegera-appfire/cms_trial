@@ -10,8 +10,7 @@ Learn everything about Projectrak’s [Advanced search with PQL (Project query l
 
 Don’t let your mates drown in projects!
 
-Image — asset pipeline pending  
-Dashboard Hub Projectrak Custom Charts area chart
+![Dashboard Hub Projectrak Custom Charts area chart](/cms_trial/assets/b0d17e74-b17c-44bb-8aae-47afb1a97268.png)
 
 ## Configuration
 
@@ -23,8 +22,7 @@ Name your gadget meaningfully, so everyone knows at a glance what it is about an
 
 ## Integrations
 
-- Image — asset pipeline pending  
-  contentId-146311454
+- ![contentId-146311454](/cms_trial/assets/f1dea358-fbe9-422e-b749-1ef1bca695e9.png)
 
 Projectrak
 

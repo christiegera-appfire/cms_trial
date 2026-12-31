@@ -17,12 +17,10 @@ Access to the OKR module is based on:
 
 - [App roles](/cms_trial/space/SPM/1918535770/App-level+permissions/) (**Administration** > **Security**):
 
-  Image — asset pipeline pending  
-  Screenshot of the App roles.
+  ![Screenshot of the App roles.](/cms_trial/assets/3939528b-edf3-4dda-9c32-73ea915a6b54.png)
 - In-module permissions (**Administration** > **Security** > **OKR module permissions**):
 
-  Image — asset pipeline pending  
-  Screenshot of the OKR module permissions under BigPicture Security settings.
+  ![Screenshot of the OKR module permissions under BigPicture Security settings.](/cms_trial/assets/41193bcf-49b2-4f9f-b9b2-0258e986a200.png)
 
 To learn more, see the video:
 

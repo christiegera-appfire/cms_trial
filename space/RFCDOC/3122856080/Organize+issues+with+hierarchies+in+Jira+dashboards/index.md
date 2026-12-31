@@ -22,8 +22,7 @@ Once you've worked through the steps in this tutorial, you should have a dashboa
 - A Rich Filter Controller gadget.
 - A Rich Filter Results gadget displaying issues organized across three hierarchy levels.
 
-  Image — asset pipeline pending  
-  Rich Filter Results gadget
+  ![Rich Filter Results gadget ](/cms_trial/assets/3eac0f28-57aa-45a1-bf60-4c585d4ebaba.png)
 
 ## Rich filter and dashboard basic setup
 
@@ -46,8 +45,7 @@ Let's set up two hierarchies:
 1. Open your rich filter configuration.
 2. Select **Lists** > **Hierarchies** tab and click **Create hierarchy**.
 
-   Image — asset pipeline pending  
-    Create hierarchy
+   ![ Create hierarchy](/cms_trial/assets/c4b769de-2a67-4011-bbd3-e559c0061cb1.png)
 3. In the *Create a hierarchy* dialog, enter the following details and click **Create**.
 
    - **Color**: Purple (use different colors to tell hierarchies apart at a glance)
@@ -60,8 +58,7 @@ Let's set up two hierarchies:
    - **JQL**: `issuetype != "Service Request"`
    - **Views**: Show all views
 
-     Image — asset pipeline pending  
-     Create a hierarchy
+     ![Create a hierarchy](/cms_trial/assets/455966ca-368b-4e66-83f6-af487d469de7.png)
 4. In the same way, create a second hierarchy called *Strategy*.
 
    - **Color:** Blue
@@ -73,8 +70,7 @@ Let's set up two hierarchies:
      - **To**: Story
    - **Views**: Show all views
 
-     Image — asset pipeline pending  
-     Strategy hierarchy example
+     ![Strategy hierarchy example](/cms_trial/assets/3e6a460b-dd67-44bd-83c1-6ce8639ecfb6.png)
 
 The **Hierarchies** tab now summarizes your new hierarchy details. You can edit or delete them at any time using the **Edit** (▢) and **Delete** (▢) buttons at the end of each row.
 
@@ -86,15 +82,13 @@ Once you define your issue hierarchies, your Rich Filter Results gadget can disp
 2. In the **Display** section, select the **Configured list** option.
 3. Under **Configured list**, select **Show all**.
 
-   Image — asset pipeline pending  
-   Rich Filter Results gadget configuration
+   ![Rich Filter Results gadget configuration](/cms_trial/assets/db643899-aef7-4267-b668-c6dfaffc1d22.png)
 4. Click **Submit** to save.
 5. Refresh your dashboard.
 
    You should now see your two hierarchies, each color-coded, with issues organized into levels within each.
 
-   Image — asset pipeline pending  
-   two hierarchies
+   ![two hierarchies](/cms_trial/assets/97628c10-5acd-4b89-9956-e60fd400559c.png)
 
 There are a few things worth noting about the hierarchy display:
 
@@ -115,8 +109,7 @@ First, create some views:
    - **Devs**: Include the columns *Issue Type, Key, Summary, Assignee, Fix Versions*, and *Status*.
    - **Manage**: Include the columns *Issue Type, Key, Priority, Summary, Story Points*, *Time Spent,* and *Due date*.
 
-     Image — asset pipeline pending  
-     Views tab
+     ![Views tab](/cms_trial/assets/3e8dbcca-a3ed-482a-94cf-d071b239514d.png)
 
 Now assign those views to your hierarchies:
 
@@ -126,8 +119,7 @@ Now assign those views to your hierarchies:
 4. Select the **Devs** view.
 5. Click **Update**.
 
-   Image — asset pipeline pending  
-   Edit hierarchy
+   ![Edit hierarchy](/cms_trial/assets/102a49a7-dc91-4abd-a9ca-f1518345bb39.png)
 6. Edit the *Strategy* hierarchy.
 7. Select **Customize shown views** under the **View** section.
 8. Select **Manage** view.
@@ -135,8 +127,7 @@ Now assign those views to your hierarchies:
 
 Refresh your dashboard. Then switch between hierarchies; each one now shows its own set of columns, as configured in the view you assigned it.
 
-Image — asset pipeline pending  
-hierarchies with views assigned
+![hierarchies with views assigned](/cms_trial/assets/ce72622b-7c75-4793-afcb-4f99d0d62af7.png)
 
 ## Further exercises
 
@@ -154,5 +145,4 @@ When you apply filters, the Rich Filters Result gadget keeps the hierarchy aroun
 - Within the same node, matching issues are listed above non-matching ones.
 - Next to the node, you can see one or two child counts; for example, 3/5 means that 3 of 5 available children match the filter.
 
-  Image — asset pipeline pending  
-  Assignee dynamic filter
+  ![Assignee dynamic filter ](/cms_trial/assets/f21918b0-cc2e-4685-ac58-ed7578e67255.png)

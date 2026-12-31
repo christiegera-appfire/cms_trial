@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/3b1cd0fd-9376-4643-84a4-2e16faa64461.png)
 
 ## Financials module shortcuts
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Financials module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of shortcuts in the Financials module.
+![A list of shortcuts in the Financials module.](/cms_trial/assets/3d7d9656-ab86-4243-b3d6-634dea51d8e6.png)
 
 ### Others
 

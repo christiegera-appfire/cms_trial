@@ -10,13 +10,11 @@ This page demonstrates how to use the [Table Plus macro](/cms_trial/space/TBL/74
 
 Though a comma (,) is used as a delimiter for the table contents by default, you can specify a different character in the *Export file delimiter*. Enter any single character to act as a delimiter in the text box. For this example, let's use the default delimiter to download the current table view.
 
-Image — asset pipeline pending  
-Advanced Tables Table Plus macro Allow export setting
+![Advanced Tables Table Plus macro Allow export setting](/cms_trial/assets/3a851881-587a-4cd6-a221-811c5d7f0e44.png)
 
 ### Message
 
-Image — asset pipeline pending  
-Advanced Tables table export confirmation message
+![Advanced Tables table export confirmation message](/cms_trial/assets/1f16f490-f94c-4462-b125-c29ebfc17dbf.png)
 
 ## Macro browser input
 
@@ -43,11 +41,7 @@ Advanced Tables table export confirmation message
 
 ## Parameters set in the macro editor
 
-Image — asset pipeline pending  
-Advanced Tables Table Plus macro export settings
-
-Image — asset pipeline pending  
-Advanced Tables Table Plus macro export output settings
+![Advanced Tables Table Plus macro export settings](/cms_trial/assets/90adcb38-7d4a-4b66-92ad-a5e6431b82c9.png)![Advanced Tables Table Plus macro export output settings](/cms_trial/assets/fed8b6b1-5574-476b-aa0b-0cb9bd8fbeaf.png)
 
 ## Wiki markup input (Old editor)
 
@@ -82,13 +76,11 @@ The exported attachment, *Product Revenue.csv*, can be imported back to a Con
 
 ### As-is
 
-Image — asset pipeline pending  
-Advanced Tables CSV table macro output before export
+![Advanced Tables CSV table macro output before export](/cms_trial/assets/61739598-564a-4955-9c66-2603d1f2e2b9.jpg)
 
 ### With a few parameters to make it look more like the original
 
-Image — asset pipeline pending  
-Advanced Tables product revenue CSV sample table
+![Advanced Tables product revenue CSV sample table](/cms_trial/assets/ed4a4e54-9caf-4172-86aa-5063414253a3.jpg)
 
 The following parameters were used in the *CSV (Comma Separated Values)* macro:
 

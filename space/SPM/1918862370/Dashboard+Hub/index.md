@@ -59,8 +59,7 @@ The search also applies to all hidden fields and columns.
 
 ### Selecting the fields for the BigPicture Custom Charts
 
-Image — asset pipeline pending  
-bigpicture-custom-charts-main-view.png
+![bigpicture-custom-charts-main-view.png](/cms_trial/assets/bac8bb87-d89a-4b82-a8ec-f66eedc92f73.png)
 
 1. Select the BigPicture Custom Charts gadget from the gadget selector in Dashboard Hub or Jira.
 2. Give your gadget a meaningful name so it is clear what it does and how to use it.
@@ -83,8 +82,7 @@ You can view the results of your BigPicture search as a table, where you can sel
 - Group of results
 - Aggregation of results
 
-Image — asset pipeline pending  
-Screenshot 2023-11-24 at 13.34.25.png
+![Screenshot 2023-11-24 at 13.34.25.png](/cms_trial/assets/fb0f5943-40bc-4bce-bce5-967aeb26da6f.png)
 
 #### Group results
 
@@ -98,15 +96,13 @@ If you choose to group the results from the previously selected columns, **the r
 
 If we filter the previous list of work items by the **Status** column, the results show only two rows: one for the status *To Do* and the other for the status *Done*.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-25 at 14.05.08.png
+![Screenshot 2024-01-25 at 14.05.08.png](/cms_trial/assets/bba2cef7-5823-47ee-9dab-3f81ddc8e990.png)
 
 Selecting the columns **Status, Name,** and **ID**, the resulting list displays three rows.
 
 Column grouping is typically combined with aggregations.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-25 at 14.16.18.png
+![Screenshot 2024-01-25 at 14.16.18.png](/cms_trial/assets/0345f0b1-d4b5-4632-9484-0ca6940de5e8.png)
 
 #### Aggregations
 
@@ -122,8 +118,7 @@ This gadget supports five functions:
 
 For example, if we want to view the number of Boxes with status, leader, and description:
 
-Image — asset pipeline pending  
-Screenshot 2024-01-25 at 15.15.25.png
+![Screenshot 2024-01-25 at 15.15.25.png](/cms_trial/assets/2d9bb275-5fa7-413e-a109-db17d6a66cc8.png)
 
 ---
 
@@ -135,8 +130,7 @@ A line chart represents the results of your BigPicture search as a series of dat
 
 In the example, the line chart plots the work items created and closed date for a given date range.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-17 at 11.32.58.png
+![Screenshot 2024-01-17 at 11.32.58.png](/cms_trial/assets/82428d47-8e30-466a-ba1c-ad8d82904fd3.png)
 
 #### Multi line chart
 
@@ -144,8 +138,7 @@ The multiline chart is helpful when comparing data in a time series or trends.
 
 The example chart shows the work items with an end date and description grouped weekly for a given data range.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-17 at 11.38.50.png
+![Screenshot 2024-01-17 at 11.38.50.png](/cms_trial/assets/f19db09b-c805-49f7-a7f6-9121757fd3a1.png)
 
 #### Tile chart
 
@@ -155,8 +148,7 @@ For example, you might want to find out the status of your team activities, view
 
 After you apply the filters to your query, the results are displayed in tiles showing both the number and the percentage; in the example, for the items `In Progress, Not Started, and Closed`.
 
-Image — asset pipeline pending  
-contentId-1918862370
+![contentId-1918862370](/cms_trial/assets/b82eddf4-79ef-48f0-b31d-7feab36c4639.png)
 
 #### Bar chart
 
@@ -166,15 +158,13 @@ The Bar chart example shows the created and closed work items for the selected d
 
 Note that you can select the bars to be horizontal or vertical, as in the example.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-17 at 11.55.26.png
+![Screenshot 2024-01-17 at 11.55.26.png](/cms_trial/assets/6cee6b75-6aeb-4012-89cb-bee651a5b784.png)
 
 #### Grouped bar chart
 
 We can perform more complex comparisons of the information returned by our query grouping by specific fields.
 
-Image — asset pipeline pending  
-Screenshot 2023-11-24 at 13.34.51.png
+![Screenshot 2023-11-24 at 13.34.51.png](/cms_trial/assets/e9a6f5b5-1b22-4c3c-a692-00df679ad627.png)
 
 #### Stacked bar chart
 
@@ -182,8 +172,7 @@ The grouped bar chart is similar to the bar chart, with the combined results of 
 
 In the illustrative example, the chart displays all the tasks organized by their respective Created Date and with a description. The output shows all Created Dates distributed each week in a month for the selected date range.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-17 at 12.26.15.png
+![Screenshot 2024-01-17 at 12.26.15.png](/cms_trial/assets/3aa32bb7-3a6e-4e28-87fb-bb0004967bd5.png)
 
 #### Pie chart
 
@@ -191,8 +180,7 @@ A pie chart is a visualization of your data in a circular graph, where each slic
 
 When the field selected in “Chart by” has a date format, for example, Created, a new selector allows grouping by day, week, month, quarter, or year, making the results easier to understand and communicate.
 
-Image — asset pipeline pending  
-Screenshot 2023-11-24 at 13.35.01.png
+![Screenshot 2023-11-24 at 13.35.01.png](/cms_trial/assets/1a5d20f8-bb40-487f-bc05-8f7c3d4361a1.png)
 
 #### Area chart
 
@@ -200,15 +188,13 @@ The area chart represents the results of your BigPicture search as a series of d
 
 In the example, the chart plots the work items by Created Date and Closed Date, organizing the Created Dates into monthly groupings for enhanced clarity and insight.
 
-Image — asset pipeline pending  
-Screenshot 2024-01-17 at 12.42.35.png
+![Screenshot 2024-01-17 at 12.42.35.png](/cms_trial/assets/a35b5d28-591b-4985-a129-ebfb3c1d51e5.png)
 
 #### Stacked area chart
 
 A stacked area chart is a variation of the area chart where the areas are stacked on top of each other instead of being overlaid. Each stack represents a category or a group, and the height of the stack represents the total value of the group. It's helpful in showing the relative contribution of each group to the total and tracking changes in the total over time. However, stacked area charts may not be suitable for displaying negative values, as they can become difficult to read.
 
-Image — asset pipeline pending  
-Screenshot 2023-11-24 at 13.34.36.png
+![Screenshot 2023-11-24 at 13.34.36.png](/cms_trial/assets/1d95650c-7ecb-40e3-9ead-d16ee399f904.png)
 
 ---
 
@@ -218,8 +204,7 @@ Within our organizations and teams, it’s common to associate concepts with spe
 
 When you use a chart, you can choose the color of each specific segment or value of it:
 
-Image — asset pipeline pending  
-contentId-1918862370
+![contentId-1918862370](/cms_trial/assets/53f44fba-e626-4bf2-b78a-e72401576a63.png)
 
 The color picker lets you select a color by hexadecimal code, RGB, or our pre-defined 24-color palette (selected for contrast and tone).
 
@@ -227,8 +212,7 @@ The color picker lets you select a color by hexadecimal code, RGB, or our pre-de
 
 Not all the results are needed when communicating information in a chart, sometimes because one of those values or segments distorts the results or distracts attention. Click the 👁 **Eye** icon to show or hide the corresponding segment in the chart:
 
-Image — asset pipeline pending  
-contentId-1918862370
+![contentId-1918862370](/cms_trial/assets/7191d6f4-5418-4dae-82a5-d837860a03a7.png)
 
 #### Reorder segments
 
@@ -236,8 +220,7 @@ In the same way as hiding segments or customizing the colors of our charts, rear
 
 Just drag any segment or value from the six dots on the left side of the segments and move it upwards or downwards to the correct place, and the chart will be updated accordingly.
 
-Image — asset pipeline pending  
-contentId-1918862370
+![contentId-1918862370](/cms_trial/assets/e37d96ca-db2a-4fd6-83bc-82b42c295daa.jpg)
 
 ## How to use the BigPicture OKRs gadget
 
@@ -247,8 +230,7 @@ This gadget is supported **only** with [**BigPicture Advanced**](/cms_trial/spac
 
 The BigPicture OKRs gadget lets you display your BigPicture OKR progress directly in Dashboard Hub. Select the Objectives you want to track, filter by period, owner, team, or status, and view the results as a tree of Objectives and Key Results with customizable columns, or use Dashboard Hub’s charts and aggregations to analyze them, such as a pie chart of OKRs per team.
 
-Image — asset pipeline pending  
-BigPicture OKRs gadget rendered as a stacked bar chart
+![BigPicture OKRs gadget rendered as a stacked bar chart](/cms_trial/assets/1a183df0-f13c-4d2f-9453-451abf37d0e6.png)
 
 This gadget integrates with BigPicture. Make sure you have BigPicture installed and access to the **OKR module**.
 

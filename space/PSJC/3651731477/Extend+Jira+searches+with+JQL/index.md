@@ -20,8 +20,7 @@ First, enable the Power Scripts JQL keywords you want to make available in Jira.
 3. Enable the JQL keyword categories you want to synchronize. For this example, select the Link category so you can use the `countOfLinks` keyword.
 4. Click **Save**.
 
-Image — asset pipeline pending  
-PS-standard-keywords.png
+![PS-standard-keywords.png](/cms_trial/assets/592cf10f-fa72-4176-bf6f-fdfd0127be59.png)
 
 ## Synchronize Jira data
 
@@ -32,8 +31,7 @@ Power Scripts needs to synchronize Jira data before its standard JQL keywords ca
 3. Click **Save & Synchronize** to start the synchronization.
 4. Wait for the synchronization to finish successfully.
 
-Image — asset pipeline pending  
-PS-synchronize.png
+![PS-synchronize.png](/cms_trial/assets/d973d1db-c481-417b-b2c1-3fb1a9def74b.png)
 
 The Power Scripts JQL keywords can now use data from the synchronized project.
 

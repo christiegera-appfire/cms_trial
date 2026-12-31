@@ -9,8 +9,7 @@
 
 In this section, you'll find guides on deploying project configuration between Jira Cloud sites using CMJ Cloud and more information on the app's features.
 
-Image — asset pipeline pending  
-contentId-193823429
+![contentId-193823429](/cms_trial/assets/d2906de0-3d84-4d9e-8ec2-e83fc5f78ead.png)
 
 ### Features and options
 

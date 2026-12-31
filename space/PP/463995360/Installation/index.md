@@ -23,11 +23,9 @@ This page contains step-by-step instructions on how to install Planning Poker fo
 
 Once installed, Planning Poker will add a new menu item to the Jira top menu Apps and project sidebar.
 
-Image — asset pipeline pending  
-contentId-463995360
+![contentId-463995360](/cms_trial/assets/a237104f-4d19-4b88-9167-b4c178385d05.png)
 
-Image — asset pipeline pending  
-contentId-463995360
+![contentId-463995360](/cms_trial/assets/a7b69944-627b-4429-99b4-b05aba3941c2.png)
 
 ## How to install Planning Poker for Jira Data Center
 
@@ -36,17 +34,14 @@ contentId-463995360
 3. Type `Planning Poker` in the search field and press **Enter**.
 4. Click **Free trial** to start installing your app.
 
-   Image — asset pipeline pending  
-   contentId-463995360
+   ![contentId-463995360](/cms_trial/assets/d2890a92-6349-446d-bb28-cfcff652c056.png)
 5. Click **Accept & Install**. A confirmation message displays once it installs successfully.
 
 Once installed, Planning Poker will add a new menu item in the Jira top menu and project sidebar.
 
-Image — asset pipeline pending  
-contentId-463995360
+![contentId-463995360](/cms_trial/assets/78815e8a-4eb5-4eaa-a71d-ee0ba93ee600.png)
 
-Image — asset pipeline pending  
-contentId-463995360
+![contentId-463995360](/cms_trial/assets/101caaac-4bbc-4037-ba78-97e37c9297c3.png)
 
 ## Next steps
 

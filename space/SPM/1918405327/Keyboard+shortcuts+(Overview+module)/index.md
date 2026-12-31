@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/f8310ce6-c0cc-448e-a947-80bc5c5c92cb.png)
 
 ## Overview module shortcuts: Hierarchy mode
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Overview module’s keyboard shortcuts in the Hierarchy mode are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of keyboard shortcuts in the Overview module (Hierarchy mode).
+![A list of keyboard shortcuts in the Overview module (Hierarchy mode).](/cms_trial/assets/45890b8e-f8e7-4fff-a0ba-40cdf63786fa.png)
 
 ### Item actions
 
@@ -44,8 +42,7 @@ A list of keyboard shortcuts in the Overview module (Hierarchy mode).
 
 The Overview module’s keyboard shortcuts in the Timeline mode are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of keyboard shortcuts in the Overview module (Timeline mode).
+![A list of keyboard shortcuts in the Overview module (Timeline mode).](/cms_trial/assets/7d54a7b9-8ef8-4de3-acd9-b6d4c2ccf5de.png)
 
 ### Navigation
 
@@ -88,8 +85,7 @@ A list of keyboard shortcuts in the Overview module (Timeline mode).
 
 Overview module’s keyboard shortcuts in the Kanban mode are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of keyboard shortcuts in the Overview module (Kanban mode).
+![A list of keyboard shortcuts in the Overview module (Kanban mode).](/cms_trial/assets/96c4278f-8c80-45ea-9e94-dc2dfaaf7f93.png)
 
 ### Navigation
 

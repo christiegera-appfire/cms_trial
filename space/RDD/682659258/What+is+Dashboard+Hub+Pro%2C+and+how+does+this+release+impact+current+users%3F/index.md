@@ -2,8 +2,7 @@
 
 On this page, you’ll find everything about the new *Dashboard Hub Pro* release to answer questions you might have.
 
-Image — asset pipeline pending  
-Dashboard Hub What is Dashboard Hub Pro, and how does this release impact current users dashboard preview
+![Dashboard Hub What is Dashboard Hub Pro, and how does this release impact current users dashboard preview](/cms_trial/assets/548e079a-6153-4390-9f59-edb4239c3408.jpg)
 
 ## What is Dashboard Hub Pro?
 

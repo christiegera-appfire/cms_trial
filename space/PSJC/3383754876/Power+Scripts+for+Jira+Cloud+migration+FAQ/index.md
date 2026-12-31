@@ -159,8 +159,7 @@ Support teams often review logs or environment statistics to help diagnose migra
 
 Power Scripts for Jira Cloud has a **Self Help** > **Engine Resize** feature that allows customers to request additional memory directly in the app when resource limits become a concern.
 
-Image — asset pipeline pending  
-Power Scripts Self Help Engine Resize feature.
+![Power Scripts Self Help Engine Resize feature.](/cms_trial/assets/a7b4998b-f7e7-4df5-a121-956691d5cd02.png)
 
 For more information, please review this article:
 

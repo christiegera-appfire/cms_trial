@@ -25,10 +25,8 @@ To add the Document Metadata List macro,
 
 1. On a draft page, type **/document metadata values**
 
-   Image — asset pipeline pending  
-   The document metadata values macro.
+   ![The document metadata values macro.](/cms_trial/assets/19ec38fe-1f25-412c-9a84-59c366678685.png)
 2. Choose the **Document Metadata Values** macro. Click the macro to edit and choose the orientation of the table.
 
-   Image — asset pipeline pending  
-   The Insert Metadata Values window showing the Space, Page, and Orientation fields.
+   ![The Insert Metadata Values window showing the Space, Page, and Orientation fields.](/cms_trial/assets/78d2fa83-dcd5-4b54-956a-e67843756a37.png)
 3. Click **Insert**. This displays the metadata names and their corresponding values on the current page.

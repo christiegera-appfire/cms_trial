@@ -28,8 +28,7 @@ Document Activity clearly describes manual state changes. Override entries now r
 
 Workflow actions are now paused while a page edit is still being processed. This prevents approvals and transitions from being lost when a delayed content update arrives.
 
-Image — asset pipeline pending  
-approvals-error.png
+![approvals-error.png](/cms_trial/assets/ab06a52c-f2f6-4d5f-8ffc-86d9c71d669d.png)
 
 ---
 

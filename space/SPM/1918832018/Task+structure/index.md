@@ -10,8 +10,7 @@ The task structure is set up per box and is the same for all users.
 
 You can see the task structure, for example, in the Gantt module:
 
-Image — asset pipeline pending  
-Screenshot shows the Gantt module. Task structure is highlighted with a blue frame.
+![Screenshot shows the Gantt module. Task structure is highlighted with a blue frame. ](/cms_trial/assets/7b996163-cf65-4dfc-8f8e-de1887a11d9f.png)
 
 ## Configuration
 

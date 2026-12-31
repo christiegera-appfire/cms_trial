@@ -7,8 +7,7 @@ Dashboard Hub's gadget macro for Confluence lets you insert an individual gadget
 - Inserting any gadget
 - Enjoying the integration of metrics from several products: Confluence, Jira Work Management, Jira Software, Jira Service Management, Insight, Bitbucket, Opsgenie, StatusPage, Time to SLA, monday.com, and Projectrak (by DEISER).
 
-Image — asset pipeline pending  
-Dashboard Hub gadget macro embedded in a Confluence page with JQL Custom Charts
+![Dashboard Hub gadget macro embedded in a Confluence page with JQL Custom Charts](/cms_trial/assets/f9a03560-eba8-4dcb-bdde-fcf61e3acdd2.jpg)
 
 ## How to add the Dashboard Hub gadget macro
 

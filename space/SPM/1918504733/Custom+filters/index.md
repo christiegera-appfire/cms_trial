@@ -10,18 +10,15 @@ Look at the [Concept of a field](/cms_trial/space/SPM/1918633429/Concept+of+a+fi
 
 You can filter data using active columns.
 
-Image — asset pipeline pending  
-Screenshot of the Custom filtering option in the Gantt module.
+![Screenshot of the Custom filtering option in the Gantt module.](/cms_trial/assets/e9fad8c3-a8b3-4af3-a040-00d41dcd37cf.png)
 
 If the value is numeric, you can choose a modifier.
 
-Image — asset pipeline pending  
-Screenshot of the Actual Cost field applied as a custom filter in the Gantt module.
+![Screenshot of the Actual Cost field applied as a custom filter in the Gantt module.](/cms_trial/assets/6eae1e8b-3d75-47b6-a7f3-835f8ac7475d.png)
 
 If the value is enumerated, you can choose a value from a drop-down list.
 
-Image — asset pipeline pending  
-Screenshot of the Assignee field applied as a custom filter in the Gantt module.
+![Screenshot of the Assignee field applied as a custom filter in the Gantt module.](/cms_trial/assets/5bec75d0-f59e-4d69-8f7e-9a4ce8fb3e24.png)
 
 You can filter the result by empty value in the following cases:
 
@@ -33,8 +30,7 @@ You can filter the result by empty value in the following cases:
 | Risk probability | (empty) |
 | [any external platform field based on select data type] | (empty) |
 
-Image — asset pipeline pending  
-Screenshot of the Milestone field applied as a custom filter in the Gantt module.
+![Screenshot of the Milestone field applied as a custom filter in the Gantt module.](/cms_trial/assets/397331ea-4d9f-4b6c-a2bb-01987cbae431.png)
 
 ### OKRs
 

@@ -4,8 +4,7 @@
 
 You can use the `set-metadata` action to create or update metadata of page parameter values when a workflow trigger occurs.
 
-Image — asset pipeline pending  
-Comala setmetadata trigger action configuration dialog
+![Comala setmetadata trigger action configuration dialog](/cms_trial/assets/44d658a3-9969-4c94-9463-3d676b86408b.png)
 
 Click [here](/cms_trial/space/CDMC/2192967825/Triggers/) for more details on how to add a trigger to your workflow.
 

@@ -2,8 +2,7 @@
 
 This 7pace report provides a month-over-month overview of tracked time grouped by project and user.
 
-Image — asset pipeline pending  
-Dashboard Hub 7pace Aggregations custom report preview
+![Dashboard Hub 7pace Aggregations custom report preview](/cms_trial/assets/f5964b2c-0d5e-4eec-97cb-6fae3f0a4882.png)
 
 ## Prerequisites
 
@@ -30,8 +29,7 @@ To connect 7pace data with relevant data in your Jira instance, you need to conf
    4. **Token**: Paste the 7pace API token into the *Token* field. This token is a prerequisite. If you haven’t created it yet, follow the steps in the [7pace API documentation](https://appfire.atlassian.net/wiki/x/hgB3dg).
 4. Click **Add**.
 
-   Image — asset pipeline pending  
-   Dashboard Hub Custom Report datasource configuration for 7pace
+   ![Dashboard Hub Custom Report datasource configuration for 7pace](/cms_trial/assets/4006df37-0c20-4ee1-8bd6-3fd6fbf69b75.png)
 
 ## How to use the 7pace Aggregations report
 

@@ -6,8 +6,7 @@ This version, released on February 10, 2025, includes the following changes:
 
 ### Scripted fields code snippets
 
-Image — asset pipeline pending  
-JMCFC-ScriptedFieldSnippets.png
+![JMCFC-ScriptedFieldSnippets.png](/cms_trial/assets/06ef39d9-62e2-4627-9897-0568d4184f57.png)
 
 A number of new code snippets have been added to the [Scripted Field](/cms_trial/space/JMCFC/731676729/Scripted+Field/) roster. These snippets address some of the most common data access scenarios. See [Scripted Field Snippets](/cms_trial/space/JMCFC/1741815975/Scripted+Field+Snippets/) for more information.
 

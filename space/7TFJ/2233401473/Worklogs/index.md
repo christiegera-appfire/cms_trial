@@ -1,7 +1,6 @@
 # Worklogs
 
-Image — asset pipeline pending  
-TryItButton (2).png
+![TryItButton (2).png](/cms_trial/assets/ee18b6e3-73a1-4159-a074-dfbc60f22a1a.png)
 
 ## Endpoint specification
 
@@ -203,11 +202,7 @@ Create a new worklog entry. To set custom fields, provide the custom field ID an
 }
 ```
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira successful worklog POST request in Postman
-
-Image — asset pipeline pending  
-7pace Timetracker for Jira successful worklog POST response
+![7pace Timetracker for Jira successful worklog POST request in Postman](/cms_trial/assets/fc6ed515-470b-43ee-af73-d548262fdc14.png)![7pace Timetracker for Jira successful worklog POST response](/cms_trial/assets/64edf9a4-5821-4b32-b3c5-7edead2b4491.png)
 
 ## PUT
 
@@ -279,8 +274,7 @@ Using the example POST from above, update the **duration** value and the custom 
 }
 ```
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira successful worklog PUT request in Postman
+![7pace Timetracker for Jira successful worklog PUT request in Postman](/cms_trial/assets/0693707b-3f4a-4c4e-aa29-85d9c11e51d4.png)
 
 ## DELETE
 
@@ -288,5 +282,4 @@ Delete a worklog using the worklog ID.
 
 ### Example response
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira successful worklog DELETE request in Postman
+![7pace Timetracker for Jira successful worklog DELETE request in Postman](/cms_trial/assets/e6108a99-5fe3-42e3-9498-1cb28df52fb2.png)

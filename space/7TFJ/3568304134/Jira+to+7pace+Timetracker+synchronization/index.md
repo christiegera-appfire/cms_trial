@@ -8,8 +8,7 @@ Installing 7pace Timetracker initializes Jira worklog synchronization for the pa
 2. Locate the sync toggle in the **Jira to 7pace** section and switch it to **Active**.
 3. Confirm the initial synchronization date when prompted.
 
-   Image — asset pipeline pending  
-   jira-to-7pace-sync.png
+   ![jira-to-7pace-sync.png](/cms_trial/assets/4f12d508-9877-4c15-af11-5a951ac43705.png)
 4. Select **Confirm**.
 
 ## Key Information and Limitations

@@ -2,8 +2,7 @@
 
 Once the [7pace installation](https://appfire.atlassian.net/wiki/x/oAHtr) is completed, 7pace is available from the Jira installed apps panel level and from the right panel in Jira’s work item.
 
-Image — asset pipeline pending  
-7pace Timetracker for Jira accessible from installed apps panel and right panel in Jira work items.
+![7pace Timetracker for Jira accessible from installed apps panel and right panel in Jira work items.](/cms_trial/assets/01077a73-e97b-4e15-8813-9c8745139052.png)
 
 ## Add Time
 
@@ -13,8 +12,7 @@ You can add time in 7pace directly from a Jira work item. Check the [Add worklog
 
 ## Timetracker insights
 
-Image — asset pipeline pending  
-timetracker-insights.png
+![timetracker-insights.png](/cms_trial/assets/36edd944-d047-4c51-950f-9a0b36666db2.png)
 
 ### Total
 
@@ -38,13 +36,11 @@ Click a user’s row to get a detailed view of all the records of this user.
 
 You can edit or remove records by selecting options in their rows
 
-Image — asset pipeline pending  
-7pace-time-by-user.png
+![7pace-time-by-user.png](/cms_trial/assets/0bbda6b7-3675-44bf-b7df-66c4aa6877a6.png)
 
 ## Time on items
 
-Image — asset pipeline pending  
-time-on-item-hover.png
+![time-on-item-hover.png](/cms_trial/assets/b1232b93-8f19-4716-8d07-01e89db7d9e7.png)
 
 This section shows the sum of time recorded for the current task and any child tasks.
 

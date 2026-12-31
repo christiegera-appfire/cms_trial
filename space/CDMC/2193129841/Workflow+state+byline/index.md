@@ -4,8 +4,7 @@
 
 When Comala Document Management is installed in your instance, you can use the **No workflow enabled** byline on a page to add a workflow to the page.
 
-Image — asset pipeline pending  
-image-20260629-175518.png
+![image-20260629-175518.png](/cms_trial/assets/3db1f9c1-5885-4f0e-800d-7757244fb37a.png)
 
 The **No workflow enabled** byline appears under the following conditions:
 
@@ -22,8 +21,7 @@ Only the **“Apply to Content”** option is active in the dialog box for a use
 
 Both options (**Apply to Content** to **Apply to Space)** are active if you’re a space administrator.
 
-Image — asset pipeline pending  
-image-20260629-175518.png
+![image-20260629-175518.png](/cms_trial/assets/3db1f9c1-5885-4f0e-800d-7757244fb37a.png)
 
 **Related topics**
 

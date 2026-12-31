@@ -33,7 +33,6 @@ BA_createMultiSelectList("msel 1", {"option 1", "option 2", "option 3"}, {"optio
 BA_createMultiSelectList("msel 2", {"option 1", "option 2", "option 3"}, "", false, true, "select some options");
 ```
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud multiselect list form element
+![Power Scripts for Jira Cloud multiselect list form element](/cms_trial/assets/ce93c577-5676-43a0-a9b7-535c0a40b651.PNG)
 
 ## See also

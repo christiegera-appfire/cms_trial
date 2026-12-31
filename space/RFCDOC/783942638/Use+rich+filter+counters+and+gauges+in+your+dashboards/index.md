@@ -18,8 +18,7 @@ Once you've worked through the steps in this tutorial, you should have a dashboa
 - A Rich Filter Smart Gauges gadget showing the proportion of issues assigned to them each of the [custom warnings](/cms_trial/space/RFCDOC/783942590/Use+custom+smart+filters+and+smart+columns+on+your+dashboard/) we defined as examples — *Top priority*, *Past due date*, and *No due date*.
 - A second Rich Filter Smart Gauges gadget shows the proportion of resolved issues for each team member.
 
-Image — asset pipeline pending  
-Rich Filters dashboard with multiple counters, gauges, and dynamic filter controls.
+![Rich Filters dashboard with multiple counters, gauges, and dynamic filter controls.](/cms_trial/assets/bb67711c-c8df-4576-ad9b-086739c59066.png)
 
 ## Rich filter and dashboard basic setup
 
@@ -29,8 +28,7 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the left sidebar layout. You can set this using the **Change layout** menu at the top of the dashboard.
 
-   Image — asset pipeline pending  
-   Jira dashboard using left sidebar layout with Rich Filters for Jira Dashboards gadgets.
+   ![Jira dashboard using left sidebar layout with Rich Filters for Jira Dashboards gadgets.](/cms_trial/assets/e373f1f5-be39-4a69-bb06-fdbd7714bf56.png)
 4. Based on your rich filter, add a **Rich Filter Controller** gadget to your dashboard (See also: [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/)).
 5. After saving the configuration of your gadget, move the controller to the left-hand column of your dashboard, if required, by dragging and dropping it.
 
@@ -48,12 +46,10 @@ Start by adding a simple counter to your dashboard to summarize some core inform
    2. **Values**: From the Pick a value... dropdown, select: *Issue Count*, *Story Points*, and *Time Spent*.
 4. Your configuration form should look like this: Check it is correct, then click *Submit*.
 
-   Image — asset pipeline pending  
-   Rich Filters for Jira Dashboards Simple Counters gadget config form with required fields.
+   ![Rich Filters for Jira Dashboards Simple Counters gadget config form with required fields.](/cms_trial/assets/88037ffe-07da-4941-a98d-a4eed4f71439.png)
 5. Your Rich Filter Simple Counters gadget should look like this:
 
-   Image — asset pipeline pending  
-   Rich Filter Simple Counters gadget displaying counts for issue statuses on a dashboard.
+   ![Rich Filter Simple Counters gadget displaying counts for issue statuses on a dashboard.](/cms_trial/assets/fce46c01-1a7c-4ffa-9d13-26e2dc4ac791.png)
 
 You can click on any value shown in a counters gadget to open up a new browser tab containing a list of all the Jira issues contributing to that value.
 
@@ -73,12 +69,10 @@ Next, let's add a set of simple gauges to report success in hitting work targets
       3. Create a second gauge — this time, select **Resolved Issues** from **Pick a filter**, and **Story Points** from **Pick a value**.
 4. Your configuration form should look like this: Check it is correct, then click **Submit**.
 
-   Image — asset pipeline pending  
-   Rich Filters for Jira Dashboards Simple Gauges gadget config form with gauge settings.
+   ![Rich Filters for Jira Dashboards Simple Gauges gadget config form with gauge settings.](/cms_trial/assets/51fe711f-8beb-4d56-b0bc-08eb15f53aa5.png)
 5. Your Rich Filter Simple Gauges gadget should look like this:
 
-   Image — asset pipeline pending  
-   Rich Filter Simple Gauges gadget showing gauges for open and resolved issue counts.
+   ![Rich Filter Simple Gauges gadget showing gauges for open and resolved issue counts.](/cms_trial/assets/f947b15a-e6c6-468f-b4d0-6462f854406e.png)
 
 You will see that by default, the gauges display the percentage of the gauge level from the gauge total and the gauge level and total as numeric values in a gauge graphic format. So, in our cases:
 
@@ -97,8 +91,7 @@ You can also create a simple gauge based on a static filter. For example, you mi
 
 You should now have a gauge based on your static filter. Note how its color matches the color set for the static filter in the rich filter configuration and that the predefined *Resolved Issues* filter has a predefined green color.
 
-Image — asset pipeline pending  
-Rich Filters for Jira Dashboards gauge layout showing percentage and graphic format.
+![Rich Filters for Jira Dashboards gauge layout showing percentage and graphic format.](/cms_trial/assets/c38f2452-93e7-4260-a8f4-f328ff92b268.png)
 
 You can click on any value shown in a gauges gadget (percentage or number) to open up a new browser tab containing a list of all the Jira issues contributing to that value.
 
@@ -108,16 +101,13 @@ The Layout dropdown at the bottom of the gadget config form offers three differe
 
 - **Gauge**: This is the default we have been using so far. It shows the percentage of the gauge level from the gauge total and the gauge level and total in a gauge graphic format.
 
-  Image — asset pipeline pending  
-  Rich Filters for Jira Dashboards gauge layout showing percentage and graphic format.
+  ![Rich Filters for Jira Dashboards gauge layout showing percentage and graphic format.](/cms_trial/assets/c38f2452-93e7-4260-a8f4-f328ff92b268.png)
 - **Percentage and fraction:** This shows the percentage of the gauge level from the gauge total and the gauge level and total as a fraction.
 
-  Image — asset pipeline pending  
-  Rich Filters for Jira Dashboards gauge displaying percentage and fraction layout format.
+  ![Rich Filters for Jira Dashboards gauge displaying percentage and fraction layout format.](/cms_trial/assets/07879060-c808-438f-b4d6-ea1b3b4ad184.png)
 - **Percentage only**: This shows only the percentage of the gauge level from the gauge total.
 
-  Image — asset pipeline pending  
-  Rich Filters for Jira Dashboards gauge showing percentage only layout format.
+  ![Rich Filters for Jira Dashboards gauge showing percentage only layout format.](/cms_trial/assets/79967ef6-0f64-4548-bb19-de374e1620b1.png)
 
 Have a play with these options now, and choose the one you like best:
 
@@ -148,12 +138,10 @@ Now, let's add a counter to summarize our Team issue counts:
    4. **Value**: Choose **Issue Count**.
 4. Your configuration form should look like this: Check it is correct, then click *Submit*.
 
-   Image — asset pipeline pending  
-   Rich Filters for Jira Dashboards Smart Counters gadget config form with counter settings.
+   ![Rich Filters for Jira Dashboards Smart Counters gadget config form with counter settings.](/cms_trial/assets/55a0b76f-4a8b-411d-b03f-78a634d28f19.png)
 5. Your Rich Filter Smart Counters gadget should look like this:
 
-   Image — asset pipeline pending  
-   Rich Filters for Jira Dashboards Smart Counters gadget displaying colored counter tiles.
+   ![Rich Filters for Jira Dashboards Smart Counters gadget displaying colored counter tiles.](/cms_trial/assets/7f07bbda-fb3d-45e1-bbac-33c00e56163c.png)
 
 Note how the gadget shows a count of the issues matched by each smart clause in the smart filter, each also matching the smart clause's label and color.
 
@@ -178,12 +166,10 @@ The other Computation mode value — *Using smart clauses as gauge totals* — a
 
 1. Your configuration form should look like this: Check it is correct, then click **Submit**.
 
-   Image — asset pipeline pending  
-   Rich Filters configuration form for Smart Gauges with field options and Submit button.
+   ![Rich Filters configuration form for Smart Gauges with field options and Submit button.](/cms_trial/assets/905021fd-f2ca-4018-9a47-c46cf655e760.png)
 2. Your Rich Filter Smart Gauges gadget should look like this:
 
-   Image — asset pipeline pending  
-   Rich Filters for Jira Dashboards Smart Gauges gadget showing gauge visualizations.
+   ![Rich Filters for Jira Dashboards Smart Gauges gadget showing gauge visualizations.](/cms_trial/assets/82f82e47-2791-4ee7-b87d-4724fd7ceb69.png)
 
 This gadget shows a percentage of the issues that match each smart clause, the actual number of matching issues, and the total number of issues in each case.
 
@@ -203,8 +189,7 @@ In this section, you'll add another Rich Filter Smart Gauges gadget, this time b
 
 Your new gadget should look like this:
 
-Image — asset pipeline pending  
-Rich Filters second computation mode gadget displaying Teams data with gauge visualization.
+![Rich Filters second computation mode gadget displaying Teams data with gauge visualization.](/cms_trial/assets/8fb6866d-1059-4ed9-8858-00651ac14250.png)
 
 Have a look at your two Rich Filter Smart Gauges gadgets and observe the difference between the first and second computation modes:
 
@@ -217,5 +202,4 @@ To complete this tutorial, we'd like you to add some dynamic filters to your con
 
 You don't need many dynamic filters for this example, and you should take care to choose ones that make sense to apply alongside the filtering already happening inside the counters and gauge gadgets. Priority and Reporter are reasonable choices. Try applying some filters in your controller and note the effect they have on your other gadgets.
 
-Image — asset pipeline pending  
-Rich Filters dashboard with multiple counters, gauges, and dynamic filter controls.
+![Rich Filters dashboard with multiple counters, gauges, and dynamic filter controls.](/cms_trial/assets/bb67711c-c8df-4576-ad9b-086739c59066.png)

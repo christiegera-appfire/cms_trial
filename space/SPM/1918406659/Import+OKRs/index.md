@@ -102,12 +102,10 @@ You cannot import data that is not in the OKR module. If your .csv file does not
 
 1. On the *Overview*/*Hierarchy*/*Progress Dashboard* page, select **Import**.
 
-   Image — asset pipeline pending  
-   The import icon is highlighted.
+   ![The import icon is highlighted.](/cms_trial/assets/009ac181-fdff-41b4-9d9e-72743f38b98b.png)
 2. On the **Import OKR file** screen, click **+ Select file**.
 
-   Image — asset pipeline pending  
-   Import OKR file modal.
+   ![Import OKR file modal.](/cms_trial/assets/7393ef0f-bd6d-446f-9c5b-d902c57de7b3.png)
 3. Locate the .csv file on your device.
 4. Click **Confirm** to finish the upload.
 5. Wait till your OKRs are added.
@@ -119,8 +117,7 @@ When the import is complete, you will receive an email confirming that your OKRs
 
 If there is at least one error, the import will fail, and no OKRs will be added to the module. You may see a screen similar to the one below.
 
-Image — asset pipeline pending  
-OKR import error screen.
+![OKR import error screen.](/cms_trial/assets/51df6492-f130-4fd1-ba3d-70432ded9a70.png)
 
 - **Duplicate order numbers** - Each order number should appear only once.
 - **Incorrect type** - Ensure the type entries are either “Objective” or “Key result” (case-sensitive).

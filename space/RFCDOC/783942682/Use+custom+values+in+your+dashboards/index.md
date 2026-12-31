@@ -17,8 +17,7 @@ Once you've worked through the steps in this tutorial, you should have a dashboa
 - A Rich Filter Statistics gadget based on custom values.
 - A Rich Filter Results gadget showing custom value-based columns in action.
 
-Image — asset pipeline pending  
-custom values dashboard
+![custom values dashboard](/cms_trial/assets/0d5449dc-b69a-40f1-8a06-b32fcb4c34ff.png)
 
 ## Rich filter and dashboard basic setup
 
@@ -28,8 +27,7 @@ In this section, you'll set up a basic rich filter and dashboard.
 2. Create a new dashboard (**Dashboards** > **Create dashboard**).
 3. Make sure it uses the left**sidebar** layout. You can set this using the **Change layout** menu at the top of the dashboard.
 
-   Image — asset pipeline pending  
-   Left sidebar
+   ![Left sidebar](/cms_trial/assets/1a007c73-42dd-47ea-a6c9-036246f8d8f7.png)
 4. Based on your rich filter, add a Rich Filter Controller gadget to your dashboard (See also: [Create a simple dashboard](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/)).
 5. After saving the configuration of your gadgets, make sure the controller is in the left column; you can drag and drop it if necessary.
 
@@ -47,8 +45,7 @@ To do this:
 1. Go back to your rich filter config and select the *Custom values* tab.
 2. Click **Create custom value**.
 
-   Image — asset pipeline pending  
-   Custom Values
+   ![Custom Values ](/cms_trial/assets/9721230e-61c3-43ba-9f81-6ffbb5a9a9d1.png)
 3. In the resulting dialog box, enter the following values:
 
    1. **Name**: `Time Spent (h)`   
@@ -57,8 +54,7 @@ To do this:
    3. **Total formula**: This is used to calculate the totals shown when aggregating this custom value in gadgets (for example, the values shown in statistics and charts). Select **Sum total**: we want to show the total number of hours.
    4. **Time display format**: This gives you options for displaying time tracking fields in days, hours, minutes, or seconds, in addition to Jira's display format. Select **Hours**.
 
-      Image — asset pipeline pending  
-      i
+      ![i](/cms_trial/assets/16af92a2-1fac-4cca-9b64-a4c353726c4c.png)
 4. Click **Create**.
 
 At this point, your *Custom values* tab should display a summary of your created custom values. You can edit or delete it using the pen and trash can buttons at the right-hand end of the row.
@@ -76,8 +72,7 @@ Now, let's look at a numeric custom value; here, you'll create a Resolved Story 
    5. **JQL**: This is where you can enter a JQL query to filter the issues to which this custom value applies. Since we want to show resolved story points, this custom value should apply only to resolved issues. To achieve this, insert `resolution is not EMPTY` into this field.
 2. Click **Create**.
 
-   Image — asset pipeline pending  
-   set Custom Values .png
+   ![set Custom Values .png](/cms_trial/assets/acdc709f-c8e6-4a29-b87c-bed376b703f9.png)
 
 ## Display your custom value totals in counters and statistics gadgets
 
@@ -92,12 +87,10 @@ First, you'll use a Rich Filter Simple Counters gadget to display useful totals.
    1. **Rich filter**: Set this to your rich filter.
    2. **Values**: From the **Pick a value...** dropdown, select the **Jira Issue Count** value and your custom **Time Spent (h)** and **Resolved Story Points** values.
 
-      Image — asset pipeline pending  
-      Rich Filter Simple Counters gadget config form with rich filter and three values selected, Issue Count, Time Spent (h), and Resolved Story Points
+      ![Rich Filter Simple Counters gadget config form with rich filter and three values selected, Issue Count, Time Spent (h), and Resolved Story Points](/cms_trial/assets/9605108a-6c43-4525-8934-c16372e7fc4e.png)
 4. Click **Submit**. Your Rich Filter Simple Counters gadget should look like this:
 
-   Image — asset pipeline pending  
-   custom value dashboard.png
+   ![custom value dashboard.png](/cms_trial/assets/28e736af-fd4a-4e58-bc48-939b9b44ff00.png)
 
 Now, let's use a Rich Filter Statistics gadget to break down the same data further and show each assignee's custom values.
 
@@ -109,12 +102,10 @@ Now, let's use a Rich Filter Statistics gadget to break down the same data furth
    2. **Breakdown by** > **Statistic type**:  Select **Assignee** from the dropdown.
    3. **Values**: Again, select **Issue Count** value, **Time Spent (h)**, and **Resolved Story Points**.
 
-      Image — asset pipeline pending  
-      Rich Filter Statistics gadget config form with rich filter, Assignee Statistic type, and three values selected, Issue Count, Time Spent (h), and Resolved Story Points
+      ![Rich Filter Statistics gadget config form with rich filter, Assignee Statistic type, and three values selected, Issue Count, Time Spent (h), and Resolved Story Points](/cms_trial/assets/474b2ae1-e69e-4f3b-9b28-fc5ac048276a.png)
 4. Click **Submit**. Your Rich Filter Statistics gadget should look like this:
 
-   Image — asset pipeline pending  
-   custom statistics.png
+   ![custom statistics.png](/cms_trial/assets/4662ed1c-b755-4ba4-9b32-f0e97b1da5e0.png)
 
 Before moving on, consider what you've just done. We defined a notion of *Time Spent (h)* and started using that instead of the native Time Spent field. This is preferable because it provides a custom time display in hours and a custom label and color. We then defined a notion of *Resolved Story Points* that provided a useful filter on top of the native Story Points field and used that in our gadgets.
 
@@ -129,8 +120,7 @@ We'll now create two new custom values based on *Issue age/resolution time*:
 - *Age* will contain the age of issues, whether they have been resolved or not. You'll display this in a Rich Filter Results gadget view later on.
 - *The Average Resolution Time will contain the resolution time of issues; hence,* it will only be shown for resolved issues. This can display each assignee’s average issue resolution time in your Rich Filter Statistics gadget.
 
-Image — asset pipeline pending  
-Create a custom value dialog box showing the Issue age resolution time base value
+![Create a custom value dialog box showing the Issue age resolution time base value](/cms_trial/assets/6eb7dbf2-400d-49ee-bc8b-f6380b304a5b.png)
 
 Let's do this:
 
@@ -150,8 +140,7 @@ Let's do this:
    5. **JQL**: Insert `resolution is not EMPTY`: we want this custom value to apply only to resolved issues.
 4. Your *Custom values* tab should now look like this. Check it before moving on:
 
-   Image — asset pipeline pending  
-   Duration-based custom values.png
+   ![Duration-based custom values.png](/cms_trial/assets/9c3ba19f-14f8-4cdc-bba5-a55f2364d61f.png)
 
 ## Add Avg Resolution Time to your statistics
 
@@ -159,8 +148,7 @@ Let's do this:
 2. Add your new **Avg Resolution Time** value in the *Values* section and click **Submit**.
 3. Your *Rich Filter Statistics* gadget should now look like this:
 
-   Image — asset pipeline pending  
-   Rich Filter Statistics gadget .png
+   ![Rich Filter Statistics gadget .png](/cms_trial/assets/b8dbb0c0-7603-4b28-887e-6e4138aeaa66.png)
 
 Now, the gadget also shows the average resolution time for each assignee. In this case, the percentage bar is not displayed: it does not make sense for values using the average aggregation formula.
 
@@ -180,8 +168,7 @@ Like the other columns, you can edit the display of your custom value columns us
 
 Your *Delivery status check* configuration should look like this:
 
-Image — asset pipeline pending  
-Delivery status check config.png
+![Delivery status check config.png](/cms_trial/assets/651b23c4-a7c9-4ecc-ba41-2de6f405de9e.png)
 
 Now it's time to show your new view inside a Rich Filter Results gadget.
 
@@ -192,8 +179,7 @@ Now it's time to show your new view inside a Rich Filter Results gadget.
 5. Click **Submit**.   
    Your Rich Filter Results gadget should look like this:
 
-   Image — asset pipeline pending  
-   Delivery status check view.png
+   ![Delivery status check view.png](/cms_trial/assets/b74660de-e073-4082-8799-35aea2781725.png)
 
 Have a look at the columns based on your custom values. Note the *Total* row, which displays totals for your custom values calculated according to the *Total formula* setting you specified for each one.
 
@@ -215,14 +201,12 @@ Let's look at how this works:
    4. **Duration display format**: For the chosen Start and End values, this field is fixed at **Days:non-fractional**.
    5. **JQL**: Insert `resolution is EMPTY`, it makes no sense to show Due In values for issues that have been resolved.
 
-      Image — asset pipeline pending  
-      image-20240507-121208.png
+      ![image-20240507-121208.png](/cms_trial/assets/5d1d9f3d-3fdd-4bcf-aeea-60bb81526555.png)
 3. Go back to your rich filter config's *Views* tab.
 4. In the *Delivery status check* view, add a new *Due In* column and drag and drop it between the *Summary* and *Assignee* columns.
 5. Go back to your dashboard and [refresh it](/cms_trial/space/RFCDOC/783942462/Get+started+with+Rich+Filters+for+Jira+Dashboards+for+Cloud/). You should see your *Due In* column in action:
 
-   Image — asset pipeline pending  
-   due in.png
+   ![due in.png](/cms_trial/assets/b4bee8e1-1efb-4db3-84c4-d5718b409b06.png)
 
 The *Total* row value for *Due In* is particularly interesting. Because you selected the *Minimum Value* for the *Total formula*, this is a useful signal of when the next task is due for completion.
 
@@ -239,8 +223,7 @@ To complete this tutorial, we'd like you to create a bar [flexi chart](/cms_tria
 
 Your finished chart should look something like this:
 
-Image — asset pipeline pending  
- avg resolution time chart .png
+![ avg resolution time chart .png](/cms_trial/assets/f05bd69e-0604-4194-baf1-85e0d07fd45e.png)
 
 We'd also recommend that you add some filters to your controller to provide additional interactive filtering of the issues shown in your gadgets:
 

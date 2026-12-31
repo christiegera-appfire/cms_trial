@@ -4,8 +4,7 @@ My Workflows provides a single-page overview of your saved JSU workflow rules, i
 
 You can access the *My Workflows* page directly from JSU’s Global Navigation bar or your Jira admin Apps sidebar menu.
 
-Image — asset pipeline pending  
-Screenshot of My Workflows showing an expanded view for a project.
+![Screenshot of My Workflows showing an expanded view for a project.](/cms_trial/assets/4f6502fc-f9ab-411c-b08e-48503f39b43f.png)
 
 Workflow rules are listed in order by project name. Expand the project row to view a summary of your JSU workflow rule:
 

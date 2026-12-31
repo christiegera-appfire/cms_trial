@@ -9,15 +9,13 @@ The permission banner can appear in the following locations:
 - **Workflow builder**
 - **Document Activity**
 
-Image — asset pipeline pending  
-image-20261215-140318.png
+![image-20261215-140318.png](/cms_trial/assets/fdec24b6-75b0-4c39-840a-ecefb5af8035.png)
 
 The banner displays only the permissions that haven't yet been approved for your site and the features affected by them. The listed permissions and affected features may vary depending on your site's existing permissions.
 
 If you don't have Confluence site administrator permissions, the banner asks you to contact your Confluence administrator to approve the new permissions.
 
-Image — asset pipeline pending  
-image-20261215-140354.png
+![image-20261215-140354.png](/cms_trial/assets/236e5e24-3064-4417-b617-01ec8b97b1f7.png)
 
 ## How do I approve new permissions?
 

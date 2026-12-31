@@ -16,8 +16,7 @@ We recommend selecting a queue with all the requests (for that period), so youâ€
 
 However, you can also use a custom JQL or filter to retrieve your data.
 
-Image â€” asset pipeline pending  
-Dashboard Hub Agents' workload and info
+![Dashboard Hub Agents' workload and info](/cms_trial/assets/07608060-af93-47ed-b6b0-a7465a590515.png)
 
 ## Configuration
 

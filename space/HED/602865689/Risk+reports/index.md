@@ -10,8 +10,7 @@ Hedge Risk reports deliver high-level information about your risks, broken down 
 
 Use filters to narrow down results in reports.
 
-Image — asset pipeline pending  
-Access risk reports
+![Access risk reports](/cms_trial/assets/af9d3ebf-2772-43d0-8246-83d4315a16d8.png)
 
 ## Risk matrix
 
@@ -21,8 +20,7 @@ The Risk matrix can help you identify the risks associated with a project and ho
 
 Use the pie chart to evaluate the percentage of issues falling into each risk level.
 
-Image — asset pipeline pending  
-Risk by status
+![Risk by status](/cms_trial/assets/57376751-71b0-44bf-a982-cb0f55cdd5de.png)
 
 ## Risk statuses
 

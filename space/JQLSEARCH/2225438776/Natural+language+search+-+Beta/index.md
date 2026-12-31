@@ -11,8 +11,7 @@ Follow the interactive demo below for a quick introduction, or refer to the step
 1. Go to **Apps** > **JQL Search Extensions** > **Extended Search**.
 2. Click **AI Search (BETA)**.
 
-   Image — asset pipeline pending  
-   Screenshot of the prompt input field in the JSE's natural language search.
+   ![Screenshot of the prompt input field in the JSE's natural language search.](/cms_trial/assets/afbc524f-fe2f-4788-8c38-e35842b53854.png)
 3. Type a prompt describing what you want to search for. For example, try `find all closed issues that I have commented on`, or `find all open issues that are unassigned`. Try to use targeted prompts to limit searches that return too many issues.
 4. Click **Search**.
 5. The AI generates an appropriate JQL query and displays any matching results.
@@ -45,8 +44,7 @@ You don’t need to edit the JQL to perform another search. Edit the prompt, or 
 
 1. Click the **Edit** icon.
 
-   Image — asset pipeline pending  
-   Screenshot of the AI-generated JQL with the edit button highlighted in yellow.
+   ![Screenshot of the AI-generated JQL with the edit button highlighted in yellow.](/cms_trial/assets/fa0749e8-3739-4987-955a-3aa997631d35.png)
 2. In the AI JQL editor, make any required changes to the query using JQL syntax. You can use any of our keywords and functions here.   
    Click **Search**.
 
@@ -56,5 +54,4 @@ Open the cheat sheet on the right side of the Extended Search page to discover a
 
 If you want to help improve this feature, please use the voting icons to indicate whether the results were accurate.
 
-Image — asset pipeline pending  
-Screenshot showing the search results voting buttons.
+![Screenshot showing the search results voting buttons.](/cms_trial/assets/e842eb44-4ea4-4b41-9620-8f4ba916cdd7.png)

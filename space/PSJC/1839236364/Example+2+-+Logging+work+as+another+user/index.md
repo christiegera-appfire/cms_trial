@@ -4,8 +4,7 @@ Using Forms and Wizards and the power of SIL, you can do a lot of things with yo
 
 For this, you can configure a form with one step:
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud forms and wizards configuration interface
+![Power Scripts for Jira Cloud forms and wizards configuration interface](/cms_trial/assets/1e141ccc-17a8-4d3a-9328-b1da8214c414.png)
 
 The form will be always enabled and it's essentially a script asking for a confirmation that we want to log work for another user. If the answer to the confirmation question on the first screen is "yes", then the action will be enabled, otherwise the action will be disabled.
 
@@ -71,8 +70,7 @@ if (estimate == "Adjust automatically") {
 }
 ```
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud worklog form configuration
+![Power Scripts for Jira Cloud worklog form configuration](/cms_trial/assets/bcec7f62-f28d-4e9f-aa99-27ee3d6aa85e.png)
 
 That's it!
 
@@ -80,5 +78,5 @@ That's how the implementation looks like in the ticket:
 
 |  |
 | --- |
-| Image — asset pipeline pending Power Scripts for Jira Cloud user worklog input form |
-| Image — asset pipeline pending Power Scripts for Jira Cloud worklog submission confirmation |
+| Power Scripts for Jira Cloud user worklog input form |
+| Power Scripts for Jira Cloud worklog submission confirmation |

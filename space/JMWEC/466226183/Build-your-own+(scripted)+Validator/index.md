@@ -12,8 +12,7 @@ Please reach out to Appfire support if you have any questions or experience any 
 
 A workflow validator that is based on the result of a [Jira expression](/cms_trial/space/JMWEC/465241623/Using+Jira+Expressions/).
 
-Image — asset pipeline pending  
-Build-your-own Validator No Code Configuration Screen
+![Build-your-own Validator No Code Configuration Screen](/cms_trial/assets/cabc25e4-3b9b-449b-937c-5161bf6119a3.png)
 
 If the Jira expression returns `false`, a validation error message will be displayed. This can be used to test or compare issue fields, to test for linked issues, to check for open Sprints, among many others.
 
@@ -52,8 +51,7 @@ JSM-specific fields cannot be validated during the Create transition because the
 
 Note that you will need to publish the workflow for the new validator to take effect.
 
-Image — asset pipeline pending  
-Build-your-own Validator Jira Expression Configuration Screen
+![Build-your-own Validator Jira Expression Configuration Screen](/cms_trial/assets/bccd09e2-4b6c-4c68-b380-c1f5a6d80a93.png)
 
 The following configurations are available:
 
@@ -77,8 +75,7 @@ The following configurations are available:
 
 ### Computed Expressions
 
-Image — asset pipeline pending  
-Computed Expression field showing the JavaScript result of configurations
+![Computed Expression field showing the JavaScript result of configurations](/cms_trial/assets/2b4c8b5e-ac4a-465a-949e-c6fa80cb42ee.png)
 
 If you use the *No Code* option to create your condition, the **Computed Expression** box (Figure 3, right) will populate with the equivalent Jira expression for your configurations. You will not be able to alter the script, but it is possible to test the script and to copy the script so it can be pasted elsewhere.
 

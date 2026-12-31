@@ -12,8 +12,7 @@ Our team is thrilled to announce the latest releases of Comala Document Manageme
 
 The Comala Document Management app icons have been updated in the Confluence **Space apps** and **Apps** menus.
 
-Image — asset pipeline pending  
-Comala app icons in the Confluence space apps menu
+![Comala app icons in the Confluence space apps menu](/cms_trial/assets/9749701a-7c56-4317-87af-9ff729bfdb80.png)
 
 ### Atlassian dark features removal
 

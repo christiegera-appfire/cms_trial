@@ -15,8 +15,7 @@ You can carry out the following actions on the group of tasks (including [basic 
 - change status
 - add/change a team
 
-Image — asset pipeline pending  
-The overview of the bulk change tab in the Gantt Infobar.
+![The overview of the bulk change tab in the Gantt Infobar.](/cms_trial/assets/9ce76001-1245-4453-ab5b-819d68002b0d.png)
 
 ## Edit tasks in bulk
 
@@ -28,8 +27,7 @@ Select individual tasks for editing by checking them in the checkbox column in y
 
 Once you check at least one task, a **bottom bar** with a counter will appear.
 
-Image — asset pipeline pending  
-Bottom bar with a task counter appears after you have checked at least one task.
+![Bottom bar with a task counter appears after you have checked at least one task.](/cms_trial/assets/0644e5e3-8a8f-413a-8933-0bb462e2a2df.png)
 
 ### Apply bulk change
 
@@ -39,8 +37,7 @@ Once you have your tasks selected, apply a bulk change:
 2. Select the field you want to edit and the value.
 3. Click the **Apply changes** button.
 
-Image — asset pipeline pending  
-Selecting and applying task bulk changes in the Infobar.
+![Selecting and applying task bulk changes in the Infobar.](/cms_trial/assets/e965bb31-a560-4a89-8f14-74de9947dee0.mp4)
 
 ## Task schedule conflicts in bulk changes
 

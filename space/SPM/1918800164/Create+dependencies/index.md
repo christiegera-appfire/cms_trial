@@ -15,8 +15,7 @@ You can create a dependency in the following ways:
 1. Click the dot next to a taskbar.
 2. You can drag it directly onto the target task or onto its dependency dot.
 
-Image — asset pipeline pending  
-The video of creating a dependency by dragging and dropping.
+![The video of creating a dependency by dragging and dropping.](/cms_trial/assets/0a1ea509-f264-49cb-9108-3d564006df9e.mp4)
 
 ### Method #2
 
@@ -28,19 +27,16 @@ The video of creating a dependency by dragging and dropping.
 6. If needed, enable the [ASAP mode](/cms_trial/space/SPM/1918764948/ASAP+mode/).
 7. When ready, click **Save**.
 
-Image — asset pipeline pending  
-The video of creating a dependency by clicking the dot.
+![The video of creating a dependency by clicking the dot.](/cms_trial/assets/fa696e90-d69a-4699-ba2c-94474e3191e7.mp4)
 
 ### Method #3
 
 Create a dependency directly in Jira.
 
-Image — asset pipeline pending  
-Screenshot of creating a dependency on a Jira issue page.
+![Screenshot of creating a dependency on a Jira issue page.](/cms_trial/assets/4618017c-8f6e-4f35-86cf-88a5428581f0.png)
 
 ## ASAP mode hotkey
 
 As you create a dependency by manually dragging and positioning the arrow, when you hover over the target task, you see a message letting you know you can toggle **ASAP on/off** by **holding the Alt key**.
 
-Image — asset pipeline pending  
-The video of creating a dependency and holding the ALT key to enable or disable the ASAP mode.
+![The video of creating a dependency and holding the ALT key to enable or disable the ASAP mode.](/cms_trial/assets/78b0e0c4-eff5-4f37-ae9b-5565f902fc0d.mov)

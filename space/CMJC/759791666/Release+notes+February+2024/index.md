@@ -9,18 +9,13 @@ We are happy to announce the release of **Configuration Manager for Jira Cloud 2
 - [Configuration transformations from a JSON file](#FEATURES)
 - [Bug fixes](#RESOLVED)
 
-Image — asset pipeline pending  
-contentId-759791666
+![contentId-759791666](/cms_trial/assets/8ee40e0e-8d3d-4480-ac3e-367504e42564.png)
 
 [**Installation instructions**](/cms_trial/space/CMJC/194183182/Installation+guide/)
 
 ## Updates and Resolved Issues
 
-Image — asset pipeline pending  
-contentId-759791666
-
-Image — asset pipeline pending  
-contentId-759791666
+![contentId-759791666](/cms_trial/assets/317e8ddb-0067-40f0-9651-43b74d1346db.png)![contentId-759791666](/cms_trial/assets/9549724c-8390-4015-b3a0-9aec35038793.png)
 
 #### FEATURES
 
@@ -60,8 +55,7 @@ Visit the [Transformations](/cms_trial/space/CMJC/759595150/Transformations/) se
 
 The following video is a short demo of using this new feature to transform configuration elements before deploying them.
 
-Image — asset pipeline pending  
-CMJC-customize-mapping-fix-problems.mp4
+![CMJC-customize-mapping-fix-problems.mp4](/cms_trial/assets/206c72db-0a90-4d4d-960e-21f8f528559c.mp4)
 
 ---
 

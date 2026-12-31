@@ -44,16 +44,11 @@ Sorting is only done on the visible issues.
 
 ### Parameters set in the macro editor
 
-Image — asset pipeline pending  
-Advanced Tables Table Plus macro settings for Jira Issues macro data
-
-Image — asset pipeline pending  
-Advanced Tables Jira Issues macro column type settings
+![Advanced Tables Table Plus macro settings for Jira Issues macro data](/cms_trial/assets/c6f86e73-275b-43f5-977d-b285d77fb692.png)![Advanced Tables Jira Issues macro column type settings](/cms_trial/assets/4531a7bc-493e-4add-b698-44736b01bc0a.jpg)
 
 After the relevant parameters are set in the *Table Plus* and *Jira Issues* macros, the macros are shown on the page (before it is published) as:
 
-Image — asset pipeline pending  
-Advanced Tables Jira Issues macro input table example
+![Advanced Tables Jira Issues macro input table example](/cms_trial/assets/37271841-a955-4da8-9614-e5d334b3cddd.jpg)
 
 ## Wiki markup input (Old editor)
 

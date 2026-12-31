@@ -8,8 +8,7 @@ The Fields Required precondition checks whether values for specified fields are 
 
 You must select mandatory fields when configuring the transition. For example:
 
-Image — asset pipeline pending  
-Example of a Fields Required precondition as described on this page.
+![Example of a Fields Required precondition as described on this page.](/cms_trial/assets/2b2191fb-3fab-43f1-9c29-67b6895d0347.png)
 
 ## Example
 

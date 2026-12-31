@@ -9,22 +9,18 @@ This guide will help you configure Connection search results by setting up what 
 3. Under *Connector for Salesforce*, click **Connections**.
 4. At the *Salesforce Connections*screen, click **Configure** next to the connection you want to set up.
 
-   Image — asset pipeline pending  
-   Configure Connection
+   ![Configure Connection](/cms_trial/assets/c17e4e28-7674-4e09-8351-357cefa37d20.png)
 5. Click **+Add Salesforce Object**.
 
-   Image — asset pipeline pending  
-   Add Salesforce Object button in Connector for Salesforce and Jira (Cloud).
+   ![Add Salesforce Object button in Connector for Salesforce and Jira (Cloud).](/cms_trial/assets/7c3c2163-4fd4-4854-9fca-732aa30c8e0e.png)
 6. At the *Add Salesforce Object* window, select a Salesforce object type you want to make available in Jira.
 
-   Image — asset pipeline pending  
-   Add Salesforce Object dialog to select object type.
+   ![Add Salesforce Object dialog to select object type.](/cms_trial/assets/95e72ad3-a6a8-48d2-9af7-6d5c2912bba9.png)
 7. Click **Next**.
 8. Select the **Salesforce Field** you want to add and click **Add.**   
    Repeat for each field you want to include.
 
-   Image — asset pipeline pending  
-   Salesforce Field selection dropdown and Add button.
+   ![Salesforce Field selection dropdown and Add button.](/cms_trial/assets/b924da53-6e3f-4789-84be-d3f50b8e5da6.png)
 
 Fields added here will appear to end users in record views and mapping screens.
 
@@ -32,8 +28,7 @@ Fields added here will appear to end users in record views and mapping screens.
    The *Connection Configuration* page opens with the list of Salesforce objects.
 2. To save your configuration, click **Apply Changes**.
 
-   Image — asset pipeline pending  
-   Apply Changes button after adding Salesforce field.
+   ![Apply Changes button after adding Salesforce field.](/cms_trial/assets/e74f4038-1b58-4383-b0e1-38d3d17f71a2.png)
 
    The Salesforce object types you just added now appear as a [searchable Salesforce Object in the Associate Object window](/cms_trial/space/CSFJIRA/3092284964/Associate+a+Salesforce+record+from+Jira/).
 
@@ -41,21 +36,17 @@ Fields added here will appear to end users in record views and mapping screens.
 
 1. At the Salesforce *Connections* screen, click **Configure** next to the connection you want to modify.
 
-   Image — asset pipeline pending  
-   Salesforce Connections screen with Configure option.
+   ![Salesforce Connections screen with Configure option.](/cms_trial/assets/6b6b4c01-67ec-427e-a2f5-762e6d904641.png)
 2. At the*Connection Configuration* screen, click **Fields** next to the Salesforce object you want to configure.
 
-   Image — asset pipeline pending  
-   Connection Configuration screen with Fields option for Salesforce objects.
+   ![Connection Configuration screen with Fields option for Salesforce objects.](/cms_trial/assets/f1586f40-49ab-44b8-a5ac-3969ad8793f4.png)
 3. Select the Salesforce field you want to add from the **Salesforce Field** dropdown and click **Add**.
 
-   Image — asset pipeline pending  
-   Salesforce Field dropdown and Add button in configuration.
+   ![Salesforce Field dropdown and Add button in configuration.](/cms_trial/assets/3ec76868-0cb4-49ad-a000-0bde579faba4.png)
 4. Click **Next**.
 5. When the new **Salesforce Field** is added, click **Apply Changes**.
 
-   Image — asset pipeline pending  
-   Apply Changes button after adding Salesforce field.
+   ![Apply Changes button after adding Salesforce field.](/cms_trial/assets/e74f4038-1b58-4383-b0e1-38d3d17f71a2.png)
 
 ## Render Object primary field instead of Object ID
 
@@ -63,22 +54,18 @@ We recommend configuring object details to display instead of object IDs in the 
 
 1. Add the Created By field to the Case object.
 
-   Image — asset pipeline pending  
-   Case object fields
+   ![Case object fields](/cms_trial/assets/de95e7c3-ed74-4f6a-95b1-d0929f02c83e.png)
 
    The Created By field is displayed as an ID in the *Association details* view:
 
-   Image — asset pipeline pending  
-   Association details view
+   ![Association details view](/cms_trial/assets/dd2207ce-b164-480a-a1d6-e63369b7250d.png)
 2. Add the User Salesforce object and add the Full Name Salesforce Field as a primary field to replace the ID with meaningful data.
 
-   Image — asset pipeline pending  
-   User Salesforce object
+   ![User Salesforce object ](/cms_trial/assets/f8870fc8-330e-4ee7-9cbe-856377b11c6b.png)
 
    The Connector uses this configuration to automatically translate the object ID into the full name.
 
-   Image — asset pipeline pending  
-   Created by displayed as the full name
+   ![Created by displayed as the full name](/cms_trial/assets/22501ad1-441d-4542-aa21-bef9e5ef72b9.png)
 
 The primary field is automatically chosen to replace the object ID.
 

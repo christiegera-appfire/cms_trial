@@ -28,8 +28,7 @@ Inheritance settings can be found in **App Administration** > **Box types sectio
 
 To access it, you need the App Administrator security role.
 
-Image — asset pipeline pending  
-image-20250327-114935.png
+![image-20250327-114935.png](/cms_trial/assets/090edd99-d028-4328-834f-62b623d5d8a4.png)
 
 ## Inheritance modes
 
@@ -63,8 +62,8 @@ Changes made to the inheritance mode apply to **ALL** boxes of a given type (exi
 
 | **Results in a box** | **Gantt/Scope module → Column views configuration** |
 | --- | --- |
-| Own | Image — asset pipeline pending Screenshot of the column views and inheritance mode set to Own in the box type configuration. |
-| Inherited | Image — asset pipeline pending Screenshot of the column views and inheritance mode set to Inherited in the box type configuration. |
+| Own | Screenshot of the column views and inheritance mode set to Own in the box type configuration. |
+| Inherited | Screenshot of the column views and inheritance mode set to Inherited in the box type configuration. |
 
 ### [Card views](/cms_trial/space/SPM/1918830445/Manage+card+views/)
 

@@ -32,7 +32,6 @@ BA_createDateTimePicker("date 1", currentDate(), true, false, "description for d
 BA_createDateTimePicker("date 2", (date), false, true, "description for date 2");
 ```
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud datetime picker form element
+![Power Scripts for Jira Cloud datetime picker form element](/cms_trial/assets/5fb34995-0053-44d8-8221-1c6c61bca530.PNG)
 
 ## See also

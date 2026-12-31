@@ -12,8 +12,7 @@ shortcut You can also select a task and press **E** to edit its details, or **J*
 
 You can also open the task details dialog for tasks without dates.
 
-Image — asset pipeline pending  
-Screenshot of the task details dialog in the Gantt module.
+![Screenshot of the task details dialog in the Gantt module.](/cms_trial/assets/4addbcbf-8330-4ce5-9bbd-32951c27e0d7.png)
 
 ## Information the task details dialog provides
 
@@ -47,8 +46,7 @@ shortcut You can also select a task and press **E** to edit its details, or **J*
 
 You can also open the task details dialog for tasks without dates.
 
-Image — asset pipeline pending  
-gantt-task-details.png
+![gantt-task-details.png](/cms_trial/assets/cfca6b18-8898-462f-af2f-e0792d659781.png)
 
 ## Information the task details dialog provides
 

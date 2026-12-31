@@ -11,5 +11,4 @@ You can synchronize it with Jira using a [Single List (single choice) type](htt
 
 The **--Not Synchronized--** option is active by default.
 
-Image — asset pipeline pending  
-Screenshot of the Fields page where you can set field mapping rules with the Scheduling mode field highlighted.
+![Screenshot of the Fields page where you can set field mapping rules with the Scheduling mode field highlighted.](/cms_trial/assets/9e1bf587-a290-49f5-a9e1-66eba6deca72.png)

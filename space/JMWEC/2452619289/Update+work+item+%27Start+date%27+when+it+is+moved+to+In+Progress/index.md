@@ -30,8 +30,7 @@ In this step, you will add a post function to the transition that points to your
 
 c. Select **Set issue fields** from the list of post functions and click **Add**.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud transition selection interface for start date updates
+![JMWE for Jira Cloud transition selection interface for start date updates](/cms_trial/assets/0ca04619-9d7c-43db-a143-9f041380cea1.png)
 
 ## 2. Configure the post function
 
@@ -52,8 +51,7 @@ In the post function configuration screen, set the following:
    4. Click **Add** at the bottom of the panel.
 3. Click **Add** at the bottom of the screen.
 
-Image — asset pipeline pending  
-JMWE for Jira Cloud set issue fields configuration for updating work item dates
+![JMWE for Jira Cloud set issue fields configuration for updating work item dates](/cms_trial/assets/fceb5c22-2038-4e78-bb14-9763faf6f374.png)
 
 ## 3. Verify BigPicture configurations
 

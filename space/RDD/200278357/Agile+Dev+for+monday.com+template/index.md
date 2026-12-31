@@ -13,15 +13,13 @@ A dashboard for an agile dev team improves communication, tracking progress, tre
 
 This dashboard template comes with a set of gadgets that you can organize as you see fit: Configure, remove, or add more gadgets (see [Add and configure gadgets](/cms_trial/space/RDD/146310019/Add+and+configure+gadgets/)).
 
-Image — asset pipeline pending  
-Dashboard Hub Sprint Burndown monday.com gadget thumbnail
+![Dashboard Hub Sprint Burndown monday.com gadget thumbnail](/cms_trial/assets/d64de073-52ea-4130-8552-2cf9510ed074.png)
 
 [SPRINT BURNDOWN - MONDAY.COM](/cms_trial/space/RDD/200835183/Sprint+Burndown+-+monday.com/)
 
 [Display the amount of remaining and completed work in a sprint](/cms_trial/space/RDD/200835183/Sprint+Burndown+-+monday.com/)
 
-Image — asset pipeline pending  
-Dashboard Hub sprint goals monday
+![Dashboard Hub sprint goals monday](/cms_trial/assets/b8c39683-eef8-4d1c-b1b1-a30c25b01f9e.png)
 
 [SPRINT GOALS - MONDAY.COM](/cms_trial/space/RDD/200213075/Sprint+Goals+-+monday.com/)
 

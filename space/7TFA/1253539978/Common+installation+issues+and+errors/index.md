@@ -6,8 +6,7 @@
 
 Why am I getting "Server Error - 500 - Internal Server Error" after a new on-premises Timetracker installation?
 
-Image — asset pipeline pending  
-Internal\_Server\_Error.png
+![Internal_Server_Error.png](/cms_trial/assets/5596f4c5-0e58-4a8e-83a0-3bce4fdcef23.png)
 
 ### 💡 Resolution
 

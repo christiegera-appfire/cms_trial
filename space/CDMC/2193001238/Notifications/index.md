@@ -16,8 +16,7 @@ To notify reviewers when they are assigned, configure a `send-email` trigger act
 
 On-screen notification messages are created when reviewers have made an approval decision:
 
-Image — asset pipeline pending  
-Comala notification email preview
+![Comala notification email preview](/cms_trial/assets/92641c37-9fe2-4efd-9283-a1f262056097.png)
 
 For content with the **Content Expiry workflow** applied, when the expiry date is reached, the content state changes to **Expired** and email notifications are sent to users who are watching it.
 

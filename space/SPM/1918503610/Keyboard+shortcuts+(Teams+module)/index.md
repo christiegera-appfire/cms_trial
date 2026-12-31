@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/b93743d8-36a9-4410-8d04-4bed978cab78.png)
 
 ## Teams module shortcuts
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Teams module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of keyboard shortcuts in the Teams module.
+![A list of keyboard shortcuts in the Teams module.](/cms_trial/assets/f62669c1-f0d5-4306-b0cd-9654293c907a.png)
 
 ### Teams
 

@@ -38,13 +38,11 @@ To configure the action:
 4. Select the trigger event and configure any required conditions.   
    For example, to copy a page when it reaches the *Approved* workflow state, select **State changed** as the trigger event and add the condition **State** **equals** *Approved*.
 
-   Image — asset pipeline pending  
-   image-20261119-130315.png
+   ![image-20261119-130315.png](/cms_trial/assets/d735f1b0-aec7-467a-9bdc-aa9f9a92a754.png)
 5. Under **Actions**, click **Add action**.
 6. Select **Copy Page** from the **Action** dropdown menu.
 
-   Image — asset pipeline pending  
-   image-20261119-130529.png
+   ![image-20261119-130529.png](/cms_trial/assets/b7e751e2-129c-4e95-a034-d967e73b2853.png)
 7. Configure the **Copy Page** *Action Parameters*:
 
 - **Target space:** Select the destination space where you want to copy the page. This field is required.
@@ -52,23 +50,18 @@ To configure the action:
 
   - **Child of current page:** Copies the page as a child of the source page.
   - **Child of home page (default):** Copies the page as a child of the target space's home page.
-  - **Select specific page:** Copies the page as a child of a selected parent page. When you select this option, use the required **Parent page** field to choose the destination parent page.
-
-  Image — asset pipeline pending  
-  image-20261119-125510.png
+  - **Select specific page:** Copies the page as a child of a selected parent page. When you select this option, use the required **Parent page** field to choose the destination parent page.![image-20261119-125510.png](/cms_trial/assets/32290ea9-6ba1-4a08-a076-9979900e740c.png)
 - **Add target location (optional):** Click **Add target location** to copy the page to additional destinations. You can configure up to five target locations in a single **Copy Page** action.
 
   For each additional destination, select the **Target space** and **Parent page location**.
 
   To remove a destination, click the **X** icon next to the target location.
 
-Image — asset pipeline pending  
-image-20261119-131108.png
+![image-20261119-131108.png](/cms_trial/assets/0040e55e-253d-4b74-948f-95d515454895.png)
 
 When copying a page to a different space, **Mirror source page** option replaces **Child of current page**. This option mirrors the source page's hierarchy in the target space.
 
-Image — asset pipeline pending  
-image-20261119-165404.png
+![image-20261119-165404.png](/cms_trial/assets/47a5680d-7806-430a-aa99-c4882e742b65.png)
 
 - **Target page title:** Select how to name the copied page:
 
@@ -77,12 +70,10 @@ image-20261119-165404.png
   - **Add prefix:** Adds the value entered in the **Title template** before the source page title.
   - **Add suffix:** Adds the value entered in the **Title template** after the source page title.
 
-    Image — asset pipeline pending  
-    image-20261119-131301.png
+    ![image-20261119-131301.png](/cms_trial/assets/f5404ac5-3abf-4ce5-b5b8-c142022132cf.png)
 - **Title template:** When you select *Custom title*, *Add prefix*, or *Add suffix*, enter the required text in the **Title template**. You can use text or value references, such as `@content.title@`, to generate the target page title dynamically. For example, if the source page is named *Remote Work Policy*, selecting *Add prefix* and entering `Approved -` creates a target page titled *Approved - Remote Work Policy*.
 
-Image — asset pipeline pending  
-image-20261119-131643.png
+![image-20261119-131643.png](/cms_trial/assets/abf8de32-e57d-49c3-bcc4-820b0bc27a56.png)
 
 For more information about supported value references, see [Variables](/cms_trial/space/CDMC/3842114162/Variables/).
 
@@ -94,8 +85,7 @@ For more information about supported value references, see [Variables](/cms_tria
   - **Original page owner:** Uses the owner of the source page.
   - **Last person who edited:** Uses the most recent editor of the source page.
 
-    Image — asset pipeline pending  
-    image-20261119-131549.png
+    ![image-20261119-131549.png](/cms_trial/assets/d8079d30-a71f-4c4a-b257-9bbbdf058357.png)
 
 The selected publisher must have permission to create and edit pages in the destination space.
 
@@ -115,16 +105,14 @@ The user who creates the target page becomes its owner. If the publisher changes
 
 All five options are selected by default. Clear the checkbox for any element you don't want to copy.
 
-Image — asset pipeline pending  
-image-20261119-131926.png
+![image-20261119-131926.png](/cms_trial/assets/2fa13b44-ec64-41a9-8156-9ec1c39ece61.png)
 
 - **Comala Document Management data:** Under **Data to copy**, select the workflow information to include on the target page:
 
   - **No Comala Document Management data (default):** Copies the page without its workflow state, metadata, or Document Activity. Workflows configured in the destination space apply as usual.
   - **Full Comala Document Management data:** Copies the workflow state, metadata, and Document Activity as read-only information. The target page becomes a frozen page, and workflows configured in the destination space don't apply.
 
-    Image — asset pipeline pending  
-    image-20261120-131147.png
+    ![image-20261120-131147.png](/cms_trial/assets/85bb2f89-e175-4099-acf9-a3fb99c736e3.png)
 
 When you select **Full Comala Document Management data**, the target page retains the workflow information from the source page at the time of copying.
 
@@ -140,8 +128,7 @@ For more information, see [Behavior and known limitations](https://appfire.atlas
 
 1. Click **Apply** to save the action.
 
-   Image — asset pipeline pending  
-   image-20261120-133857.png
+   ![image-20261120-133857.png](/cms_trial/assets/06dce996-dd6d-40a3-b291-802195bbf088.png)
 
 1. **Save** the trigger and workflow.
 
@@ -151,8 +138,7 @@ The Copy Page action runs when the configured trigger event occurs, and its cond
 
 When the Copy Page action successfully copies a page, an entry is added to the source page's Document Activity for each destination. Each entry includes a link to the corresponding target page.
 
-Image — asset pipeline pending  
-image-20261201-135551.png
+![image-20261201-135551.png](/cms_trial/assets/402c7606-8c5f-4f21-96a0-44e92bc65668.png)
 
 ## `copy-page` JSON code
 
@@ -160,8 +146,7 @@ When you add a **Copy Page** action using the workflow builder's visual editor, 
 
 You can also use the code editor to configure the `copy-page` action directly.
 
-Image — asset pipeline pending  
-image-20261120-133343.png
+![image-20261120-133343.png](/cms_trial/assets/18d50dad-d92d-4924-be4f-8dd75a411abe.png)
 
 ### `copy-page` parameters
 

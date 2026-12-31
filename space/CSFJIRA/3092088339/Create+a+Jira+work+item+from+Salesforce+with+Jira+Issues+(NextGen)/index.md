@@ -41,13 +41,11 @@ Upon successful creation, an *Issue created successfully* message is shown.
 
 ### Tiles view
 
-Image — asset pipeline pending  
-Success message after creating a Jira issue from Salesforce in Connector for Salesforce and Jira (Cloud) tiles view.
+![Success message after creating a Jira issue from Salesforce in Connector for Salesforce and Jira (Cloud) tiles view.](/cms_trial/assets/1607b4bd-0b21-4589-a34e-400c9ff3c970.png)
 
 ### Table view
 
-Image — asset pipeline pending  
-Success message after creating a Jira issue from Salesforce in Connector for Salesforce and Jira (Cloud) table view.
+![Success message after creating a Jira issue from Salesforce in Connector for Salesforce and Jira (Cloud) table view.](/cms_trial/assets/f3d5bd84-6a73-4da3-87f9-5d27f6f50c8b.png)
 
 ## Notes on supported fields
 

@@ -8,8 +8,7 @@ Different tools offer different ways to automate task structuring. Out of the bo
 
 **Templates**
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/ef48fb7c-e824-43be-ad5e-6159067d9681.png)
 
 There are three templates available:
 
@@ -21,28 +20,24 @@ There are three templates available:
 
 When you modify the **Advanced configuration,** you automatically switch to **custom** settings.
 
-Image — asset pipeline pending  
-image-20240313-144619.png
+![image-20240313-144619.png](/cms_trial/assets/197602cc-dbc6-4ad1-a032-9f172fdcc8a9.png)
 
 ## Structure Preview
 
 On the right-hand side of the **Advanced configuration,** you can see the preview of the tree structure.
 
-Image — asset pipeline pending  
-image-20240313-144808.png
+![image-20240313-144808.png](/cms_trial/assets/0a49bfba-ebc6-43fa-ad48-de11be3c9b82.png)
 
 A warning appears on the right if the structure can't be generated because of conflicts.
 
-Image — asset pipeline pending  
-image-20240313-144946.png
+![image-20240313-144946.png](/cms_trial/assets/ba975c0c-7ae8-419d-b828-0f40a5ed9ca2.png)
 
 **Constraints**:
 
 - Only built-in structure builders are visualized on the right.
 - Link-based structure builders can't be visualized on the right.
 
-  Image — asset pipeline pending  
-  contentId-1918863244
+  ![contentId-1918863244](/cms_trial/assets/874ce22b-c8cf-49e6-9c7b-fbedf262ac0f.png)
 
 ## Types of structure builders
 
@@ -50,40 +45,31 @@ There are two types of structure builders - built-in and link-based. When you ac
 
 Parent's movement in the structure does not replace custom Links by Epic Link. The Epic Link for the task is not changed.
 
-Image — asset pipeline pending  
-contentId-1918863244
-
-See the example
+![contentId-1918863244](/cms_trial/assets/40e93a81-ec03-440c-9da6-904202217bad.png)See the example
 
 For example, the WBS - DEMO Box has a project with three tasks in the Box scope with no hierarchy:
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/e0e74c18-4fc5-4aa0-ac8c-6f81e07e5745.png)
 
 Let's enable the 'Project' structure builder:
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/dbd4e38c-46d8-4728-a632-0066c6ca3861.png)
 
 As a result, a new task representing the project (WD - is the project key) was added to the list as a parent task:
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/3371b80d-e047-410d-81e3-c3872885240b.png)
 
 Now, let's create an Epic and the WD-1 task to it:
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/2f287477-e3f2-4643-8874-2fa987bde309.png)
 
 The last step is to activate the 'Epic' structure builder:
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/98647bac-13ad-4caf-99e5-b336c330dbed.png)
 
 The T1 task is now nested under the Epic parent task:
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/57815f98-894d-4280-af11-49b158158e00.png)
 
 ## "Parent" structure builder
 
@@ -102,8 +88,7 @@ For tasks 1, 2, 3:
 - 1 blocks 2
 - 2 blocks 3
 
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/602fbae7-d329-4379-a28e-08d8310e815c.png)
 
 ## Multiple link-based structure builders
 
@@ -113,19 +98,8 @@ See the example
 
 Task structure configuration example:
 
-Image — asset pipeline pending  
-image-20240313-145338.png
+![image-20240313-145338.png](/cms_trial/assets/6d524647-b714-4879-a268-ed1fa04dbaa1.png)
 
 Result - when you reposition a task in a tree, a pop-up appears:
 
-Image — asset pipeline pending  
-contentId-1918863244
-
-Image — asset pipeline pending  
-contentId-1918863244
-
-Image — asset pipeline pending  
-contentId-1918863244
-
-Image — asset pipeline pending  
-contentId-1918863244
+![contentId-1918863244](/cms_trial/assets/2d3c4470-7ed4-4ba0-8ef3-0bb86e6d7896.png)![contentId-1918863244](/cms_trial/assets/e1c2a33f-b64c-4f06-a69b-572cf5c5b877.png)![contentId-1918863244](/cms_trial/assets/476ba7c0-66d1-4f31-98d6-abbf2fbbff0e.png)![contentId-1918863244](/cms_trial/assets/bf75aa1f-8e53-4873-9748-2fbdbe3ca43a.png)

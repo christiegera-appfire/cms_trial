@@ -22,8 +22,7 @@ To access this page:
 2. Click a box type name to select it and open its settings.
 3. On the left, go to **Resources** > **Basics** tab.
 
-Image — asset pipeline pending  
-contentId-1918407288
+![contentId-1918407288](/cms_trial/assets/c681fbca-aeeb-4e6c-b6dd-5ba58d3c030a.png)
 
 ## Manually allocated teams
 

@@ -4,8 +4,7 @@
 
 You can use the remove-restrictions action in a workflow trigger to remove page-level permissions from your document, for example, when an approval occurs or when transitioning to a different state in your workflow. This can be used to ensure that page-level restrictions do not block your documentation process.
 
-Image — asset pipeline pending  
-Comala visual editor removerestrictions trigger action configuration
+![Comala visual editor removerestrictions trigger action configuration](/cms_trial/assets/68238cf3-c005-4fbf-be02-88304d5c52f3.png)
 
 When the workflow trigger event occurs, the trigger checks that any required conditions are met, and if met, the `"remove-restrictions"` action removes page-level content view and edit restrictions from the current page, or a page specified using the **contentId**.
 

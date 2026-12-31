@@ -16,12 +16,10 @@ Test configuration using the legacy Jira Issues lightning component:
    Follow the guide: [Configure Lightning Experience components](/cms_trial/space/CSFJIRA/1873969162/Configure+Lightning+Experience+components/).
 2. Click the **Create** button (**not** the **Review & Create** button).
 
-   Image — asset pipeline pending  
-   Salesforce Create button for auto Jira ticket creation trigger.
+   ![Salesforce Create button for auto Jira ticket creation trigger.](/cms_trial/assets/14482dd5-7e01-411c-9b7e-e44a40a2d45e.png)
 3. Look for any error messages that appear.
 
-   Image — asset pipeline pending  
-   Salesforce error messages displayed after attempting auto Jira ticket creation.
+   ![Salesforce error messages displayed after attempting auto Jira ticket creation.](/cms_trial/assets/0bfbe59b-3671-4e9e-baa1-f54789a1ea37.png)
 4. Fix any errors you fins:
 
    1. Check that the mentioned field is mapped  

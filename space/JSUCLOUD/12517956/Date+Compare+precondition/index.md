@@ -8,8 +8,7 @@ The Date Compare precondition compares the values of two date fields on the issu
 
 You must select the two date fields and the comparison function for the check when configuring the transition. For example:
 
-Image — asset pipeline pending  
-Date Compare precondition where the Resolved date is greater than the Due Date.
+![Date Compare precondition where the Resolved date is greater than the Due Date.](/cms_trial/assets/b3854595-f6c3-42f7-95c8-bdccb1715fd0.png)
 
 ## Example
 

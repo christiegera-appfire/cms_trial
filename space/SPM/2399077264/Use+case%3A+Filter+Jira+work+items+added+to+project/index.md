@@ -21,8 +21,7 @@
 2. Go to **Box configuration** > **Tasks** > **Scope definition**.
 3. Create a JQL query in the **JQL query** field under **Additional filters for work items**.
 
-Image — asset pipeline pending  
-Additional filters for work items section.
+![Additional filters for work items section.](/cms_trial/assets/4dfc5a2b-c47f-4da8-a4f1-1885365c4c5e.png)
 
 Example query:  
 To address this need, the following JQL query can be employed to narrow down the tasks:  
@@ -140,8 +139,7 @@ Alternatively, add the label to the **Label** field.
 2. Go to **Box configuration** > **Tasks** > **Work items from Jira**.
 3. Create a JQL query in the **JQL query** field under **Additional filters for work items**.
 
-Image — asset pipeline pending  
-Additional filters for work items section.
+![Additional filters for work items section.](/cms_trial/assets/4dfc5a2b-c47f-4da8-a4f1-1885365c4c5e.png)
 
 Example query:  
 To address this need, the following JQL query can be employed to narrow down the tasks:  

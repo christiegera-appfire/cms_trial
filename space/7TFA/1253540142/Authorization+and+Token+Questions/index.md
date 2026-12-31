@@ -4,8 +4,7 @@
 
 I am being asked to authorize 7pace Timetracker, but when I try, I get the error: "Provided token is not working with current account". How do I fix this?
 
-Image — asset pipeline pending  
-FAQ\_Auth\_Provided\_Token.png
+![FAQ_Auth_Provided_Token.png](/cms_trial/assets/fbfcdc34-10c6-4143-a3d5-6f4e4defa934.png)
 
 ### Answer - Make sure the correct A settings are selected
 
@@ -16,8 +15,7 @@ To do so, please follow the steps below:
 1. Go to the "My Profile" section from any DevOps page (top right corner) using the account that is affected by the issue (<https://aex.dev.azure.com/me>).  
 2. Check what AD options you have selected and choose the proper directory / your company-specific domain:
 
-Image — asset pipeline pending  
-FAQ\_Auth\_Provided\_Token\_AD\_Options.png
+![FAQ_Auth_Provided_Token_AD_Options.png](/cms_trial/assets/eff548e1-0899-4635-a64e-55e8aa685a1f.png)
 
 3. Try to authorize again.
 
@@ -29,8 +27,7 @@ If you don't use Active Directory, please try logging out and logging back in (
 
 6. "Revoke" anything related to your 7pace or Timetracker authorization.
 
-Image — asset pipeline pending  
-FAQ\_Auth\_Provided\_Token\_My\_Profile.png
+![FAQ_Auth_Provided_Token_My_Profile.png](/cms_trial/assets/398f7cb5-bedf-4ea2-8947-7840751fc1af.png)
 
  7. Now switch to your Active Directory account and "Revoke" authorizations for the Active Directory account as well.
 
@@ -42,8 +39,7 @@ If you don't have a dropdown that allows options to switch between AD and Micros
 
 Authorization should resume from the beginning and will display the extension permissions request. Authorization should successfully complete by clicking "Accept".
 
-Image — asset pipeline pending  
-FAQ\_Auth\_Provided\_Token\_Auth\_Success.png
+![FAQ_Auth_Provided_Token_Auth_Success.png](/cms_trial/assets/f157b7ec-0c2d-4345-a8a3-57b9ae428a36.png)
 
 ## Question - Why am I asked to authorize on every page?
 
@@ -55,8 +51,7 @@ Can you help me resolve this issue?
 
 Please check your settings here [https://dev.azure.com/{account}/\_settings/policy](https://dev.azure.com/ukpr/_settings/policy) and ensure that "Third-party application access via OAuth" is enabled/"on":
 
-Image — asset pipeline pending  
-FAQ\_Auth\_Provided\_Token\_Third\_Party\_App\_Access.png
+![FAQ_Auth_Provided_Token_Third_Party_App_Access.png](/cms_trial/assets/68d588d6-a4c5-4a61-942b-5a2229c5af97.png)
 
 ## Question - OAuth vs. PAT authorization (Cloud only)
 

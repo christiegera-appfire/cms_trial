@@ -20,8 +20,7 @@ You can configure link mapping on the App Configuration page. See [the Dependenc
 
 ## Dependency details
 
-Image — asset pipeline pending  
-contentId-1918536086
+![contentId-1918536086](/cms_trial/assets/b17a1e9b-da75-472a-868d-951dc3b3b2b9.png)
 
 The following can be defined for a dependency:
 

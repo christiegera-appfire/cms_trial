@@ -6,8 +6,7 @@ Use the Copy Within Origin sub-function with the Create a Linked Issue post func
 
 ## Configuration
 
-Image — asset pipeline pending  
-contentId-12518295
+![contentId-12518295](/cms_trial/assets/1cfbc998-526b-442d-8b20-a4ec055977e2.png)
 
 In some post functions, you can copy the value of a source field to a destination field. You can configure these fields in the Copy Value From Other Field post function and with the optional operations of the Create a Linked Issue and the Linked Transition post functions.
 

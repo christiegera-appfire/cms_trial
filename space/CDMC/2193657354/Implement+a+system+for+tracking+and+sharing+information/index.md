@@ -2,8 +2,7 @@
 
 USE CASE
 
-Image — asset pipeline pending  
-Comala onboarding use case for tracking and sharing information
+![Comala onboarding use case for tracking and sharing information](/cms_trial/assets/b1ecb656-5912-4ce1-95e1-190c1bac9650.png)
 
 Automated Confluence workflows keep organizational knowledge accurate, up-to-date, and accessible to users while reducing the administrative burden on content creators and administrators. This enhances knowledge sharing while improving organizational efficiency and decision-making.
 
@@ -41,8 +40,7 @@ The [Onboarding](/cms_trial/space/CDMC/2192869918/Onboarding/) use case, **Imple
 
 The **Workflow for tracking and sharing information** is designed to track and share information through a simple document lifecycle, making it ideal for straightforward approval processes with minimal configuration.
 
-Image — asset pipeline pending  
-Comala workflow diagram for tracking and sharing information
+![Comala workflow diagram for tracking and sharing information](/cms_trial/assets/b71499cc-0b29-40f4-9af6-4df815de4a68.png)
 
 Documents move through four states:
 

@@ -6,8 +6,7 @@ With recent Atlassian API changes, you may encounter the following limitations w
 
 Limitation description If you add Jira custom fields to the view, their values will appear empty. This happens because the custom fields aren’t included in the relevant Jira screen.
 
-Image — asset pipeline pending  
-Foxly column view with empty values in Jira custom fields due to missing screen configuration.
+![Foxly column view with empty values in Jira custom fields due to missing screen configuration.](/cms_trial/assets/774955c7-a0ba-4aa2-8178-0d2ee0db0b6c.png)
 
 ### Priority score can’t be calculated
 
@@ -15,8 +14,7 @@ Limitation description If you’re using a prioritization template with metrics 
 
 In **Configuration**, you can check what prioritization template is in use and see if metrics are based on Jira fields.
 
-Image — asset pipeline pending  
-Foxly Configuration page showing active prioritization template and metrics based on Jira fields.
+![Foxly Configuration page showing active prioritization template and metrics based on Jira fields.](/cms_trial/assets/08bf6790-2dad-49b7-95d8-1ed675b7c447.png)
 
 ### Solution
 

@@ -24,8 +24,7 @@ This section explains how to add and configure the gadget.
 2. Use the *Search* bar in the *Add gadget* page to find the required gadget.
 3. Select the **Jira Custom Charts** gadget. The *Add Gadgets* page displays.
 
-   Image — asset pipeline pending  
-   The Jira Custom Charts configuration page in Dashboard Hub.
+   ![The Jira Custom Charts configuration page in Dashboard Hub.](/cms_trial/assets/09b51b4a-f9b5-4eac-ba4f-9373a410a806.png)
 4. (*optional*) The name field is completed by default. You can edit the name to make it more meaningful to your team.
 5. Select the datasource from where you want to retrieve work item statistics. To learn more about datasource types, see [Datasources](/cms_trial/space/RDD/2116682228/Datasources/).
 6. Use the filter options to limit the data you analyze; select a Jira filter or enter a JQL query, then click **Load**. If you don’t add any, the gadget will request all the content in the source instance; this might cause performance issues. We recommend adding at least one clause, for example, to list all the issues of the project Teams in Space use the clause `project = "TIS”`. Remember that the gadget returns query results that are not fixed and can change over time.
@@ -45,8 +44,7 @@ View the results of your JQL query as a table, where you can select which column
 - **Group results by selected columns** in case you want to group the results of the query by the previously selected **columns**. The resulting rows are split intogroups, based on their values. Check the [group results](/cms_trial/space/RDD/146309431/Jira+Custom+Charts/) section.
 - The **aggregations** in case you need to perform calculations -Count, sum, max, min, mean- over the results. Check the [aggregations](/cms_trial/space/RDD/146309431/Jira+Custom+Charts/) section.
 
-Image — asset pipeline pending  
-Example Jira Custom Chart displaying data in a table.
+![Example Jira Custom Chart displaying data in a table.](/cms_trial/assets/dbbf77b7-da52-4a32-bce6-fda485785b56.png)
 
 ### Calculated columns
 
@@ -74,13 +72,11 @@ https://acme.atlassian.net/servicedesk/customer/portal/1/ISM-12
 
 For example, if we filter the previous list of issues by the column **Status**, the results will show only two rows, one for the status *To Do* and the other for the status *Done*.
 
-Image — asset pipeline pending  
-Example configuration of a Jira Custom Chart with results grouped by column.
+![Example configuration of a Jira Custom Chart with results grouped by column.](/cms_trial/assets/2202f451-f299-484b-beb8-061a6fb0fb41.png)
 
 If we select these three columns: **Status, Assignee,** and **Project**, the resulting list will display three rows, like in the following image:
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts configuration screen
+![Dashboard Hub Jira Custom Charts configuration screen](/cms_trial/assets/7379f447-c0aa-400b-ad12-6e370ba5210d.png)
 
 The grouping of columns is typically combined with aggregations.
 
@@ -97,11 +93,7 @@ Aggregations are also common in the SQL domain. These functions get the values o
 
 For example, if you want to calculate the mean of the story points:
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart type options
-
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts gadget preview
+![Dashboard Hub Jira Custom Charts chart type options](/cms_trial/assets/654db4df-5aab-48e7-a4cb-0b02a20bcff0.png)![Dashboard Hub Jira Custom Charts gadget preview](/cms_trial/assets/ecfb6b4c-bbd4-46bb-b45f-cbb83c853f48.png)
 
 ---
 
@@ -111,8 +103,7 @@ The 1D Pivot Table view provides a single-dimensional (1D) perspective on your d
 
 You can select a specific attribute or field to act as the basis for organizing and aggregating data. The resulting table presents a clear representation of the chosen dimension, summarizing key metrics and allowing for efficient analysis.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts dynamic filter configuration
+![Dashboard Hub Jira Custom Charts dynamic filter configuration](/cms_trial/assets/e1db692a-050d-4b23-86fb-edc6f8222fb1.png)
 
 The elements of the 1D pivot table are as follows:
 
@@ -124,8 +115,7 @@ The elements of the 1D pivot table are as follows:
 
 The 2D Pivot Table view introduces a second dimension (2D) to expand on the capabilities of the 1D Pivot Table. Select 2 different (rows and columns) to cross-tabulate data to analyze data across both dimensions simultaneously.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview setting
+![Dashboard Hub Jira Custom Charts chart preview setting](/cms_trial/assets/38eb2b0f-1b37-4df2-848d-72ad31ff3170.png)
 
 The elements of the 2D pivot table are as follows:
 
@@ -152,25 +142,19 @@ If you use a chart view type, there are additional options to consider.
 
 A line chart represents the results of your JQL query as a series of data points connected by a straight line. It’s common to visualize trends over periods or dates in the x-axis.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts table configuration
+![Dashboard Hub Jira Custom Charts table configuration](/cms_trial/assets/9ab4c039-69c1-424f-b2af-af59e7c15c01.png)
 
 ### Multi line chart
 
 This chart is a line chart with more than one line, which is useful when we need to compare data in a time series or trends.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts 2D pivot table
+![Dashboard Hub Jira Custom Charts 2D pivot table](/cms_trial/assets/92adde72-3790-43c9-b959-caa5c717623c.png)
 
 ### Tile chart
 
 This visual representation presents the information in a set of tiles. You can display the result of your JQL and apply aggregations. For example, you can display the number of requests of each request type of your Jira Service Management support desk, or display the sum of all the original estimates of the assigned issues, by assignee.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
-
-Image — asset pipeline pending  
-Dashboard Hub Jira tile chart showing values
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/f5c6a93e-94fa-4176-bfbd-2f9c002f2605.png)![Dashboard Hub Jira tile chart showing values](/cms_trial/assets/bb40a2f2-faa2-4a7d-9d34-a6e9d0d9f643.png)
 
 ### Bar chart
 
@@ -178,18 +162,13 @@ A bar chart represents the results of your JQL query as a series of rectangular 
 
 For example, **Chart by** *assignee*, **type** *count,* and **field** *issues* would display a chart where each assignee would display the number of assigned issues:
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart layout options
-
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart layout options](/cms_trial/assets/08c0b45b-2d72-43af-8b56-43604e3170bd.png)![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/a090dffe-6710-4b23-be3f-57a9d79fa4b2.png)
 
 ### Grouped bar chart
 
 We can perform more complex comparisons of the information returned by our JQL query by grouping by specific . In the previous example, we could add a **Group by** *status*, and we’d see the number of issues by assignee grouped by the issue status:
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts stacked horizontal bar chart
+![Dashboard Hub Jira Custom Charts stacked horizontal bar chart](/cms_trial/assets/a24a5612-c2b5-439b-b7f8-37bc7fbec1ac.png)
 
 So for each category, in our case, the **Chart by** *Assignee*, there are two or more colored bars, whose labels can be seen at the top of the chart.
 
@@ -197,8 +176,7 @@ So for each category, in our case, the **Chart by** *Assignee*, there are two or
 
 Similar to the grouped bar chart, but in this case, the combined results of the groups are on top of each other. Thus, the height is the combined result, making it not appropriate for cases with negative values.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts multi pie chart
+![Dashboard Hub Jira Custom Charts multi pie chart](/cms_trial/assets/0e702880-8848-45d1-abc8-bb8d49454585.png)
 
 ### Pie chart
 
@@ -206,32 +184,25 @@ A pie chart is a visualization of your data in a circular graph, where each slic
 
 When the field selected in “Chart by” has a date format e.g., Created, a new selector appears to allow grouping by day, week, month, quarter, or year, making the results easier to understand and communicate.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/711224b5-ae46-4075-9f19-a763bb503131.jpg)
 
 ### Multi pie chart
 
 This chart adds one more dimension to the pie chart, so users can compare sets of information within a single chart. Just add a new field to the “Group By” to display the values in the second ring.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira multipie custom chart example
+![Dashboard Hub Jira multipie custom chart example](/cms_trial/assets/4c76b0f7-02ed-4754-8c0c-95cee046f05b.png)
 
 ### Area chart
 
 An area chart is a visualization that represents the results of your JQL query as a series of data points connected by a straight line and filled with a colored area beneath it, which can help emphasize the magnitude of the values being represented. An area chart is often used to show trends over time or categories, as well as to compare multiple series of data.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/3cd821b9-9f9f-4ac4-bf72-170c51c5910b.png)
 
 ### Stacked area chart
 
 A stacked area chart is a variation of the area chart in which the areas are stacked on top of each other rather than overlaid. Each stack represents a category or group, and its height indicates the group's total value. It's useful for showing each group's relative contribution to the total, as well as for tracking changes in the total over time. However, stacked area charts may not be suitable for displaying negative values, as they can become difficult to read.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
-
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/440e3edb-ca75-4f16-bc02-f08daedc79a5.png)![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/5eba1017-0c36-46bd-acc4-971810825872.png)
 
 ---
 
@@ -383,8 +354,7 @@ Colors have the power to communicate meaning, provoke emotions, and highlight in
 
 Whenever you select a chart, you’ll be able to select the color of each specific segment or value of it:
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/ecc577e5-79b3-40c3-bc46-408e945f17b6.png)
 
 The color picker allows the selection of color either by hexadecimal code, RGB, or our pre-defined 24-color palette (selected based on the right contrasts and tones).
 
@@ -392,8 +362,7 @@ The color picker allows the selection of color either by hexadecimal code, RGB, 
 
 **Maximum segments**: To better manage the representation of data in charts, set the maximum number of segments to display.
 
-Image — asset pipeline pending  
-Dashboard Hub Limit segments
+![Dashboard Hub Limit segments](/cms_trial/assets/9867dfd2-3d4e-4785-ad3c-29fa8f428bf7.png)
 
 These segments are ordered by their respective quantities, and once the “Maximum segments” limit is reached, **the remaining data is grouped under an “Others” segment**. This ensures that the chart remains clear and focused on the most relevant data.
 
@@ -403,8 +372,7 @@ Not all the results are needed when communicating information in a chart, someti
 
 Clicking on the 👁 eye icon, the corresponding segment is hidden (or shown) in the chart:
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/20423b5a-5be2-4780-ae9f-60dba97f83e3.png)
 
 ### Reorder segments
 
@@ -412,15 +380,13 @@ In the same line of hiding segments or customizing the colors of our charts, rea
 
 Just drag and drop any segment or value from the six dots on the left side of the segments and move it upwards or downwards to the correct place, and the chart will be updated accordingly.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira Custom Charts chart preview
+![Dashboard Hub Jira Custom Charts chart preview](/cms_trial/assets/9522f4c5-10f0-43db-a9db-17d635bb705a.jpg)
 
 ### Normalized charts
 
 Normalized charts adjust data for fair comparisons, ensuring that segments are proportionate relative to 100%, facilitating accurate insights across varying scales or sizes.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira normalized stacked bar chart with statistics
+![Dashboard Hub Jira normalized stacked bar chart with statistics](/cms_trial/assets/dff933a2-43f7-4989-80d9-6a06d0d4c2a6.png)
 
 ### Cumulative charts
 
@@ -430,8 +396,7 @@ Cumulative charts show progress over time, revealing trends and cumulative total
 
 Bar charts, stacked bar charts and stacked area charts allow adding a linear trend line. It provides insights into the overall trend of the data, helping to identify patterns based on the trajectory of their metrics over time or across segments.
 
-Image — asset pipeline pending  
-Dashboard Hub Jira custom chart trend line example
+![Dashboard Hub Jira custom chart trend line example](/cms_trial/assets/bfa1c185-d369-4f82-afd0-f29a9ef73b0e.png)
 
 ## Dashboards
 

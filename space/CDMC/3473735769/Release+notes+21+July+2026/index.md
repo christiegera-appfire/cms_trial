@@ -16,12 +16,10 @@ You can now open the Document Activity report in a full Confluence page, making 
 
 - Navigate to the **Document Activity** report and click **Open in full page**.
 
-  Image — asset pipeline pending  
-  Document Activity.png
+  ![Document Activity.png](/cms_trial/assets/5411382f-d095-4b1f-9e8a-be5aa3a27fad.png)
 - The Confluence page displays the complete Document Activity. To return to the original Confluence content page, click **Back to page**. For more information, refer to [Document Activity](/cms_trial/space/CDMC/2193162907/Document+activity+(document-level)/).
 
-  Image — asset pipeline pending  
-  Document Activity full page view
+  ![Document Activity full page view](/cms_trial/assets/52abe15c-4f49-4517-8356-23077238032e.png)
 
 ## **Workflow state consistency**
 

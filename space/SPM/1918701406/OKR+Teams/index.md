@@ -20,8 +20,7 @@ Only [permitted users](/cms_trial/space/SPM/1918765815/OKR+module+permissions/) 
 
 1. On the **Settings** > **Teams** page, click **+Add new team**.
 
-   Image — asset pipeline pending  
-   Screenshot of adding a new team in the OKR module.
+   ![Screenshot of adding a new team in the OKR module.](/cms_trial/assets/d897ef53-b1b4-4388-8ffd-b3536a1c8861.png)
 2. **Name** your new team and customize colors.
 3. **Add team members** manually or by importing them from Jira groups.
 4. Optional: Customize the team icon, which will be displayed on the team's OKRs and in the OKR Overview. The letter in the circle is always the first letter of the team name.
@@ -35,8 +34,7 @@ Member roles for individual teams (Admin, Manager, User) are no longer available
 2. Select **Edit team**.
 3. On the specific team’s page, you can:
 
-Image — asset pipeline pending  
-okr-edit-team.png
+![okr-edit-team.png](/cms_trial/assets/3550af7f-1208-48dc-8037-c1fdfd59924c.png)
 
 - change the team’s name by [editing it inline](/cms_trial/space/SPM/1918637324/Inline+edit/),
 - change the team’s icon colors,
@@ -53,13 +51,11 @@ Members are synced with Jira, so any additions or removals from the group will a
 1. On the **Settings** > **Teams** page, click **More actions** (**…**) next to the team you want to edit.
 2. Select **Delete**.
 
-   Image — asset pipeline pending  
-   Screenshot of the Edit and Delete team buttons in the OKR module.
+   ![Screenshot of the Edit and Delete team buttons in the OKR module.](/cms_trial/assets/308908ec-8731-4deb-bba7-ed78c5899558.png)
 
 Alternatively:
 
 1. On the specific team’s page, click **More actions** (**…**) in the upper right corner.
 2. Select **Delete**.
 
-   Image — asset pipeline pending  
-   Delete option on the team's page.
+   ![Delete option on the team's page.](/cms_trial/assets/5885e170-7cd4-4e2c-8314-aa6370bf42d4.png)

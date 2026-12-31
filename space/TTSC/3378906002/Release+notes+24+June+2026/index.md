@@ -20,8 +20,7 @@ For detailed documentation, refer to the dedicated [*Actions*](/cms_trial/space/
 
 A new *Actions* tab is now available in the Time to SLA navigation bar.
 
-Image — asset pipeline pending  
-Actions page showing all SLA actions across configurations, including filters, status, and action management options.
+![Actions page showing all SLA actions across configurations, including filters, status, and action management options.](/cms_trial/assets/0a9d264e-ff93-49f0-bf0a-6549b0e90152.png)
 
 Watch this video for a quick 3-minute overview:
 
@@ -32,8 +31,7 @@ You can access SLA actions in two ways:
 - Select **Actions** from the top navigation to view and manage actions across all SLA configurations.
 - Open a specific SLA configuration and select **Actions** to view and manage the actions related to that SLA.
 
-  Image — asset pipeline pending  
-  SLA configuration page highlighting the Actions button for managing actions for a specific SLA.
+  ![SLA configuration page highlighting the Actions button for managing actions for a specific SLA.](/cms_trial/assets/860794b7-7a34-4096-a47c-e158ab23a90b.png)
 
 From the *Actions* page, you can:
 
@@ -46,8 +44,7 @@ From the *Actions* page, you can:
 
 Actions allow you to automatically respond to SLA events such as approaching targets or breached SLAs.
 
-Image — asset pipeline pending  
-New action page showing the available SLA action types, including sending emails, Slack messages, and triggering Jira automation.
+![New action page showing the available SLA action types, including sending emails, Slack messages, and triggering Jira automation.](/cms_trial/assets/c6ff9751-18d4-42a2-be54-d44374580069.png)
 
 Available action types include:
 

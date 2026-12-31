@@ -12,8 +12,7 @@ To open the SIL Listeners configuration page:
 
 - Go to **Apps** > **Manage apps** > **Power Scripts**> **Configurations** > **Automations** > **Listeners**. If you haven’t configured any listeners yet, the configuration page will be empty.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud listeners configuration panel
+![Power Scripts for Jira Cloud listeners configuration panel](/cms_trial/assets/0b0f507b-43f0-4bb5-acad-337675d16cf5.png)
 
 The listeners page shows all configured listeners in a table with the following columns:
 
@@ -34,8 +33,7 @@ Each SIL Listener entry represents a script that runs for an event. To create a 
 
 1. Navigate to the SIL Listeners configuration page and click **Add listener**.
 
-Image — asset pipeline pending  
-Power Scripts for Jira Cloud add SIL listener dialog
+![Power Scripts for Jira Cloud add SIL listener dialog](/cms_trial/assets/1b469dbe-0f22-406c-a09e-d5194ffb1471.png)
 
 1. Configure the listener by providing the following settings:
 

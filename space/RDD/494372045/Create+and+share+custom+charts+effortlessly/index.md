@@ -4,8 +4,7 @@
 
 Dashboard Hub simplifies the dashboard creation and sharing process. Create dashboards effortlessly by using pre-defined dashboard templates, over 60 ready-to-go metrics, and 12+ product integrations. Share your dashboards in seconds with password-protected links, making external reporting easy.
 
-Image — asset pipeline pending  
-Dashboard Hub custom dashboard with multiple gadgets displaying Jira and project metrics
+![Dashboard Hub custom dashboard with multiple gadgets displaying Jira and project metrics](/cms_trial/assets/70fd5f9d-5c8e-41cc-bda4-7d3fbdb88a4d.webp)
 
 ## Benefits of custom and highly shareable dashboards
 

@@ -6,8 +6,7 @@ Velocity in Agile teams using Scrum has been a central topic of many discussions
 
 The **Scrum Velocity** chart gadget shows the velocity of your Scrum team. This velocity is calculated based on the average of completed estimates from a set of sprints.
 
-Image — asset pipeline pending  
-Dashboard Hub Scrum Velocity monday.com chart preview
+![Dashboard Hub Scrum Velocity monday.com chart preview](/cms_trial/assets/36e998da-3c98-44b9-a094-d262fc9716da.png)
 
 ### Sprints
 

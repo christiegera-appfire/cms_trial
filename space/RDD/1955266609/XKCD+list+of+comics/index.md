@@ -13,5 +13,4 @@ Shows a list of comics from the provided variable content.
 
 ### Sample
 
-Image — asset pipeline pending  
-Dashboard Hub XKCD list of comics custom report preview
+![Dashboard Hub XKCD list of comics custom report preview](/cms_trial/assets/0acf1f1f-9130-4b89-bffc-ec22ac4f2b17.png)

@@ -14,11 +14,7 @@ This page outlines the updates included in the latest release of BigPicture.
 
 ### Multi-team planning is available in the Resources module
 
-Image — asset pipeline pending  
-image-20260629-131630.png
-
-Image — asset pipeline pending  
-image-20260629-131336.png
+![image-20260629-131630.png](/cms_trial/assets/2bde13e0-69d9-4d08-90d4-22eeded47ccc.png)![image-20260629-131336.png](/cms_trial/assets/71d3c83d-bed3-41e0-adbe-7ec8b382911b.png)
 
 ## Risk Management
 
@@ -26,8 +22,7 @@ image-20260629-131336.png
 
 Settings can be adjusted in Risk Register configuration. Configuration is done separately for each register.
 
-Image — asset pipeline pending  
-A metrics template in the risk register. Risk probability metrics are imported.
+![A metrics template in the risk register. Risk probability metrics are imported.](/cms_trial/assets/d1e13cd7-41d0-4dde-97f5-ba03e7a5786e.png)
 
 ---
 

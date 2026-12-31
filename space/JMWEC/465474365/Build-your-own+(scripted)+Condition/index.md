@@ -4,8 +4,7 @@ A workflow condition that hides/shows a transition based on the result of a [Jir
 
 The transition to which the condition is added will be available only if the Jira expression returns `true`. This can be used to test or compare issue fields, to test linked issues, to check for open Sprints, etc.
 
-Image — asset pipeline pending  
-Build Your Own Condition No Code option
+![Build Your Own Condition No Code option](/cms_trial/assets/202e09eb-fe8e-4be8-831a-5cd656378c30.png)
 
 When you add this condition to a transition, the extension checks the result of a logical test, comparing a field value to either another field value or to a set value. The logical test can be a [Jira expression](/cms_trial/space/JMWEC/465241623/Using+Jira+Expressions/) entered manually, or you can build an expression using the *No Code* option (see below). If the expression returns `true`, the transition will be available to the user; if it returns `false` or a non-Boolean value, the transition will be hidden.
 
@@ -33,8 +32,7 @@ To add a condition:
 
 Note that you will need to publish the workflow for the new Condition to take effect.
 
-Image — asset pipeline pending  
-Build-your-Own Condition Jira Expression option
+![Build-your-Own Condition Jira Expression option](/cms_trial/assets/c612c99b-5db6-476a-89d9-7e5664624603.png)
 
 The following configurations are available:
 
@@ -52,8 +50,7 @@ The following configurations are available:
 
 ### Computed Expressions
 
-Image — asset pipeline pending  
-Computed Expression field showing the JavaScript result of configurations
+![Computed Expression field showing the JavaScript result of configurations](/cms_trial/assets/8b69f7bb-8687-4c68-bd79-ba7282ee1d78.png)
 
 If you use the *No Code* option to create your condition, the **Computed Expression** box (Figure 3, right) will populate with the equivalent Jira expression for your configurations. You will not be able to alter the script, but it is possible to test the script and to copy the script so it can be pasted elsewhere.
 

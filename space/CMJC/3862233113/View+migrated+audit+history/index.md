@@ -24,8 +24,7 @@ Once the migration is complete, the imported records become available in CMJ Clo
 
 To access the imported records, open CMJ Cloud and select **Data center audit log** from the sidebar.
 
-Image — asset pipeline pending  
-Data center audit log
+![Data center audit log](/cms_trial/assets/2ca4a61f-8890-4115-bb63-d0dd20c69a00.png)
 
 The page displays the historical events imported from Data Center, including:
 

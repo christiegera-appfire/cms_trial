@@ -29,16 +29,14 @@ Shortcuts to display the same list you see by clicking insert in the editor tool
 | Selected from the macro browser | *Dashboard Hub dashboard* |
 | Markup shortcut | `/dashboard hub dashboard` |
 
-Image — asset pipeline pending  
-Dashboard Hub Dashboard macro for Confluence dashboard preview
+![Dashboard Hub Dashboard macro for Confluence dashboard preview](/cms_trial/assets/3d629da0-bca7-40da-a73c-7d40107b7cb4.jpg)
 
 - **Select dashboard**: Choose one of the existing dashboards in your instance.
 - **Create dashboard**: Create a dashboard either using one of the provided templates, or from scratch.
 
 Either of the two options allows the edition of that dashboard to add or remove metrics or charts.
 
-Image — asset pipeline pending  
-Dashboard Hub Dashboard macro for Confluence dashboard preview
+![Dashboard Hub Dashboard macro for Confluence dashboard preview](/cms_trial/assets/97262e41-40f6-466c-b05d-ca98e7b3dc9d.jpg)
 
 ## Slideshow
 
@@ -46,7 +44,6 @@ To activate the slideshow mode, hover over the top of the dashboard and click th
 
 The slideshow mode presents the slides of a dashboard in a sequence that changes based on the intervals set in the dashboard settings. Read [How to set up a slideshow](/cms_trial/space/RDD/146309888/How+to+set+up+a+slideshow/) for more info.
 
-Image — asset pipeline pending  
-Dashboard Hub Dashboard macro for Confluence dashboard preview
+![Dashboard Hub Dashboard macro for Confluence dashboard preview](/cms_trial/assets/1499ea83-7305-4d18-9834-5647e001a779.jpg)
 
 ## See also

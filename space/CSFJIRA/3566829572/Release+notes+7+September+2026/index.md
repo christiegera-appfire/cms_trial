@@ -36,12 +36,10 @@ You can now filter both Jira and Salesforce comments by tag on each side of the 
 
 - In Jira, tag filters control which Jira and Salesforce comments appear in the Salesforce Comments tab on a Jira work item.
 
-  Image — asset pipeline pending  
-  comment configuration in Jira
+  ![comment configuration in Jira](/cms_trial/assets/18ea36ab-3078-4544-b080-432f52364e7e.png)
 - In Salesforce, tag filters control which Jira and Salesforce comments appear in the Jira Comments component.
 
-  Image — asset pipeline pending  
-  Comment configuration
+  ![Comment configuration](/cms_trial/assets/efd3a6ab-30b3-4da0-a5d8-a8b7278c4084.png)
 
 Existing tag filters have been automatically migrated to the new settings. In Jira, existing tags have been moved to the Salesforce comments tag filter. In Salesforce, existing tags have been moved to the Jira comments tag filter.
 
