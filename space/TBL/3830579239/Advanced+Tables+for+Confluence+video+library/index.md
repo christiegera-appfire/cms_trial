@@ -22,3 +22,4 @@ Watch quick video guides and tutorials to get started with Advanced Tables macro
 | Attachment Table macro - [Organize Confluence page attachments](/cms_trial/space/TBL/74812131/How+to+show+attachments+from+a+page+-+Cloud/) |  |
 | JSON Table macro - [Get started](/cms_trial/space/TBL/74812316/JSON+Table+macro+-+Cloud/) |  |
 | JSON Table macro - [Import and display JSON — with sorting and data filter](/cms_trial/space/TBL/74812316/JSON+Table+macro+-+Cloud/) |  |
+| Viewer macro - [Configure Page properties data source in Advanced Table Viewer macro](https://support.appfire.com/space/TBL/3770810371/Configure+Page+properties+data+source+in+Advanced+Table+Viewer+macro?utm_source=youtube&utm_medium=doclink&utm_campaign=ytdoclink&utm_content=confluence-advanced-table-viewer-appfire) |  |
