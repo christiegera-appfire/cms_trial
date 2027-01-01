@@ -25,12 +25,10 @@ Global roles are assigned to the Home box in BigPicture. Once a user or group is
 4. Expand the **box Viewer** role tree.
 5. Expand **Groups**.
 
-   Image — asset pipeline pending  
-   Expand the Box Viewer role tree and groups.
+   ![Expand the Box Viewer role tree and groups.](/cms_trial/assets/fe6c5be4-33a5-4520-94b1-9f7a0181efb1.png)
 6. Begin typing the name of the group, **Jira-users**. Enter a checkmark next to the group name.
 
-   Image — asset pipeline pending  
-   After locating the group in the dropdown, enter a checkmark to assign the role.
+   ![After locating the group in the dropdown, enter a checkmark to assign the role.](/cms_trial/assets/c9a9b7e2-a281-4564-be59-914ef3fd7597.png)
 7. All members of the Jira-users group now have **box Viewer** access in the Home box. By assigning the role at the Home box, members of the group automatically have viewer access to *all* boxes created in BigPicture.
 
 ## Expected outcomes
@@ -39,8 +37,7 @@ After assigning the Jira-users group to the box Viewer role, members can view ta
 
 For example, when a member of the Jira-users group attempts to move a task in the Gantt chart, the following message displays:
 
-Image — asset pipeline pending  
-Box Viewers use BigPicture in read-only mode.
+![Box Viewers use BigPicture in read-only mode.](/cms_trial/assets/ccd54954-31bc-431a-bcbf-3396d2dc6e1d.png)
 
 ## Learn more
 

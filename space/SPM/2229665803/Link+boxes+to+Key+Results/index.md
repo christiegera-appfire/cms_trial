@@ -19,8 +19,7 @@ Below, you can find a video about linking boxes to a Key Result.
 
 - To link a box to a particular KR, a user must be permitted to view or manage the box they want to link to and have the **Link items to KRs** permission.
 
-  Image — asset pipeline pending  
-  No permission or box not found on the Edit linked boxes screen.
+  ![No permission or box not found on the Edit linked boxes screen.](/cms_trial/assets/0c0c7691-8be2-45df-8b42-2189b960407b.png)
 - Users who are not permitted to view or manage a linked box will not see it under the respective KR on the OKR Overview page.
 
 ## Link boxes to a new Key Result
@@ -28,8 +27,7 @@ Below, you can find a video about linking boxes to a Key Result.
 1. Click the **Link boxes** button on the Key Result creation modal.
 2. On the **Edit linked boxes** modal, use the available filters to find the boxes you want to link:
 
-   Image — asset pipeline pending  
-   Edit linked boxes screen.
+   ![Edit linked boxes screen.](/cms_trial/assets/22d45f03-cc4e-4df5-a5ee-e3156ceac5cf.png)
 
 - **Search bar** - Use the search bar to search for a Jira space name.
 - **Parent box** - Select a specific box from the list of available boxes.
@@ -41,8 +39,7 @@ Below, you can find a video about linking boxes to a Key Result.
 
 The linked boxes appear under their respective Key Result.
 
-Image — asset pipeline pending  
-A list of boxes under a KR on the OKR overview page.
+![A list of boxes under a KR on the OKR overview page.](/cms_trial/assets/8086c328-ae15-410b-a402-ae4db4de77b6.png)
 
 Cannot see your boxes on the Overview?
 
@@ -59,23 +56,20 @@ You can add, change, and remove boxes you have already linked to a Key Result at
       1. Click **More actions** (**…**) next to the Key Result whose box links you want to edit.
       2. From the context menu, select **Edit linked boxes**.
 
-         Image — asset pipeline pending  
-         Prompting context menu for a Key Result. An arrow points at the Edit linked boxes option in the context menu.
+         ![Prompting context menu for a Key Result. An arrow points at the Edit linked boxes option in the context menu.](/cms_trial/assets/11f6d5b5-030d-4611-ae64-6cb3f558398b.png)
    2. *Overview* page > KR Details side panel:
 
       1. Select the Key Result to open its details side panel.
       2. Click **More actions** (**…**) and select **Edit linked boxes**.
 
-         Image — asset pipeline pending  
-         OKR details panel. The menu is expanded and the arrow points at Edit linked boxes option.
+         ![OKR details panel. The menu is expanded and the arrow points at Edit linked boxes option.](/cms_trial/assets/ece8bd05-b210-4441-9c87-7dfa131769e7.png)
    3. *OKR Details* page:
 
       1. Open details for a KR you want to link a box to.
       2. Open the **Linked work** tab.
       3. In the **BigPicture boxes** section, click the **plus** button (**+**) to link, edit, or unlink a box; click **More actions** (**…**) next to the linked box and select **Unlink** to unlink it.
 
-         Image — asset pipeline pending  
-         BigPicture boxes expandable section on the OKR details page. The unlink option is visible.
+         ![BigPicture boxes expandable section on the OKR details page. The unlink option is visible.](/cms_trial/assets/fcf28bff-2fd6-43c5-956b-313eda0d7b8b.png)
 
 1. The **Edit linked boxes** modal displays:
 
@@ -83,8 +77,7 @@ You can add, change, and remove boxes you have already linked to a Key Result at
    2. To change the boxes currently linked: Clear the boxes you want to unlink and check the ones you want to link.
    3. To remove all linked boxes: Clear all checked boxes.
 
-      Image — asset pipeline pending  
-      A list of linked boxes.
+      ![A list of linked boxes.](/cms_trial/assets/1c28d569-b128-41fc-a036-a328965b3f66.png)
 2. Click **Save** to finish.
 
 ## Limitations

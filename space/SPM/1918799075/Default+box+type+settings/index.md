@@ -12,13 +12,11 @@ To check or edit box type settings:
 2. Go to **Administration** > **Box types**.
 3. Choose a box type from the list by clicking its name.
 
-Image — asset pipeline pending  
-Screenshot of the Box types page in Administration.
+![Screenshot of the Box types page in Administration.](/cms_trial/assets/e4a1e399-4509-49d3-97b8-be4b2915fbf1.png)
 
 Example box type settings view:
 
-Image — asset pipeline pending  
-Screenshot of the example box type settings page.
+![Screenshot of the example box type settings page.](/cms_trial/assets/bda26bb8-ab6e-4911-9259-b99c0575b781.png)
 
 ## Default values
 

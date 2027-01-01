@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu options under the Gentt help button.
+![Menu options under the Gentt help button.](/cms_trial/assets/62df078c-df20-4efc-8ac9-3189919b6808.png)
 
 ## Resources module shortcuts
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Resources module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of keyboard shortcuts in the Resources module.
+![A list of keyboard shortcuts in the Resources module.](/cms_trial/assets/003288f7-2922-4fa2-8010-494d7378e478.png)
 
 ### Scenario mode
 

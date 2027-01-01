@@ -22,8 +22,7 @@ Only [permitted users](/cms_trial/space/SPM/1918765815/OKR+module+permissions/) 
 1. On the **Settings** > **API** page, click **+Generate new token**.
 2. A **Generate token** modal displays. Add a name for the token.
 
-Image — asset pipeline pending  
-Generate token modal.
+![Generate token modal.](/cms_trial/assets/b87e0b1a-891a-4f91-afc1-30e3f76f4788.png)
 
 1. Click **Create** to generate a token.
 2. Use the **Copy** button to copy the generated API token. Store it securely, as you will not be able to retrieve it later. Click **Close** to close the modal.
@@ -34,8 +33,7 @@ Generate token modal.
 1. In the **Actions** column, click **More actions** (**…**) next to the token you want to manage.
 2. From the dropdown, select **Rename** or **Revoke**, depending on the action you want to perform on the token.
 
-Image — asset pipeline pending  
-manage-okr-api-tokens.pngMore actions dropdown next to the okr api token.
+![manage-okr-api-tokens.pngMore actions dropdown next to the okr api token.](/cms_trial/assets/e2c605d9-b44c-4c79-ba56-2ee26f1760d1.png)
 
 1. Confirm the action.
 
@@ -51,8 +49,7 @@ You can oversee all API tokens created in your organization. Users with the `API
 
 The API administrator table lets you view, rename, or revoke tokens created by other members of your organization.
 
-Image — asset pipeline pending  
-API settings in the OKR module.
+![API settings in the OKR module.](/cms_trial/assets/ea6a0952-6494-4129-997d-0d987f22e15e.png)
 
 ## REST API endpoints
 

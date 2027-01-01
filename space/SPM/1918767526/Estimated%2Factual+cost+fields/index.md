@@ -2,15 +2,13 @@
 
 When fields are set to "Not Synchronized", the values are stored only in BigPicture.
 
-Image — asset pipeline pending  
-contentId-1918767526
+![contentId-1918767526](/cms_trial/assets/0b59ecd9-305f-4e76-bd3b-0997d2612cc8.png)
 
 **Estimated cost and Actual cost can each be mapped to a Jira issue field -** this means you can associate cost with individual tasks and further automatically aggregate (roll up) the values in your boxes.
 
 Cost values need to be manually entered for tasks.
 
-Image — asset pipeline pending  
-contentId-1918767526
+![contentId-1918767526](/cms_trial/assets/1229f40f-048d-4713-9a44-20cb4e3cb940.png)
 
 ## Use
 
@@ -18,8 +16,7 @@ contentId-1918767526
 
 To edit the values, edit the column view (Overview/ Gantt/ Scope/ Board modules)
 
-Image — asset pipeline pending  
-contentId-1918767526
+![contentId-1918767526](/cms_trial/assets/01da6eed-cc0f-49b3-b8d0-39112e76e9c5.png)
 
 ## Limitations
 

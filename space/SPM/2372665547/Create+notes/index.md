@@ -8,8 +8,7 @@ Notes support plain text only and are limited to 1,000 characters.
 
 Notes exist **only** within BigPicture and are not synchronized with Jira.
 
-Image — asset pipeline pending  
-Screenshot of the note added to a task in the Gantt module.
+![Screenshot of the note added to a task in the Gantt module.](/cms_trial/assets/8ae46f3c-2114-472d-b825-e84b5259c13a.png)
 
 The video below provides an overview of the notes functionality on boxes, Jira work items, and basic tasks.
 
@@ -21,13 +20,13 @@ The table presents all places where you can view, create, edit, and delete notes
 
 | **Module** | **Description** |
 | --- | --- |
-| Overview:   - Hierarchy view - Reports | View, create, edit, and delete notes for boxes in the Hierarchy view of the Overview module.  The note icon appears next to the box name.  Image — asset pipeline pending Video of adding a note to a box in the Overview module.  Once you add a note to a box, it will appear next to the box switcher in all modules. You can also edit or delete the note from there.  Image — asset pipeline pending Screenshot of the note icon visible next to the box switcher in the Objectives module.  Notes can be added to the reports.  Image — asset pipeline pending image-20260219-005439.png |
-| Gantt module:   - Gantt timeline - Task tree | View, create, edit, and delete notes for tasks on the Gantt timeline and task tree.   - Gantt timeline - the note icon appears when you hover the pointer over the taskbar. - Gantt task tree - the note icon appears next to the Summary field.   Image — asset pipeline pending Video presenting how to add a note to a task in the Gantt module. |
-| Scope module | View, create, edit, and delete notes for tasks in the Scope module.  The note icon appears next to the Summary field.  Image — asset pipeline pending Video presenting how to add a note to a task in the Scope module. |
-| Resources module:   - Backlog | View, create, edit, and delete notes for tasks in the Backlog panel of the Resources module.  The note icon appears next to the Summary field.  Image — asset pipeline pending Video presenting how to add a note to a task in the Resources module. |
-| Board module:   - Infobar - Cards view | View, create, edit, and delete notes for tasks in the cards view and the Infobar panel of the Boards module.  The note icon appears next to the Summary field.  Image — asset pipeline pending Video presenting how to add a note to a task in the Board module. |
-| Risks module:   - Matrix view - Table view | View, create, edit, and delete notes for tasks in the Matrix and Table views of the Risks module.  The note icon appears next to the Summary field.  Image — asset pipeline pending Video presenting how to add a note to a task in the Risks module. |
-| Calendar module | View, create, edit, and delete notes for tasks in the Calendar module.  The note icon appears next to the Summary field.  Image — asset pipeline pending Video presenting how to add a note to a task in the Calendar module. |
+| Overview:   - Hierarchy view - Reports | View, create, edit, and delete notes for boxes in the Hierarchy view of the Overview module.  The note icon appears next to the box name. Video of adding a note to a box in the Overview module. Once you add a note to a box, it will appear next to the box switcher in all modules. You can also edit or delete the note from there. Screenshot of the note icon visible next to the box switcher in the Objectives module. Notes can be added to the reports. image-20260219-005439.png |
+| Gantt module:   - Gantt timeline - Task tree | View, create, edit, and delete notes for tasks on the Gantt timeline and task tree.   - Gantt timeline - the note icon appears when you hover the pointer over the taskbar. - Gantt task tree - the note icon appears next to the Summary field.  Video presenting how to add a note to a task in the Gantt module. |
+| Scope module | View, create, edit, and delete notes for tasks in the Scope module.  The note icon appears next to the Summary field. Video presenting how to add a note to a task in the Scope module. |
+| Resources module:   - Backlog | View, create, edit, and delete notes for tasks in the Backlog panel of the Resources module.  The note icon appears next to the Summary field. Video presenting how to add a note to a task in the Resources module. |
+| Board module:   - Infobar - Cards view | View, create, edit, and delete notes for tasks in the cards view and the Infobar panel of the Boards module.  The note icon appears next to the Summary field. Video presenting how to add a note to a task in the Board module. |
+| Risks module:   - Matrix view - Table view | View, create, edit, and delete notes for tasks in the Matrix and Table views of the Risks module.  The note icon appears next to the Summary field. Video presenting how to add a note to a task in the Risks module. |
+| Calendar module | View, create, edit, and delete notes for tasks in the Calendar module.  The note icon appears next to the Summary field. Video presenting how to add a note to a task in the Calendar module. |
 
 ## Display notes
 
@@ -36,8 +35,7 @@ You can enable and disable the visibility of notes:
 1. Click **My settings**.
 2. Select or deselect the **Display notes** checkbox.
 
-Image — asset pipeline pending  
-Screenshot of the Display notes option available in the My settings menu.
+![Screenshot of the Display notes option available in the My settings menu.](/cms_trial/assets/c1443298-d98d-440e-924e-60e5bc0f5960.png)
 
 ## Show/hide notes on the taskbar
 
@@ -49,8 +47,7 @@ You can show and hide notes on the taskbar on the Gantt module timeline:
 
 This option applies only to taskbars. Hiding notes on taskbars does not affect note icons next to the Summary field.
 
-Image — asset pipeline pending  
-Screenshot of the Notes option available under the Taskbar drop-down menu in the Gantt module.
+![Screenshot of the Notes option available under the Taskbar drop-down menu in the Gantt module.](/cms_trial/assets/7eb0587d-1d08-4321-b923-f2bd2d763713.png)
 
 ## Action on notes
 
@@ -65,13 +62,11 @@ To create a note in the Gantt module:
 1. Find a task you want to create a note for.
 2. Hold the pointer over the taskbar on the timeline or next to the Summary field in the task tree and click **Create a new note**.
 
-   Image — asset pipeline pending  
-   Screenshot of the note icon next to the taskbar in the Gantt module.
+   ![Screenshot of the note icon next to the taskbar in the Gantt module.](/cms_trial/assets/bb8cdbb6-613a-41c0-bb49-cd04b9c4b678.png)
 3. Provide your note in the field.
 4. When ready, click **Save**.
 
-   Image — asset pipeline pending  
-   Screenshot of a note added to a task in the Gantt module.
+   ![Screenshot of a note added to a task in the Gantt module.](/cms_trial/assets/1248ec4e-05d1-4cdb-af46-033213845618.png)
 5. To close the window, click **X** or click outside the window.
 
 ### Edit notes
@@ -93,8 +88,7 @@ To delete a note in the Gantt module:
 3. Click **Delete**.
 4. To confirm, click **Delete**.
 
-   Image — asset pipeline pending  
-   Screenshot of deleting a note added to a task in the Gantt module.
+   ![Screenshot of deleting a note added to a task in the Gantt module.](/cms_trial/assets/37152883-661e-4349-b208-c2470060b46d.png)
 
 ## Constraints
 

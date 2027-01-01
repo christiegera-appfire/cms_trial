@@ -16,8 +16,7 @@ The Remaining Estimate, if available, will be evenly distributed starting from t
 
 If the Remaining estimate is not available, the Original estimate will be displayed instead when available.
 
-Image — asset pipeline pending  
-remaining-calculation.png
+![remaining-calculation.png](/cms_trial/assets/e058a40e-7dcf-426d-be9a-4a3b5bd9bd8a.png)
 
 ## How is workload calculated?
 
@@ -45,8 +44,7 @@ Start date until yesterday - The allocation on the past days is displayed as '0'
 
 Remaining duration (current date (today) to end date ) - the Remaining estimate is evenly distributed over the remaining duration:
 
-Image — asset pipeline pending  
-remaining-calculation-2.png
+![remaining-calculation-2.png](/cms_trial/assets/d1b0bc86-3d3e-4cce-9ae4-a502ed38d3df.png)
 
 There are also some additional rules related to special cases:
 
@@ -66,5 +64,4 @@ If the Task does not have a Remaining Estimate value you will see a warning, a r
 
 Warnings can help you in resolving the most common problems. To enable go to 'View > Warnings.
 
-Image — asset pipeline pending  
-example-warning.png
+![example-warning.png](/cms_trial/assets/fdd506a6-d068-4bcb-9ff8-ef221f67cf50.png)

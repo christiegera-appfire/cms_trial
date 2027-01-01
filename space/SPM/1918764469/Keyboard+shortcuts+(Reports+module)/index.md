@@ -8,8 +8,7 @@ Click to expand the guide
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/18a1b16a-dfa9-42f9-acf7-aae5c1c2c3df.png)
 
 ## Reports module shortcuts
 
@@ -17,8 +16,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 There is one category of keyboard shortcuts on the Reports module:
 
-Image — asset pipeline pending  
-A list of Reports module keyboard shortcuts for Windows users (Jira cloud).
+![A list of Reports module keyboard shortcuts for Windows users (Jira cloud). ](/cms_trial/assets/6880b030-d0bc-40ee-af8d-247802c32446.png)
 
 ### Others
 
@@ -37,8 +35,7 @@ Click to expand the guide
 
 Click the **Get help** button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Screenshot of additional info in the Scope module.
+![Screenshot of additional info in the Scope module.](/cms_trial/assets/44a25e06-91fb-40d9-8c2b-1d98170e0fe3.png)
 
 ## Reports module shortcuts
 
@@ -46,8 +43,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 There is one category of keyboard shortcuts on the Reports module:
 
-Image — asset pipeline pending  
-A list of Reports module keyboard shortcuts for Windows users (Jira cloud).
+![A list of Reports module keyboard shortcuts for Windows users (Jira cloud). ](/cms_trial/assets/6880b030-d0bc-40ee-af8d-247802c32446.png)
 
 ### Others
 

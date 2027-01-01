@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu under the Get help button.
+![Menu under the Get help button.](/cms_trial/assets/44edd98c-a3ee-44df-a035-36a254f43de3.png)
 
 ## OKR module shortcuts
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The OKR module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-A list of shortcuts in the OKR module.
+![A list of shortcuts in the OKR module.](/cms_trial/assets/ee661708-cdeb-48c7-be6b-8d806de4866b.png)
 
 ### Others
 

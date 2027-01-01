@@ -12,8 +12,7 @@ See the video below.
 
 The Effort progress report visualizes the project's progress in terms of effort according to the following formula: `timeSpent / (remainingEstimate + timeSpent)`*.*
 
-Image — asset pipeline pending  
-Effort progress report.
+![Effort progress report.](/cms_trial/assets/2aba2b0c-2bd7-45b7-8682-3bd01b275aef.png)
 
 This report displays three data points that summarize all tasks within the selected box.
 

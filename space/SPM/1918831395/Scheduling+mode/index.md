@@ -29,8 +29,7 @@ To enable the task scheduling:
 
 1. Go to **App configuration (wrench icon at top right)** > **BigPicture configuration** > **General** > **Fields**. Only Jira administrators can access this page. During the installation, the app creates a select list (single-choice) custom field 'Task modes'.
 
-   Image — asset pipeline pending  
-   scheduling-mode.png
+   ![scheduling-mode.png](/cms_trial/assets/ae11cb20-6982-41a5-8846-b2b15c9fbf08.png)
 
 ## Set the task scheduling mode
 
@@ -51,18 +50,15 @@ In the Gantt module, there are multiple ways of changing a scheduling mode.
 
 You can change the scheduling mode of a single task (or a group of tasks, using the [multi-select](/cms_trial/space/SPM/1918832779/Multiselect+tasks/) option) by using the **right-click** dialog:
 
-Image — asset pipeline pending  
-one-task-scheduling.png
+![one-task-scheduling.png](/cms_trial/assets/6e515c14-8cfc-4103-acb5-dc890118ef42.png)
 
 You can also select multiple tasks and click the three-dot menu in the middle:
 
-Image — asset pipeline pending  
-scheduling-mode-context-menu.png
+![scheduling-mode-context-menu.png](/cms_trial/assets/0fb4f16f-f8fa-49b1-b510-185a63a41a54.png)
 
 In addition, you can overwrite the scheduling mode for all tasks in a box by selecting **Data** > **Scheduling mode**.
 
-Image — asset pipeline pending  
-Data menu in the Gantt module. The Scheduling mode option is highlighted.
+![Data menu in the Gantt module. The Scheduling mode option is highlighted.](/cms_trial/assets/ff6b52f6-228a-4035-b835-49e381b5f69b.png)
 
 ## Available scheduling modes
 
@@ -116,13 +112,11 @@ To change the start/end dates of a "locked" task, you have to change the schedul
 
 A parent task in an "auto top-down" mode repositions its children ("auto top-down" and "auto bottom-up") to fit within its period:
 
-Image — asset pipeline pending  
-image-20240820-081453.png
+![image-20240820-081453.png](/cms_trial/assets/abc0684b-f140-414a-a88c-936fbd18e954.png)
 
 When a child is longer than the parent, start dates are matched (child duration is NOT changed):
 
-Image — asset pipeline pending  
-image-20240820-081547.png
+![image-20240820-081547.png](/cms_trial/assets/947f4bbe-ab7a-4721-9c01-a566bcf5c4af.png)
 
 **Child duration (period warning)**
 
@@ -130,11 +124,7 @@ An "auto top-down" parent doesn't change the duration of a child.
 
 When period warnings are active, the discrepancy of task periods is indicated:
 
-Image — asset pipeline pending  
-image-20240820-081625.png
-
-Image — asset pipeline pending  
-contentId-1918831395
+![image-20240820-081625.png](/cms_trial/assets/27247ed4-359e-4485-976c-20dfced8a67b.png)![contentId-1918831395](/cms_trial/assets/bb0e4fe4-0c95-40d8-a279-87bd7d2c88a9.png)
 
 ### Auto bottom-up mode
 
@@ -145,8 +135,7 @@ contentId-1918831395
 - Start date of the "auto bottom-up" task = earliest start dates of the child tasks
 - End date of the "auto bottom-up" = latest end date of child tasks
 
-Image — asset pipeline pending  
-contentId-1918831395
+![contentId-1918831395](/cms_trial/assets/fba0a63a-50ac-4783-8fb5-e26ecd24fc29.png)
 
 ## General rules and outcomes
 
@@ -181,8 +170,7 @@ You can configure the default scheduling mode for each task type, including extr
 
 Setting the default scheduling mode **does NOT** affect the existing task types. This feature ensures that **future task types** added to a box automatically get the default scheduling mode.
 
-Image — asset pipeline pending  
-contentId-1918831395
+![contentId-1918831395](/cms_trial/assets/a72229aa-0a58-4e45-8bfd-7ad557085359.png)
 
 ### Edit the default scheduling mode
 
@@ -196,8 +184,7 @@ To edit the default scheduling mode for Jira components, projects, sprints, and 
 
 The video presents how to edit the default scheduling mode for Jira components.
 
-Image — asset pipeline pending  
-Recording of editing the scheduling mode for Jira components.
+![Recording of editing the scheduling mode for Jira components.](/cms_trial/assets/d05a6360-210b-4e6f-8045-6175ee9c97a8.mp4)
 
 ### Add the default scheduling mode for new task types
 
@@ -210,8 +197,7 @@ To add the default scheduling mode for a new task type:
 
 The video presents how to add a new task type and set the default scheduling mode.
 
-Image — asset pipeline pending  
-Recording of adding a new task type and setting its scheduling mode.
+![Recording of adding a new task type and setting its scheduling mode.](/cms_trial/assets/9b7fc9e7-a8f0-469e-9ad3-9ed64abd5b23.mp4)
 
 ### Delete the default scheduling mode for task types
 
@@ -264,8 +250,7 @@ To enable the task scheduling:
 
 Go to **App configuration (wrench icon at top right)** > **General** > **Fields**. Only Jira administrators can access this page. During the installation, the app creates a select list (single-choice) custom field 'Task modes'.
 
-Image — asset pipeline pending  
-image-20260309-105656.png
+![image-20260309-105656.png](/cms_trial/assets/150a7cd6-f762-41eb-8c08-1c7c4898bf66.png)
 
 ## Set the task scheduling mode
 
@@ -286,18 +271,15 @@ In the Gantt module, there are multiple ways to change the scheduling mode.
 
 You can change the scheduling mode of a single task (or a group of tasks, using the [multi-select](/cms_trial/space/SPM/1918832779/Multiselect+tasks/) option) by using the **right-click** dialog:
 
-Image — asset pipeline pending  
-Screenshot of changing the scheduling mode for a task in the Gantt module.
+![Screenshot of changing the scheduling mode for a task in the Gantt module.](/cms_trial/assets/316a070a-a146-41a1-91d7-e811a7e3a4b4.png)
 
 You can also select multiple tasks and click the three-dot menu in the middle:
 
-Image — asset pipeline pending  
-Screenshot of multiselecting tasks in the Gantt module and changing their scheduling mode.
+![Screenshot of multiselecting tasks in the Gantt module and changing their scheduling mode.](/cms_trial/assets/f50890e9-e033-44d6-b852-286bb9af4716.png)
 
 In addition, you can overwrite the scheduling mode for all tasks in a box by selecting **Tasks** > **Set scheduling mode for all tasks**.
 
-Image — asset pipeline pending  
-Screenshot of setting the scheduling mode for all tasks in the Gantt module.
+![Screenshot of setting the scheduling mode for all tasks in the Gantt module.](/cms_trial/assets/a608d5f7-b5ac-4ee9-8d7f-ef010fb5ed3f.png)
 
 ## Available scheduling modes
 
@@ -351,13 +333,11 @@ To change the start/end dates of a "locked" task, you have to change the schedul
 
 A parent task in an "auto top-down" mode repositions its children ("auto top-down" and "auto bottom-up") to fit within its period:
 
-Image — asset pipeline pending  
-image-20240820-081453.png
+![image-20240820-081453.png](/cms_trial/assets/abc0684b-f140-414a-a88c-936fbd18e954.png)
 
 When a child is longer than the parent, start dates are matched (child duration is NOT changed):
 
-Image — asset pipeline pending  
-image-20240820-081547.png
+![image-20240820-081547.png](/cms_trial/assets/947f4bbe-ab7a-4721-9c01-a566bcf5c4af.png)
 
 **Child duration (parent task conflicts)**
 
@@ -365,11 +345,7 @@ An "auto top-down" parent doesn't change the duration of a child.
 
 When [parent task conflicts](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Period%20warnings&linkCreation=true&fromPageId=1918831395) are active, the discrepancy of task periods is indicated:
 
-Image — asset pipeline pending  
-image-20240820-081625.png
-
-Image — asset pipeline pending  
-Screenshot of the Parent task conflicts option checked in the Gantt module.
+![image-20240820-081625.png](/cms_trial/assets/27247ed4-359e-4485-976c-20dfced8a67b.png)![Screenshot of the Parent task conflicts option checked in the Gantt module.](/cms_trial/assets/de4314a1-a7c5-4640-8fe1-45e9bf4175c3.png)
 
 ### Auto bottom-up mode
 
@@ -380,8 +356,7 @@ Screenshot of the Parent task conflicts option checked in the Gantt module.
 - Start date of the "auto bottom-up" task = earliest start dates of the child tasks
 - End date of the "auto bottom-up" = latest end date of child tasks
 
-Image — asset pipeline pending  
-contentId-1918831395
+![contentId-1918831395](/cms_trial/assets/fba0a63a-50ac-4783-8fb5-e26ecd24fc29.png)
 
 ## General rules and outcomes
 
@@ -416,8 +391,7 @@ You can configure the default scheduling mode for each task type, including extr
 
 Setting the default scheduling mode **does NOT** affect the existing work item types. This feature ensures that **future work item types** added to a box automatically get the default scheduling mode.
 
-Image — asset pipeline pending  
-contentId-1918831395
+![contentId-1918831395](/cms_trial/assets/a72229aa-0a58-4e45-8bfd-7ad557085359.png)
 
 ### Edit the default scheduling mode
 
@@ -431,8 +405,7 @@ To edit the default scheduling mode for Jira components, spaces, sprints, and ve
 
 The video presents how to edit the default scheduling mode for Jira components.
 
-Image — asset pipeline pending  
-Recording of editing the scheduling mode for Jira components.
+![Recording of editing the scheduling mode for Jira components.](/cms_trial/assets/d05a6360-210b-4e6f-8045-6175ee9c97a8.mp4)
 
 ### Add the default scheduling mode for new task types
 
@@ -445,8 +418,7 @@ To add the default scheduling mode for a new work item type:
 
 The video presents how to add a new work item type and set the default scheduling mode.
 
-Image — asset pipeline pending  
-Recording of adding a new task type and setting its scheduling mode.
+![Recording of adding a new task type and setting its scheduling mode.](/cms_trial/assets/9b7fc9e7-a8f0-469e-9ad3-9ed64abd5b23.mp4)
 
 ### Delete the default scheduling mode for work item types
 

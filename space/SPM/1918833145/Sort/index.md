@@ -4,8 +4,7 @@
 
 Risk cards can be sorted in ascending or descending order within each matrix.
 
-Image — asset pipeline pending  
-Screenshot of sorting data in the Risks module.
+![Screenshot of sorting data in the Risks module.](/cms_trial/assets/356640da-1a6f-4e8d-9cc1-345e6cc3d18e.png)
 
 ### Sort the risk register
 

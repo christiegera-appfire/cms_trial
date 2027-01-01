@@ -4,8 +4,7 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-Image — asset pipeline pending  
-Menu with options under the et help button.
+![Menu with options under the et help button.](/cms_trial/assets/73fe1edb-6b0c-42f2-80e0-35f68afa570b.png)
 
 ## Board module shortcuts
 
@@ -13,8 +12,7 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Board module’s keyboard shortcuts are divided into the following categories:
 
-Image — asset pipeline pending  
-bA list of keyboard shortcuts in the Board module.
+![bA list of keyboard shortcuts in the Board module.](/cms_trial/assets/b2c65b1a-abaf-4820-886e-35c47d522b8c.png)
 
 ### Navigation
 

@@ -8,13 +8,11 @@
 
 Create a new Jira issue.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/8e1bb895-4053-403c-93c3-bf97981d6647.png)
 
 Fill in the 'probability' and 'consequence' fields to ensure the issue is added to the risk matrix.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/d7ad728a-ca6a-4838-b0d0-33b3ff9d2c46.png)
 
 Note: Make sure that the Jira project selected is in the scope of the box:
 
@@ -24,16 +22,11 @@ Note: Make sure that the Jira project selected is in the scope of the box:
 
 Create an issue directly in the matrix:
 
-Image — asset pipeline pending  
-image-20240122-100133.png
-
-Image — asset pipeline pending  
-image-20240122-100200.png
+![image-20240122-100133.png](/cms_trial/assets/57aa67bf-5e1d-4104-8fde-3fec4eb9b0e4.png)![image-20240122-100200.png](/cms_trial/assets/39b1ab90-2799-4c59-a9ad-c07162459c43.png)
 
 Use the creation dialog to enter the required information. The App populates the Risk Probability and Consequence values.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/837b36e3-335d-4fd9-919e-9099f609f3df.png)
 
 ### Limitations
 
@@ -41,8 +34,7 @@ Note that although the Risks module is now available also on Boxes with no Scop
 
 For example, Box type "Iteration" has its Scope type set to "None". Although the Risks module is listed among other modules, new risk creation and editing is not available.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/afffd214-2231-4704-ad5b-7143e7f05861.png)
 
 ## Adding Existing Issues as Risks
 
@@ -52,8 +44,7 @@ You can add an existing issue, i.e., an issue that already fits within the scope
 
 Click "**+**" > **Add existing task**
 
-Image — asset pipeline pending  
-image-20240122-100302.png
+![image-20240122-100302.png](/cms_trial/assets/92f1b14e-255c-4c8f-b644-8ada1b3ed073.png)
 
 Fill in the fields:
 
@@ -61,25 +52,21 @@ Fill in the fields:
 - select risk probability
 - select risk consequence
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/5bf7e078-71e9-4728-a41c-2a1d7145fa9e.png)
 
 **Method 2 (risk matrix):**
 
 Click "+" on the matrix:
 
-Image — asset pipeline pending  
-image-20240122-100351.png
+![image-20240122-100351.png](/cms_trial/assets/6e658ec7-5dc3-4bbb-bb3c-ac7590a570f8.png)
 
 Select **Add existing task.**
 
-Image — asset pipeline pending  
-image-20240122-100418.png
+![image-20240122-100418.png](/cms_trial/assets/7aad2f9e-73d1-48af-96db-ebf0fbe87dd2.png)
 
 Risk fields are automatically populated. Select a task to assign the vaules to it:
 
-Image — asset pipeline pending  
-image-20240122-100438.png
+![image-20240122-100438.png](/cms_trial/assets/0693d8e1-d3e4-4308-b3bc-635d08f26f9c.png)
 
 #### Limitations:
 
@@ -97,8 +84,7 @@ To define the scope definition:
 3. Click **Save** to confirm.
 4. Now, you can add existing tasks to a Box.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/0f1899b3-0b03-48ed-a719-86c15e11a962.png)
 
 ## [Bulk adding risks](/cms_trial/space/SPM/1918865463/Add+risks+-+bulk+operations/)
 
@@ -112,13 +98,11 @@ contentId-1918833525
 
 Create a new Jira issue.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/8e1bb895-4053-403c-93c3-bf97981d6647.png)
 
 Fill in the 'probability' and 'consequence' fields to ensure the issue is added to the risk matrix.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/d7ad728a-ca6a-4838-b0d0-33b3ff9d2c46.png)
 
 Note: Make sure that the Jira project selected is in the scope of the box:
 
@@ -128,16 +112,11 @@ Note: Make sure that the Jira project selected is in the scope of the box:
 
 Create an issue directly in the matrix:
 
-Image — asset pipeline pending  
-image-20240122-100133.png
-
-Image — asset pipeline pending  
-image-20240122-100200.png
+![image-20240122-100133.png](/cms_trial/assets/57aa67bf-5e1d-4104-8fde-3fec4eb9b0e4.png)![image-20240122-100200.png](/cms_trial/assets/39b1ab90-2799-4c59-a9ad-c07162459c43.png)
 
 Use the creation dialog to enter the required information. The App populates the Risk Probability and Consequence values.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/837b36e3-335d-4fd9-919e-9099f609f3df.png)
 
 ### Limitations
 
@@ -145,8 +124,7 @@ Note that although the Risks module is now available also on Boxes with no Scop
 
 For example, Box type "Iteration" has its Scope type set to "None". Although the Risks module is listed among other modules, new risk creation and editing is not available.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/afffd214-2231-4704-ad5b-7143e7f05861.png)
 
 ## Adding Existing Issues as Risks
 
@@ -156,8 +134,7 @@ You can add an existing issue, i.e., an issue that already fits within the scope
 
 Click "**+**" > **Add existing risk**
 
-Image — asset pipeline pending  
-add-existing-risks.png
+![add-existing-risks.png](/cms_trial/assets/490be852-91eb-4859-b875-21ff25d38280.png)
 
 Fill in the fields:
 
@@ -165,25 +142,21 @@ Fill in the fields:
 - select risk probability
 - select risk consequence
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/5bf7e078-71e9-4728-a41c-2a1d7145fa9e.png)
 
 **Method 2 (risk matrix):**
 
 Click "+" on the matrix:
 
-Image — asset pipeline pending  
-image-20240122-100351.png
+![image-20240122-100351.png](/cms_trial/assets/6e658ec7-5dc3-4bbb-bb3c-ac7590a570f8.png)
 
 Select **Add existing task.**
 
-Image — asset pipeline pending  
-add-exisiting-task-matrix.png
+![add-exisiting-task-matrix.png](/cms_trial/assets/2b3e6e42-4e30-4763-be5a-c32671325c59.png)
 
 Risk fields are automatically populated. Select a task to assign the vaules to it:
 
-Image — asset pipeline pending  
-image-20240122-100438.png
+![image-20240122-100438.png](/cms_trial/assets/0693d8e1-d3e4-4308-b3bc-635d08f26f9c.png)
 
 #### Limitations:
 
@@ -201,8 +174,7 @@ To define the scope definition:
 3. Click **Save** to confirm.
 4. Now, you can add existing tasks to a Box.
 
-Image — asset pipeline pending  
-contentId-1918833525
+![contentId-1918833525](/cms_trial/assets/0f1899b3-0b03-48ed-a719-86c15e11a962.png)
 
 ## [Bulk adding risks](/cms_trial/space/SPM/1918865463/Add+risks+-+bulk+operations/)
 

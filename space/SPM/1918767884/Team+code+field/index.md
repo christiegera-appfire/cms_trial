@@ -2,8 +2,7 @@
 
 The Team field mapping can be configured per Jira project.
 
-Image — asset pipeline pending  
-contentId-1918767884
+![contentId-1918767884](/cms_trial/assets/a4e69e79-862a-4b69-8440-bb6ca844cbb6.png)
 
 To use a different team field mapping, you must create a separate mapping for a Jira project, even if the only discrepancy between the general and project configurations is just one field.
 
@@ -11,8 +10,7 @@ Switch to the **"Custom mapping"** tab to configure mapping per the Jira project
 
 Either add a new project and create a configuration or modify the existing one.
 
-Image — asset pipeline pending  
-contentId-1918767884
+![contentId-1918767884](/cms_trial/assets/8f6777bd-ab18-45f7-809f-c7891c5f7bea.png)
 
 ## [Team code](/cms_trial/space/SPM/1918798278/Teams+(Resource+management)/)
 
@@ -33,8 +31,7 @@ You can sync team assignments with any custom field of the following types:
 
 Example of fields with values:
 
-Image — asset pipeline pending  
-contentId-1918767884
+![contentId-1918767884](/cms_trial/assets/58d07e67-4566-403d-90e4-8d06ed300aa4.png)
 
 ### Labels field
 
@@ -46,15 +43,13 @@ Even though labels are convenient, they are prone to human error, such as typos.
 
 In the case of select list fields, you must predefine the select options using the Team codes. This can be done by Jira admin only in Jira administration (settings) > Issues > Custom fields > (Your Team field) > Configure:
 
-Image — asset pipeline pending  
-contentId-1918767884
+![contentId-1918767884](/cms_trial/assets/e036f7b6-c896-48ca-aab0-778526282594.png)
 
 ## Field data migration
 
 When a field that's different from the one currently used is selected, the option to migrate data will appear below the filed picker:
 
-Image — asset pipeline pending  
-contentId-1918767884
+![contentId-1918767884](/cms_trial/assets/9a8bb1db-8678-4624-a86f-a7437850da88.png)
 
 Data migration of a particular issue can fail in the following cases:
 
