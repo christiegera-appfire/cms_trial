@@ -12,7 +12,11 @@ The boxes with sub-scope display the tasks already added to a higher-level box w
 
 Box configuration refers to the settings of a single, individual box. They are dependent on the box type settings. See the <https://appfire.atlassian.net/wiki/spaces/SPMDRAFT/pages/1858864073/Scope+definition+box+types?force_transition=71b47b01-cff8-41bd-bee2-c5d1099fd965> page for more information.
 
-![contentId-1918799715](/cms_trial/assets/4b82b849-0f9b-4f4e-be0c-8e74c26120d3.png)![contentId-1918799715](/cms_trial/assets/cb80ed9c-8ed1-4899-b7be-91eb5766b21d.png)
+Image — asset pipeline pending  
+contentId-1918799715
+
+Image — asset pipeline pending  
+contentId-1918799715
 
 ## Scope definition elements
 
@@ -73,13 +77,15 @@ The scope of the box you're configuring can be managed at the top part of the pa
 
 Scope information of boxes nested under the box you are currently configuring can be found at the bottom part of the page:
 
-![work-items-sub-scope.png](/cms_trial/assets/68277a78-f269-4138-8b73-6861c319466d.png)
+Image — asset pipeline pending  
+work-items-sub-scope.png
 
 ### Scope of the sub-boxes
 
 Scope information of boxes nested under the box you are currently configuring can be found at the bottom part of the page:
 
-![work-items-sub-scope.png](/cms_trial/assets/68277a78-f269-4138-8b73-6861c319466d.png)
+Image — asset pipeline pending  
+work-items-sub-scope.png
 
 [Excerpt "scope-sub-box-subscope" from page "Work items for Jira elements and actions" not found]
 

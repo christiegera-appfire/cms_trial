@@ -23,7 +23,8 @@ In this scenario, the Start date is field-mapped to the start date, while the en
 5. Open a dropdown for the **One-way sync end date field** and select Due date.
 6. Click **Save**.
 
-![End date field is custom field mapped to the Time Spent and Remaining Estimate field.](/cms_trial/assets/937475f6-2a0d-4ec6-84aa-fd5d5eae3d1e.png)
+Image — asset pipeline pending  
+End date field is custom field mapped to the Time Spent and Remaining Estimate field.
 
 ## Expected outcomes
 

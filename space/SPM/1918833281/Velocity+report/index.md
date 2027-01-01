@@ -2,7 +2,8 @@
 
 The Velocity report measures your team's historical delivery rate by tracking the amount of work completed in each iteration. By comparing planned scope with actual delivery across past sprints, it gives product owners and project managers reliable forecasting data to plan future iterations with confidence.
 
-![story-point-chart.png](/cms_trial/assets/0f61329f-987e-42dc-a55d-f764d35c3ab0.png)
+Image — asset pipeline pending  
+story-point-chart.png
 
 ## What does the report show?
 
@@ -23,11 +24,18 @@ This report is generated per team.
 
 The planned value comes from the Capacity Planning tab in the Resources module. This value is always initially calculated based on the availability of team resources in a given period but can be manually overridden in the capacity planning tab of the Board module.
 
-![safe-team-alfa-2.png](/cms_trial/assets/50fc4b4f-39c4-4746-9404-f39d7351f2b3.png)![safe-chart-compare.png](/cms_trial/assets/fd339c40-8236-4d64-a946-e59dd7efa60b.png)How to check if the values were manually changed?
+Image — asset pipeline pending  
+safe-team-alfa-2.png
+
+Image — asset pipeline pending  
+safe-chart-compare.png
+
+How to check if the values were manually changed?
 
 Go to the **Board module > Capacity Planning** tab **> Highlight changes.** Manually adjusted values will be indicated in orange.
 
-![Capacity planning in the Board module. The Highlight changes option is enabled.](/cms_trial/assets/73d912a3-f7fc-4035-b190-a3dd99d7e977.png)
+Image — asset pipeline pending  
+Capacity planning in the Board module. The Highlight changes option is enabled.
 
 If the value was not manually overridden → **Planned** value (grey column) **=** **Team capacity per day** (*sum of individual capacities of team members per day*)\* **box duration** (such as an Iteration).
 
@@ -38,19 +46,22 @@ For example:
 
 In such a case, the Planned capacity for Iteration 1.2 = 11x3 = 33 story points
 
-![velocity-compare.png](/cms_trial/assets/19e72fd6-01bb-4012-9271-e3db5ee37bcb.png)
+Image — asset pipeline pending  
+velocity-compare.png
 
 ### Green column (a sum of completed tasks)
 
 Only tasks in **Done** status are included in the calculation as shown in the screenshot.
 
-![safe-art-compare-2.png](/cms_trial/assets/060228c0-462b-4989-bb18-90d6f775f9ac.png)
+Image — asset pipeline pending  
+safe-art-compare-2.png
 
 Iteration 1.1 contains four done tasks assigned to Team Alfa.
 
 Story points sum = 5 + 3 + 2 + 6 = 16
 
-![storypoint-sum.png](/cms_trial/assets/b39822f7-8ac3-4a00-8e24-435d6803b2b9.png)
+Image — asset pipeline pending  
+storypoint-sum.png
 
 ## Scope of the report
 
@@ -68,11 +79,13 @@ When you create a Velocity report:
 | **Included boxes** | **All Iterations** (all are nested under the main program box) |
 | **All on the same level** | All Iterations are on the same level in the box hierarchy (2nd level under the main program box) |
 
-![case-2-report.png](/cms_trial/assets/8786ba5b-4fde-4803-92e5-f10cf8b46c7d.png)
+Image — asset pipeline pending  
+case-2-report.png
 
 Resulting velocty report:
 
-![case-2-resulting-report.png](/cms_trial/assets/b12cd10d-3625-4352-9a53-80daeeb9f336.png)
+Image — asset pipeline pending  
+case-2-resulting-report.png
 
 #### Case 2 - Report created in a Program Increment
 
@@ -82,11 +95,13 @@ Resulting velocty report:
 | **Included boxes** | **3 Iterations** (nested under Program Increment 1 - Iterations nested under other Program Increments are not included) |
 | **All on the same level** | All Iterations are on the same level in the box hierarchy (2nd level under the main program box) |
 
-![case-2-resulting-reports.png](/cms_trial/assets/c9bd5b69-82b6-49ae-808f-e8679c6374e1.png)
+Image — asset pipeline pending  
+case-2-resulting-reports.png
 
 Resulting report:
 
-![case-2-resulting-reports-2.png](/cms_trial/assets/d20770f6-2657-4081-a915-35892a97b557.png)
+Image — asset pipeline pending  
+case-2-resulting-reports-2.png
 
 ## Report configuration
 
@@ -96,15 +111,16 @@ Visit the [Report configuration](/cms_trial/space/SPM/1918766118/Report+configur
 
 You can customize the following report fields:
 
-![velocity-report-configuration-2.png](/cms_trial/assets/559cdce2-f72a-4559-afe1-04963634caa5.png)
+Image — asset pipeline pending  
+velocity-report-configuration-2.png
 
 | **Element** | **Description** |
 | --- | --- |
 | **Name** | The report name is displayed in the header of each report. |
-| **Show iterations with empty capacity** | When selected, boxes with team capacity = 0 are included in the report team-capacity.png When team capacity = 0?   - team memberships of all members have ended - individuals in the team have no capacity (for example, if everyone has time off, team capacity = 0) |
+| **Show iterations with empty capacity** | When selected, boxes with team capacity = 0 are included in the report  Image — asset pipeline pending team-capacity.png  When team capacity = 0?   - team memberships of all members have ended - individuals in the team have no capacity (for example, if everyone has time off, team capacity = 0) |
 | **Show the velocity line on the chart** | checkbox, checked by default |
 | **The number of iterations used to calculate velocity** | numeric field, integers only, from 1 to 9, default value = 3 |
-| **Project**(conditional field) | This field is available in Portfolio boxes (more information below). If a Velocity report is added to a Portfolio box containing multiple projects, you will need to specify which project the report should be generated for. velocity-report-project-highlight.png |
+| **Project**(conditional field) | This field is available in Portfolio boxes (more information below). If a Velocity report is added to a Portfolio box containing multiple projects, you will need to specify which project the report should be generated for.  Image — asset pipeline pending velocity-report-project-highlight.png |
 | **Team** | The report is generated for the selected team. |
 
 ## Conditions
@@ -127,7 +143,8 @@ The report is based on lower-level boxes. Their scope type must be set to sub-sc
 
 In most cases, the scope type of Program Increments and Iterations is set to sub-scope.
 
-![safe-art-type-column.png](/cms_trial/assets/04212331-007b-4c53-87bd-ca0cabd68b80.png)
+Image — asset pipeline pending  
+safe-art-type-column.png
 
 ### Project in a portfolio box
 
@@ -137,7 +154,8 @@ Set the portfolio box scope type to None.
 
 You cannot generate a Velocity report for multiple separate program boxes. However, you can create a Velocity report in a Portfolio box, but you will need to limit the report to one project.
 
-![velocity-project.png](/cms_trial/assets/4115abdd-c2a5-46a6-980f-4a0a209da734.png)
+Image — asset pipeline pending  
+velocity-project.png
 
 ## Story Point conversion set to 0
 
@@ -147,11 +165,13 @@ For example:
 
 Story Point conversion = 0.
 
-![velocity-for-team-alfa.png](/cms_trial/assets/cc0f9abe-aff6-43bf-b662-b235f0aa3f9a.png)
+Image — asset pipeline pending  
+velocity-for-team-alfa.png
 
 The planned capacity of a team = 0 until manually changed.
 
-![safe-art-team-alfa.png](/cms_trial/assets/aa639cb8-5ccd-490f-8e5e-c35ea7966fc5.png)
+Image — asset pipeline pending  
+safe-art-team-alfa.png
 
 ## Additional use cases (mistakes to avoid)
 
@@ -165,11 +185,13 @@ The planned capacity of a team = 0 until manually changed.
 
 Iteration 1.1 has no child boxes.
 
-![contentId-1918833281](/cms_trial/assets/10050695-8d72-4b07-aa3f-ee6d16186660.png)
+Image — asset pipeline pending  
+contentId-1918833281
 
 As a result, the Velocity report created in Iteration 1.1 shows no data.
 
-![iteration-1-1.png](/cms_trial/assets/488185af-e5d7-4daf-8c89-122bfc7a2ebb.png)
+Image — asset pipeline pending  
+iteration-1-1.png
 
 ### Iteration nested under Iteration
 
@@ -181,8 +203,10 @@ As a result, the Velocity report created in Iteration 1.1 shows no data.
 
 Depending on the setup, you could create a structure like this:
 
-![iteration-1-3-1.png](/cms_trial/assets/6550edc9-e877-4f6b-a5c0-bf42c053c8c4.png)
+Image — asset pipeline pending  
+iteration-1-3-1.png
 
 In this case, Iteration 1.3.1 is the lowest level under SAFe ART (Smart house). The report includes only boxes on the same level, so all other Iterations are omitted:
 
-![safe-smart-house.png](/cms_trial/assets/6f907b86-d33d-4b3b-a2cd-dc4649907f1b.png)
+Image — asset pipeline pending  
+safe-smart-house.png

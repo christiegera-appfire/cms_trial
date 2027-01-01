@@ -27,7 +27,8 @@ Make sure that the portfolio has initiatives - projects with tasks (that have da
 - Import Jira projects
 - Add existing projects
 
-![fianncials-portfolio-onboarding.png](/cms_trial/assets/31a8bcff-12c3-4394-9118-5dd38d96a980.png)
+Image — asset pipeline pending  
+fianncials-portfolio-onboarding.png
 
 #### Import Jira projects
 
@@ -40,19 +41,22 @@ Start typing to search for Jira projects. Choose a type of BigPicture project to
 
 You can choose to create one BigPicture project or a project for each of the selected items:
 
-![Import Jira Projects dialog with several different Jira projects selected for import.](/cms_trial/assets/85be4cca-7054-48db-8150-b5907eeb3513.png)
+Image — asset pipeline pending  
+Import Jira Projects dialog with several different Jira projects selected for import.
 
 #### Add existing projects
 
 Choose any required existing projects from a drop-down list:
 
-![Add existing initiatives to this portfolio dialog with example initiatives and projects selected.](/cms_trial/assets/0b7dac4c-489a-483a-9e4b-08e138f47203.png)
+Image — asset pipeline pending  
+Add existing initiatives to this portfolio dialog with example initiatives and projects selected.
 
 ### Financials onboarding
 
 Once the portfolio has initiatives, you can start setting up the Financials module. When you first open the Financials module for a box, you will be prompted to create the Financials module configuration. Click the **Let’s Start** button to start the configuration.
 
-![financials-portfolio.png](/cms_trial/assets/07584bbf-ee1a-48f1-9f6b-2fdbc6dd8a97.png)
+Image — asset pipeline pending  
+financials-portfolio.png
 
 #### Select period
 
@@ -93,7 +97,8 @@ Click **Finish** on the last step of the onboarding. If the charts in the *Plann
 
 If the charts are generated, but some of the initiatives are marked with a warning icon, that means those initiatives do not have tasks or the tasks have not been estimated yet. Hover over the warning icon to get more information.
 
-![financials-onboarding-finished.png](/cms_trial/assets/84e8fce2-280a-460e-a9e3-71eeb48d8f5b.png)
+Image — asset pipeline pending  
+financials-onboarding-finished.png
 
 ## Initiative
 
@@ -107,7 +112,8 @@ If you’ve already configured financial onboarding for the portfolio, you don�
 
 Make sure the initiative has tasks (with dates and effort estimations). You can define them before or use the options available upon choosing the Financials module for a specific initiative:
 
-![initiative-onboarding.png](/cms_trial/assets/d69bc45c-d3b4-40de-b3d8-6b18ace118e8.png)
+Image — asset pipeline pending  
+initiative-onboarding.png
 
 Click **Create new** to add a single task. Click **Define scope** and complete the [Scope definition](/cms_trial/space/SPM/1918634319/Populate+a+box+with+work+items+from+Jira/).
 
@@ -148,13 +154,15 @@ The currency symbol is based on [the Administration setting](/cms_trial/space/SP
 
 Click **Finish** on the last step of the onboarding. You can now see the Financials module with data:
 
-![initiative-onboarding-finished.png](/cms_trial/assets/b464551e-f92d-4069-baef-a88b70295852.png)
+Image — asset pipeline pending  
+initiative-onboarding-finished.png
 
 If the charts in the Planned vs Actual costs panel are not generated, there are no tasks in the initiative or the tasks have not been estimated yet.
 
 If the charts are generated, but some of the tasks in the initiative are not present, an error message is displayed:
 
-![financials -onboarding-errors.png](/cms_trial/assets/e532a011-bb9a-4a8d-b6a7-9e6a71da4895.png)
+Image — asset pipeline pending  
+financials -onboarding-errors.png
 
 ## Financials module onboarding (new navigation)
 
@@ -168,19 +176,22 @@ The onboarding workflow guides you through steps to start using the Financials m
 
 Once you complete the onboarding for the Home box, the settings apply to all the boxes
 
-![home-box-onboarding.png](/cms_trial/assets/90423383-517c-49c9-9eff-0da875e327ff.png)
+Image — asset pipeline pending  
+home-box-onboarding.png
 
 ### Period and boxes
 
 Choose a period for which data will be displayed and boxes:
 
-![home-box-onboarding-2.png](/cms_trial/assets/c299f3ef-6bdc-462e-ac92-64a7ccf12fec.png)
+Image — asset pipeline pending  
+home-box-onboarding-2.png
 
 ### Default calculations
 
 Choose calculation methods that will apply to boxes without cost calculations assigned.
 
-![home-box-3.png](/cms_trial/assets/1cb7e1cb-9246-4e69-901a-724f1a92c684.png)
+Image — asset pipeline pending  
+home-box-3.png
 
 ## Portfolio
 
@@ -199,7 +210,8 @@ Make sure that the portfolio has initiatives - projects with tasks (that have da
 - Import Jira spaces
 - Add existing projects
 
-![Screenshot of the splash screen in the Financials module.](/cms_trial/assets/b9d6373c-d09f-436c-8e03-609e11159d29.png)
+Image — asset pipeline pending  
+Screenshot of the splash screen in the Financials module.
 
 #### Import Jira spaces
 
@@ -212,19 +224,22 @@ Start typing to search for Jira spaces. Choose a type of BigPicture project to b
 
 You can choose to create one BigPicture project or a project for each of the selected items:
 
-![Screenshot of importing Jira spaces to the Financials module.](/cms_trial/assets/a152f4f8-059b-4d17-9fc0-c904aac01093.png)
+Image — asset pipeline pending  
+Screenshot of importing Jira spaces to the Financials module.
 
 #### Add existing projects
 
 Choose any required existing projects from a drop-down list:
 
-![Screenshot of importing existing projects in the Financials module.](/cms_trial/assets/4758a11d-4c91-40a6-81db-98df4c77f277.png)
+Image — asset pipeline pending  
+Screenshot of importing existing projects in the Financials module.
 
 ### Financials onboarding
 
 Once the portfolio has initiatives, you can start setting up the Financials module. When you first open the Financials module for a box, you will be prompted to create the Financials module configuration. Click the **Let’s Start** button to start the configuration.
 
-![Screenshot of the splash screen in the Financials module.](/cms_trial/assets/13a2b9b4-e214-4261-84bf-a36019b61090.png)
+Image — asset pipeline pending  
+Screenshot of the splash screen in the Financials module.
 
 #### Select period
 
@@ -265,7 +280,8 @@ Click **Finish** on the last step of the onboarding. If the charts in the *Plann
 
 If the charts are generated, but some of the initiatives are marked with a warning icon, that means those initiatives do not have tasks or the tasks have not been estimated yet. Hover over the warning icon to get more information.
 
-![Screenshot of the dashboard in the Financials module.](/cms_trial/assets/046605a7-7e42-4cee-b57f-2058523ed759.png)
+Image — asset pipeline pending  
+Screenshot of the dashboard in the Financials module.
 
 ## Initiative
 
@@ -279,7 +295,8 @@ If you’ve already configured financial onboarding for the portfolio, you don�
 
 Make sure the initiative has tasks (with dates and effort estimations). You can define them before or use the options available upon choosing the Financials module for a specific initiative:
 
-![Screenshot of the onboarding for an initiative in the Financials module.](/cms_trial/assets/fc414943-9d69-4b5d-ac47-fdc668932376.png)
+Image — asset pipeline pending  
+Screenshot of the onboarding for an initiative in the Financials module.
 
 Click **Define scope** and complete the [add work items from Jira](/cms_trial/space/SPM/1918634319/Populate+a+box+with+work+items+from+Jira/).
 
@@ -320,10 +337,12 @@ The currency symbol is based on [the Administration setting](/cms_trial/space/SP
 
 Click **Finish** on the last step of the onboarding. You can now see the Financials module with data:
 
-![Screenshot of a dashboard in the Financials module after completing the onboarding.](/cms_trial/assets/9e820a6d-ade6-48c2-9eb6-22f77a64b09b.png)
+Image — asset pipeline pending  
+Screenshot of a dashboard in the Financials module after completing the onboarding.
 
 If the charts in the Planned vs Actual costs panel are not generated, there are no tasks in the initiative or the tasks have not been estimated yet.
 
 If the charts are generated, but some of the tasks in the initiative are not present, an error message is displayed:
 
-![Screenshot of the warning message displayed in the Financials module after completing the onboarding.](/cms_trial/assets/bfa484bc-7c1d-4917-a81f-1ea039ebc59e.png)
+Image — asset pipeline pending  
+Screenshot of the warning message displayed in the Financials module after completing the onboarding.

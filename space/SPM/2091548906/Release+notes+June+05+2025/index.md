@@ -15,19 +15,22 @@ Our team is thrilled to announce the latest release of BigPicture Enterprise Clo
 - Time period - W/M/Q - **by days**
 - Time period - H/Y - **by weeks**
 
-![Vertical grid lines.png](/cms_trial/assets/06ccb35a-7d56-42c4-a05b-e6e9e63311a8.png)
+Image — asset pipeline pending  
+Vertical grid lines.png
 
 ## Board module
 
 ### Timebox dates are visible in the board module
 
-![Timebox dates visibility in the board module.png](/cms_trial/assets/8142c541-e371-4c1c-8e4a-5a245306b0f4.png)
+Image — asset pipeline pending  
+Timebox dates visibility in the board module.png
 
 ## Filters
 
 ### The custom filters panel lets you filter by Jira labels
 
-![Custom filters panel - labels.png](/cms_trial/assets/2f900edb-20dc-472a-9302-42cacdb4656d.png)
+Image — asset pipeline pending  
+Custom filters panel - labels.png
 
 ## Roles and permissions
 
@@ -45,7 +48,8 @@ When an **app admin** adds a new user to a box, the new user is also added as an
 
 When a user has been granted access to the app (has been assigned an **app user** role), but they haven't been assigned any boxes (the user doesn’t have any box roles) a message is shown in the *Security* tab of App Administration.
 
-![No box access.png](/cms_trial/assets/109abc97-3f34-4f49-8f01-8c18fc6e1727.png)
+Image — asset pipeline pending  
+No box access.png
 
 ---
 

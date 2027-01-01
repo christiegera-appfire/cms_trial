@@ -4,7 +4,8 @@
 
 Click the **Get help** ( **i** )button in the upper-right corner menu (or press **Shift + /**) to display the keyboard shortcuts dialog box.
 
-![Menu under the Get help button.](/cms_trial/assets/d56ee6eb-15e5-417e-b8db-777813eae96a.png)
+Image — asset pipeline pending  
+Menu under the Get help button.
 
 ## Objectives module shortcuts
 
@@ -12,7 +13,8 @@ The shortcuts listed in the box will only show the shortcuts applicable to the m
 
 The Objectives module’s keyboard shortcuts are divided into the following categories:
 
-![A list of keyboard shortcuts in the Objectives module.](/cms_trial/assets/dc0ff194-88e9-4d8d-9773-fbdb850f5e5a.png)
+Image — asset pipeline pending  
+A list of keyboard shortcuts in the Objectives module.
 
 **Navigation**
 

@@ -4,7 +4,8 @@
 
 - You can see the BigPicture app under Jira’s **Apps,** but you are denied access to view any boxes in BigPicture.
 
-![Access denied to BigPicture splash screen.](/cms_trial/assets/19c10b9d-92da-4366-9b1a-4e80ee47a85c.png)
+Image — asset pipeline pending  
+Access denied to BigPicture splash screen.
 
 ## Solution
 
@@ -34,7 +35,8 @@ Your Jira or App Admin, or a Home Box Admin, can add you to the Box Viewer role 
 1. Navigate to the Home box and open it in the Overview module.
 2. On the **box configuration** > **Security** page, use a dropdown to add an individual user or a group of users to the Box Viewer role.
 
-![Home box security settings.](/cms_trial/assets/47fc1ccb-e156-43d0-8cb1-677b01bd8a1f.png)
+Image — asset pipeline pending  
+Home box security settings.
 
 When you are added, you can see the entire box hierarchy in the Overview module.
 
@@ -49,7 +51,8 @@ A Box Admin can add you to the Box Viewer (or higher) role in a selected box:
 
 When you are added, you can see only those boxes in the Overview module to which you were granted a specific box-level role.
 
-![Box viewer of the Agile box.](/cms_trial/assets/ac05b6a1-481e-4684-9a3a-8af19393320a.png)
+Image — asset pipeline pending  
+Box viewer of the Agile box.
 
 ## Next steps after fixing the issue
 

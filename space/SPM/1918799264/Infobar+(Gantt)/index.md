@@ -17,4 +17,5 @@ The Infobar houses six sections, each providing crucial information about your p
 - [Reports](/cms_trial/space/SPM/2481848664/Contextual+reports/)
 - [Data quality](/cms_trial/space/SPM/4014211402/Data+quality+(Infobar)/)
 
-![gantt-infobar.png](/cms_trial/assets/960f636b-e4ce-4f68-80c7-e61513662177.png)
+Image — asset pipeline pending  
+gantt-infobar.png

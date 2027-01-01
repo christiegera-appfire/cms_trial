@@ -11,11 +11,11 @@ You can navigate the Calendar in the following ways:
 
 | **Button** | **Action** | **Keyboard shortcut** |
 | --- | --- | --- |
-| Previous year button. | Previous year | Shift + Alt + , |
-| Previous month button. | Previous month | Shift + , |
-| Today button. | Today | Shift + 0 |
-| Next month button. | Next month | Shift + . |
-| Next year button. | Next year | Shift + Alt + . |
+| Image — asset pipeline pending Previous year button. | Previous year | Shift + Alt + , |
+| Image — asset pipeline pending Previous month button. | Previous month | Shift + , |
+| Image — asset pipeline pending Today button. | Today | Shift + 0 |
+| Image — asset pipeline pending Next month button. | Next month | Shift + . |
+| Image — asset pipeline pending Next year button. | Next year | Shift + Alt + . |
 
 - Select the date from the date picker. The calendar will adjust the month and year.
 
@@ -25,7 +25,8 @@ You can navigate the Calendar in the following ways:
 
 In the **View** dropdown menu, you can set the first day of the week to Saturday, Sunday, or Monday.
 
-![A dropdown menu where you can set the first day of the week.](/cms_trial/assets/b174eca0-bd76-49e2-8221-9ffbdbfd9164.png)
+Image — asset pipeline pending  
+A dropdown menu where you can set the first day of the week.
 
 ## Upcoming tasks
 
@@ -33,13 +34,15 @@ Open the sidebar to see the list of upcoming tasks that are counted for each day
 
 The tasks will be displayed on the list just like in the Gantt module, which means that the day on the list falls into the duration of the task (between the start and end dates of the task):
 
-![Video presenting the Upcoming tasks panel in the Calendar module.](/cms_trial/assets/265ff104-8051-44cf-a312-eba00a1b144c.mp4)
+Image — asset pipeline pending  
+Video presenting the Upcoming tasks panel in the Calendar module.
 
 ## Full task list for a selected day
 
 Click **Show all tasks** on the calendar to view all tasks scheduled for a given date. A task list is displayed in a separate window.
 
-![Opening a full task list scheduled for a given day.](/cms_trial/assets/7a7987f8-735d-4521-bc97-11bb98c63df6.mp4)
+Image — asset pipeline pending  
+Opening a full task list scheduled for a given day.
 
 ## End date mode
 
@@ -47,7 +50,7 @@ The end date mode displays tasks as one-day events based on their end date. Thi
 
 | **End date mode ON** | **End date mode OFF** |
 | --- | --- |
-| Screenshot of the Calendar module when end end date mode is on. | Screenshot of the Calendar module when end end date mode is off. |
+| Image — asset pipeline pending Screenshot of the Calendar module when end end date mode is on. | Image — asset pipeline pending Screenshot of the Calendar module when end end date mode is off. |
 
 ### Activate end date mode
 
@@ -58,7 +61,8 @@ To activate the end date mode:
 
 To activate the **End date mode**, you can use the **Shift** + **D** keyboard shortcut.
 
-![Screenshot of the end date mode in the Calendar module.](/cms_trial/assets/e063c3f5-d2d5-4478-8548-566a515c9f67.png)
+Image — asset pipeline pending  
+Screenshot of the end date mode in the Calendar module.
 
 ## Navigation and interface (Calendar) (new navigation)
 
@@ -71,11 +75,11 @@ You can navigate the Calendar in the following ways:
 
 | **Button** | **Action** | **Keyboard shortcut** |
 | --- | --- | --- |
-| calendar-back.png | Previous year | Shift + Alt + , |
-| calendar-back-single.png | Previous month | Shift + , |
-| calendar-today.png | Today | Shift + 0 |
-| calendar-forward.png | Next month | Shift + . |
-| calendar-forward-double.png | Next year | Shift + Alt + . |
+| Image — asset pipeline pending calendar-back.png | Previous year | Shift + Alt + , |
+| Image — asset pipeline pending calendar-back-single.png | Previous month | Shift + , |
+| Image — asset pipeline pending calendar-today.png | Today | Shift + 0 |
+| Image — asset pipeline pending calendar-forward.png | Next month | Shift + . |
+| Image — asset pipeline pending calendar-forward-double.png | Next year | Shift + Alt + . |
 
 - Select the date from the date picker. The calendar will adjust the month and year.
 
@@ -85,7 +89,8 @@ You can navigate the Calendar in the following ways:
 
 In the **View** dropdown menu, you can set the first day of the week to Saturday, Sunday, or Monday.
 
-![calendar-first-day-of-a-week.png](/cms_trial/assets/84d3ba33-9f4b-45ac-99f7-3880d705f44a.png)
+Image — asset pipeline pending  
+calendar-first-day-of-a-week.png
 
 ## Upcoming tasks
 
@@ -103,7 +108,7 @@ The end date mode displays tasks as one-day events based on their end date. Thi
 
 | **End date mode ON** | **End date mode OFF** |
 | --- | --- |
-| end-date-mode-on.png | end-date-mode-off.png |
+| Image — asset pipeline pending end-date-mode-on.png | Image — asset pipeline pending end-date-mode-off.png |
 
 ### Activate end date mode
 
@@ -114,4 +119,5 @@ To activate the end date mode:
 
 To activate the **End date mode**, you can use the **Shift** + **D** keyboard shortcut.
 
-![calendar-activate-end-date-mode.png](/cms_trial/assets/df953f94-c36c-42f6-9a03-55a86808a05f.png)
+Image — asset pipeline pending  
+calendar-activate-end-date-mode.png

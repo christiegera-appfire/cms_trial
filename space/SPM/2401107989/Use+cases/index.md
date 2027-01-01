@@ -1,6 +1,7 @@
 # Use cases
 
-![ise-cases-ideas-main-banner.png](/cms_trial/assets/9cf39474-8574-46d1-99ed-965bc2f0daeb.png)
+Image — asset pipeline pending  
+ise-cases-ideas-main-banner.png
 
 Explore practical use cases that show how our product can help you solve challenges, streamline processes, and reach your goals. Whether you're looking to improve efficiency, enhance collaboration, or unlock new capabilities, these examples highlight the many ways you can put BigPicture to work.
 

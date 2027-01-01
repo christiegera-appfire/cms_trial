@@ -14,7 +14,8 @@ For example:
 
 In the example below, a task can be in the OMEGA Box (own scope) + Program Increment 1 (sub-scope Box) + Iteration 2 (sub-scope Box).
 
-![Box tree with a Box highlighted and having sub-Boxes](/cms_trial/assets/7eb37c18-da99-417c-88c5-f676a10b1ac1.png)
+Image — asset pipeline pending  
+Box tree with a Box highlighted and having sub-Boxes
 
 ## Start/end date not specified
 
@@ -110,23 +111,40 @@ Example:
 
 "Epic link" is listed as a structure builder:
 
-![Box settings, Tasks, Task structure - list of task types](/cms_trial/assets/8b13528b-2bda-442e-85c9-1d5f1831c70b.png)
+Image — asset pipeline pending  
+Box settings, Tasks, Task structure - list of task types
 
 The task is created directly in Jira. "Epic link" field has been filled in:
 
-![epic-link-jira.png](/cms_trial/assets/c82cc847-b03d-481d-8e72-3bc7f58f9997.png)
+Image — asset pipeline pending  
+epic-link-jira.png
 
 The task is nested according to the structure builder settings of a Box:
 
-![A list of tasks with one task with indentation](/cms_trial/assets/72d778a4-5ccb-4e5e-8980-6bf401bd4c30.png)
+Image — asset pipeline pending  
+A list of tasks with one task with indentation
 
 **Even when you try to create a task in a particular spot in the structure, it will be moved according to existing structure builders:**
 
-![Task list, adding a task](/cms_trial/assets/735c23f6-8dde-404b-8924-965e58201520.png)![Epic link filled in in a Jira ticket](/cms_trial/assets/99511bdf-753c-480c-8a37-b16e2d233295.png)![Task list, an indented task is highlighted](/cms_trial/assets/81a79bdd-f37e-46b1-adae-1e57d6cc9289.png)
+Image — asset pipeline pending  
+Task list, adding a task
+
+Image — asset pipeline pending  
+Epic link filled in in a Jira ticket
+
+Image — asset pipeline pending  
+Task list, an indented task is highlighted
 
 **Changing an existing task can result in a task being moved based on structure builders:**
 
-![Task list, task being moved from the structure](/cms_trial/assets/7f27204a-5694-4265-8669-924ffd95e2bd.png)![jira-task-edit-epic.png](/cms_trial/assets/6f753c33-d571-49cc-9503-55c123ea36c2.png)![Task list, one of the tasks is highlighted](/cms_trial/assets/5fa6bc87-3aaf-47eb-bc76-9f69eeabace9.png)
+Image — asset pipeline pending  
+Task list, task being moved from the structure
+
+Image — asset pipeline pending  
+jira-task-edit-epic.png
+
+Image — asset pipeline pending  
+Task list, one of the tasks is highlighted
 
 Structure builder rules can be manually broken. This means that when you create a new task, it is placed according to Structure Builders, but afterward, you can move it manually within the structure.
 
@@ -141,25 +159,33 @@ Between same-level tasks
 
 When you create a task between the same level tasks (collapsed structure = two tasks on the same level), you will create a same-level task:
 
-![Task being created between tasks of the same level](/cms_trial/assets/1e5ffbf4-fea3-4a0f-9535-579408f6a3e4.png)
+Image — asset pipeline pending  
+Task being created between tasks of the same level
 
 Task added:
 
-![Task list, task is added between tasks of the same level](/cms_trial/assets/1bd1e7e4-2ca0-46f9-aed4-d3f3d98472df.png)
+Image — asset pipeline pending  
+Task list, task is added between tasks of the same level
 
 Between different level tasks
 
 The "add task" inline button can be positioned between different level tasks when the task structure is expanded. The resulting task is always created at the more indented level (nested lower in the structure):
 
-![Task list, adding task between tasks of different levels](/cms_trial/assets/620b7ac2-10c6-4dca-b42a-6cd967c1fbe2.png)
+Image — asset pipeline pending  
+Task list, adding task between tasks of different levels
 
 Task added:
 
-![task-added-between-tasks-of-different-level.png](/cms_trial/assets/1cc380c9-aea7-4aae-8ded-c1445039bacf.png)
+Image — asset pipeline pending  
+task-added-between-tasks-of-different-level.png
 
 Additional example:
 
-![Task list, adding a task](/cms_trial/assets/6121792e-694e-4c7b-9db1-5f1c3df433a1.png)![adding-task-example-result.png](/cms_trial/assets/d55a966d-e7c8-4cc0-bba9-f47ad630cf9e.png)
+Image — asset pipeline pending  
+Task list, adding a task
+
+Image — asset pipeline pending  
+adding-task-example-result.png
 
 ### **Add task button**
 
@@ -167,11 +193,13 @@ Click on a task to select it (it is highlighted in blue). A same-level task will
 
 When no task is selected, the App creates a new task under the last task that has been selected even if nothing is selected at the moment! Always remember to select a parent task when using this task creation method.
 
-![Task list, adding task by a button](/cms_trial/assets/192f893f-57e8-4508-bee3-6b8f6526b2ed.png)
+Image — asset pipeline pending  
+Task list, adding task by a button
 
 Resulting task:
 
-![Task list, a task added to the list](/cms_trial/assets/1879fedb-d42d-41d1-8f5a-ad6aab079953.png)
+Image — asset pipeline pending  
+Task list, a task added to the list
 
 ### Directly in Jira
 
@@ -179,7 +207,11 @@ When you create a task directly in Jira, it is positioned at the least indented 
 
 Task position in WBS depends on the structure builder settings of a Box.
 
-![Create Issue window in Jira](/cms_trial/assets/ee521fca-ce82-4bc0-be5a-2152800366c4.png)![Task list, a task added to the list](/cms_trial/assets/d67e6215-b74a-447f-b573-6258f4924410.png)
+Image — asset pipeline pending  
+Create Issue window in Jira
+
+Image — asset pipeline pending  
+Task list, a task added to the list
 
 ## Scheduling mechanisms
 
@@ -198,7 +230,8 @@ Tasks can be in one of four modes:
 
 Box settings determine the scheduling mode of newly created tasks.
 
-![General Settings, Scheduling, Auto bottom-up mode chosen](/cms_trial/assets/f487e345-74a1-4486-b80e-77d60f7ed120.png)
+Image — asset pipeline pending  
+General Settings, Scheduling, Auto bottom-up mode chosen
 
 The "auto top-down" tasks have priority over "auto bottom-up" tasks.
 
@@ -261,10 +294,10 @@ The source of a dependency remains in its original position - the target of a de
 
 | **Dependency** | **Result** |
 | --- | --- |
-| End to start | Two tasks connected with end-to-start dependency |
-| End to end | two tasks connected with end-to-end dependency |
-| Start to end | Two task connected with start-to-end dependency |
-| Start to start | Two tasks connected with start-to-start dependency |
+| End to start | Image — asset pipeline pending Two tasks connected with end-to-start dependency |
+| End to end | Image — asset pipeline pending two tasks connected with end-to-end dependency |
+| Start to end | Image — asset pipeline pending Two task connected with start-to-end dependency |
+| Start to start | Image — asset pipeline pending Two tasks connected with start-to-start dependency |
 
 ### Task period alignment
 
@@ -339,7 +372,8 @@ Visit the page about [Scope types](/cms_trial/space/SPM/1918766536/Scope+types/)
 
 In the example below, the same task can appear in the **OMEGA** Box (Own scope box), **Program Increment 1** (Sub-scope box), and **Iteration 2** (Sub-scope box).
 
-![Box tree with a Box highlighted and having sub-Boxes](/cms_trial/assets/7eb37c18-da99-417c-88c5-f676a10b1ac1.png)
+Image — asset pipeline pending  
+Box tree with a Box highlighted and having sub-Boxes
 
 ## Start/end date not specified
 
@@ -440,7 +474,8 @@ Tasks can be in one of five modes:
 
 You can configure the scheduling mode for the new tasks in the **box settings** > **Tasks** > **Scheduling**.
 
-![Scheduling page in the box configuration. A dropdown with scheduling modes is expanded.](/cms_trial/assets/48d9748f-4f32-4a33-9284-b6eb69d7da01.png)
+Image — asset pipeline pending  
+Scheduling page in the box configuration. A dropdown with scheduling modes is expanded.
 
 The **Auto top-down** tasks have priority over the **Auto bottom-up** tasks.
 
@@ -497,10 +532,10 @@ Strong dependencies move a task on a timeline. If no other mechanism is involved
 
 | **Dependency** | **Result** |
 | --- | --- |
-| End to start | Two tasks connected with end-to-start dependency |
-| End to end | two tasks connected with end-to-end dependency |
-| Start to end | Two task connected with start-to-end dependency |
-| Start to start | Two tasks connected with start-to-start dependency |
+| End to start | Image — asset pipeline pending Two tasks connected with end-to-start dependency |
+| End to end | Image — asset pipeline pending two tasks connected with end-to-end dependency |
+| Start to end | Image — asset pipeline pending Two task connected with start-to-end dependency |
+| Start to start | Image — asset pipeline pending Two tasks connected with start-to-start dependency |
 
 ### Task period alignment
 

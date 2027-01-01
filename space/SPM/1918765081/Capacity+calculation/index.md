@@ -4,7 +4,8 @@
 
 The capacity of the resources is calculated based on [workload plans](/cms_trial/space/SPM/1918506352/Workload+plans/) and non-working days resulting from [holiday plans](/cms_trial/space/SPM/1918505164/Holiday+plans/) and individual [absences](/cms_trial/space/SPM/1918764834/Absences/).
 
-![Screenshot of the Capacity option enabled in the Resources module.](/cms_trial/assets/41585b40-99c3-4807-822f-604efd2ded10.png)
+Image — asset pipeline pending  
+Screenshot of the Capacity option enabled in the Resources module.
 
 ## Individual capacity
 
@@ -94,7 +95,8 @@ As a result, if the capacity (of a resource or a team) is 0 and there are some t
 
 In the example below, the capacity of a resource = 0 (because of a week-long absence).
 
-![Screenshot of a resource whose capacity is 0 in the Resources module.](/cms_trial/assets/908d1ea9-457e-4e0c-aab4-fd2c27dea01d.png)
+Image — asset pipeline pending  
+Screenshot of a resource whose capacity is 0 in the Resources module.
 
 **This algorithm is practical to present resource overload in the following cases:**
 
@@ -118,17 +120,18 @@ To see the capacity details:
 2. Check the **Capacity** option in the **View**menu.
 3. Set the **Aggregation**of the time period to **Daily**.
 
-   ![Screenshot of the Capacity details window in the Resources module.](/cms_trial/assets/5485abdd-7478-4eb7-8753-52b25792cddd.png)
+   Image — asset pipeline pending  
+   Screenshot of the Capacity details window in the Resources module.
 
 ### Capacity pop-up elements
 
 | **Element** | **Description** |
 | --- | --- |
-| Date | Capacity is always checked for a particular day - date information is listed in the top right corner. image-20240118-080607.png |
-| Working day/ day off | Information about whether a resource is working on a given day image-20240118-080623.png |
-| Resource name and avatar | contentId-1918765081 |
-| Capacity | contentId-1918765081 |
-| Factors and details | Relevant elements that lead to a particular capacity are listed. contentId-1918765081 |
+| Date | Capacity is always checked for a particular day - date information is listed in the top right corner.  Image — asset pipeline pending image-20240118-080607.png |
+| Working day/ day off | Information about whether a resource is working on a given day  Image — asset pipeline pending image-20240118-080623.png |
+| Resource name and avatar | Image — asset pipeline pending contentId-1918765081 |
+| Capacity | Image — asset pipeline pending contentId-1918765081 |
+| Factors and details | Relevant elements that lead to a particular capacity are listed.  Image — asset pipeline pending contentId-1918765081 |
 
 ### Factors
 
@@ -146,11 +149,13 @@ For example, when capacity = 0, you see the factors that lead to this result.
 
 Case 1: Absences
 
-![contentId-1918765081](/cms_trial/assets/39db79ec-b2a6-4942-b278-410dee514212.png)
+Image — asset pipeline pending  
+contentId-1918765081
 
 Case 2: workload plan (resource doesn't work the weekends.
 
-![contentId-1918765081](/cms_trial/assets/0f71beb1-498e-4e39-a5ba-a59b08454a75.png)
+Image — asset pipeline pending  
+contentId-1918765081
 
 Team memberships are influenced by filters on the Resources module:
 
@@ -162,6 +167,10 @@ Team memberships are influenced by filters on the Resources module:
 
 Such a situation is possible if the availability of a resource in teams exceeds 100% (across all Boxes in the App). This situation is marked in the Resources and Teams module with a **yellow border around an avatar**.
 
-![image-20240118-080718.png](/cms_trial/assets/14cc96d6-9b82-4939-8b49-20afde85f6cd.png)![image-20240118-080734.png](/cms_trial/assets/bff845bb-a68d-451e-a2e4-800444e165da.png)
+Image — asset pipeline pending  
+image-20240118-080718.png
+
+Image — asset pipeline pending  
+image-20240118-080734.png
 
 To calculate the "Capacity allocation" and "Work progress" aggregations, the system imports the number of hours per day and hours per week from the host platform's global Time Tracking configuration.

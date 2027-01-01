@@ -10,7 +10,8 @@ Click to expand the guide
 
 You can connect numeric fields (such as Story Points, Task Progress, etc.) and single-select custom fields to the Priorities module metrics to use them in calculating the **Priority Score**.
 
-![Configuration page in the Priorities module.](/cms_trial/assets/ab96ee15-e791-49c6-ab11-bc966f9d1d94.png)
+Image — asset pipeline pending  
+Configuration page in the Priorities module.
 
 ## Connect numeric fields to the Priorities module
 
@@ -18,11 +19,13 @@ This feature is great for synchronizing metrics such as Story Points across Jira
 
 1. To create a Priorities module metric <> Jira field connection, click **Configuration.**
 
-   ![Screenshot of the Configuration button in Foxly.](/cms_trial/assets/bf9a425e-edda-4bba-a31c-2657ad141c18.png)
+   Image — asset pipeline pending  
+   Screenshot of the Configuration button in Foxly.
 2. Click **+Add new metric**.
 3. A drop-down should appear under the [edit pencil icon]icon, but if it doesn’t, click the [edit pencil icon] icon and select *Number*.
 
-   ![Screenshot of the Add a new metric option in Foxly Priorities Configuration.](/cms_trial/assets/ccd78e17-eb08-430c-95cb-9b1d5158b488.png)
+   Image — asset pipeline pending  
+   Screenshot of the Add a new metric option in Foxly Priorities Configuration.
 4. Enter a name for the metric.
 5. Select which number-based metric you want to link to Jira. A confirmation box will appear.
 6. Click **Save changes**.
@@ -35,16 +38,19 @@ Connect Jira single-select custom fields to the Priorities module metrics and us
 
 1. To create a Priorities module metric <> Jira field connection, click **Configuration.**
 
-   ![Screenshot of the Configuration button in Foxly.](/cms_trial/assets/bf9a425e-edda-4bba-a31c-2657ad141c18.png)
+   Image — asset pipeline pending  
+   Screenshot of the Configuration button in Foxly.
 2. Click **+Add new metric**.
 3. A drop-down should appear under the [edit pencil icon], but if it doesn’t, click the [edit pencil icon] icon and select *Jira field*.
 
-   ![Screenshot of the Add a new metric option in Foxly Priorities Configuration.](/cms_trial/assets/23d8d4ce-fb23-443e-8dd2-810d5ebf383e.png)
+   Image — asset pipeline pending  
+   Screenshot of the Add a new metric option in Foxly Priorities Configuration.
 4. Enter a name for the metric.
 5. Select which Jira custom fields you want to use. Only single-select dropdown fields are available.
 6. When ready, click **Save changes**. A confirmation box appears.
 
-   ![image-20251121-100427.png](/cms_trial/assets/53dc81d7-049e-4e59-910f-6c692ae15e80.png)
+   Image — asset pipeline pending  
+   image-20251121-100427.png
 7. To confirm, click **Save Changes**.
 
 ## Connect custom fields to the Priorities module (new navigation)
@@ -53,7 +59,8 @@ Click to expand the guide
 
 You can connect numeric fields (such as Story Points, Task Progress, etc.) and single-select custom fields to the Priorities module metrics to use them in calculating the **Priority Score**.
 
-![Screenshot of the Metrics that can be used in prioritization templates,](/cms_trial/assets/52018776-d3ab-44d5-babb-a4c30caeeaea.png)
+Image — asset pipeline pending  
+Screenshot of the Metrics that can be used in prioritization templates,
 
 ## Connect numeric fields to the Priorities module
 
@@ -63,7 +70,8 @@ This feature is great for synchronizing metrics such as Story Points across Jira
 2. Click **+Add new metric**.
 3. A drop-down should appear under the [edit pencil icon]icon, but if it doesn’t, click the **Edit** icon and select *Number*.
 
-   ![Screenshot of the Add a new metric option in Foxly Priorities Configuration.](/cms_trial/assets/ccd78e17-eb08-430c-95cb-9b1d5158b488.png)
+   Image — asset pipeline pending  
+   Screenshot of the Add a new metric option in Foxly Priorities Configuration.
 4. Enter a name for the metric.
 5. Select which number-based metric you want to link to Jira. A confirmation box will appear.
 6. Click **Save changes**.
@@ -78,10 +86,12 @@ Connect Jira single-select custom fields to the Priorities module metrics and us
 2. Click **+Add new metric**.
 3. A drop-down should appear, but if it doesn’t, click the **Edit** icon and select *Jira field*.
 
-   ![Screenshot of the Add a new metric option in Foxly Priorities Configuration.](/cms_trial/assets/23d8d4ce-fb23-443e-8dd2-810d5ebf383e.png)
+   Image — asset pipeline pending  
+   Screenshot of the Add a new metric option in Foxly Priorities Configuration.
 4. Enter a name for the metric.
 5. Select which Jira custom fields you want to use. Only single-select dropdown fields are available.
 6. When ready, click **Save changes**. A confirmation box appears.
 
-   ![image-20251121-100427.png](/cms_trial/assets/53dc81d7-049e-4e59-910f-6c692ae15e80.png)
+   Image — asset pipeline pending  
+   image-20251121-100427.png
 7. To confirm, click **Save Changes**.

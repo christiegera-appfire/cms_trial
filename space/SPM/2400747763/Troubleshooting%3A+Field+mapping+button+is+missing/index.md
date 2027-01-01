@@ -4,7 +4,7 @@
 
 - As a Box Admin, I cannot access the custom field mapping screen because the Field button is missing at the top of the **App settings** dropdown and at the bottom of the **Add or edit columns** panel.
 
-| A snippet of the app settings dropdown. | Add or edit columns panel. |
+| Image — asset pipeline pending A snippet of the app settings dropdown. | Image — asset pipeline pending Add or edit columns panel. |
 | --- | --- |
 
 ## Solution #1

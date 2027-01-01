@@ -20,13 +20,15 @@ The new homepage helps you easily navigate to your work. The Dashboard is divide
 - Recent - links based on your recent activity.
 - My favorites - the list of boxes you have added to your favorites.
 
-![image-20250728-131328.png](/cms_trial/assets/c5e65fe1-1164-46e9-a75f-1a14f2039f93.png)
+Image — asset pipeline pending  
+image-20250728-131328.png
 
 **How to access the new homepage?**
 
 In the **Overview module** of the main/home box, click **Try the new homepage**.
 
-![image-20250728-131602.png](/cms_trial/assets/adfcd13b-af78-4c58-8c7f-bacc17a25cac.png)
+Image — asset pipeline pending  
+image-20250728-131602.png
 
 **Note**: Box switcher is unavailable on the new homepage view.
 
@@ -55,7 +57,8 @@ Now, when cloning a scope, the skill field is also cloned.
 
 ### A built-in “Sprint” field has been added
 
-![image-20250728-132640.png](/cms_trial/assets/6994d3ac-a6b2-40a7-b981-6ce6ad6f09c5.png)
+Image — asset pipeline pending  
+image-20250728-132640.png
 
 It displays the name of the Jira sprint in which the task is. If the task is not in any sprint, the field displays an empty value.
 
@@ -63,7 +66,8 @@ The field is editable. Selecting a sprint will assign the task to the selected s
 
 **Note**: Closed sprints are not available on the list.
 
-![image-20250728-132756.png](/cms_trial/assets/37931535-5376-46f3-8e03-d105a696db96.png)
+Image — asset pipeline pending  
+image-20250728-132756.png
 
 ---
 

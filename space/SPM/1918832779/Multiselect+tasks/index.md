@@ -65,16 +65,20 @@ Depending on the type of tasks selected, you can perform different operations li
 
 Overview module:
 
-![Multiple rows are selected in the Overview module](/cms_trial/assets/483cddfe-e41b-4cea-bf57-4e0d49e46d5c.png)
+Image — asset pipeline pending  
+Multiple rows are selected in the Overview module
 
 Gantt module:
 
-![Multiple rows are selected in the Gantt module](/cms_trial/assets/9aa5b41b-fbdd-42c4-aec5-1b9d6c932626.png)
+Image — asset pipeline pending  
+Multiple rows are selected in the Gantt module
 
 Scope module:
 
-![Multiple rows highlighted in the Scope module](/cms_trial/assets/77b510a0-ad27-49f6-95f0-30e3f179f88b.png)
+Image — asset pipeline pending  
+Multiple rows highlighted in the Scope module
 
 Board module:
 
-![Multiple tasks are highlighted in the Board module](/cms_trial/assets/1e9b350c-86f9-4bbe-a4f1-0e09cbaf0456.png)
+Image — asset pipeline pending  
+Multiple tasks are highlighted in the Board module

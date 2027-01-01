@@ -10,7 +10,8 @@ The Capacity per Period report provides a comprehensive view of your resource ut
 | Aggregation | You can aggregate capacity data by:   - total - week - month. |
 | Start/end date | Optional field. Specify the time window a report will cover. Data outside of the specified period is omitted in the calculation. |
 
-![Capacity chart](/cms_trial/assets/72e616fa-4a5d-47ec-bc78-dea7c3dfe6b4.png)
+Image — asset pipeline pending  
+Capacity chart
 
 ## Report data
 
@@ -33,7 +34,8 @@ Workload is based on the Original Estimate.
 
 In the "manual" contouring mode you can distribute more or fewer workload hours than the Original Estimate suggests. Only the distributed workload is considered when generating a report.
 
-![Contouring mode set to Manual](/cms_trial/assets/f1adba24-87f7-4866-b7b1-404cb1904837.png)
+Image — asset pipeline pending  
+Contouring mode set to Manual
 
 Workload contouring can affect the report.
 
@@ -41,25 +43,30 @@ Expand an example
 
 The Original Estimate is set to 8h.
 
-![Original estimate set to 8](/cms_trial/assets/df46dfb0-2965-498a-b200-dc7c668f9773.png)
+Image — asset pipeline pending  
+Original estimate set to 8
 
 Task duration is 4 days (based on the start/end dates).
 
-![A task highlighted in Resources panel](/cms_trial/assets/2d33234f-eaa4-4d5f-92a4-b150e490d475.png)
+Image — asset pipeline pending  
+A task highlighted in Resources panel
 
 The task begins on the last two working days of the month.
 
-![Resource panel, workload highlighted](/cms_trial/assets/77bc3e14-7e8e-4d41-b613-4e58b7aeb1b9.png)
+Image — asset pipeline pending  
+Resource panel, workload highlighted
 
 The workload contouring is set to Front-loaded.
 
-![Countouring mode, front loaded](/cms_trial/assets/9fa44190-0cc4-4848-882e-81228bfb3fa7.png)
+Image — asset pipeline pending  
+Countouring mode, front loaded
 
 Result:
 
 In a monthly report, the entire workload is distributed to April. The task contributes zero workload in the May report.
 
-![Workload for a week](/cms_trial/assets/52db9664-546f-4997-b5ba-39b6ba915278.png)
+Image — asset pipeline pending  
+Workload for a week
 
 ### Limitations
 
@@ -69,4 +76,8 @@ The report covers only data that fits within the box period. Using the date rang
 
 In a portfolio, you need to select the box a report will cover.
 
-![Capacity report form, Project highlighted.](/cms_trial/assets/50cebfbf-5567-440b-82f5-f6f2066be367.png)![Portfolio in project tree](/cms_trial/assets/5aa372ed-c0c7-43ae-a1a9-1ba19452f71e.png)
+Image — asset pipeline pending  
+Capacity report form, Project highlighted.
+
+Image — asset pipeline pending  
+Portfolio in project tree

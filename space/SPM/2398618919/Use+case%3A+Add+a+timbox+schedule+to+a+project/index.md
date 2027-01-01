@@ -28,7 +28,8 @@ For an App Admin to set up a new timebox schedule, they need to:
 2. If no timebox was created yet, click the **+Add new** button and fill in basic TS details (name, levels, and start date).
 3. On the TS page, click the **Assign to boxes** button and select boxes from the list.
 
-![Timebox schedule settings page.](/cms_trial/assets/c023f95c-a106-495f-8d1c-9ca35157b5c2.png)
+Image — asset pipeline pending  
+Timebox schedule settings page.
 
 When your App Admin adds a timebox schedule to your box, the timebox hierarchy, dates, and field mapping are already set up for you. The global teams associated with the timebox schedule are added, too.
 
@@ -38,7 +39,8 @@ However, you can still check if the TS was added to your box and see it visualiz
 
 Note that the timeboxes resulting from the timebox schedule, unlike the “local” timeboxes, are not listed under the parent box in the Overview module. For that reason, you cannot view or access them yet.
 
-![A parent box with no timeboxes listed under it due to the active timebox schedule.](/cms_trial/assets/d6a7ec1e-49cb-48ea-8664-2d9efcd434f6.png)
+Image — asset pipeline pending  
+A parent box with no timeboxes listed under it due to the active timebox schedule.
 
 ### Scenario 2: Assign a TS during the box creation
 
@@ -47,7 +49,8 @@ Note that the timeboxes resulting from the timebox schedule, unlike the “local
 3. On the box creation modal, toggle the **Use timebox schedule** option.
 4. Select the timebox schedule from the list. If there are several timebox schedules on the list and you are not sure which one is applicable to your project, contact your App Admin.
 
-![Assigning timebox schedule during the box creation process.](/cms_trial/assets/582b0ad2-a855-402b-a390-5c09d7ad6d59.png)
+Image — asset pipeline pending  
+Assigning timebox schedule during the box creation process.
 
 1. Fill in the box details (name, dates, icon, and color)
 2. Click **Create** to finish.
@@ -60,7 +63,8 @@ Your box is now created, and a timebox schedule is assigned along with the assoc
 2. Enable the **Timeboxes** option and select **Timebox schedule**.
 3. Click the dropdown to open the list of available timebox schedules and select the one that is applicable to your box.
 
-![Timebox schedule dropdown on the work items from jira page.](/cms_trial/assets/af1c7b18-f435-4e35-9f52-ea02dd15134e.png)
+Image — asset pipeline pending  
+Timebox schedule dropdown on the work items from jira page.
 
 1. Click the **Save** button to finish the process.
 2. The selected timebox schedule is now added to your box.
@@ -71,13 +75,13 @@ Whether you assigned the TS to a new box or your App Admin assigned it to an exi
 
 | **Module or page** | **Action** | **Screenshot** |
 | --- | --- | --- |
-| Overview | The **+Add new** button is grayed out on the parent box level. This is because you can no longer add new timeboxes to that box. | The add new button is unavailable in boxes with the timebox schedule added. |
-| On the Home box level, the **timebox icon** in the **TS** column indicates that the timebox schedule is active. | TS column in the overview module. |
-| Gantt | When you enable **Timeboxes**, they will appear on the Gantt timeline. | Timebox schedule visualized on the Gantt timeline. |
-| Board | Timeboxes and their respective **global teams** are displayed on the Board. The App Admin can create new timeboxes on the *Administration* page.  Note that local teams are not displayed when the timebox schedule is active; only global teams can be associated with a timebox schedule. | Timebox schedule visualized on the board. |
-| Objectives | Timeboxes and their respective **global teams** are displayed on the Board. The App Admin can create new timeboxes on the Administration page. | Timebox schedule visualized in the objectives module. |
-| Resources | When you enable **Timeboxes**, they will appear on the resources grid. | Timebox schedule visualized on the resources grid. |
-| *Work items from Jira* (box configuration page) | When the TS is active, the timebox configuration is grayed out. | Timboxes cannot be configured on the scope definition page when the timebox schedule is assigned to a box. |
+| Overview | The **+Add new** button is grayed out on the parent box level. This is because you can no longer add new timeboxes to that box. | Image — asset pipeline pending The add new button is unavailable in boxes with the timebox schedule added. |
+| On the Home box level, the **timebox icon** in the **TS** column indicates that the timebox schedule is active. | Image — asset pipeline pending TS column in the overview module. |
+| Gantt | When you enable **Timeboxes**, they will appear on the Gantt timeline. | Image — asset pipeline pending Timebox schedule visualized on the Gantt timeline. |
+| Board | Timeboxes and their respective **global teams** are displayed on the Board. The App Admin can create new timeboxes on the *Administration* page.  Note that local teams are not displayed when the timebox schedule is active; only global teams can be associated with a timebox schedule. | Image — asset pipeline pending Timebox schedule visualized on the board. |
+| Objectives | Timeboxes and their respective **global teams** are displayed on the Board. The App Admin can create new timeboxes on the Administration page. | Image — asset pipeline pending Timebox schedule visualized in the objectives module. |
+| Resources | When you enable **Timeboxes**, they will appear on the resources grid. | Image — asset pipeline pending Timebox schedule visualized on the resources grid. |
+| *Work items from Jira* (box configuration page) | When the TS is active, the timebox configuration is grayed out. | Image — asset pipeline pending Timboxes cannot be configured on the scope definition page when the timebox schedule is assigned to a box. |
 
 ## Additional resources
 

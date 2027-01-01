@@ -8,7 +8,8 @@ Click to expand the guide
 
 The structure of boxes in the Hierarchy mode is visualized in a [column view](/cms_trial/space/SPM/1918700155/Column+view+(Overview+module)/), which shows a hierarchy of boxes and their [attributes](/cms_trial/space/SPM/1918404836/Box+attributes/).
 
-![Overview module, root box, hierarchy mode.](/cms_trial/assets/194864d3-fd24-4e32-8901-4cf1e9c7f8ad.png)
+Image — asset pipeline pending  
+Overview module, root box, hierarchy mode.
 
 ## Actions in the Hierarchy mode
 
@@ -27,7 +28,8 @@ Jira/App/Box Admins can change the status of the box and [archive](/cms_trial/sp
 - prompting the context menu under the **More actions** (**…**) button next to the box
 - **right-clicking** the box swimlane (anywhere but the box name link)
 
-![context menu with the box status options.](/cms_trial/assets/924f4d74-567e-431a-8668-9e38e6fdd4ad.png)
+Image — asset pipeline pending  
+context menu with the box status options.
 
 ### Manage boxes (context menu)
 
@@ -45,7 +47,8 @@ In addition, they can click the **Add new** (**+**) in the upper menu to [create
 
 Click the box name to open it in the last module used. Alternatively, right-click and open it in a new browser window or tab to keep the screen with the box hierarchy open.
 
-![Box links highlighted.](/cms_trial/assets/23a527ba-6edd-4b64-a15c-c6354d598b31.png)
+Image — asset pipeline pending  
+Box links highlighted.
 
 ### Open a box in a specific module
 
@@ -61,11 +64,13 @@ Use the search and [filter functionalities](/cms_trial/space/SPM/1918505078/Favo
 
 - When the parent boxes do not fit the applied filter or search criteria, they are faded.
 
-![Parent boxes are slightly faded when a filter is applied.](/cms_trial/assets/27481d68-58e0-45cf-905f-25c1c86ea421.png)
+Image — asset pipeline pending  
+Parent boxes are slightly faded when a filter is applied.
 
 - If it is the child boxes that do not fit the filter or search criteria, the children will not be displayed.
 
-![when a parent box is a match, its children are hidden.](/cms_trial/assets/dd60173f-f8a3-4d6d-8227-3f6d17df926f.png)
+Image — asset pipeline pending  
+when a parent box is a match, its children are hidden.
 
 ### Adjust the view
 
@@ -77,7 +82,8 @@ Under the **View** options, you can adjust the layout of the column view by sett
 
 In addition, you can also check the **Show archived boxes** option to see archived boxes in the box hierarchy.
 
-![View settings in the Overview module, hierarchy mode.](/cms_trial/assets/3a337412-be5e-4d9c-90d2-953fbc2017c6.png)
+Image — asset pipeline pending  
+View settings in the Overview module, hierarchy mode.
 
 ### Sort the boxes
 
@@ -94,7 +100,8 @@ Click the **Sort by** button to sort the boxes by:
 
 You can switch between sorting and manual modes without losing the manual data order.
 
-![Sort boxes by option.](/cms_trial/assets/4268ab23-7bf8-4a33-97d8-0e61dfe210f1.png)
+Image — asset pipeline pending  
+Sort boxes by option.
 
 ### Export the view
 
@@ -112,7 +119,8 @@ Click to expand the guide
 
 The structure of boxes in the Hierarchy mode is visualized in a [column view](/cms_trial/space/SPM/1918700155/Column+view+(Overview+module)/), which shows a hierarchy of boxes and their [attributes](/cms_trial/space/SPM/1918404836/Box+attributes/).
 
-![Screenshot of the Hierarchy mode in the Overview module. ](/cms_trial/assets/d67c3116-a7c0-4c67-9a0e-266b23755c79.png)
+Image — asset pipeline pending  
+Screenshot of the Hierarchy mode in the Overview module.
 
 ## Actions in the Hierarchy mode
 
@@ -131,7 +139,8 @@ Jira/App/Box Admins can change the status of the box and [archive](/cms_trial/sp
 - prompting the context menu under the **More actions** (**…**) button next to the box
 - **right-clicking** the box swimlane (anywhere but the box name link)
 
-![Screenshot of changing the box status in the Overview module.](/cms_trial/assets/fd637378-1f7b-4495-babc-b02ea9ccd4f7.png)
+Image — asset pipeline pending  
+Screenshot of changing the box status in the Overview module.
 
 ### Manage boxes (context menu)
 
@@ -149,7 +158,8 @@ In addition, they can click **Create new** in the upper menu to [create a new bo
 
 Click the box name to open it in the last module used. Alternatively, right-click and open it in a new browser window or tab to keep the screen with the box hierarchy open.
 
-![Box links highlighted.](/cms_trial/assets/23a527ba-6edd-4b64-a15c-c6354d598b31.png)
+Image — asset pipeline pending  
+Box links highlighted.
 
 ### Open a box in a specific module
 
@@ -177,7 +187,8 @@ Under the **View** > **Layout** options, you can adjust the layout of the column
 
 In addition, you can also check the **Show archived boxes** option to see archived boxes in the box hierarchy.
 
-![Screenshot of the View and Layout settings in the Overview module.](/cms_trial/assets/d2e2e675-6170-4308-a000-c1c24e0930e7.png)
+Image — asset pipeline pending  
+Screenshot of the View and Layout settings in the Overview module.
 
 ### Sort the boxes
 
@@ -194,13 +205,15 @@ Click the **View** > **Sort**  button to sort the boxes by:
 
 You can switch between sorting and manual modes without losing the manual data order.
 
-![Screenshot of the Sorting options in the Overview module.](/cms_trial/assets/7aeac919-bb76-4873-ac5f-bb391af88256.png)
+Image — asset pipeline pending  
+Screenshot of the Sorting options in the Overview module.
 
 ### Display contextual reports
 
 You can enable or disable [contextual reports](/cms_trial/space/SPM/2481848664/Contextual+reports/).
 
-![Screenshot of contextual reports in the Overview module.](/cms_trial/assets/7bc5f901-578a-4b66-9777-e8ed4464453b.png)
+Image — asset pipeline pending  
+Screenshot of contextual reports in the Overview module.
 
 ### Export the view
 

@@ -23,13 +23,15 @@ To access the global settings for the week numbering:
 
 This will take you directly to the **Week numbering** page.
 
-![App configuration page.](/cms_trial/assets/f517c1fd-32db-4947-b833-523c12bdb130.png)
+Image — asset pipeline pending  
+App configuration page.
 
 ## Adjust week numbering
 
 On the **Week numbering** page, you can set the first week to begin on Monday or Sunday, including January 1 or January 4.
 
-![Week numbering settings.](/cms_trial/assets/1891ee89-ca9a-469a-9096-d9995e9a9419.png)
+Image — asset pipeline pending  
+Week numbering settings.
 
 ## Week numbers on timelines
 
@@ -45,22 +47,27 @@ To see the **week numbers**, check the box under the timeline settings (**triple
 
 For example, W50 means Week 50.
 
-![Gantt timeline settings.](/cms_trial/assets/dd2a0afa-e907-4c2c-98ff-f536594743d5.png)
+Image — asset pipeline pending  
+Gantt timeline settings.
 
 If the timeline is zoomed out too much, the **Week numbers** option is grayed out. Zoom in the scale until this option becomes available.
 
-![Week numbering checkbox is grayed out.](/cms_trial/assets/71d6e1ca-9dfe-4951-97bf-7d70425ed378.png)
+Image — asset pipeline pending  
+Week numbering checkbox is grayed out.
 
 Below, you can see the effect of a week numbering beginning on Sunday and including January 1 on the Gantt timeline. The first week of 2025 begins on Sunday, December 29, 2024.
 
-![First week of 2025 visualized on the Gantt timeline.](/cms_trial/assets/ea96c10c-ecc5-4034-b1ea-dcc721efa77c.png)
+Image — asset pipeline pending  
+First week of 2025 visualized on the Gantt timeline.
 
 ### Resources module
 
 In the Resource module, the week numbering is enabled by default and available in a combination of any **Time period** and **Aggregation**.
 
-![Rresources grid timeline showing half-year time period aggregated by months.](/cms_trial/assets/cb1d495f-923e-40e2-a2bd-ce78af2ce131.png)
+Image — asset pipeline pending  
+Rresources grid timeline showing half-year time period aggregated by months.
 
 If you change the time period and aggregation to more granular levels, you will notice that the first week of 2025 also begins on Sunday, December 29, 2024.
 
-![First week of 2025 visualized on the resources grid timeline.](/cms_trial/assets/be1e6a79-6199-4887-b49f-0d2acaa1e73a.png)
+Image — asset pipeline pending  
+First week of 2025 visualized on the resources grid timeline.

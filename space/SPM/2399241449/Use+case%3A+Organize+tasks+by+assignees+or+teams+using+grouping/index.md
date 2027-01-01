@@ -24,7 +24,8 @@ In this example, we want to group tasks by the **Team** and **Assignee** columns
 
 The video presents how to group tasks by the Team and Assignee fields.
 
-![Video of grouping tasks by the Team and Assignee fields in the Gantt module.](/cms_trial/assets/6d0268bf-48ef-418e-aae5-74cc4d0a7b76.mp4)
+Image — asset pipeline pending  
+Video of grouping tasks by the Team and Assignee fields in the Gantt module.
 
 ## Expected outcomes
 

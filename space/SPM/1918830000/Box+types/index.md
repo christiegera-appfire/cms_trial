@@ -46,7 +46,8 @@ Decide which project type would be the best option for your business goals:
 
 The diagram below shows the default, out-of-the-box configuration.
 
-![contentId-1918830000](/cms_trial/assets/ea8013a4-e31b-4ced-9a43-52e3de2a07fc.png)
+Image — asset pipeline pending  
+contentId-1918830000
 
 ## Box type attributes
 

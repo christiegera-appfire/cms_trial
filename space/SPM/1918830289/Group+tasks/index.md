@@ -28,7 +28,8 @@ To activate grouping:
 4. Define the order of grouping elements.
 5. Specify the color of grouping elements.
 
-![Screenshot of grouping tasks in the Scope module.](/cms_trial/assets/7a31670d-60b4-490b-8396-2afc951cdbbe.png)
+Image — asset pipeline pending  
+Screenshot of grouping tasks in the Scope module.
 
 ### Confirmation banner
 
@@ -36,7 +37,8 @@ When you activate a grouping, a confirmation banner appears at the top of the pa
 
 Click X to close the banner - this will not deactivate the grouping.
 
-![image-20261119-174843.png](/cms_trial/assets/df388489-c76a-4aa0-b263-25a6d3a6ae62.png)
+Image — asset pipeline pending  
+image-20261119-174843.png
 
 ### Color of a group
 
@@ -45,7 +47,8 @@ When grouping tasks in the Gantt module, the color is reflected:
 - on the task structure
 - on the timeline
 
-![coloring-grouping.png](/cms_trial/assets/81d3c222-4789-4e1f-8175-3a5a54ca72e1.png)
+Image — asset pipeline pending  
+coloring-grouping.png
 
 ## Deactivate grouping
 
@@ -57,7 +60,8 @@ You can click the **X** on the grouping bar to remove it the bar - this does **N
 2. To deactivate one grouping element, click **X**.
 3. To deactivate all grouping elements, click **Disable grouping**.
 
-![Screenshot of deactivating grouping in the Gantt module.](/cms_trial/assets/d5a94dd6-0fe8-47e1-a8f1-a0e90a7ea4c7.png)
+Image — asset pipeline pending  
+Screenshot of deactivating grouping in the Gantt module.
 
 **Method 2**
 
@@ -68,7 +72,8 @@ You can click the **X** on the grouping bar to remove it the bar - this does **N
    2. Using the **Deactivate all**button.
 3. Click **Apply**.
 
-![Screenshot of deactivating grouping in the Gantt module.](/cms_trial/assets/eb939a5d-b78e-4a02-a5dc-1f5108bb3faf.png)
+Image — asset pipeline pending  
+Screenshot of deactivating grouping in the Gantt module.
 
 ## Available grouping options
 
@@ -94,7 +99,8 @@ If the grouping by Status is turned on, the groups are displayed in the followin
 
 The grouping functionality can be combined with other filters (such as search and quick filters).
 
-![Screenshot of filtering grouped tasks in the Gantt module.](/cms_trial/assets/0615b2fd-a2ae-4761-ab6f-200eb931a6d5.png)
+Image — asset pipeline pending  
+Screenshot of filtering grouped tasks in the Gantt module.
 
 ## Inline edit fields
 
@@ -110,7 +116,8 @@ See more on the [Inline edit](/cms_trial/space/SPM/1918637324/Inline+edit/) page
 
 To set a task limit on how many tasks a box can have to allow grouping, go to **App settings > App Configuration > Advanced > Technical Info**.
 
-![contentId-1918830289](/cms_trial/assets/1de8e47c-9157-4b84-95bc-f892b86a5b2e.png)
+Image — asset pipeline pending  
+contentId-1918830289
 
 ## Sort grouped tasks
 

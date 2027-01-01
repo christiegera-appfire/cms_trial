@@ -18,7 +18,8 @@ Strategic themes are global, meaning that any user permitted to use the OKR modu
 
 This ensures that everyone can see and contribute to the company's overarching, long-term vision, even if their day-to-day goals are shorter-term. This shared visibility helps align efforts across different teams.
 
-![Strategic Theme creation screen.](/cms_trial/assets/4248ffd5-a9d4-4ad0-974b-4c20357af911.png)
+Image — asset pipeline pending  
+Strategic Theme creation screen.
 
 A Strategic theme is a top-level parent, which means you cannot create a top-level parent Objective directly under it.
 
@@ -38,13 +39,15 @@ The Objective should be ambitious yet achievable, helping to focus efforts and d
 
 You can additionally define sub-objectives. They represent smaller, more focused goals that support achieving a larger Objective. A sub-objective breaks down a bigger goal into manageable parts, making it easier to track progress and stay on target.
 
-![Create objective modal.](/cms_trial/assets/582036ef-cdc4-4db9-9071-28b43430d673.png)
+Image — asset pipeline pending  
+Create objective modal.
 
 ### Key Result
 
 A Key Result (KR) is a measurable outcome that tracks progress toward achieving an Objective or sub-objective. It defines how you will measure success and assess whether you have accomplished the Objective.
 
-![Key Result attributes on the Key Result creation screen.](/cms_trial/assets/3ab93687-383d-45cf-b6a0-8e8ef448eec4.png)
+Image — asset pipeline pending  
+Key Result attributes on the Key Result creation screen.
 
 ## Create a new OKR
 
@@ -64,7 +67,8 @@ You can create a parent Strategic theme and a parent Objective for your initiati
 
 1. Click **Add** > **Create objective/Create strategic theme**.
 
-![okr-create-theme.png](/cms_trial/assets/c08b46a7-6c7f-428b-9124-8a7359d9744a.png)
+Image — asset pipeline pending  
+okr-create-theme.png
 
 1. A **New strategic theme**/**New objective** screen displays. Fill in the [OKR details (attributes)](/cms_trial/space/SPM/2324726185/OKR+attributes/). Details marked with an asterisk are mandatory.
 2. Click **Save** to complete the process.
@@ -92,7 +96,8 @@ You can use the following methods to create child items for existing Strategic t
 
 1. Click **More actions** (**…**) next to the OKR and select **Add key result**/**Add sub-objective**/**Add sub-strategic theme** from the context menu.
 
-   ![Context-menu for an OKR.](/cms_trial/assets/c19fb039-9131-4aad-8ee0-d4807f9f6ffa.png)
+   Image — asset pipeline pending  
+   Context-menu for an OKR.
 2. On the new OKR creation screen, fill in the [details (attributes)](/cms_trial/space/SPM/2324726185/OKR+attributes/).
 3. Click the **Create** button to complete the process.
 
@@ -103,7 +108,8 @@ Make sure the OKR Details panel is enabled in the [**OKR Overview settings**](ht
 1. Select an OKR to open a side panel.
 2. Click **More actions** (**…**) and select **Add key result**/**Add sub-objective**/**Add sub-strategic theme** from the dropdown.
 
-![A side panel for a Strategic theme. A dropdown on the panel is expanded.](/cms_trial/assets/94ac4bf9-dc5d-4e13-ac4d-2824cb714269.png)
+Image — asset pipeline pending  
+A side panel for a Strategic theme. A dropdown on the panel is expanded.
 
 1. On the new OKR creation screen, fill in the [details (attributes)](/cms_trial/space/SPM/2324726185/OKR+attributes/).
 2. Click the **Create** button to complete the process.
@@ -113,7 +119,8 @@ Make sure the OKR Details panel is enabled in the [**OKR Overview settings**](ht
 1. On the OKR, click the **plus** (+) button.
 2. Select **Add key result**/**Add sub-objective**/**Add sub-strategic theme** from the dropdown. (If your OKR hierarchy includes parent items with nested sub-objectives or strategic themes, ensure you select the correct parent before creating a child item.)
 
-![A tree view page for a Strategic theme.](/cms_trial/assets/9ce492fb-1bf4-450c-914c-0336881f5608.png)
+Image — asset pipeline pending  
+A tree view page for a Strategic theme.
 
 1. Click the **Finish & go back** button to complete the process.
 
@@ -125,7 +132,8 @@ Make sure the OKR Details panel is enabled in the [**OKR Overview settings**](ht
 1. On the *OKR details* page, go to the **Child OKRs** tab.
 2. Click the **+Add** button and select **Sub-strategic theme**/**Sub-objective**/**Key result**.
 
-![details-page-create-okr.png](/cms_trial/assets/e1565139-69a2-4243-8f14-bd73071a60f0.png)
+Image — asset pipeline pending  
+details-page-create-okr.png
 
 1. On the new OKR creation screen, fill in the [details (attributes)](/cms_trial/space/SPM/2324726185/OKR+attributes/).
 2. Click the **Create** button to complete the process.

@@ -31,7 +31,8 @@ Jira sprints You need to have sprints defined in Jira. You can’t create Jira s
 
 The video presents how to create a sprint-based task structure.
 
-![Video presenting how to build task structure by sprints.](/cms_trial/assets/bb7e57ce-10b1-4794-911c-8b9047e91f9c.mp4)
+Image — asset pipeline pending  
+Video presenting how to build task structure by sprints.
 
 ## Expected outcomes
 

@@ -19,7 +19,8 @@ Only the **Box Admin** and **Editor** have full access to the capacity planning 
 
 Click **Board** > **Capacity planning**.
 
-![Screenshot of the Capacity planning panel in the Board module.](/cms_trial/assets/71fb882d-4e68-4c8b-a7f0-138651c30b37.png)
+Image — asset pipeline pending  
+Screenshot of the Capacity planning panel in the Board module.
 
 ## Default capacity
 
@@ -66,33 +67,39 @@ Even though capacities are automatically calculated based on workload, holiday, 
 
 Once you click on a value, you can change it.
 
-![image-20250225-102701.png](/cms_trial/assets/c50b8704-d308-46af-8faf-49dfd3eeffc9.png)
+Image — asset pipeline pending  
+image-20250225-102701.png
 
 #### Highlight changes
 
 To see which values are the default values (based on workload plans) and which have been manually overwritten, click the **Highlight changes**button.
 
-![Screenshot of the Highlight changes button in the Capacity planning panel in the Board module.](/cms_trial/assets/497fe53d-ad8c-4bbc-9166-b68c4d6884e7.png)
+Image — asset pipeline pending  
+Screenshot of the Highlight changes button in the Capacity planning panel in the Board module.
 
 Manually overwritten values are highlighted in orange.
 
-![Screenshot of manually overwritten capacity values in the Board module.](/cms_trial/assets/84f1ec8a-6992-4b6c-ab04-ed7e793c5115.png)
+Image — asset pipeline pending  
+Screenshot of manually overwritten capacity values in the Board module.
 
 #### Restore base capacity
 
 If you change any value but wish to revert your change to the base number, you can do this by clicking on the orange triangle in the corner. The Capacity calculation based on workload plans/ holiday plans/ absences will be restored.
 
-![Screenshot of restoring base capacity in the Board module.](/cms_trial/assets/7f5417c7-d021-483b-871f-9a1e993d2f48.png)
+Image — asset pipeline pending  
+Screenshot of restoring base capacity in the Board module.
 
 ### Board view
 
 Capacity allocation in Story points can be edited directly in the main Board module view. Go to **View** > **Aggregation**.
 
-![Screenshot of the Board module with the Aggregation option expanded.](/cms_trial/assets/bce53b3c-01d7-4bec-b0f2-f86641989938.png)
+Image — asset pipeline pending  
+Screenshot of the Board module with the Aggregation option expanded.
 
 The **Edit** button appears when you move the cursor. Enter the new value and click **Save**.
 
-![Screenshot of editing the capacity in the Board module.](/cms_trial/assets/a3323aa8-cc40-4b09-908e-99f698fa1f4a.png)
+Image — asset pipeline pending  
+Screenshot of editing the capacity in the Board module.
 
 #### Limitations
 

@@ -13,7 +13,8 @@ The box details dialog in the Board module provides the following information ab
 - box start and end dates
 - task period alignment
 
-![Box details up-close.](/cms_trial/assets/315721a9-f204-4041-ae33-2fc0d067c1fa.png)
+Image — asset pipeline pending  
+Box details up-close.
 
 ## Access box details
 
@@ -22,7 +23,8 @@ To prompt the box details dialog:
 1. Click **triple dots** (**More actions**) on the selected timebox.
 2. Select **Edit** from the dropdown menu.
 
-![A wideo showing how to prompt box details dialog.](/cms_trial/assets/bdd53cc3-b3b0-4650-bb99-8df9bb2ccc57.mp4)
+Image — asset pipeline pending  
+A wideo showing how to prompt box details dialog.
 
 ## Manage box details
 
@@ -48,7 +50,8 @@ You can also change the task period alignment directly in the box details dialog
 
 The dropdown menu under the **More actions** (…) lets you change the status of the box. Alternatively, **right-click** the timebox heading to prompt the box status menu.
 
-![Changing the box status using the dropdown menu.](/cms_trial/assets/98b8c8dd-f6b2-49f7-8dc6-bfdad4b0aa1b.mp4)
+Image — asset pipeline pending  
+Changing the box status using the dropdown menu.
 
 The status-related properties are described in the table below:
 
@@ -71,7 +74,8 @@ The box details dialog in the Board module provides the following information ab
 - box start and end dates
 - task period alignment
 
-![Box details up-close.](/cms_trial/assets/315721a9-f204-4041-ae33-2fc0d067c1fa.png)
+Image — asset pipeline pending  
+Box details up-close.
 
 ## Access timebox details
 
@@ -81,7 +85,8 @@ To prompt the box details dialog:
 2. Click **More actions** (**…**) on the selected timebox.
 3. Select **Edit** from the dropdown menu.
 
-![Timebox details.](/cms_trial/assets/20dfeb6e-c428-4713-a2de-fd43fcfb3e9c.png)
+Image — asset pipeline pending  
+Timebox details.
 
 ## Manage timebox details
 
@@ -107,7 +112,8 @@ You can also change the task period alignment directly in the box details dialog
 
 The dropdown menu under the **More actions** (…) lets you change the status of the box. Alternatively, **right-click** the timebox heading to prompt the box status menu.
 
-![Accessing dropdown with timebox statuses.](/cms_trial/assets/08cd4beb-e896-4bbf-b49c-0304fafde0bf.mp4)
+Image — asset pipeline pending  
+Accessing dropdown with timebox statuses.
 
 The status-related properties are described in the table below:
 

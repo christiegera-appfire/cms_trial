@@ -8,7 +8,8 @@ The *Progress Dashboard* page provides a clear, visual overview of your OKRs, he
 
 This page focuses on your team’s performance, showing overall progress and recent wins and highlighting any OKRs that are off track or at risk. You can also find a section that lists any OKR milestones you have missed.
 
-![Progress dashboard page.](/cms_trial/assets/d1d513f1-fb5f-4141-9f78-569561919dc2.png)
+Image — asset pipeline pending  
+Progress dashboard page.
 
 ## Filters
 
@@ -19,7 +20,8 @@ You can [filter the visible OKRs](/cms_trial/space/SPM/1918637654/OKR+Filters%2C
 - **Labels**.
 - **OKR types**.
 
-![okr-dashboard-filters.png](/cms_trial/assets/fbfc70de-1563-4d89-bfcb-b716dabee358.png)
+Image — asset pipeline pending  
+okr-dashboard-filters.png
 
 ## OKR statistics
 
@@ -29,13 +31,15 @@ The two **Team progress** charts show the total number of OKRs for the selected 
 
 The progress shown is based on each Key Result, weighted according to its assigned contribution. Strategic themes’ and Objectives’ progress does not duplicate the overall progress, ensuring accuracy. Higher-weighted Key Results carry more weight in the calculation.
 
-![Team progress charts in the OKR module.](/cms_trial/assets/97fe80cd-5c41-4e2c-931d-98ae2d0253a6.png)
+Image — asset pipeline pending  
+Team progress charts in the OKR module.
 
 ### Successes
 
 The **Successes** section highlights the number of OKRs that are on track or were [updated](/cms_trial/space/SPM/1918637972/Update+OKR/) from at-risk or off-track to on track. These accomplishments are the milestones to celebrate with your team.
 
-![The successes section on the progress dashboard page in the OKR module.](/cms_trial/assets/339ef03a-bde8-4c42-97d5-c7d16bda3294.png)
+Image — asset pipeline pending  
+The successes section on the progress dashboard page in the OKR module.
 
 ### OKRs with missed milestones
 
@@ -51,10 +55,12 @@ These two sections highlight OKRs that are off track and at risk. They display a
 
 Click the **Show details** link to see your off-track or at-risk OKRs on the *Overview* page.
 
-![A list of OKRs that are off track and at risk in the OKR module.](/cms_trial/assets/6381c0e7-a6a7-4431-b0e4-c27f231b8640.png)
+Image — asset pipeline pending  
+A list of OKRs that are off track and at risk in the OKR module.
 
 ### Statuses over time
 
 This section provides a separate historical view of Strategic themes and Objectives and of the Key Results, showing their statuses over the past ten weeks. It helps track OKR progress, identify trends, and understand performance changes over time.
 
-![Statuses over time charts in the OKR module.](/cms_trial/assets/e2ccc1ff-ae55-446d-9066-e324f29700f0.png)
+Image — asset pipeline pending  
+Statuses over time charts in the OKR module.

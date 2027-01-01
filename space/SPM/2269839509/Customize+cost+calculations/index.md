@@ -8,17 +8,20 @@ This page describes features that are supported **only** in [**BigPicture Advanc
 
 In the Financials module for portfolio and for initiative, you can change the period for which the data is displayed by choosing it in the upper-left corner of the module:
 
-![change-period.png](/cms_trial/assets/beef664b-8331-4f8a-bd4c-57422d766843.png)
+Image — asset pipeline pending  
+change-period.png
 
 ## Calculation settings and details
 
 You can display and edit the calculation settings in the Financials module for a single initiative. To do this, click the **Cost calculations** icon: ▢ in the upper-left corner of the module:
 
-![edit-calculations.png](/cms_trial/assets/5f64628a-f0c8-4948-8b04-d53dbaec287c.png)
+Image — asset pipeline pending  
+edit-calculations.png
 
 The Edit calculation settings option:
 
-![Edit calculation settings dialog showing the 'How do you estimate work effort', and 'Which hourly rate should we use' options.](/cms_trial/assets/df09d442-7b08-4bbc-b197-d3fe1e8fd9a2.png)
+Image — asset pipeline pending  
+Edit calculation settings dialog showing the 'How do you estimate work effort', and 'Which hourly rate should we use' options.
 
 ### How do you estimate work effort?
 

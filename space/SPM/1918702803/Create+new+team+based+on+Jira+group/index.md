@@ -5,14 +5,17 @@ Box editors and admins can create a team based on a Jira group:
 1. Select **Teams** in the Teams module.
 2. Select **Create new**, and then **Team based on Jira group**.
 
-   ![teams-based-on-jira.png](/cms_trial/assets/caa8f008-c376-4684-890b-e423279cf5bf.png)
+   Image — asset pipeline pending  
+   teams-based-on-jira.png
 3. Fill in the team details (required fields are marked with a red asterisk).
 4. When ready, click **Create**.
 
-   ![create-jira.png](/cms_trial/assets/278914ab-8dd0-4861-834d-470a9ff1e2b9.png)
+   Image — asset pipeline pending  
+   create-jira.png
 5. The indicator of a team being based on a Jira group is displayed next to the team name.
 
-   ![team-list.png](/cms_trial/assets/88db247c-033d-4651-ac67-2bb6c6048343.png)
+   Image — asset pipeline pending  
+   team-list.png
 
 ## Membership period
 
@@ -34,10 +37,12 @@ To initiate the synchronization:
 
 1. Click the **Synchronize** button at the top menu in the Teams module.
 
-   ![synchronize-teams.png](/cms_trial/assets/25e66ba1-af7d-4cd9-9b36-77f80ed77f5a.png)
+   Image — asset pipeline pending  
+   synchronize-teams.png
 2. To confirm, click **Synchronize**.
 
-   ![synchronization-of-teams.png](/cms_trial/assets/e2209abd-3bba-4297-8702-1b7ab1ec4564.png)
+   Image — asset pipeline pending  
+   synchronization-of-teams.png
 
 ## Assign an existing team to a box
 

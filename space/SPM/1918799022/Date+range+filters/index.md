@@ -13,13 +13,15 @@ When you filter by the date range using the Gantt or the Risks modules, the star
 
 The date range filter affects only the module in which you have applied it.
 
-![Screenshot of the date range filter in the Gantt module.](/cms_trial/assets/29ba469d-383c-4293-a13e-3f2d6ec1accf.png)
+Image — asset pipeline pending  
+Screenshot of the date range filter in the Gantt module.
 
 ## Filter by dates in the Overview module
 
 Use the calendar picker to set the preferred date range to check all the boxes assigned. Use the **Clear** button to clear the chosen date range. The **Today** button opens the current month in the calendar.
 
-![Screenshot of the date range filter in the Overview module. ](/cms_trial/assets/7abac2cd-c1d5-4063-97c7-7b7e78f9d8c4.png)
+Image — asset pipeline pending  
+Screenshot of the date range filter in the Overview module.
 
 ## Filter by dates in the Gantt and Risks modules
 

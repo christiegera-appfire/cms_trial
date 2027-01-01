@@ -16,7 +16,8 @@ You can set the status of each box as one of the following:
 
 You can see the status of the box you're in at the top left:
 
-![Gantt module, closed status of box](/cms_trial/assets/d49a5aa6-2113-4c7b-9894-9ee0e4d5b6a4.png)
+Image — asset pipeline pending  
+Gantt module, closed status of box
 
 ## Change box status
 
@@ -24,12 +25,12 @@ You can change the status in the following ways:
 
 | **Location** |  | **Instruction** | **Screenshot** |
 | --- | --- | --- | --- |
-| [Overview module](/cms_trial/space/SPM/1918502655/Overview+module/) | [Hierarchy mode](/cms_trial/space/SPM/1918799130/Hierarchy+mode/) | - **Right-click** a box swimlane.   or   - Open the dropdown under **More actions** (…) next to the box. | Changing box status in the Overview module, hierarchy mode. |
-| [Timeline mode](/cms_trial/space/SPM/1918538282/Timeline+mode/) | - **Right-click** a box swimlane (left pane).   or   - **Right-click** a box bar on the timeline (right pane). | Changing box status in the Overview module, timeline mode. |
-| [Kanban board mode](/cms_trial/space/SPM/1918700991/Kanban+board+mode/) | - **Right-click** the box card (anywhere on the whitespace).   or   - Open the dropdown under **More actions** (…) at the bottom of the box card. | Changing box status in the Overview module, kanban board mode. |
-| [Board module](/cms_trial/space/SPM/1918796888/Board+module/) | - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Changing box status in the Board module. |
-| [Objectives module](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Objectives%20module&linkCreation=true&fromPageId=1918829911) | - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Changing box status in the Objectives module. |
-| [Box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page | On the box configuration > Tasks > [Scope definition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Populate%20a%20box%20with%20taks%20%28work%20items%20from%20Jira%29&linkCreation=true&fromPageId=1918829911):   - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Changing box status on the box configuration page. |
+| [Overview module](/cms_trial/space/SPM/1918502655/Overview+module/) | [Hierarchy mode](/cms_trial/space/SPM/1918799130/Hierarchy+mode/) | - **Right-click** a box swimlane.   or   - Open the dropdown under **More actions** (…) next to the box. | Image — asset pipeline pending Changing box status in the Overview module, hierarchy mode. |
+| [Timeline mode](/cms_trial/space/SPM/1918538282/Timeline+mode/) | - **Right-click** a box swimlane (left pane).   or   - **Right-click** a box bar on the timeline (right pane). | Image — asset pipeline pending Changing box status in the Overview module, timeline mode. |
+| [Kanban board mode](/cms_trial/space/SPM/1918700991/Kanban+board+mode/) | - **Right-click** the box card (anywhere on the whitespace).   or   - Open the dropdown under **More actions** (…) at the bottom of the box card. | Image — asset pipeline pending Changing box status in the Overview module, kanban board mode. |
+| [Board module](/cms_trial/space/SPM/1918796888/Board+module/) | - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Image — asset pipeline pending Changing box status in the Board module. |
+| [Objectives module](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Objectives%20module&linkCreation=true&fromPageId=1918829911) | - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Image — asset pipeline pending Changing box status in the Objectives module. |
+| [Box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page | On the box configuration > Tasks > [Scope definition](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Populate%20a%20box%20with%20taks%20%28work%20items%20from%20Jira%29&linkCreation=true&fromPageId=1918829911):   - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Image — asset pipeline pending Changing box status on the box configuration page. |
 
 ## Transitions
 
@@ -48,7 +49,8 @@ After reopening the box, all objectives marked as Failed remain in a given statu
 
 Closing an upper-level box means that all the sub-boxes of that box will also be closed.
 
-![Close box system message](/cms_trial/assets/b3abd81d-08bb-4d03-bdaa-941c8e78e6d3.png)
+Image — asset pipeline pending  
+Close box system message
 
 ## Limitations of closed boxes
 
@@ -56,7 +58,8 @@ Closing an upper-level box means that all the sub-boxes of that box will also be
 - Closed boxes are in a read-only mode.
 - Data in closed boxes is not updated.
 
-![Module switcher with Configuration field greyed-out](/cms_trial/assets/db8c72ee-f92e-49ed-9ca1-66c6f43a627f.png)
+Image — asset pipeline pending  
+Module switcher with Configuration field greyed-out
 
 ## Box lifecycle (new navigation)
 
@@ -74,7 +77,8 @@ You can set the status of each box as one of the following:
 
 The status of the current box is displayed in the top bar:
 
-![A Not started status in the top bar.](/cms_trial/assets/34ef5f40-1b65-46bb-96c3-c07b16ab77d3.png)
+Image — asset pipeline pending  
+A Not started status in the top bar.
 
 ## Change box status
 
@@ -82,12 +86,12 @@ You can change the status in the following ways:
 
 | **Location** |  | **Instruction** | **Screenshot** |
 | --- | --- | --- | --- |
-| [Overview module](/cms_trial/space/SPM/1918502655/Overview+module/) | [Hierarchy mode](/cms_trial/space/SPM/1918799130/Hierarchy+mode/) | - **Right-click** a box swimlane.   or   - Open the dropdown under **More actions** (…) next to the box. | Changing box status in the Overview module, hierarchy mode. |
-| [Timeline mode](/cms_trial/space/SPM/1918538282/Timeline+mode/) | - **Right-click** a box swimlane (left pane).   or   - **Right-click** a box bar on the timeline (right pane). | Changing box status in the Overview module, timeline mode. |
-| [Kanban board mode](/cms_trial/space/SPM/1918700991/Kanban+board+mode/) | - **Right-click** the box card (anywhere on the whitespace).   or   - Open the dropdown under **More actions** (…) at the bottom of the box card. | Changing box status in the Overview module, kanban board mode. |
-| [Board module](/cms_trial/space/SPM/1918796888/Board+module/) | - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Changing box status in the Board module. |
-| [Objectives module](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Objectives%20module&linkCreation=true&fromPageId=1918829911) | - **Right-click** the sub-box.   or   - Open the dropdown under **More actions** (…) on the sub-box. | Changing sub-box status in the Objectives module. |
-| [Box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page | On the box configuration > Tasks > [Work items from Jira](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Populate%20a%20box%20with%20taks%20%28work%20items%20from%20Jira%29&linkCreation=true&fromPageId=1918829911):   - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Changing box status on the box configuration page. |
+| [Overview module](/cms_trial/space/SPM/1918502655/Overview+module/) | [Hierarchy mode](/cms_trial/space/SPM/1918799130/Hierarchy+mode/) | - **Right-click** a box swimlane.   or   - Open the dropdown under **More actions** (…) next to the box. | Image — asset pipeline pending Changing box status in the Overview module, hierarchy mode. |
+| [Timeline mode](/cms_trial/space/SPM/1918538282/Timeline+mode/) | - **Right-click** a box swimlane (left pane).   or   - **Right-click** a box bar on the timeline (right pane). | Image — asset pipeline pending Changing box status in the Overview module, timeline mode. |
+| [Kanban board mode](/cms_trial/space/SPM/1918700991/Kanban+board+mode/) | - **Right-click** the box card (anywhere on the whitespace).   or   - Open the dropdown under **More actions** (…) at the bottom of the box card. | Image — asset pipeline pending Changing box status in the Overview module, kanban board mode. |
+| [Board module](/cms_trial/space/SPM/1918796888/Board+module/) | - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Image — asset pipeline pending Changing box status in the Board module. |
+| [Objectives module](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Objectives%20module&linkCreation=true&fromPageId=1918829911) | - **Right-click** the sub-box.   or   - Open the dropdown under **More actions** (…) on the sub-box. | Image — asset pipeline pending Changing sub-box status in the Objectives module. |
+| [Box configuration](/cms_trial/space/SPM/1918666176/Box+configuration/) page | On the box configuration > Tasks > [Work items from Jira](https://appfire.atlassian.net/wiki/pages/createpage.action?spaceKey=spm&title=Populate%20a%20box%20with%20taks%20%28work%20items%20from%20Jira%29&linkCreation=true&fromPageId=1918829911):   - **Right-click** the box.   or   - Open the dropdown under **More actions** (…) on the box. | Image — asset pipeline pending Changing box status on the box configuration page. |
 
 ## Transitions
 
@@ -106,13 +110,15 @@ After reopening the box, all objectives marked as **Failed** remain in a given s
 
 Closing an upper-level box means that all the sub-boxes of that box will also be closed.
 
-![Close box system message.](/cms_trial/assets/b3abd81d-08bb-4d03-bdaa-941c8e78e6d3.png)
+Image — asset pipeline pending  
+Close box system message.
 
 ## Limitations of closed boxes
 
 - Box configuration is unavailable for closed boxes.
 
-![Box configuration is grayed out for the closed sub-box.](/cms_trial/assets/9f6e346f-6cfa-47d7-86ef-bf7fb29d4c04.png)
+Image — asset pipeline pending  
+Box configuration is grayed out for the closed sub-box.
 
 - Data in closed boxes is not updated.
 - Closed boxes are in a read-only mode.

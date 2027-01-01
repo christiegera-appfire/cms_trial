@@ -18,23 +18,28 @@ To create a new priority planning poker game:
    2. **Async poker** to let your team prioritize in their own time and review the results later.
 4. Click **Next: Select metrics**.
 
-   ![Screenshot of creating a priority poker game in the Priorities module.](/cms_trial/assets/27626bb2-fbab-4785-97c2-854438d612ab.png)
+   Image — asset pipeline pending  
+   Screenshot of creating a priority poker game in the Priorities module.
 5. Select metrics to prioritize and click **Next: Select issues**.
 
-   ![priorities-module-poker-select-metrics.png](/cms_trial/assets/83ef3513-fa2d-4267-8005-c44741422f1c.png)
+   Image — asset pipeline pending  
+   priorities-module-poker-select-metrics.png
 6. Select work items you want to prioritize. Use filters to find the necessary work items.
 
-   ![Screenshot of selecting issues for the priority poker game in the Priorities module.](/cms_trial/assets/a831056b-33e7-4077-8937-53930bbeba5e.png)
+   Image — asset pipeline pending  
+   Screenshot of selecting issues for the priority poker game in the Priorities module.
 7. When ready, click **Create game**.
 8. You’ve created a new poker game. Invite other players to the game using the link, and once you’re ready, click **Start the session**to begin voting. New players can join even after the session starts and participate in the voting process.
 
-   ![Screenshot of the newly-created priority poker game in the Priorities module. ](/cms_trial/assets/82fc3fc5-4300-4723-8826-d252132af6c2.png)
+   Image — asset pipeline pending  
+   Screenshot of the newly-created priority poker game in the Priorities module.
 
 ## Select work items for prioritization
 
 The session admin (creator of the game) can select the current work item to prioritize by clicking on the work item card in the**Ready for prioritization** column.
 
-![Screenshot of the Ready for prioritization panel on the right in the priority poker game.](/cms_trial/assets/632532a6-82d6-4866-b5a0-c972ccb92339.png)
+Image — asset pipeline pending  
+Screenshot of the Ready for prioritization panel on the right in the priority poker game.
 
 ## Vote on work item metrics
 
@@ -45,7 +50,8 @@ You can vote on metrics for any selected work item at the bottom of the screen.
 
 Wait for everyone to finish voting and for the session admin to reveal the score.
 
-![Screenshot of the priority poker screen when voting.](/cms_trial/assets/91e0b4a9-1f50-4940-89ab-06db21d527c8.png)
+Image — asset pipeline pending  
+Screenshot of the priority poker screen when voting.
 
 ## Close voting and see results
 
@@ -55,7 +61,8 @@ Then, everyone is taken to the **Results**screen to view the average votes for e
 
 Once results are revealed, no one can vote on the work item again.
 
-![Screenshot of the View results button in the priority poker game.](/cms_trial/assets/43d6a18c-59f0-4e5e-bac6-558cb747b374.png)
+Image — asset pipeline pending  
+Screenshot of the View results button in the priority poker game.
 
 ## Accept voting results
 
@@ -65,7 +72,8 @@ The **Results**screen then closes, and all players are presented with the next w
 
 The session admin can overwrite the results by simply clicking and changing the value of the final average metric field on the Results page.
 
-![Screenshot of the Results panel in the priority poker game.](/cms_trial/assets/b3a08745-7daf-4d94-83ff-65382d4f0198.png)
+Image — asset pipeline pending  
+Screenshot of the Results panel in the priority poker game.
 
 ## Retake voting
 

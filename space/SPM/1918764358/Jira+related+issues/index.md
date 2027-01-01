@@ -36,7 +36,8 @@ If you see a message about insufficient Jira permissions while trying to access 
 2. Scroll down to the **Grant permission** section.
 3. Select the **'atlassian-addons-admin'** group.
 
-   ![Screenshot of the Grant permission section in Jira global permissions.](/cms_trial/assets/36555d93-46de-44be-bfaf-2c8c17a3b43f.png)
+   Image — asset pipeline pending  
+   Screenshot of the Grant permission section in Jira global permissions.
 4. Steps:
 
    1. From the **Grant** drop-down, select **Browse users and groups.**
@@ -45,14 +46,17 @@ If you see a message about insufficient Jira permissions while trying to access 
 
    Repeat the steps for **Share dashboards and filters**.
 
-   ![Screenshot of granting permissions to a group in Jira global permissions.](/cms_trial/assets/312a8d71-0fe2-4858-9af2-cc85c7e5ecc1.png)
+   Image — asset pipeline pending  
+   Screenshot of granting permissions to a group in Jira global permissions.
 
    You can see that the permissions above have been updated.
 
-   ![Screenshot of Jira global permissions section.](/cms_trial/assets/653de630-17f3-4606-84be-baf8ba455605.png)
+   Image — asset pipeline pending  
+   Screenshot of Jira global permissions section.
 5. If the message still appears, reinstall the plugin (**Apps drop-down at the top** > **Manage your apps).**
 
-   ![Screenshot of the Manage apps section in Jira.](/cms_trial/assets/25cdc2f4-b6fb-47a4-9450-ba5e6f5d4366.png)
+   Image — asset pipeline pending  
+   Screenshot of the Manage apps section in Jira.
 
 If you need help, contact our [Support](https://appfire.atlassian.net/servicedesk/customer/portal/11) team.
 

@@ -2,7 +2,8 @@
 
 ## What can I find in the Resources section?
 
-![Screenshot of the Individuals tab in BigPicture Administration.](/cms_trial/assets/fb7890c6-3d6c-4a5d-b434-3fe0507611c1.png)
+Image — asset pipeline pending  
+Screenshot of the Individuals tab in BigPicture Administration.
 
 The *Resources* tab of BigPicture *Administration* contains four tabs:
 

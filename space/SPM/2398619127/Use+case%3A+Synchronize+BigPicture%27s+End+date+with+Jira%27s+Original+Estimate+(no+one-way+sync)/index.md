@@ -27,7 +27,8 @@ In this scenario, the end date is field-mapped to the time estimate, while the s
 6. Leave the **One-way sync start date field** as Not synchronized.
 7. Click **Save**.
 
-![End date is mapped to the original estimate on the custom field mapping modal.](/cms_trial/assets/d8c7a147-89fb-44dc-8db0-e31db260fd11.png)
+Image — asset pipeline pending  
+End date is mapped to the original estimate on the custom field mapping modal.
 
 ## Expected outcomes
 
@@ -38,7 +39,8 @@ In this scenario, the end date is field-mapped to the time estimate, while the s
 
 In the video below, you can see how the Original Estimate changes bi-directionally in BigPicture and Jira. Note the change in the taskbar length and the end date in BigPicture; the task due date remains the same on the work item details screen in Jira.
 
-![A demonstration of how the change of the original estimate value is reflected in Jira and BigPicture.](/cms_trial/assets/c1398c92-bcf1-4d3e-a995-e8771a873ac7.mp4)
+Image — asset pipeline pending  
+A demonstration of how the change of the original estimate value is reflected in Jira and BigPicture.
 
 ## Additional resources
 
